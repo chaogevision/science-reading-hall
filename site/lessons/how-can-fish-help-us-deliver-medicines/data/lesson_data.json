@@ -1,0 +1,608 @@
+{
+  "meta": {
+    "brandCn": "自然仿生观察手账",
+    "brandEn": "Nature-Inspired Design Notebook",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · JUNE 2026",
+    "title": "How can fish help us deliver medicines?",
+    "titleCn": "鮣鱼的吸盘，能帮我们[[hl|递送药物]]吗？",
+    "subtitleCn": "跟随鮣鱼研究者，从头部吸附盘的薄片结构到微型黏附装置，看看自然启发如何进入实验室。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两位小小海洋观察员用放大镜观察鮣鱼、宿主鱼和鮣鱼头部吸附盘的放大结构。",
+    "heroSticker": "MUSAS · 仿生黏附装置",
+    "heroPeekFigureId": "fig2",
+    "heroPeekLabel": "查看原版猪消化道测试图",
+    "paperSource": "Kang et al. (2025), Nature",
+    "paperUrl": "https://doi.org/10.1038/s41586-025-09304-4",
+    "researchAuthors": "Ziliang Kang, Johanna A. Gomez, Alisa MeiShan Ross, Ameya R. Kirtane, Ming Zhao, Yubin Cai, Fu Xing Chen, Corona L. Chen, Isaac Diaz Becdach, Rajib Dey, Andrei Russel Ismael, Injoo Moon, Yiyuan Yang, Benjamin N. Muller, Mehmet Girayhan Say, Andrew Pettinari, Jason Kobrin, Joshua Morimoto, Ted Smierciak, Aaron Lopes, Ayten Ebru Erdogan, Matt Murphy, Niora Fabian, Ashley Guevara, Benedict Laidlaw, Kailyn Schmidt, Alison M. Hayward, Alexandra H. Techet, Christopher P. Kenaley, and Giovanni Traverso",
+    "authors": "Ziliang Kang, Giovanni Traverso, and others",
+    "editors": "Anna Napolitano, Miranda Wilson, and Alexandra Appleton",
+    "associateEditors": "Anna Napolitano, Miranda Wilson, and Alexandra Appleton",
+    "source": "Science Journal for Kids — June 2026",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-can-fish-help-us-deliver-medicines/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/06/underwater-adhesive_article.pdf",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "footerSource": "Ziliang Kang, Giovanni Traverso, and others · 英文版编校 Anna Napolitano, Miranda Wilson, and Alexandra Appleton · How can fish help us deliver medicines? · Science Journal for Kids and Teens (2026-06)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "自然仿生小侦探",
+    "certificateCourse": "《鮣鱼的吸盘，能帮我们递送药物吗？》",
+    "target": "初中阶段",
+    "audioVoice": "en-US-AriaNeural"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "titleEn": "The Question",
+      "titleCn": "自然界藏着怎样的设计？",
+      "icon": "question",
+      "en": "Imagine trying to deliver a tiny medicine device inside a wet, soft, moving place like the stomach. Doctors cannot easily see or reach every spot there. In the ocean, a small fish called a [[remora|remora]] solves a different but related problem: it stays attached to much larger animals as they move. Scientists wondered whether the fish's natural [[suction-disc|suction disc]] could inspire a device for damp surfaces. They examined its thin [[lamella|lamellae]] and compared how these layers were arranged. The goal was to learn a useful design idea from an animal, then test a device carefully—not to assume the animal's body could simply be copied without testing.",
+      "cn": "想象一下，要把一种微型药物装置送进胃里那样潮湿、柔软又不断移动的地方，会有多难。医生不容易看清或到达其中每个位置。在海洋中，有种小鱼鮣鱼解决了一个相关但不同的问题：大动物游动时，它仍能附着在上面。科学家想知道，鮣鱼天然的吸附盘能否启发一种适合湿润表面的装置。他们观察吸附盘上的薄片，并比较这些薄片的排列方式。研究的目标是从动物身上找到设计灵感，再认真测试装置；不能假设照着动物做出的装置不经测试就能使用。"
+    },
+    {
+      "id": "w2",
+      "titleEn": "The Method",
+      "titleCn": "他们怎样一步步测试？",
+      "icon": "flask",
+      "en": "Researchers first studied remora discs and the [[lamella|thin layers]] inside them. Then they designed a tiny device called [[musas|MUSAS]]—short for Mechanical Underwater Soft Adhesion System. They used [[microfabrication|microfabrication]], a precise way to build very small parts. Next, they tested how well the devices attached to different surfaces, including soft wet tissue, and checked how they behaved at different [[ph|pH levels]]. Finally, the team tried them inside live pigs and fish, recording how long they stayed attached. These steps tested prototypes in animals and materials; they did not show that a device was ready for use in people. That distinction matters.",
+      "cn": "研究人员先研究鮣鱼吸附盘及其中的薄片，然后设计出一种名为 MUSAS 的微型装置。这个名称是 Mechanical Underwater Soft Adhesion System 的缩写。他们使用微加工技术，精确制造非常小的零件。接着，他们把装置放到不同表面上测试，包括湿润的软组织，也检查它们在不同 pH 条件下的表现。最后，团队在活猪和鱼体内进行测试，并记录装置能附着多久。这些实验测试了动物和材料中的原型装置，并没有证明它已经可以用于人。"
+    },
+    {
+      "id": "w3",
+      "titleEn": "The Discovery",
+      "titleCn": "鮣鱼结构带来哪些线索？",
+      "icon": "bulb",
+      "en": "The team found that remora layers vary among species, and their arrangement relates to the host's swimming speed and skin softness. Their MUSAS prototypes stuck to many surfaces, including soft pig stomach tissue in water, and remained attached for days in live pigs and fish. A tiny [[sensor|sensor]] on a [[tilapia|tilapia]] fish measured water temperature for almost five days. The study suggests possible future uses, such as delivering medicine or monitoring conditions. These are early research findings: the tests involved prototypes and animal models. They show what the design did in those tests, while ideas about treatments for people still require more work.",
+      "cn": "研究团队发现，不同种鮣鱼的薄片排列各不相同；这种排列与宿主游动速度以及宿主皮肤的柔软程度有关。MUSAS 原型能粘附在多种表面上，包括浸在水中的柔软猪胃组织，并在活猪和鱼体内附着数天。安装在罗非鱼身上的小传感器连续近五天测量水温。这项研究提示了未来可能的用途，例如递送药物或监测环境。不过，这些仍是早期研究结果：测试使用的是原型装置和动物模型。它们说明了装置在这些实验中的表现；至于人体治疗，还需要更多研究。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "remora",
+      "word": "remora",
+      "ipa": "/ˈrɛmərə/",
+      "cn": "鮣鱼",
+      "gloss": "a fish that uses a suction disc to attach itself to larger animals or objects",
+      "glossCn": "一种会用吸附盘附着在较大动物或物体上的鱼。",
+      "analogy": "像搭顺风船的小乘客，但它靠头部的吸附盘附着。",
+      "forms": [
+        "remoras"
+      ],
+      "scene": "scene1",
+      "x": 10,
+      "y": 49,
+      "ax": 47,
+      "ay": 70
+    },
+    {
+      "id": "host",
+      "word": "host",
+      "ipa": "/hoʊst/",
+      "cn": "宿主",
+      "gloss": "a living thing that another, usually smaller, living thing uses for its survival",
+      "glossCn": "一种生物借以生存的另一种生物；鮣鱼会附着在宿主身上。",
+      "analogy": "像提供搭乘位置的伙伴；在这里是比鮣鱼大的动物。",
+      "forms": [
+        "hosts"
+      ],
+      "scene": "scene1",
+      "x": 90,
+      "y": 49,
+      "ax": 70,
+      "ay": 62
+    },
+    {
+      "id": "lamella",
+      "word": "lamella",
+      "ipa": "/ləˈmɛlə/",
+      "cn": "薄片；薄层",
+      "gloss": "a thin layer of tissue found within the disc of remora fish",
+      "glossCn": "鮣鱼吸附盘内的一层薄薄组织。复数是 lamellae。",
+      "analogy": "像一排排紧密排列的薄百叶片。",
+      "forms": [
+        "lamellae"
+      ],
+      "scene": "scene1",
+      "x": 90,
+      "y": 13,
+      "ax": 49,
+      "ay": 18
+    },
+    {
+      "id": "suction-disc",
+      "word": "suction disc",
+      "ipa": "/ˈsʌkʃən dɪsk/",
+      "cn": "吸附盘",
+      "gloss": "the special disc on a remora's head that helps it attach to a surface",
+      "glossCn": "鮣鱼头部帮助它附着在表面上的特殊盘状结构。",
+      "analogy": "像章鱼吸盘与可调节支架组合成的一块小垫片。",
+      "forms": [
+        "suction discs"
+      ],
+      "scene": "scene1",
+      "x": 10,
+      "y": 84,
+      "ax": 48,
+      "ay": 64
+    },
+    {
+      "id": "evolution",
+      "word": "evolution",
+      "ipa": "/ˌiːvəˈluːʃən/",
+      "cn": "进化",
+      "gloss": "the way living things slowly change over many generations; better-adapted animals may survive and reproduce",
+      "glossCn": "生物经过许多代逐渐发生变化；更适应环境的个体可能更容易存活并繁殖。",
+      "analogy": "像一支队伍经过很多代练习，留下更适合当前环境的本领。",
+      "forms": [],
+      "scene": "scene1",
+      "x": 50,
+      "y": 91,
+      "ax": 51,
+      "ay": 69
+    },
+    {
+      "id": "musas",
+      "word": "MUSAS",
+      "ipa": "/ˈmjuːsæs/",
+      "cn": "水下软表面黏附系统",
+      "gloss": "short for Mechanical Underwater Soft Adhesion System, a small device inspired by remora discs",
+      "glossCn": "Mechanical Underwater Soft Adhesion System 的缩写，是一种受鮣鱼吸附盘启发的小型装置。",
+      "analogy": "像把鮣鱼吸附盘的设计做成一枚迷你工程零件。",
+      "forms": [],
+      "scene": "scene2",
+      "x": 10,
+      "y": 19,
+      "ax": 32,
+      "ay": 30
+    },
+    {
+      "id": "microfabrication",
+      "word": "microfabrication",
+      "ipa": "/ˌmaɪkroʊˌfæbrɪˈkeɪʃən/",
+      "cn": "微加工",
+      "gloss": "a precise way to build incredibly tiny things, often smaller than the width of a human hair",
+      "glossCn": "一种精密制造极小物体的方法，成品常比一根头发还细小。",
+      "analogy": "像用超精细的微型工具搭建小到肉眼难看清的零件。",
+      "forms": [],
+      "scene": "scene2",
+      "x": 10,
+      "y": 82,
+      "ax": 29,
+      "ay": 76
+    },
+    {
+      "id": "ph",
+      "word": "pH",
+      "ipa": "/ˌpiːˈeɪtʃ/",
+      "cn": "酸碱度",
+      "gloss": "a scale scientists use to sort liquids by how acidic or alkaline they are",
+      "glossCn": "科学家用来判断液体酸性或碱性强弱的尺度。",
+      "analogy": "像酸碱度的刻度尺，告诉我们液体更偏酸还是偏碱。",
+      "forms": [
+        "pH levels"
+      ],
+      "scene": "scene2",
+      "x": 91,
+      "y": 81,
+      "ax": 70,
+      "ay": 80
+    },
+    {
+      "id": "sensor",
+      "word": "sensor",
+      "ipa": "/ˈsɛnsər/",
+      "cn": "传感器",
+      "gloss": "a device that responds to a physical change and turns it into a signal that can be analyzed",
+      "glossCn": "能感知物理变化并把变化转成信号、供仪器分析的装置。",
+      "analogy": "像一位自动观察员，发现温度变化后把消息报告出来。",
+      "forms": [
+        "sensors"
+      ],
+      "scene": "scene2",
+      "x": 92,
+      "y": 18,
+      "ax": 72,
+      "ay": 31
+    },
+    {
+      "id": "tilapia",
+      "word": "tilapia",
+      "ipa": "/tɪˈlɑːpiə/",
+      "cn": "罗非鱼",
+      "gloss": "a freshwater fish originally from Africa and now found in many places",
+      "glossCn": "原产于非洲、如今生活在许多地方的淡水鱼。",
+      "analogy": "像水族箱里的小型环境观察伙伴。",
+      "forms": [
+        "tilapias"
+      ],
+      "scene": "scene2",
+      "x": 51,
+      "y": 48,
+      "ax": 72,
+      "ay": 32
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "鮣鱼怎样搭乘海洋旅程？",
+      "subtitle": "中央的小鱼和大鱼是鮣鱼与宿主的示意；上方放大图展示吸附盘上的薄片结构。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "remora",
+        "host",
+        "lamella",
+        "suction-disc",
+        "evolution"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "从鱼类启发到实验室原型",
+      "subtitle": "插画示意 MUSAS、实验中的湿表面、罗非鱼与传感器；它们不代表可用于人的医疗产品。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "musas",
+        "microfabrication",
+        "ph",
+        "sensor",
+        "tilapia"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/musas-device-and-pill.png",
+      "title": "图 1 · MUSAS 原型与可吞服胶囊",
+      "section": "Methods",
+      "caption": "Figure 1: On the left, the tiny examples of MUSAS. On the right, various models of MUSAS are enclosed in pills that can be swallowed easily.",
+      "captionCn": "左侧是小型 MUSAS 样品；右侧展示了被装进可吞服胶囊中的不同 MUSAS 模型。图像与图注据 Science Journal for Kids 学生版文章保留。"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/pig-digestive-tract-musas.png",
+      "title": "图 2 · 猪消化道中的测试位置",
+      "section": "Methods",
+      "caption": "Figure 2: We tested MUSAS in different areas of the pig's digestive tract. We also tested how well we could release medicines in the stomach and monitor pH in the esophagus.",
+      "captionCn": "图中标出颊部、食管、胃和肠道等测试位置。原图图注还说明研究者测试了在胃中释放药物、在食管中监测 pH 的表现。"
+    },
+    {
+      "id": "fig3",
+      "file": "assets/figures/tilapia-sensor-locations.png",
+      "title": "图 3 · 罗非鱼身上的传感器位置",
+      "section": "Discussion",
+      "caption": "Figure 3: We tested whether a sensor attached to MUSAS could help us monitor water temperature. We attached it to various body locations on a tilapia fish, including the head, main body, and flap covering the gills.",
+      "captionCn": "研究者把连有传感器的 MUSAS 放在罗非鱼头部、身体和覆盖鱼鳃的鳃盖等位置，测试是否能监测水温。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "Have you ever wondered how small animals survive in a giant ocean full of danger? Remora fish attach to sharks, whales, turtles, boats, and even divers to survive. We studied remoras to figure out how they attach themselves using a disc on the top of their head. We wanted to find out if we could copy the disc to make suction devices that can work in other wet environments. Using our findings, we created a device that can attach to a variety of surfaces. It also worked under a variety of conditions. For example, it stayed attached inside the stomach of live animals for almost 3 weeks! This device could help us track conditions and deliver medicine inside the human body. It could also help us track the environment around us.",
+          "cn": "你有没有想过，小动物如何在充满危险的辽阔海洋中生存？鮣鱼会附着在鲨鱼、鲸、海龟、船甚至潜水员身上。我们研究鮣鱼，想弄清它们怎样用头顶的吸附盘附着。我们想知道能不能仿照这种吸附盘，制作可在其他湿润环境中工作的吸附装置。根据研究发现，我们制成了一种能附着在多种表面的装置。它在多种条件下也能工作。例如，它在活体动物的胃里附着了将近三周！这种装置未来可能帮助我们追踪人体内的状况并递送药物，也可能用于监测周围环境。",
+          "notes": [
+            "句首的 Have you ever wondered... 用提问引出研究主题。",
+            "could help 描述潜在用途；人体内递送药物是未来可能的用途，不等于已验证的临床治疗。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "paras": [
+        {
+          "en": "Have you ever wondered what it’s like inside your body? Much of it is wet, soft, and constantly moving! It’s hard for doctors to see what’s going on in that type of environment. It is also tricky to get medicines to certain places in your body. A device that could operate in wet and soft environments would be really helpful. But we don’t have anything like that right now. Luckily, there are animals we can learn from.",
+          "cn": "你有没有想过，身体内部是什么样的？身体里很多地方潮湿、柔软，而且不断活动！医生很难看清这种环境里发生了什么，也不容易把药物送到身体的某些位置。如果有一种能在潮湿柔软环境中工作的装置，就会很有帮助。但目前还没有这样的装置。幸运的是，我们可以向动物学习。",
+          "notes": [
+            "what it’s like inside your body 是在询问身体内部的情形；it 指身体内部的许多部分。",
+            "could 表示设想中的能力；原文接着说明当时还没有这种装置。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Remora fish are tiny and live in the ocean. They attach themselves to larger animals like whales and big fish. They have a disc on their heads that acts like a suction cup. The disc has several tiny, flap-like layers called lamellae. The organization of the lamellae has formed through evolution. They appear different depending on what host animal each species of remora attaches to.",
+          "cn": "鮣鱼体形小，生活在海洋中。它们会附着在鲸和大型鱼类等较大的动物身上。鮣鱼头上有一个像吸盘一样的盘状结构。盘上有数层细小、像薄片的结构，叫作 lamellae（薄片）。这些薄片的排列是在进化过程中形成的。不同种类的鮣鱼所附着的宿主动物不同，薄片看起来也会不同。",
+          "notes": [
+            "that acts like a suction cup 修饰 disc，说明这个盘状结构像吸盘一样起作用。",
+            "depending on 后面说明不同结构与宿主种类有关。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to know if we could use the remora’s disc design to develop a device that could stick in wet and soft places. How does its structure help it stick so well to different animals and in changing conditions? Something that attaches to surfaces – even when the environment changes – could work well in the human stomach. For example, it could help deliver medicine to the area. There are also a lot of other potential uses. We set out to see if we could copy the remora’s disc design to build a small device that works in humans.",
+          "cn": "我们想知道，能否利用鮣鱼吸附盘的设计，研发一种可以黏附在潮湿、柔软部位的装置。它的结构怎样帮助它在不同动物身上、以及环境变化时仍牢牢附着？一种即使环境改变也能附着表面的装置，或许能在人体胃部发挥作用。例如，它可能帮助把药物送到那里。它还可能有许多其他用途。于是我们开始尝试仿照鮣鱼吸附盘的设计，制造一种能在人体内工作的微型装置。",
+          "notes": [
+            "这一段先提出研究问题，再用 could 描写假设中的用途。",
+            "works in humans 是研究设想；本研究报告的是动物和材料测试，不是人体试验。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "paras": [
+        {
+          "en": "To find out more, we followed several steps.",
+          "cn": "为了了解得更多，我们按几个步骤进行了研究。",
+          "notes": [
+            "followed several steps 引出接下来的有序研究流程。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. We studied the organization of discs and lamellae in different species of remora. We figured out which designs allowed remoras to stick the best to their hosts.",
+          "cn": "1. 我们研究了不同种类鮣鱼的吸附盘和薄片排列，并找出哪些设计能让鮣鱼最好地附着在宿主身上。",
+          "notes": [
+            "which designs allowed... 是研究者要比较后找出的答案。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. We designed and used microfabrication to build a Mechanical Underwater Soft Adhesion System - named MUSAS for short. This was inspired by the design elements that allowed remoras to attach well to soft and wet surfaces (Fig. 1).",
+          "cn": "2. 我们设计并使用微加工技术，制造出一种叫作 Mechanical Underwater Soft Adhesion System 的装置，简称 MUSAS。它的设计灵感来自让鮣鱼能够牢牢附着在湿润、柔软表面上的结构要素（图 1）。",
+          "notes": [
+            "named MUSAS for short 表示这个长名称简称为 MUSAS。",
+            "inspired by 说明设计灵感的来源。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. We tested MUSAS on different surfaces and different pHs. This was to see how long it stayed attached.",
+          "cn": "3. 我们在不同表面和不同 pH 条件下测试 MUSAS，观察它能附着多久。",
+          "notes": [
+            "This 指在不同表面和 pH 条件下测试 MUSAS。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "4. Finally, we tested MUSAS inside live pigs and fish. We wanted to check that it would be safe for humans to use. We also recorded how long it stayed attached to a live animal.",
+          "cn": "4. 最后，我们在活猪和鱼体内测试 MUSAS。我们想检查它是否能安全用于人，也记录它在活体动物身上能附着多久。",
+          "notes": [
+            "Finally 表示研究步骤的最后一项。",
+            "检查能否用于人是研究目的；文中报告的是猪和鱼的测试，不能据此说已证明对人安全。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "paras": [
+        {
+          "en": "We found that the lamellae from the various remora species are organized in different directions. This is related to how fast their host swims. The disc also attaches differently based on the softness of the host’s skin.",
+          "cn": "我们发现，不同种类鮣鱼的薄片朝不同方向排列。这与宿主游动的速度有关。吸附盘的附着方式也会随宿主皮肤的柔软程度而不同。",
+          "notes": [
+            "This 指前面观察到的薄片排列差异；related to 表示有关联，不等于已经证明因果。",
+            "based on 表示附着方式与宿主皮肤柔软程度有关。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "It turns out that MUSAS sticks to lots of different surfaces. Even soft ones like pig stomach tissue in a cup full of water! MUSAS stayed attached for days in the live pig and fish. We also saw that it worked well in different pHs.",
+          "cn": "结果发现，MUSAS 能黏附在许多不同的表面上，包括浸在一杯水中的柔软猪胃组织！MUSAS 在活猪和鱼体内附着了数天。我们还观察到，它在不同 pH 条件下都能正常工作。",
+          "notes": [
+            "Even soft ones 是省略结构，补全为 even soft surfaces。",
+            "worked well 描述实验中的表现，不代表已获准用于人体。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "We were able to design a device that attaches well to soft wet surfaces. And we figured it out by studying how remoras attach to their host’s skin. This process is called biologically inspired design. Studying how other animals have solved problems helps us to solve some of our own.",
+          "cn": "我们成功设计出一种能牢固附着在柔软湿润表面的装置。我们是通过研究鮣鱼如何附着在宿主皮肤上，找到这个办法的。这个过程称为“仿生设计”。研究其他动物解决问题的方式，可以帮助我们解决自己的问题。",
+          "notes": [
+            "And 放在句首用于接续说明研究者如何获得设计思路。",
+            "biologically inspired design 是从生物特征获得解决人类问题灵感的方法。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "After designing and testing MUSAS, we explored some ways in which it could be useful.",
+          "cn": "在设计并测试 MUSAS 后，我们探讨了它可能发挥作用的一些方式。",
+          "notes": [
+            "in which 引导定语从句，修饰 ways；could 表示潜在可能。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Delivering medicine: MUSAS fits into a pill that can be swallowed. We loaded it with medicines for HIV/AIDS and tested it on pigs (Fig. 2).",
+          "cn": "递送药物：MUSAS 能装进可吞服的药丸。我们在装置中放入用于治疗 HIV/AIDS 的药物，并在猪身上进行测试（图 2）。",
+          "notes": [
+            "that can be swallowed 修饰 pill；tested it on pigs 表示测试是在猪身上进行。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Delivering gene therapy: MUSAS can deliver protein therapies that may benefit cancer treatment in the esophagus and gut.",
+          "cn": "递送基因疗法：MUSAS 可以递送蛋白质疗法，这类疗法可能有助于食管和肠道癌症治疗。",
+          "notes": [
+            "may benefit 表示可能有益，不表示已经证实能治愈癌症。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Disease monitoring: We used MUSAS to detect acid reflux in pigs' stomachs.",
+          "cn": "疾病监测：我们使用 MUSAS 检测猪胃中的胃酸反流。",
+          "notes": [
+            "to detect 表示使用装置的目的；这里测试对象是猪。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Environmental monitoring: We added a tiny sensor to MUSAS and attached it to a tilapia fish swimming in a tank. MUSAS measured the temperature of the water for almost 5 days without disturbing the fish (Fig. 3).",
+          "cn": "环境监测：我们给 MUSAS 加上一个微型传感器，再把它附着在水箱里游动的罗非鱼身上。MUSAS 在几乎没有打扰鱼的情况下，连续近 5 天测量水温（图 3）。",
+          "notes": [
+            "swimming in a tank 修饰 tilapia fish，说明鱼游动的地点。",
+            "for almost 5 days 表示持续时间；它测量的是水温，不是鱼的体温。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "MUSAS worked well in all our tests! In the future, we hope to use MUSAS to help us develop other effective devices across a range of industries.",
+          "cn": "MUSAS 在我们所有测试中都表现良好！未来，我们希望用它帮助研发其他有效装置，并应用于多种行业。",
+          "notes": [
+            "In the future 表示未来的设想。",
+            "hope to use 不等于这些装置已经在各种行业投入使用。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "Our study shows that Nature still has many clever solutions that scientists can learn from! For example, burrs that stick to animal fur helped inspire Velcro. And the shape of a kingfisher’s beak helped engineers design quieter high-speed trains. By studying animals, we can discover new ways to solve problems. What other inventions might come from Nature? Next time you see an animal, look closely and think – could its special skills inspire the next big idea?",
+          "cn": "我们的研究说明，大自然仍然有许多巧妙的办法值得科学家学习！例如，能粘在动物毛发上的苍耳启发了尼龙搭扣的设计；翠鸟的喙形帮助工程师设计出噪声更小的高速列车。通过研究动物，我们可能找到解决问题的新办法。大自然还会带来哪些发明？下次看到动物时，仔细观察并想一想——它的特殊本领能否启发下一个好点子？",
+          "notes": [
+            "that 引导定语从句，说明哪些苍耳启发了尼龙搭扣。",
+            "might / could 表示开放的可能性，结尾邀请读者思考未来灵感。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "比较不同种类鮣鱼吸附盘和薄片的排列",
+        "hint": "先研究鮣鱼怎样附着，再寻找不同种类之间的共同点和差异。"
+      },
+      {
+        "id": "m2",
+        "text": "找出哪些盘片设计能让鮣鱼更好地附着在宿主上",
+        "hint": "回到第一步的结构比较，判断哪些设计与较好的附着表现有关。"
+      },
+      {
+        "id": "m3",
+        "text": "参考鮣鱼的设计，制造微型 MUSAS 装置",
+        "hint": "研究人员使用微加工技术把设计做成小型装置。"
+      },
+      {
+        "id": "m4",
+        "text": "在多种表面和 pH 条件下测试装置能附着多久",
+        "hint": "比较不同材料与酸碱度下的黏附表现。"
+      },
+      {
+        "id": "m5",
+        "text": "在活猪和鱼体内测试，并记录装置能附着多久",
+        "hint": "这是动物模型测试；文章没有报告人体试验或已证明人体安全。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig2",
+        "q": "原版图 2 标出了 MUSAS 在猪身体的哪些部位进行测试？",
+        "options": [
+          "颊部、食管、胃和肠道等消化道位置",
+          "只在猪的皮肤外侧",
+          "只在猪的肺部",
+          "只在猪的骨骼表面"
+        ],
+        "answer": 0,
+        "why": "原图标出了颊部、食管、胃和肠道等位置；图注还特别提到胃中释药和食管 pH 监测测试。",
+        "evidence": "methods-4"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig3",
+        "q": "图 3 中传感器帮助研究者监测什么？",
+        "options": [
+          "水箱里的水温",
+          "罗非鱼每天吃了多少食物",
+          "鱼的游泳速度",
+          "鱼的体重变化"
+        ],
+        "answer": 0,
+        "why": "原图图注写明，研究者测试了附着在罗非鱼身上的传感器能否监测水温。",
+        "evidence": "discussion-5"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The lamellae are arranged in the same direction in every remora species.",
+        "cn": "所有鮣鱼种类的薄片都朝同一个方向排列。",
+        "answer": false,
+        "why": "研究者发现，不同种类鮣鱼的薄片朝不同方向排列。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "MUSAS was tested on soft pig stomach tissue in water.",
+        "cn": "研究者在水中的柔软猪胃组织上测试了 MUSAS。",
+        "answer": true,
+        "why": "文章明确提到，MUSAS 能附着在一杯水中的柔软猪胃组织上。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The study proved that MUSAS is safe to use in people.",
+        "cn": "这项研究证明 MUSAS 用在人身上是安全的。",
+        "answer": false,
+        "why": "研究人员希望检查它是否能安全用于人，但报告的测试是在材料、猪和鱼等对象上进行的，并非人体试验。",
+        "evidence": "methods-4"
+      },
+      {
+        "id": "tf4",
+        "statement": "A sensor on a tilapia helped measure water temperature for almost five days.",
+        "cn": "罗非鱼身上的传感器帮助测量水温近五天。",
+        "answer": true,
+        "why": "研究团队把传感器连到 MUSAS 上，附着在水箱里的罗非鱼身上测量水温近五天。",
+        "evidence": "discussion-5"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "请用自己的话解释鮣鱼吸附盘中的薄片可能怎样帮助鱼附着在较大的宿主身上。",
+        "en": "How might the lamellae in a remora's disc help it attach to a larger host?",
+        "tip": "先说清薄片是什么，再联系不同宿主的皮肤柔软程度与鮣鱼的附着方式。",
+        "from": "Introduction · Results"
+      },
+      {
+        "cn": "用一个生活中的例子说明什么是仿生设计，并讲讲鮣鱼给 MUSAS 带来了哪种设计灵感。",
+        "en": "Give an everyday example of biologically inspired design and explain what remoras inspired in MUSAS.",
+        "tip": "可以联系苍耳和尼龙搭扣，再说明研究者怎样模仿鮣鱼的吸附盘。",
+        "from": "Discussion · Conclusion"
+      },
+      {
+        "cn": "朋友说“研究证明这种装置可以给人治病”。你会怎样根据研究对象和结果，更准确地解释？",
+        "en": "A friend says the study proved the device can treat people. How would you explain the evidence more carefully?",
+        "tip": "说清测试用了哪些材料和动物，也区分实验结果与未来应用设想。",
+        "from": "Methods · Results · Discussion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "-10%",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

@@ -1,0 +1,634 @@
+{
+  "meta": {
+    "brandCn": "磁力送药手账",
+    "brandEn": "Magnet Medicine Detective",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · OCTOBER 2026",
+    "title": "How can magnets help deliver medicines?",
+    "titleCn": "磁铁能帮忙<br>把药[[hl|送到身体里]]吗？",
+    "subtitleCn": "研究人员用实验测试，磁场能不能控制人造细胞生产蛋白质。看看他们怎样用荧光找到证据。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两位小科学家用放大镜观察磁铁激活发光人造细胞的水彩插画",
+    "heroSticker": "Magnet · 人造细胞档案",
+    "heroPeekFigureId": "microscope",
+    "heroPeekLabel": "看实验室原图",
+    "source": "Science Journal For Kids — October 2026",
+    "paperSource": "Parkes et al. (2025), Nature Chemistry",
+    "footerSource": "Ellen Parkes, Michael Booth 等 · How can magnets help deliver medicines? · Science Journal for Kids and Teens (2026-10)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "小小医学侦探",
+    "certificateCourse": "《磁铁能帮忙把药送到身体里吗？》",
+    "target": "小学五年级 / 初一",
+    "audioVoice": "en-US-AriaNeural",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-can-magnets-help-deliver-medicines/",
+    "authors": "Ellen Parkes, Michael Booth 等"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "label": "scientists want to solve",
+      "titleCn": "科学家想解什么谜",
+      "titleEn": "The Question",
+      "en": "Many medicines are made from [[proteins|proteins]]. Living cells use [[DNA|DNA]] to make helpful proteins like insulin and [[antibodies|antibodies]], but living cells are hard to control inside the body. Scientists can build [[synthetic cell|synthetic cells]] out of tiny bubbles called [[vesicle|vesicles]] and put medicine inside. Yet medicine might leak out too early before reaching the right spot! Light can trigger cells near the skin, but cannot reach deep tissues. So the team asked: could safe magnets reach deeper and control protein creation from outside the body?",
+      "cn": "许多药物是由蛋白质制成的。活细胞会用 DNA 制造有用的蛋白质（比如胰岛素和抗体），但活细胞在人体内很难控制。科学家可以用名叫囊泡的小泡泡在实验室里造出“人造细胞”，把药装进去。可是药在到达正确位置前，可能会半路漏出来或失效！虽然光能触发靠近皮肤浅层的细胞，却照不进身体深处。于是团队提出一个问题：安全的磁铁能不能穿透更深，从体外遥控细胞制造蛋白质？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "label": "how they investigated",
+      "titleCn": "他们怎么查的",
+      "titleEn": "The Method",
+      "en": "First, the team built a tiny magnetic [[nanoparticle|nanoparticle]] and attached [[promoter|DNA promoter strands]] to it — like an \"on switch\" for making proteins. Next, they mixed it with inactive DNA strands and turned on an [[alternating magnetic field|alternating magnetic field]]. The magnetic field made the promoter strands jump off the nanoparticle and join the inactive DNA, turning it active so it could [[synthesize|synthesize]] a glowing green [[fluorescent|fluorescent]] protein! They compared this against three control tests and even covered the synthetic cells with dark material. Finally, they changed the DNA to make a tiny pore so model drugs could leave the cell.",
+      "cn": "首先，团队制造了一个微小的磁性纳米颗粒，并在上面挂满 DNA 启动子——就像制造蛋白质的“总开关”。接着，他们把这种颗粒和未激活的 DNA 混在一起，并打开交变磁场。磁场让启动子开关从纳米颗粒上脱落，去和未激活 DNA 结合并激活它，从而合成会发绿光的荧光蛋白！他们还与另外三组对照实验对比，甚至用深色材料遮住人造细胞做测试。最后，他们改写 DNA 来造出一个小孔，看看模拟药物能不能按指令离开细胞。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "label": "what they found",
+      "titleCn": "发现了什么",
+      "titleEn": "The Discovery",
+      "en": "It worked! When the team applied the [[alternating magnetic field|alternating magnetic field]], the [[nanoparticle|nanoparticle]] mix produced just as much green [[fluorescent|fluorescent]] protein as already-active DNA! Without the magnetic field, almost nothing happened. Even inside covered [[synthetic cell|synthetic cells]], the magnet switch still worked cleanly and opened a tiny doorway in the membrane to release model drugs. In the future, doctors could guide synthetic cells through the body and only switch on medicine production right at a tumor or sick spot — keeping the rest of the body safe.",
+      "cn": "实验成功了！当团队加上交变磁场时，纳米颗粒组合成的绿色荧光蛋白数量，和直接用完整活性 DNA 几乎一样多！没有磁场时，几乎什么也没发生。就算人造细胞被深色材料遮住，磁铁开关依然灵验，甚至成功在细胞膜上打开小门放出模拟药物。未来，医生也许能把人造细胞送到病灶（比如肿瘤）旁边，再现场打开“造药开关”，让身体其他部位远离药物副作用！"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "synthetic cell",
+      "word": "synthetic cell",
+      "ipa": "/sɪnˈθetɪk sel/",
+      "cn": "人造细胞",
+      "gloss": "an artificial, lab-made cell built from non-living chemical parts to mimic living cells",
+      "glossCn": "科学家在实验室里用非生命化学材料组装出来、能模仿活细胞功能的“人工小细胞”。",
+      "analogy": "像用透明小泡泡搭出来的“微型机器人胶囊”。",
+      "scene": "scene1",
+      "x": 50,
+      "y": 10,
+      "ax": 50,
+      "ay": 48,
+      "forms": [
+        "synthetic cell",
+        "synthetic cells"
+      ]
+    },
+    {
+      "id": "vesicle",
+      "word": "vesicle",
+      "ipa": "/ˈvesɪkl/",
+      "cn": "囊泡",
+      "gloss": "a tiny, membrane-bound container that stores and transports substances",
+      "glossCn": "一种由薄膜围成的微小容器，用来储存和运送物质。",
+      "analogy": "像装满小药水的迷你肥皂泡小背包。",
+      "scene": "scene1",
+      "x": 12,
+      "y": 13,
+      "ax": 22,
+      "ay": 28,
+      "forms": [
+        "vesicle",
+        "vesicles"
+      ]
+    },
+    {
+      "id": "DNA",
+      "word": "DNA",
+      "ipa": "/ˌdiː en ˈeɪ/",
+      "cn": "脱氧核糖核酸（生命说明书）",
+      "gloss": "the molecule that carries the instructions for building living organisms",
+      "glossCn": "携带着建造和运转生命体全部指令的分子。",
+      "analogy": "像细胞里的双螺旋“乐高拼装说明书”。",
+      "scene": "scene1",
+      "x": 11,
+      "y": 88,
+      "ax": 22,
+      "ay": 72,
+      "forms": [
+        "DNA"
+      ]
+    },
+    {
+      "id": "proteins",
+      "word": "proteins",
+      "ipa": "/ˈproʊtiːnz/",
+      "cn": "蛋白质",
+      "gloss": "molecules made up of chains of amino acids that run reactions, build cells, and transport materials",
+      "glossCn": "由一串串氨基酸组成的分子，负责干各种细胞里的重活（很多药物也是蛋白质做的）。",
+      "analogy": "像按 DNA 说明书串起来、折成各种神奇工具的小珠链。",
+      "scene": "scene1",
+      "x": 88,
+      "y": 13,
+      "ax": 79,
+      "ay": 32,
+      "forms": [
+        "protein",
+        "proteins"
+      ]
+    },
+    {
+      "id": "antibodies",
+      "word": "antibodies",
+      "ipa": "/ˈæntɪbɑːdiz/",
+      "cn": "抗体",
+      "gloss": "a special type of protein made by the immune system to find and fight foreign invaders",
+      "glossCn": "免疫系统制造的特殊蛋白质，专门识别并消灭入侵的病菌。",
+      "analogy": "像身体里长着 Y 形小抓手的免疫小卫士。",
+      "scene": "scene1",
+      "x": 88,
+      "y": 88,
+      "ax": 78,
+      "ay": 75,
+      "forms": [
+        "antibody",
+        "antibodies"
+      ]
+    },
+    {
+      "id": "alternating magnetic field",
+      "word": "alternating magnetic field",
+      "ipa": "/ˈɔːltərneɪtɪŋ mæɡˈnetɪk fiːld/",
+      "cn": "交变磁场",
+      "gloss": "an invisible magnetic field around a magnet that reverses direction and size periodically",
+      "glossCn": "围绕磁铁、会周期性来回改变方向和强弱的无形磁场，能穿透深层组织。",
+      "analogy": "像一双看不见的手，能穿过皮肤和衣物隔空摇醒里面的开关。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 10,
+      "ax": 50,
+      "ay": 34,
+      "forms": [
+        "alternating magnetic field",
+        "alternating magnetic fields",
+        "magnetic field"
+      ]
+    },
+    {
+      "id": "nanoparticle",
+      "word": "nanoparticle",
+      "ipa": "/ˈnænoʊˌpɑːrtɪkl/",
+      "cn": "纳米颗粒",
+      "gloss": "a microscopic particle 1–100 nanometers wide (one nanometer is one billionth of a meter)",
+      "glossCn": "直径只有 1–100 纳米的极微小球粒（1 纳米等于十亿分之一米）。",
+      "analogy": "比头发丝还要细几万倍的“超级迷你小磁球”。",
+      "scene": "scene2",
+      "x": 12,
+      "y": 13,
+      "ax": 23,
+      "ay": 37,
+      "forms": [
+        "nanoparticle",
+        "nanoparticles"
+      ]
+    },
+    {
+      "id": "promoter",
+      "word": "promoter",
+      "ipa": "/prəˈmoʊtər/",
+      "cn": "启动子",
+      "gloss": "a specific DNA sequence that acts like an on-switch to initiate protein making",
+      "glossCn": "一段专门用来启动造蛋白质流程的 DNA 序列。",
+      "analogy": "就像贴在说明书开头的那把“开机小钥匙”。",
+      "scene": "scene2",
+      "x": 11,
+      "y": 88,
+      "ax": 22,
+      "ay": 70,
+      "forms": [
+        "promoter",
+        "promoters"
+      ]
+    },
+    {
+      "id": "fluorescent",
+      "word": "fluorescent",
+      "ipa": "/flɔːˈresnt/",
+      "cn": "发荧光的",
+      "gloss": "a substance that absorbs energy (like blue light) and emits bright light back (like green glow)",
+      "glossCn": "吸收能量后能发出亮光的物质（实验里在蓝光显微镜下发出亮绿色光）。",
+      "analogy": "像照一下蓝光就能自己亮起绿色信号灯的小星星。",
+      "scene": "scene2",
+      "x": 88,
+      "y": 13,
+      "ax": 77,
+      "ay": 44,
+      "forms": [
+        "fluorescent",
+        "fluorescence"
+      ]
+    },
+    {
+      "id": "synthesize",
+      "word": "synthesize",
+      "ipa": "/ˈsɪnθəsaɪz/",
+      "cn": "合成",
+      "gloss": "combining smaller building parts together to create a new whole molecule",
+      "glossCn": "把多个小零件组合到一起，制造出完整的新物质（如把氨基酸拼成蛋白质）。",
+      "analogy": "像把一颗颗散落的彩色积木现场拼装成完整的新模型。",
+      "scene": "scene2",
+      "x": 88,
+      "y": 88,
+      "ax": 77,
+      "ay": 74,
+      "forms": [
+        "synthesize",
+        "synthesizes",
+        "synthesized",
+        "synthesis"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "场景一 · 人造细胞与生命积木",
+      "subtitle": "小泡泡装着生命说明书，把蛋白质小工具运往全身",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "synthetic cell",
+        "vesicle",
+        "DNA",
+        "proteins",
+        "antibodies"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "场景二 · 磁控蛋白合成实验室",
+      "subtitle": "隔空打开磁场开关，纳米小磁球唤醒绿光蛋白",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "alternating magnetic field",
+        "nanoparticle",
+        "promoter",
+        "fluorescent",
+        "synthesize"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "microscope",
+      "file": "assets/figures/microscope.png",
+      "title": "实验现场 · 荧光显微镜",
+      "caption": "Our fluorescence microscope, which we used to view the synthetic cells.",
+      "captionCn": "研究人员用来观察人造细胞的荧光显微镜（照片来自论文作者实验室）。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/figure1_process.png",
+      "title": "Figure 1 · 磁控造蛋白原理图",
+      "caption": "Figure 1: The process of protein synthesis using an alternating magnetic field.",
+      "captionCn": "图 1：利用交变磁场触发蛋白质合成的过程——启动子从纳米颗粒上脱离，结合未激活 DNA 变成活性 DNA，进而生成荧光蛋白。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/figure2_fluorescence.png",
+      "title": "Figure 2 · 四组荧光强度对比",
+      "caption": "Figure 2: The amount of fluorescence produced under four different combinations.",
+      "captionCn": "图 2：四组不同组合产生的荧光强度柱状图。可见“纳米颗粒+未激活DNA+磁场”和“活性DNA”亮度几乎一样高！",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Many medicines are made from proteins. We are always looking for new and efficient ways to make these medicines. We also need safe ways to deliver them around the human body. Synthetic (lab-made) cells might hold the answer! Researchers have created proteins within synthetic cells. But we need to better control how we do this. We wanted to know if we could control protein creation in synthetic cells using magnets.",
+          "cn": "许多药物是由蛋白质制成的。我们一直在寻找制造这些药物的新型高效方法，同时也需要安全的方法把它们运送到人体各处。人造（实验室制造的）细胞也许就是答案！研究人员已经能在人造细胞内制造蛋白质，但我们需要更精准地控制这一过程。我们想知道：能否用磁铁来控制人造细胞内的蛋白质生成？",
+          "notes": [
+            "Synthetic (lab-made) cells —— 括号里的 lab-made（实验室制造的）直接解释了 synthetic 的含义。",
+            "wanted to know if ... —— if 在这里不是“如果”，而是引导宾语从句，表示“是否”。"
+          ]
+        },
+        {
+          "en": "We built tiny magnetic structures that can help make proteins. But this only happens in a magnetic field. We tested this process by adding instructions to make a fluorescent protein. We also tested the process in a synthetic cell.",
+          "cn": "我们建造了能够协助制造蛋白质的微小磁性结构。但这一过程只有在磁场中才会发生。我们通过加入制造荧光蛋白的指令来测试这个过程，并在人造细胞内也进行了测试。",
+          "notes": [
+            "by adding instructions to make ... —— by + 动名词表示“通过加入……指令的方式”。"
+          ]
+        },
+        {
+          "en": "We were able to make fluorescent proteins when we applied a magnetic field to our solution. We found that it also worked in a synthetic cell. We were even able to make a protein that could form a hole in the membrane to transport materials out of the synthetic cell. We can use this information to help design safer and more efficient ways to deliver medicine.",
+          "cn": "当我们对溶液施加磁场时，成功制造出了荧光蛋白。我们发现这在人造细胞内同样有效。我们甚至制造出一种能够在细胞膜上打孔的蛋白质，用来把物质运出人造细胞。我们可以利用这一成果，设计更安全、更高效的给药方式。",
+          "notes": [
+            "a protein that could form a hole in the membrane —— that 引导定语从句，修饰前面的 protein。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "microscope",
+      "paras": [
+        {
+          "en": "Living cells do some pretty cool things. Cells use DNA to make proteins. Those proteins control lots of biological processes. For example, the protein insulin helps cells absorb energy from food. And antibodies help fight off diseases. Doctors would love to use living cells to help deliver medicines made from proteins. Unfortunately, living cells are hard to control.",
+          "cn": "活细胞能做许多很酷的事情。细胞用 DNA 制造蛋白质，而这些蛋白质控制着大量生命活动。例如，胰岛素这种蛋白质帮助细胞从食物中吸收能量，抗体则帮助抵抗疾病。医生很想用活细胞来协助运送蛋白质类药物，可惜活细胞很难受人控制。",
+          "notes": [
+            "Unfortunately, living cells are hard to control. —— 转折句引出“为什么要造人造细胞”的原因。"
+          ]
+        },
+        {
+          "en": "But what about synthetic cells? Scientists can make synthetic cells in laboratories. They make these cells from tiny containers called vesicles. Scientists can then put medicines inside them. But these medicines could leak out or degrade before they get to the correct place in the body. It would be better if the synthetic cell could synthesize the medicine once it reached the right location. So we need a safer way to control synthesis in synthetic cells from outside the body.",
+          "cn": "那人造细胞怎么样呢？科学家可以在实验室里制造人造细胞。他们用名叫囊泡的微小容器来制作这些细胞，然后把药物放进去。但这些药物可能在到达体内正确位置之前就泄漏或失效。如果人造细胞到达正确位置后能现场合成药物，那就更好了。因此我们需要一种更安全的方法，能从体外控制人造细胞内的合成反应。",
+          "notes": [
+            "once it reached the right location —— once 在这里作连词，意思是“一旦……”。",
+            "leak out（漏出）和 degrade（降解/失效）是直接装药的两大难题。"
+          ]
+        },
+        {
+          "en": "Many scientists have used light to trigger protein synthesis. Light works near the surface of the body. But it has trouble getting through to deeper tissues. So this limits where in the body scientists can control synthesis.",
+          "cn": "许多科学家曾用光来触发蛋白质合成。光在身体浅表处有效，但很难穿透到更深层的组织。这就限制了科学家能够在身体哪些部位控制合成。",
+          "notes": [
+            "have trouble getting through to ... —— have trouble doing sth 表示“做某事有困难”。"
+          ]
+        },
+        {
+          "en": "Our team tested a different idea: magnets! Alternating magnetic fields can reach further through tissue than light can. Also, magnets are already used in the medical field. They are safe and easy to use. We wanted to learn whether magnets could control protein synthesis inside synthetic cells.",
+          "cn": "我们的团队测试了一个不同的点子：磁铁！交变磁场能比光穿透身体组织更深。而且磁铁本就已经应用在医疗领域，安全又好用。我们想弄清楚：磁铁能否控制人造细胞内部的蛋白质合成？",
+          "notes": [
+            "reach further through tissue than light can —— 比较级说明磁场的优势：比光穿透组织更远。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We created several parts of a synthetic cell. Then we tested them in a variety of different conditions.",
+          "cn": "我们制造了人造细胞的几个组成部分，然后在多种不同条件下对它们进行测试。",
+          "notes": [
+            "a variety of different conditions = 多种不同的实验条件。"
+          ]
+        },
+        {
+          "en": "First, we created a magnetic nanoparticle. We attached DNA promoter strands to the outside of the nanoparticle. The promoter strands are like an \"on switch\" to start protein synthesis.",
+          "cn": "首先，我们制造了一个磁性纳米颗粒，并在纳米颗粒外侧附着了 DNA 启动子链。启动子链就像开启蛋白质合成的“启动开关”。",
+          "notes": [
+            "like an \"on switch\" —— 作者用“开机开关”打比方解释专业词 promoter。"
+          ]
+        },
+        {
+          "en": "Second, we tested to see if our magnetic activation process could make proteins. We combined inactive DNA strands, our nanoparticle, and an alternating magnetic field. The inactive DNA strands had instructions to make a fluorescent protein, but only an active DNA strand can make the fluorescent protein. The promoter strands detach from the nanoparticle when they are in an alternating magnetic field. That leaves them free to bind to inactive DNA strands to make an active DNA strand (Fig. 1).",
+          "cn": "第二步，我们测试磁激活过程能否制造蛋白质。我们将未激活的 DNA 链、纳米颗粒与交变磁场结合在一起。未激活的 DNA 链带有制造荧光蛋白的指令，但只有激活的 DNA 链才能真正制造荧光蛋白。当处于交变磁场中时，启动子链会从纳米颗粒上脱离，从而自由地结合到未激活的 DNA 链上，形成激活的 DNA 链（图 1）。",
+          "notes": [
+            "detach from（从……脱离）→ bind to（结合到……），连起来就是图 1 展示的开关动作！"
+          ]
+        },
+        {
+          "en": "Then we compared to three other combinations:",
+          "cn": "接着，我们把它与另外三种组合进行对比：",
+          "notes": []
+        },
+        {
+          "en": "1. Nanoparticle + inactive DNA strands. This is a negative control. This lets us make sure nothing happens when there is no magnetic field.",
+          "cn": "1. 纳米颗粒 + 未激活 DNA 链。这是一个阴性对照，用来确保在没有磁场时不会发生任何反应。",
+          "notes": [
+            "negative control（阴性对照）= 预期“什么都不该发生”的组，用来排除实验误触发。"
+          ]
+        },
+        {
+          "en": "2. Active DNA strands. These contain complete instructions for making a fluorescent protein. This allowed us to confirm that the instructions for producing the fluorescent protein worked as expected.",
+          "cn": "2. 激活的 DNA 链。里面包含制造荧光蛋白的完整指令，用来确认这套制造荧光蛋白的指令本身工作正常。",
+          "notes": [
+            "worked as expected = 如预期那样正常运转。"
+          ]
+        },
+        {
+          "en": "3. Inactive DNA strands. This is also a negative control. An inactive DNA strand should not make any fluorescent protein.",
+          "cn": "3. 未激活的 DNA 链。这也是一个阴性对照——单靠未激活的 DNA 链不应该造出任何荧光蛋白。",
+          "notes": []
+        },
+        {
+          "en": "We measured the fluorescence for each of these combinations.",
+          "cn": "我们测量了上述每一种组合产生的荧光强度。",
+          "notes": []
+        },
+        {
+          "en": "Finally, we tested our magnetic activation process in synthetic cells. We also did two additional tests.",
+          "cn": "最后，我们在完整的人造细胞里测试了磁激活过程，并且还做了两项额外测试：",
+          "notes": []
+        },
+        {
+          "en": "• Dark material: we covered the cells with a dark material to make sure our magnetic activation still worked.",
+          "cn": "• 深色材料遮挡测试：我们用深色材料盖住细胞，确认磁激活依然有效（验证磁场不像光那样怕遮挡）。",
+          "isList": true,
+          "notes": []
+        },
+        {
+          "en": "• Creating a pore: we tested a change in the inactive DNA strand by adding instructions for creating a pore. Then we added a molecule to represent a drug. We wanted to know if we could control how and when model drugs can leave synthetic cells.",
+          "cn": "• 造孔放药测试：我们在未激活 DNA 链里加入了“制造小孔”的指令，然后放入一种分子代表药物，想知道能否控制模拟药物何时以及如何离开人造细胞。",
+          "isList": true,
+          "notes": [
+            "pore 在这里指细胞膜上的微小孔道；model drugs 指用来测试的“模拟药物”。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "We found that magnetic activation works to make proteins! We saw the same amount of fluorescence when we magnetically activated our nanoparticles as we did with our active DNA strands (Fig. 2). We saw very little fluorescence when we combined the nanoparticles with the inactive DNA strands but didn't use a magnetic field.",
+          "cn": "我们发现磁激活确实能制造蛋白质！当我们用磁场激活纳米颗粒时，测到的荧光量和直接使用完整活性 DNA 链一样多（图 2）。而把纳米颗粒与未激活 DNA 混合却不加磁场时，几乎看不到荧光。",
+          "notes": [
+            "the same amount of ... as ... —— 表示“和……一样多的……”，对应图 2 右侧最高的两根紫色柱子！"
+          ]
+        },
+        {
+          "en": "We were also able to make proteins in synthetic cells. We saw that it still worked when the cells were covered. Model drugs were able to leave our synthetic cells when we triggered the creation of a hole in the membrane.",
+          "cn": "我们也成功在人造细胞内部制造出了蛋白质，而且细胞被遮盖时依然有效。当我们触发在细胞膜上制造小孔时，模拟药物顺利离开了人造细胞。",
+          "notes": [
+            "when the cells were covered —— 说明磁场成功穿过了深色遮挡物。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Our experiments showed that an alternating magnetic field can control protein synthesis. And it can do this in synthetic cells. Sometimes medicines can cause side effects while they travel through the body. Our process can synthesize the medicine when it gets to the right place. This means patients will feel better when they are getting medical treatments.",
+          "cn": "我们的实验表明，交变磁场可以控制蛋白质合成，而且能在人造细胞内做到。有时药物在人体内游走会引起副作用，而我们的技术可以在到达正确地点后才现场合成药物。这意味着病人在接受治疗时会感觉更好。",
+          "notes": [
+            "cause side effects = 引起副作用。"
+          ]
+        },
+        {
+          "en": "Our experiments also showed that we could transport model drugs out of a synthetic cell. This is essential in delivering medicines where they need to go. This could be important for treating things like tumors. However, controlling the creation of proteins inside synthetic cells is critical. Many vital drugs are too unstable or toxic to be circulated freely in the bloodstream.",
+          "cn": "实验还表明，我们能把模拟药物运出人造细胞，这对把药送到需要的地方非常关键，未来可能对治疗肿瘤等疾病很重要。控制人造细胞何时造药至关重要，因为许多重要药物太不稳定或毒性太强，不能在血液里到处乱跑。",
+          "notes": [
+            "too unstable or toxic to be circulated freely —— too ... to ... 表示“太……以至于不能……”。"
+          ]
+        },
+        {
+          "en": "In the future, we would like to experiment more with the inactive DNA strand. We created a hole in our synthetic cell just by changing the inactive DNA strand. But we still need to try making protein-based medicines. We would also like to explore the structure of our nanoparticles. Their magnetic properties could direct synthetic cells through the body. Alternating magnetic fields could help us safely deliver medicines exactly where they need to go!",
+          "cn": "未来，我们想在未激活 DNA 链上做更多实验。我们仅靠修改未激活 DNA 链就在人造细胞上造出了小孔，但接下来还需要真正尝试制造蛋白质类药物。我们也想研究纳米颗粒的结构——它们的磁性或许能引导人造细胞在体内移动。交变磁场有希望帮我们安全、精准地把药送到需要的地方！",
+          "notes": [
+            "But we still need to try making protein-based medicines. —— 严谨指出本研究还没直接制造真实蛋白质药物，用荧光蛋白和造孔蛋白先验证了原理。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Science sometimes starts with simple questions. We asked if we could control protein synthesis with magnets instead of light – and it worked! Someday, that idea could help doctors deliver medicines more safely and efficiently.",
+          "cn": "科学有时就从简单的问题开始。我们问自己：能不能用磁铁代替光来控制蛋白质合成——结果成功了！总有一天，这个点子能帮医生更安全、更高效地把药物送到病人需要的地方。",
+          "notes": [
+            "instead of light = 代替光。"
+          ]
+        },
+        {
+          "en": "You can think like a scientist, too. When something isn't working, try a new approach. Change one thing and see what happens. When that doesn’t work, try again. The biggest discoveries often start with small, curious questions.",
+          "cn": "你也可以像科学家一样思考！当某种办法行不通时，试试新思路；每次只改变一个条件，看看会发生什么；如果还不行，就再试一次。最重大的发现往往就始于一个个小小的好奇问题。",
+          "notes": [
+            "Change one thing and see what happens. —— 科学家做对比实验的黄金法则：每次只改变一个变量！"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "制造磁性纳米颗粒，并在表面装上 DNA 启动子“开机开关”",
+        "hint": "这是 Methods 的 First 第一步：先准备好带着开关的纳米小磁球。"
+      },
+      {
+        "id": "m2",
+        "text": "把纳米颗粒和未激活的 DNA 链混合在一起",
+        "hint": "未激活的 DNA 链里有荧光蛋白指令，但还缺启动子开关。"
+      },
+      {
+        "id": "m3",
+        "text": "打开交变磁场，让启动子开关脱离颗粒并结合未激活 DNA",
+        "hint": "磁场一打开，启动子就“跳过去”把未激活 DNA 变成激活 DNA。"
+      },
+      {
+        "id": "m4",
+        "text": "与另外 3 组对照实验对比，测量各组发出的荧光强度",
+        "hint": "要跟 Active DNA、Inactive DNA 等对照组比一比，才算验证成功。"
+      },
+      {
+        "id": "m5",
+        "text": "放进人造细胞里测试（含深色遮挡测试与造孔释放模拟药物）",
+        "hint": "这是 Methods 的 Finally 最后一步：在完整人造细胞里验证！"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "观察 Figure 1，当交变磁场（红色磁铁）打开后，蓝色螺旋 DNA 启动子链发生了什么？",
+        "options": [
+          "一直死死粘在蓝色纳米颗粒上不动",
+          "从纳米颗粒上脱离，去和下方的未激活 DNA 结合成激活的 DNA 链",
+          "直接穿过囊泡膜逃跑了",
+          "把所有蛋白质撕碎了"
+        ],
+        "answer": 1,
+        "why": "Figure 1 和 Methods 写道：交变磁场使 DNA 启动子链脱离纳米颗粒，自由结合未激活的 DNA 链，组成激活的 DNA 链，从而生成绿色荧光蛋白。",
+        "evidence": "methods-2"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "观察 Figure 2 柱状图，哪一组和“只放活性 DNA（Active DNA only）”发光一样强？",
+        "options": [
+          "Inactive DNA only（只有未激活 DNA）",
+          "Nanoparticle + inactive DNA（有纳米颗粒但没开磁场）",
+          "Nanoparticle + inactive DNA + magnetic field（纳米颗粒 + 未激活 DNA + 交变磁场）",
+          "四组荧光强度完全相同"
+        ],
+        "answer": 2,
+        "why": "图 2 最右侧深紫色柱子和第二根浅紫色柱子一样高！这证明“纳米颗粒 + 未激活 DNA + 交变磁场”成功达到了完整活性 DNA 的造蛋白效果。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "Light can easily reach deep tissues inside the human body, better than magnetic fields.",
+        "cn": "光比磁场更容易穿透人体深层组织。",
+        "answer": false,
+        "why": "正好相反。引言指出光只能作用于身体浅层（has trouble getting through to deeper tissues），而交变磁场能比光穿透得更深。",
+        "evidence": "introduction-2"
+      },
+      {
+        "id": "tf2",
+        "statement": "Combining nanoparticles and inactive DNA WITHOUT a magnetic field is a negative control.",
+        "cn": "把纳米颗粒和未激活 DNA 混合但不加磁场，是一个“阴性对照”。",
+        "answer": true,
+        "why": "Methods 第 1 组明确写道：Nanoparticle + inactive DNA strands. This is a negative control，用来确保没有磁场时不会自己产生反应。",
+        "evidence": "methods-4"
+      },
+      {
+        "id": "tf3",
+        "statement": "Magnetic activation stopped working when the synthetic cells were covered with a dark material.",
+        "cn": "用深色材料盖住人造细胞后，磁激活就失效了。",
+        "answer": false,
+        "why": "Results 明确说明：We saw that it still worked when the cells were covered.（盖上深色材料后依然有效！）",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf4",
+        "statement": "In this study, the scientists have already produced real protein-based medicines inside patients.",
+        "cn": "在这项研究里，科学家已经在病人体内直接造出了真正的蛋白质药物。",
+        "answer": false,
+        "why": "Discussion 最后一段很严谨：实验用的是荧光蛋白和造孔蛋白/模拟药物，团队说 But we still need to try making protein-based medicines（未来仍需尝试制造真实蛋白质药物）。",
+        "evidence": "discussion-2"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "为什么直接把药装进“囊泡”运送还不够好？它有哪两个小缺点？",
+        "en": "What are two problems with putting medicines directly inside vesicles?",
+        "tip": "想想 Introduction 提到的两个词：leak out（半路漏出）和 degrade（降解失效）。",
+        "from": "原文 Check your understanding 第 1 题"
+      },
+      {
+        "cn": "看着 Figure 1，用自己的话讲出“磁铁怎样一步步打开造蛋白开关”！",
+        "en": "Look at Figure 1 and explain step by step how the magnet turns on protein making.",
+        "tip": "试着用到：nanoparticle（纳米颗粒）、promoter（启动子开关）、alternating magnetic field（交变磁场）。",
+        "from": "原文 Check your understanding 第 2 题"
+      },
+      {
+        "cn": "为什么要特意做一组“只放纳米颗粒和未激活 DNA，但不开磁场”的实验？",
+        "en": "Why did scientists test nanoparticles + inactive DNA without a magnetic field?",
+        "tip": "想想 negative control（阴性对照）的作用：确认确实是“磁场”才打开了开关！",
+        "from": "原文 Check your understanding 第 3 题"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}

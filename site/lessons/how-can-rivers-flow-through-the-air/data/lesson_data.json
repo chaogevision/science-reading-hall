@@ -1,0 +1,633 @@
+{
+  "meta": {
+    "brandCn": "大气河天气侦探手账",
+    "brandEn": "Atmospheric River Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · APRIL 2025",
+    "title": "How can rivers flow through the air?",
+    "titleCn": "“河流”怎么会<br>[[hl|在天空中流动]]？",
+    "subtitleCn": "跟着风里的水汽从海面到陆地，看看几场暴雨挨得太近时，为什么更容易发生洪水。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "水彩画中的海岸和山脉，空中的狭长水汽带从海面移向陆地，在山坡上形成降雨。",
+    "heroSticker": "Atmospheric River · 天气档案",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "看大气河群的季节频率图",
+    "paperSource": "Zhou, Wehner & Collins (2024), Communications Earth & Environment",
+    "source": "Science Journal for Kids and Teens — April 2025",
+    "footerSource": "Yang Zhou, Michael Wehner, William Collins · How can rivers flow through the air? · Science Journal for Kids and Teens (2025-04)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "大气河小侦探",
+    "certificateCourse": "《“河流”怎么会在天空中流动？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Yang Zhou, Michael Wehner, William Collins",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-can-rivers-flow-through-the-air/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2025/04/atmospheric-rivers_article.pdf",
+    "researchUrl": "https://www.nature.com/articles/s43247-024-01368-w",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:CA-84_Woodside_April_2023_002.jpg",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "天上的“河”带来了什么",
+      "en": "Imagine standing on a hillside above the ocean. The wind is carrying [[water-vapor|water vapor]], the gas form of water. A [[weather-system|weather system]] can help move this moisture in a long, narrow band called an [[atmospheric-river|atmospheric river]]. The band may cross the ocean and reach the coast. That moment is called [[landfall|landfall]]. When the moist air moves over land, it can produce heavy [[rainfall|rainfall]] or snow. The water can fill rivers and lakes, and it can also cause problems if a lot falls quickly. Now picture several of these bands reaching the coast, one after another. Does the short break between storms change what happens on the ground? A team of scientists wanted to find out.",
+      "cn": "想象你站在海边的山坡上。风带着水汽经过，水汽就是气态的水。天气系统能推动这些水汽，使它们沿狭长的区域移动，这就是大气河。水汽带可能越过海洋到达海岸，这一刻叫作登陆。湿润的空气移到陆地上时，可能带来大雨或大雪。水能补充河流和湖泊，但如果短时间里下得太多，也会带来麻烦。再想想几条这样的水汽带接连抵达海岸的情形。两场风暴间休息的时间很短，会改变地面上的情况吗？一组科学家想弄清这个问题。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "把风暴按间隔分组",
+      "en": "How can scientists tell whether storms arrive close together? In this study, they used a computer to group storms. They looked at how strong the storms were and how much time passed between them. In a [[dense-cluster|dense cluster]], the storms come with short breaks in between. In a [[sparse-cluster|sparse cluster]], there is more time between storms. Then the team checked weather records from the past. They compared rainfall and how wet the ground became, and looked for weather patterns linked to each group. They also used climate models to explore possible future changes. Which part tells us what already happened, and which part helps us think about what might happen next?",
+      "cn": "科学家怎样判断几场风暴来得近不近？他们用计算机来分组，考虑风暴有多强，也看两场风暴间隔多久。在密集型大气河群里，风暴之间的空当很短。稀疏型大气河群的两场风暴隔得更久。团队接着查阅过去的天气记录，比较降雨量、地面变得多湿，也寻找和每组风暴有关的天气形势。他们还用气候模型探索未来可能发生的变化。研究的哪部分告诉我们已经发生了什么？哪部分帮助我们想象未来可能怎样？"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "地面还没来得及吸水",
+      "en": "After one storm, the rain can take time to soak in or run off. If another storm arrives soon, it may rain onto [[saturated-ground|saturated ground]], where the soil already holds about as much water as it can. Extra water then flows along the surface more easily. Rivers can spill onto normally dry land, causing [[flooding|flooding]]. Water can also raise the risk of a [[landslide|landslide]] on a slope. In the records from the western United States, [[dense-cluster|dense clusters]] tended to bring more rain and flooding than [[sparse-cluster|sparse clusters]]. Climate models suggest dense clusters could happen more often in a warmer future. How could knowing the time between storms help people prepare?",
+      "cn": "一场风暴过后，雨水渗入土里或沿地面流走，都需要时间。下一场风暴如果来得很快，雨就可能落到已经饱和的土壤上，这时土里能存的水已经接近上限。新落下的水更容易沿地面流动。河水可能漫到平常干燥的土地上，造成洪水。水也会增加斜坡发生滑坡的风险。美国西部的记录显示，密集型大气河群通常比稀疏型带来更多降雨和洪涝。气候模型提示，未来如果更暖，密集型可能更常出现。知道风暴之间隔了多久，能怎样帮助人们做准备？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "water-vapor",
+      "word": "water vapor",
+      "ipa": "/ˈwɔːtər ˈveɪpər/",
+      "cn": "水汽",
+      "gloss": "water in its gas form, mixed into the air",
+      "glossCn": "水蒸气，指混在空气中的气态水。画中的小箭头示意水从海面蒸发。",
+      "analogy": "像湿衣服晾干时跑到空气里的那部分水。",
+      "scene": "scene1",
+      "x": 12,
+      "y": 88,
+      "ax": 16,
+      "ay": 70,
+      "forms": [
+        "water vapour"
+      ]
+    },
+    {
+      "id": "atmospheric-river",
+      "word": "atmospheric river",
+      "ipa": "/ˌætməsˈferɪk ˈrɪvər/",
+      "cn": "大气河",
+      "gloss": "a long, narrow region in the atmosphere that carries a lot of water vapor",
+      "glossCn": "大气中输送大量水汽的狭长区域，到达陆地时可能带来雨或雪。",
+      "analogy": "像风在天空里搬运水汽时经过的一条长而窄的通道。",
+      "scene": "scene1",
+      "x": 56,
+      "y": 12,
+      "ax": 45,
+      "ay": 41,
+      "forms": [
+        "atmospheric rivers"
+      ]
+    },
+    {
+      "id": "weather-system",
+      "word": "weather system",
+      "ipa": "/ˈweðər ˈsɪstəm/",
+      "cn": "天气系统",
+      "gloss": "a large area of the atmosphere with a pattern of wind, temperature, and pressure",
+      "glossCn": "大气中有一定气压、风和温度分布的区域。一个天气系统可以带来风暴，也可能带来较平静的天气。",
+      "analogy": "像天气地图上一起移动的一组风和气压标记。",
+      "scene": "scene1",
+      "x": 12,
+      "y": 12,
+      "ax": 12,
+      "ay": 28,
+      "forms": [
+        "weather systems"
+      ]
+    },
+    {
+      "id": "landfall",
+      "word": "landfall",
+      "ipa": "/ˈlændfɔːl/",
+      "cn": "登陆",
+      "gloss": "the arrival of a storm or a band of moist air at a coastline",
+      "glossCn": "风暴或水汽带从海上来到海岸、进入陆地。",
+      "analogy": "像沿地图上的行进路线找到从海域跨到陆地的那一点。",
+      "scene": "scene1",
+      "x": 51,
+      "y": 89,
+      "ax": 65,
+      "ay": 62,
+      "forms": [
+        "landfalls"
+      ]
+    },
+    {
+      "id": "rainfall",
+      "word": "rainfall",
+      "ipa": "/ˈreɪnfɔːl/",
+      "cn": "降雨",
+      "gloss": "rain that falls, or the amount of rain that falls in a given place and time",
+      "glossCn": "雨水落下来，也能指在某地一段时间内落下了多少雨。",
+      "analogy": "像把一场雨收到量雨的容器里，用其中的水量来比较大小。",
+      "scene": "scene1",
+      "x": 90,
+      "y": 88,
+      "ax": 83,
+      "ay": 52,
+      "forms": []
+    },
+    {
+      "id": "dense-cluster",
+      "word": "dense cluster",
+      "ipa": "/dens ˈklʌstər/",
+      "cn": "密集型大气河群",
+      "gloss": "a group of atmospheric rivers with short breaks between arrivals",
+      "glossCn": "本文指一场大气河刚过去不久，下一场又来的风暴群。",
+      "analogy": "像时间线上几张暴雨卡片几乎挨在一起，中间只有小空档。",
+      "scene": "scene2",
+      "x": 49,
+      "y": 11,
+      "ax": 24,
+      "ay": 15,
+      "forms": [
+        "dense clusters"
+      ]
+    },
+    {
+      "id": "sparse-cluster",
+      "word": "sparse cluster",
+      "ipa": "/spɑːrs ˈklʌstər/",
+      "cn": "稀疏型大气河群",
+      "gloss": "a group of atmospheric rivers that arrive farther apart in time",
+      "glossCn": "本文指风暴与下一场之间留着较长间隔的大气河群。",
+      "analogy": "像把同样几张暴雨卡片分开放，每两张中间都有较大的空档。",
+      "scene": "scene2",
+      "x": 10,
+      "y": 49,
+      "ax": 27,
+      "ay": 37,
+      "forms": [
+        "sparse clusters"
+      ]
+    },
+    {
+      "id": "saturated-ground",
+      "word": "saturated ground",
+      "ipa": "/ˈsætʃəreɪtɪd ɡraʊnd/",
+      "cn": "饱和土壤",
+      "gloss": "ground whose tiny spaces are already filled with water",
+      "glossCn": "土粒之间的空隙已经充满水，短时间内再次下雨时，土壤很难继续容纳那么多水。",
+      "analogy": "像一块已经吸饱水的海绵，再倒更多水时很容易流到旁边。",
+      "scene": "scene2",
+      "x": 48,
+      "y": 89,
+      "ax": 17,
+      "ay": 82,
+      "forms": []
+    },
+    {
+      "id": "flooding",
+      "word": "flooding",
+      "ipa": "/ˈflʌdɪŋ/",
+      "cn": "洪水漫溢",
+      "gloss": "water covering land that is normally dry",
+      "glossCn": "水漫过原来所在的位置，淹到平时干燥的土地上。",
+      "analogy": "像水从装太满的盆沿溢出，漫到原来干燥的桌面上。",
+      "scene": "scene2",
+      "x": 90,
+      "y": 57,
+      "ax": 67,
+      "ay": 81,
+      "forms": [
+        "flood",
+        "floods"
+      ]
+    },
+    {
+      "id": "landslide",
+      "word": "landslide",
+      "ipa": "/ˈlændslaɪd/",
+      "cn": "滑坡",
+      "gloss": "soil, rock, or other material sliding down a slope",
+      "glossCn": "斜坡上的泥土、石块等滑下去。强降雨有时会增加滑坡风险。",
+      "analogy": "像斜面上湿软的泥土失去支撑，一整片沿着坡滑下去。",
+      "scene": "scene2",
+      "x": 90,
+      "y": 12,
+      "ax": 87,
+      "ay": 37,
+      "forms": [
+        "landslides"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "跟着水汽从海面到陆地",
+      "subtitle": "沿着风的方向，看水汽在哪里变成雨",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "water-vapor",
+        "atmospheric-river",
+        "weather-system",
+        "landfall",
+        "rainfall"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "几场风暴隔了多久",
+      "subtitle": "对照两排风暴，再看土壤、河流和山坡",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "dense-cluster",
+        "sparse-cluster",
+        "saturated-ground",
+        "flooding",
+        "landslide"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/california-route-84-damage.png",
+      "title": "大气河洪灾后的加利福尼亚州 84 号公路",
+      "caption": "Damage to California State Route 84 due to floods caused by atmospheric rivers in 2022 and 2023. Photo: King of Hearts, CC BY-SA 4.0",
+      "captionCn": "2022 至 2023 年的大气河引发洪灾，照片显示受损的加利福尼亚州 84 号公路。摄影为 King of Hearts，采用 CC BY-SA 4.0。",
+      "section": "Introduction",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-84_Woodside_April_2023_002.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/cluster-seasonal-frequency.png",
+      "title": "图 1 · 一年中什么时候更常出现大气河群",
+      "caption": "Figure 1: Frequency of atmospheric river clusters over West Coast USA in different months from 1979 to 2023.",
+      "captionCn": "1979 至 2023 年美国西海岸不同日期的大气河群出现频率。横轴是日期，纵轴是相同日期出现该类大气河群的百分比。橙色是密集型，紫色是稀疏型。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "In 2022 and 2023, California experienced a series of atmospheric rivers that caused major damage. Atmospheric rivers are huge storms that carry a lot of water through the air. When they hit land, they can cause heavy rain or snow. Atmospheric rivers become extreme events when they are very strong and intense. They can then lead to flooding and landslides. Some happen one after another, forming what's called an atmospheric river cluster. These clusters can be very dangerous because they bring even more rain in a short amount of time. We wanted to look at how these clusters form. We also explored how climate variability could make clusters happen more often. We found that dense clusters (storms that happen close together) bring the most rain. They also cause the most flooding. Changes in temperature and weather patterns might make these intense clusters more frequent. But why do we need to understand more about atmospheric river clusters? So we can better prepare for flooding and extreme weather in the future.",
+          "cn": "2022 年和 2023 年，加利福尼亚州接连经历了多场大气河风暴，损失严重。大气河能随风把大量水汽输送过天空，到达陆地时可能带来大雨或大雪。当大气河特别强时，可能成为极端事件，进而引发洪水和滑坡。有些大气河一场接一场地来，形成所谓的大气河群。这些风暴群能在短时间内带来更多雨水，因此可能很危险。我们想研究这些风暴群如何形成，也探索了气候波动可能怎样使它们更频繁。我们发现，密集型大气河群里的风暴彼此很接近，带来的降雨量和洪涝影响最大。温度和天气形势改变后，这些强烈风暴群可能出现得更频繁。我们为什么要多了解一点？因为这样可以更好地为未来的洪涝和极端天气做准备。",
+          "notes": [
+            "one after another 表示“一场接一场”。这里的密集型指风暴来得紧接。",
+            "might 表示“可能”。历史天气记录与未来气候的模型推测提供了两类证据。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "Have you ever heard of atmospheric rivers? They are like giant rivers in the sky made of water vapor. These rivers flow through the atmosphere, high above the ground. When they reach land, they release the water as heavy rain or snow. This gives us much of the rain and snow needed to fill rivers and lakes. But atmospheric rivers can also cause big problems. We are at risk from floods and landslides if there’s too much rain, too fast.",
+          "cn": "你听说过大气河吗？它们像天空中由水汽组成的大河，在地面上方很高的大气中移动。到达陆地时，它们会把水变成大雨或大雪落下来。这提供了许多河流和湖泊需要的雨雪。不过，大气河也可能带来大麻烦。雨如果下得又多又急，我们就可能面临洪水和滑坡风险。",
+          "notes": [
+            "water vapor 是水汽，空气带着气态的水流动。",
+            "too much rain, too fast 说的是短时间里雨量太大。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Picture this: a storm so big that it carries more water than the largest rivers on Earth! That’s what an atmospheric river is like. When these storms hit places like the west coast of the United States, they can dump tons of rain in a few short hours. One atmospheric river can be intense. So imagine what happens when several hit one after the other with little time in between! That’s called an atmospheric river cluster and it can cause serious damage.",
+          "cn": "想象一场风暴，大得能携带比地球上最大的河流还多的水！大气河就像这样。当这些风暴来到美国西海岸这样的地方时，短短几个小时就可能降下大量雨水。一次大气河风暴就可能很强。再想想几次风暴之间几乎没有空当，一场接一场地来会怎样！这叫作大气河群，可能造成严重损害。",
+          "notes": [
+            "Picture this 是在请读者想象接下来描述的情景。",
+            "little time in between 指两场风暴之间几乎没有时间间隔。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "In late 2022 and early 2023, nine atmospheric rivers in a row hit California. These storms caused massive flooding, landslides, and power outages. Sadly, more than 20 people lost their lives. The ground became so wet that it couldn’t soak up any more water, making floods and landslides even worse. We wanted to learn more about these clusters because they are so dangerous. We hope our work can help people prepare for these storms. Why? Because long-term changes in temperature and weather patterns might make them happen more often in the future.",
+          "cn": "2022 年末到 2023 年初，加利福尼亚州连续遇上了九次大气河登陆。风暴造成了大范围的洪水、滑坡和停电，令人难过的是，有 20 多人失去生命。地面变得太湿，已经很难再吸收更多水，洪水和滑坡因此更加严重。这类风暴群十分危险，我们想多了解它们，希望研究能帮助人们为风暴做准备。原因是温度和天气形势长期变化，可能使这类风暴将来更常出现。",
+          "notes": [
+            "so wet that ... 是“湿到以至于……”。雨水继续落下时，湿地面难以再吸收更多水。",
+            "in a row 强调风暴接连发生。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": null,
+      "paras": [
+        {
+          "en": "To study atmospheric river clusters, we used a computer tool. It helped us group storms based on how close together they happened and how strong they were. We found two types of clusters.",
+          "cn": "为了研究大气河群，我们用了一个计算机工具。它可以根据风暴彼此相隔多长时间和各自的强度进行分组。我们识别出两类风暴群。",
+          "notes": [
+            "based on 表示“依据”。后面并列了两项分组时用到的信息。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Dense clusters: these storms happen one after another with little time between.",
+          "cn": "密集型大气河群里的风暴一场接一场，中间的时间间隔很短。",
+          "notes": [
+            "with little time between 用来描述两场风暴中间的空当。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Sparse clusters: these storms are more spread out with more time between them.",
+          "cn": "稀疏型大气河群里的风暴在时间上分得更开，彼此的间隔更长。",
+          "notes": [
+            "spread out 在这里指时间上分开。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We looked at past weather data to study how much rain fell. We also wanted to know how wet the ground became and what weather patterns caused the storms. Then we used climate models to see how atmospheric river clusters might change in the future.",
+          "cn": "我们查看过去的天气资料，研究降雨量，也想知道地面变得多湿、什么样的天气形势与这些风暴有关。接着，我们用气候模型探索未来的大气河群可能发生怎样的变化。",
+          "notes": [
+            "past weather data 是历史天气资料。climate models 用来探究气候条件改变时可能发生的情况。",
+            "might change 保留了对未来的估计和不确定性。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "Dense clusters occur due to strong weather systems. One key pattern over the North Pacific helps form these groups. This pattern presents as a circulation with three pressure centers. Dense clusters bring more rain and cause more flooding than sparse clusters. These clusters occur most in the fall and winter (Fig. 1). They are responsible for about 60% of all the rain from atmospheric rivers. Dense clusters make the ground very wet, which increases the likelihood of flooding.",
+          "cn": "强大的天气系统有利于密集型大气河群形成。北太平洋上有一种关键天气形势，有助于形成这类风暴群。它表现为带有三个压力中心的大气环流。密集型大气河群比稀疏型带来更多降雨和洪涝，在秋季和冬季更常见（图 1）。在这项美国西海岸研究的范围内，大气河带来的降水约有六成来自密集型大气河群。密集风暴让地面变得非常湿，增加了发生洪水的可能性。",
+          "notes": [
+            "about 60% 的分母是研究区域内由大气河带来的降水总量。图 1 的百分比表示出现频率，两者关注不同指标。",
+            "likelihood of flooding 指发生洪水的可能性。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The future may bring higher temperatures and less predictable weather patterns. Then, these dense clusters could become more frequent and bring heavier rainfall. Sparse clusters might occur less often, but when they do, the storms will still be very strong.",
+          "cn": "未来气温可能更高，天气形势可能更难预测。在这种情况下，密集型大气河群可能更频繁，也可能带来更大的降雨量。稀疏型大气河群或许会少一些，但只要出现，其中的风暴仍可能很强。",
+          "notes": [
+            "may、could 和 might 说明作者在表达可能的未来情况。",
+            "when they do 省略了 occur，指稀疏型大气河群发生的时候。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "The recent atmospheric river storms in California show why it’s important to understand storm clusters. If we know how they form, we can help prevent damage. Our study found that some clusters are stronger than others. This depends on how close the storms are to each other. When storms are close together, they bring more rain and cause more flooding.",
+          "cn": "加利福尼亚州刚经历的这些大气河风暴，说明为什么了解风暴群很重要。如果我们知道它们怎样形成，就能帮助减少灾害损失。研究发现，有些风暴群比另一些更强，这与风暴发生的时间彼此有多接近有关。风暴来得太密集时，往往带来更多降雨和更大的洪涝影响。",
+          "notes": [
+            "how close the storms are to each other 在这里问的是时间上相隔多近。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We also studied how big weather patterns affect these storm clusters. One key pattern is a unique air pressure formation over the North Pacific. It creates winds that pull moisture from the ocean and bring it to land. This forms strong storm clusters with heavy rain and a higher risk of flooding. As the climate gets warmer, this pattern may stay strong, leading to more intense storms in the future.",
+          "cn": "我们也研究了大范围的天气形势怎样影响这些风暴群。北太平洋上有一种特别的气压分布，是其中一项关键形势。它产生的风把海洋上方的水汽带向陆地，有利于形成强烈的风暴群，带来大雨和较高的洪水风险。气候变暖后，这种形势可能仍很强，从而有可能带来更强的风暴。",
+          "notes": [
+            "It 指上一句的北太平洋气压形势。winds that pull moisture 说的是把水汽从海上带向陆地的风。",
+            "may stay strong 表示一种可能，依据是研究里的天气形势和气候模式。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "On the other hand, weaker weather patterns create smaller storm clusters. These don’t bring as much moisture, and the storms happen farther apart. This allows the land to soak up some rain while the rest runs off.",
+          "cn": "另一方面，较弱的天气形势会形成规模较小的风暴群。它们带来的水汽少一些，风暴之间的间隔也更长。于是地面有时间吸收一部分雨水，其余的水沿地表流走。",
+          "notes": [
+            "On the other hand 引出另一种天气形势和风暴时间安排。",
+            "soak up 指水渗进去，runs off 指剩下的水沿地表流走。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "As the climate changes, it’s important to watch how these weather patterns shift. Understanding strong storm clusters will help us prepare for flooding and extreme weather in the future.",
+          "cn": "随着气候变化，我们需要关注这些天气形势怎样改变。理解强烈的风暴群，有助于我们为未来可能遇到的洪水和极端天气做准备。",
+          "notes": [
+            "As the climate changes 说明这种观察需要随着气候变化持续进行。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Atmospheric rivers are a good example of why we need to take climate change seriously. These strong storms can cause a lot of damage. As the Earth gets warmer, they might happen more often and become even stronger. That’s why we need to help.",
+          "cn": "大气河很好地说明了为什么我们要认真对待气候变化。这些强烈风暴可能造成很大损失。随着地球变暖，它们可能来得更频繁，也可能变得更强。所以我们需要一起出力。",
+          "notes": [
+            "take ... seriously 表示认真对待某件事。",
+            "more often 说的是出现频率，stronger 说的是风暴强度。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Even small actions can make a big difference! You can carpool to school, use public transportation, and choose to buy less stuff (which all takes resources to produce!). You can also talk to your school and community about big storms like atmospheric rivers. Every little effort helps. If we work together, we can help fight climate change and protect our planet.",
+          "cn": "小小的行动也能产生影响！你可以和别人拼车上学、乘坐公共交通工具，也可以选择少买一些东西，因为生产物品要消耗资源。你还可以和学校、社区的人聊聊大气河这样的强风暴。每一份努力都有帮助。如果大家一起行动，就能为应对气候变化和保护地球出一份力。",
+          "notes": [
+            "carpool 指几个人合乘一辆车。",
+            "which all takes resources to produce 说明这些物品的生产都要用到资源。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "name": "Glossary of Key Terms",
+      "nameCn": "原版术语表",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Atmospheric rivers - large storms that carry water vapor through the sky. When they reach land, they release heavy rain or snow.",
+          "cn": "大气河，是大气中能携带大量水汽的狭长区域，常伴随大型风暴。到达陆地时可能带来大雨或大雪。",
+          "notes": [
+            "reach land 指水汽带到达陆地。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Atmospheric river cluster - a group of atmospheric rivers that occur one after another, often causing more rain and flooding.",
+          "cn": "大气河群，指一组接连发生的大气河，往往会带来更多降雨和洪涝。",
+          "notes": [
+            "a group of 表示“一组”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Flooding - when water overflows onto land that is usually dry, often because of too much rain coming too quickly.",
+          "cn": "洪水漫溢，指水覆盖平常干燥的土地，常发生在过多雨水来得太快的时候。",
+          "notes": [
+            "overflows 指水满出来，漫到原本没有被水覆盖的地面。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Landslides - when heavy rain or storms cause soil, rocks, and other materials to slide down a hill or mountain.",
+          "cn": "滑坡在这里指大雨或风暴使泥土、岩石和其他材料从斜坡或山上往下滑。",
+          "notes": [
+            "slide down 指沿斜坡往下滑动。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Weather systems - large areas of the atmosphere that have specific weather conditions, such as wind, temperature, and pressure. They can cause either storms or calm weather.",
+          "cn": "天气系统是具有特定气象条件的大块大气区域，例如有一定的风、气温和气压分布。它们可能带来风暴，也可能带来平静的天气。",
+          "notes": [
+            "either ... or ... 列出风暴和平静天气这两种可能。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "准备记录了美国西海岸大气河事件的历史天气资料",
+        "hint": "先有过去天气的记录，才能读出风暴发生的时间。"
+      },
+      {
+        "id": "m2",
+        "text": "查看每场风暴何时到达、强度怎样，以及相隔多长时间",
+        "hint": "这些都是计算机分组要用到的信息。"
+      },
+      {
+        "id": "m3",
+        "text": "用计算机将风暴分为密集型和稀疏型大气河群",
+        "hint": "把接连到达的风暴和间隔较长的风暴区分开。"
+      },
+      {
+        "id": "m4",
+        "text": "对照分组结果，比较降雨、土地湿润程度和天气形势",
+        "hint": "从历史记录中找出两类风暴及其影响有什么差别。"
+      },
+      {
+        "id": "m5",
+        "text": "用气候模型探索未来两类风暴群可能怎样变化",
+        "hint": "这一步把注意力转到未来可能出现的情形。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "对照图例，橙色 Dense 曲线的最高点在哪个日期区间？",
+        "options": [
+          "10 月 1 日到 11 月 1 日",
+          "11 月 1 日到 12 月 1 日",
+          "1 月 1 日到 2 月 1 日",
+          "3 月 1 日到 4 月 1 日"
+        ],
+        "answer": 1,
+        "why": "橙线表示密集型。找到橙线最高的一段，它位于 11 月 1 日和 12 月 1 日两条刻度之间。紫线表示稀疏型，其较高的点在 10 月。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "如果图上某个日期的橙线约为 40%，这个 40% 表示什么？",
+        "options": [
+          "这一天约有 40 毫米降雨",
+          "这一天美国西海岸有约 40% 的土地淹水",
+          "密集型风暴的强度达到满分的 40%",
+          "在多年记录的同一个日期中，约 40% 出现了密集型大气河群"
+        ],
+        "answer": 3,
+        "why": "横轴标出日期，纵轴说的是出现频率。选定同一个日期，看看过去多年的记录中有多大比例出现了这种大气河群。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "In a dense cluster, there is little time between storms.",
+        "cn": "密集型大气河群中的风暴彼此间隔很短。",
+        "answer": true,
+        "why": "方法里说，密集型风暴一场接一场。用时间线画出来时，风暴之间的空当会很短。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "tf2",
+        "statement": "Only dense clusters can contain strong storms.",
+        "cn": "只有密集型大气河群中才会出现强风暴。",
+        "answer": false,
+        "why": "研究者在结果中说，稀疏型大气河群中的风暴仍可能很强。分组所说的“密集”和“稀疏”主要讲到达时间的间隔。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The researchers used climate models to explore what might happen to atmospheric river clusters in the future.",
+        "cn": "研究者用气候模型探索未来大气河群可能怎样变化。",
+        "answer": true,
+        "why": "研究查看历史记录来了解过去，又借助气候模型探索不同未来条件下可能出现的变化。",
+        "evidence": "methods-3"
+      },
+      {
+        "id": "tf4",
+        "statement": "When storms arrive with shorter breaks, the ground has more time to soak up water between them.",
+        "cn": "两场风暴的间隔缩短时，地面在它们之间有更多时间吸水。",
+        "answer": false,
+        "why": "风暴之间的空当越短，地面渗水和排水的时间就越短。下一场雨落到很湿的地面时，更容易沿地面流走。",
+        "evidence": "discussion-2"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "画一条从海面通向陆地的路线，用自己的话向同学解释，为什么天空中的大气河可能带来雨或雪。",
+        "en": "Draw a path from the ocean to land and explain how an atmospheric river can bring rain or snow.",
+        "tip": "依次说清风在哪里搬运水汽、水汽带在哪里抵达陆地，以及那里可能有什么样的降水。",
+        "from": "原文课后题 1 · Introduction"
+      },
+      {
+        "cn": "画出两条各有三场风暴的时间线，标出哪一条密集、哪一条稀疏，再解释为什么间隔短时洪水风险会增大。",
+        "en": "Draw timelines for two groups of three storms and explain why short breaks can increase flood risk.",
+        "tip": "试着说说前一场雨过后，地面有多少时间吸水或排水。",
+        "from": "原文课后题 2、3 · Methods"
+      },
+      {
+        "cn": "用两句话复述文章的发现，一句从历史记录出发，另一句说明气候模型对较暖未来的推测。",
+        "en": "Explain one finding from past records and one possibility that climate models suggest for a warmer future.",
+        "tip": "在谈到未来时，可以用 may、could 或 might。",
+        "from": "原文课后题 4 · Results"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}
