@@ -1,0 +1,634 @@
+{
+  "meta": {
+    "brandCn": "科学侦探手账",
+    "brandEn": "Science Detective",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · JUNE 2026",
+    "title": "How can blue-green algae remove plastics from our water?",
+    "titleCn": "蓝绿藻怎样帮我们[[hl|清理水中的塑料]]？",
+    "subtitleCn": "跟随科学侦探观察微塑料怎样粘上蓝细菌、结成团块并沉下去，再追问实验结果能说明什么。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两名学生在溪边观察装有水样的玻璃瓶，旁边放大展示蓝细菌和微塑料在水中聚集",
+    "heroSticker": "水质研究 · 2026",
+    "heroPeekFigureId": "fig0",
+    "heroPeekLabel": "🔭 看原文照片",
+    "paperSource": "Bin Long et al. (2025), “Remediation and upcycling of microplastics by algae with wastewater nutrient removal and bioproduction potential,” Nature Communications 16, 11570. doi:10.1038/s41467-025-67543-5",
+    "source": "Science Journal for Kids, June 2026 · Researchers: Susie Dai and others · Associate Editors: Elitsa Panayotova and Rachel Watson",
+    "footerSource": "Susie Dai and others · 英文版编校 Elitsa Panayotova and Rachel Watson · How can blue-green algae remove plastics from our water? · Science Journal for Kids and Teens (2026-06)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "科学小侦探",
+    "certificateCourse": "《蓝绿藻怎样帮我们清理水中的塑料？》",
+    "target": "初中",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Susie Dai and others",
+    "editors": "Elitsa Panayotova and Rachel Watson",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-can-blue-green-algae-remove-plastics-from-our-water/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "科学家想解什么谜",
+      "en": "Plastic can break into tiny pieces called [[microplastics|microplastics]]. They may be smaller than a grain of rice, and some are hard to see. These pieces travel through rivers and oceans, and they can slip through filters at [[wastewater-treatment|wastewater treatment]] plants. The article asks whether [[cyanobacteria|cyanobacteria]], tiny algae-like bacteria, could help gather them. Researchers engineered one [[strain|strain]] to make [[limonene|limonene]], a natural oily chemical. Since some plastics also repel water, they wondered if the particles would stick to the cells. Could the attached pieces form a [[clump|clump]] that sinks and becomes easier to collect? The team also asked whether the cells could lower [[nitrate|nitrate]] in wastewater and help reuse the collected plastic. The study tested this in samples and lab setups; it did not test releasing engineered cells outdoors.",
+      "cn": "塑料会碎成很小的微塑料，有些比米粒还小，甚至很难看见。它们会进入河流和海洋，也可能穿过废水处理厂的滤网。文章想知道，像藻类的蓝细菌能不能帮忙把它们聚在一起。研究者改造了一种蓝细菌，让它产生天然油性物质柠檬烯。由于一些塑料也不容易被水润湿，研究者猜测塑料颗粒会不会粘到细胞上，再结成团块沉下去？他们还想知道，这些细胞能否降低废水中的硝酸盐，并帮助再利用收集到的材料。实验是在受控条件和水样中完成的，并没有测试把工程改造的细胞放到野外。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "他们怎么查的",
+      "en": "First, researchers grew a normal cyanobacteria strain and an engineered strain that produced limonene. They mixed each group of cells with tiny [[polystyrene|polystyrene]] beads, a common kind of plastic, then waited about an hour. They checked how cloudy the water looked: clearer water meant fewer particles stayed floating. Microscopes helped them see whether the beads stuck to cells. The team tested larger plastic pieces too. Next, they repeated the tests in surface water and wastewater, where extra particles make conditions more realistic. They measured nitrate before and after cyanobacteria grew. Finally, they collected sinking clumps and pressed the cells and plastic into thin [[film|films]]. These steps tested cleaning and reuse, not outdoor release.",
+      "cn": "首先，研究者培养了普通蓝细菌和一种能产生柠檬烯的工程改造菌株。他们把两组细胞分别与聚苯乙烯小珠混合，等待约一小时，再观察水变得多清或多浑。水更清，意味着仍悬浮着的颗粒更少。研究者还用显微镜观察塑料是否粘在细胞上，并测试了较大的塑料碎片。接下来，他们把实验放进地表水和废水样本中进行，并测量蓝细菌生长前后的硝酸盐含量。最后，他们收集沉下来的团块，将细胞和塑料压成薄膜。实验检验的是清理与再利用，并没有测试野外释放。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "他们发现了什么",
+      "en": "In the experiments, engineered cyanobacteria gathered about 91% of the polystyrene beads in one hour, and the water looked clearer. Under microscopes, the researchers saw plastic stuck to engineered cells more strongly than to normal cells. In surface water and wastewater, the cells still formed clumps that sank. Nitrate levels also fell as the cells grew in wastewater. The team then made thin films from the collected cells and plastic; some were stretchier and harder to tear than control films made from plastic alone. These findings suggest the method may help with pollution and reuse, but they come from controlled tests, not a full water-treatment plant. The article does not show that releasing engineered cyanobacteria into nature is safe.",
+      "cn": "实验中，工程改造的蓝细菌在一小时内聚集了约 91% 的聚苯乙烯小珠，水看起来也更清澈。显微镜下，研究者看到塑料比起普通细胞，更容易粘在改造后的细胞上。放进地表水和废水样本后，细胞仍会形成并沉下团块；废水中的硝酸盐含量也随细胞生长而降低。团队还把收集到的细胞和塑料制成薄膜，其中一些比只用塑料做的对照薄膜更能拉伸，也更难撕裂。这些结果说明该方法或许有助于污染治理和材料再利用，但证据来自受控实验，并不等于已经在完整的水处理厂中验证。文章没有证明把工程改造的蓝细菌释放到自然环境中是安全的。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "microplastics",
+      "word": "microplastics",
+      "ipa": "/ˌmaɪkroʊˈplæstɪks/",
+      "cn": "微塑料",
+      "gloss": "Very small pieces of plastic; some are smaller than a grain of rice and may be too small to see.",
+      "glossCn": "非常小的塑料碎片；有些比米粒还小，小到可能看不见。",
+      "analogy": "像塑料瓶被风吹日晒后碎成的一粒粒小屑。",
+      "scene": "scene1",
+      "x": 87,
+      "y": 42,
+      "ax": 76,
+      "ay": 45,
+      "forms": [
+        "microplastic"
+      ]
+    },
+    {
+      "id": "cyanobacteria",
+      "word": "cyanobacteria",
+      "ipa": "/ˌsaɪənoʊbækˈtɪəriə/",
+      "cn": "蓝细菌；蓝绿藻",
+      "gloss": "Tiny, algae-like bacteria that use sunlight to make energy.",
+      "glossCn": "很小、外形像藻类，并利用阳光获取能量的细菌；有时被称为蓝绿藻。",
+      "analogy": "像排成一串、能借助阳光生活的微小绿色细胞。",
+      "scene": "scene1",
+      "x": 12,
+      "y": 55,
+      "ax": 17,
+      "ay": 17,
+      "forms": []
+    },
+    {
+      "id": "limonene",
+      "word": "limonene",
+      "ipa": "/ˈlɪməˌniːn/",
+      "cn": "柠檬烯",
+      "gloss": "A natural oily chemical found in citrus peels; it smells like oranges.",
+      "glossCn": "柑橘类果皮中天然存在的一种油性化学物质，闻起来像橘子。",
+      "analogy": "像橘皮里带着橙香的一滴天然油。",
+      "scene": "scene1",
+      "x": 41,
+      "y": 13,
+      "ax": 37,
+      "ay": 29,
+      "forms": []
+    },
+    {
+      "id": "polystyrene",
+      "word": "polystyrene",
+      "ipa": "/ˌpɑːliˈstaɪriːn/",
+      "cn": "聚苯乙烯",
+      "gloss": "A common plastic used in foam cups, packaging, and some plastic containers.",
+      "glossCn": "一种常见塑料，可用于泡沫杯、包装材料和一些塑料容器。",
+      "analogy": "像泡沫杯和包装材料里常见的一种塑料。",
+      "scene": "scene1",
+      "x": 56,
+      "y": 45,
+      "ax": 52,
+      "ay": 15,
+      "forms": []
+    },
+    {
+      "id": "clump",
+      "word": "clump",
+      "ipa": "/klʌmp/",
+      "cn": "团块；结成团",
+      "gloss": "A group of cells or particles that stick together.",
+      "glossCn": "粘在一起的一团细胞或颗粒。文章中，蓝细菌带着微塑料形成会下沉的团块。",
+      "analogy": "像湿沙和小石子粘成的一小团。",
+      "scene": "scene1",
+      "x": 77,
+      "y": 59,
+      "ax": 51,
+      "ay": 77,
+      "forms": [
+        "clumps"
+      ]
+    },
+    {
+      "id": "nitrate",
+      "word": "nitrate",
+      "ipa": "/ˈnaɪtreɪt/",
+      "cn": "硝酸盐",
+      "gloss": "A nutrient found in wastewater and nature; too much in water can cause pollution problems.",
+      "glossCn": "废水和自然环境中都能找到的一种营养物质；水中过多时会带来污染问题。",
+      "analogy": "像水里本来需要、但太多就会造成麻烦的营养盐。",
+      "scene": "scene2",
+      "x": 41,
+      "y": 15,
+      "ax": 43,
+      "ay": 33,
+      "forms": []
+    },
+    {
+      "id": "strain",
+      "word": "strain",
+      "ipa": "/streɪn/",
+      "cn": "菌株",
+      "gloss": "A specific type or version of the same microorganism, with small differences such as different genes.",
+      "glossCn": "同一种微生物中的一个特定类型或版本，彼此可能有一些差异，例如基因不同。",
+      "analogy": "像同一种植物里，经过挑选后特征稍有不同的一个品系。",
+      "scene": "scene2",
+      "x": 87,
+      "y": 17,
+      "ax": 20,
+      "ay": 43,
+      "forms": [
+        "strains"
+      ]
+    },
+    {
+      "id": "microorganism",
+      "word": "microorganism",
+      "ipa": "/ˌmaɪkroʊˈɔːrɡəˌnɪzəm/",
+      "cn": "微生物",
+      "gloss": "A living being too small to see without a microscope.",
+      "glossCn": "小到不用显微镜就看不见的生物。",
+      "analogy": "像一群必须借助放大镜才能看清的小小居民。",
+      "scene": "scene2",
+      "x": 34,
+      "y": 86,
+      "ax": 17,
+      "ay": 49,
+      "forms": [
+        "microorganisms"
+      ]
+    },
+    {
+      "id": "wastewater-treatment",
+      "word": "wastewater treatment",
+      "ipa": "/ˈweɪstˌwɔːtər ˈtriːtmənt/",
+      "cn": "废水处理",
+      "gloss": "The process of cleaning used water from homes, schools, and businesses before it returns to rivers or the ocean.",
+      "glossCn": "把家庭、学校和企业使用过的水清理后再送回河流或海洋的过程。",
+      "analogy": "像给用过的水安排一次层层检查和清理，再让它重新流动。",
+      "scene": "scene2",
+      "x": 13,
+      "y": 16,
+      "ax": 47,
+      "ay": 47,
+      "forms": []
+    },
+    {
+      "id": "film",
+      "word": "film",
+      "ipa": "/fɪlm/",
+      "cn": "薄膜",
+      "gloss": "A very thin, flat sheet of plastic material used in many everyday products.",
+      "glossCn": "很薄、平展的一层塑料材料，可用于许多日常用品。",
+      "analogy": "像保鲜膜那样薄薄的一片塑料。",
+      "scene": "scene2",
+      "x": 44,
+      "y": 88,
+      "ax": 79,
+      "ay": 82,
+      "forms": [
+        "films"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "微塑料怎样粘上蓝细菌",
+      "subtitle": "看看油性表层、塑料颗粒和沉下的团块",
+      "img": "assets/scenes/scene_1.png",
+      "words": [
+        "microplastics",
+        "cyanobacteria",
+        "limonene",
+        "polystyrene",
+        "clump"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "从废水样本到塑料薄膜",
+      "subtitle": "观察微生物、硝酸盐与材料再利用",
+      "img": "assets/scenes/scene_2.png",
+      "words": [
+        "nitrate",
+        "strain",
+        "microorganism",
+        "wastewater-treatment",
+        "film"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/microplastics-finger-photo.png",
+      "title": "Photo · Microplastics on fingertips",
+      "caption": "Microplastics are tiny plastic pieces that can end up in water. Photo: European Commission, CC BY 4.0",
+      "captionCn": "微塑料是会进入水中的微小塑料碎片。照片来源与署名：European Commission；原文图注标注 CC BY 4.0。图片裁自 Science Journal for Kids《How can blue-green algae remove plastics from our water?》（June 2026）原文 PDF，未改动画面。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/cyanobacteria-clumping-figure.png",
+      "title": "Figure 1 · Cyanobacteria gather microplastics",
+      "caption": "Figure 1: The normal cyanobacteria cells stayed mixed in the water with the polystyrene. Our engineered cells formed a clump with the microplastics. The clump sank and pulled the microplastics down.",
+      "captionCn": "图 1：普通蓝细菌细胞与聚苯乙烯一起留在水中；工程改造的细胞与微塑料形成团块，团块下沉并把微塑料带到下面。图源：Science Journal for Kids 原文 PDF Figure 1（根据原页裁取，图像与图注未改动）；研究者 Susie Dai 等。许可：CC BY 4.0。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "Microplastics are tiny pieces of plastic that end up in rivers and oceans. They are hard to remove because they are so small. We wanted a better way to clean them up. We used genetic engineering to change cyanobacteria, a type of algae-like microorganism. We made the cells produce limonene, a natural oily chemical. Limonene made the outside of the cells more water-repellent. Many plastics also repel water. When we put our cyanobacteria in water with microplastics, the plastic stuck to the cells. The cells and plastic formed heavy clumps. The clumps sank to the bottom. We found that our cyanobacteria removed over 91% of the plastic in one hour. We also found a way to turn the leftover cells and plastic into new, useful materials.",
+          "cn": "微塑料是会进入河流和海洋的微小塑料碎片。它们太小，很难清除。我们想找到更好的清理办法。我们用基因工程改造蓝细菌——一种像藻类的微生物，让细胞产生天然油性化学物质柠檬烯。柠檬烯让细胞外侧更排斥水，而许多塑料也会排斥水。当我们把蓝细菌放进含有微塑料的水中，塑料就粘到了细胞上。细胞和塑料结成较重的团块，并沉到水底。我们发现，蓝细菌一小时内清除了超过 91% 的塑料。我们还找到了把剩余细胞和塑料转化为有用新材料的方法。",
+          "notes": [
+            "because 引出微塑料难以清除的原因；they 指前面的 microplastics。",
+            "摘要报告的是研究中的结果，不等于已在大型水处理设施中验证。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Have you ever seen a plastic bottle floating outside in the water? While that is bad for the environment, there is more to the problem. When plastic sits in the sun and water, it breaks into tiny pieces called microplastics. These pieces are smaller than a grain of rice. Some are even too small to see!",
+          "cn": "你在水里见过漂浮的塑料瓶吗？这会伤害环境，但问题还不止于此。塑料在阳光和水中放久了，会碎成叫作微塑料的小片。这些碎片比一粒米还小，有些甚至小到看不见！",
+          "notes": [
+            "While 引出让步背景：塑料瓶漂浮已经有害，后面说明问题还会发展。",
+            "When 引出塑料碎裂发生的条件。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "These tiny plastics are everywhere. They are in the ocean, in the soil, and even in the water we drink. Fish and other animals (and humans) accidentally eat them, which can make them sick. Many wastewater treatment plants can remove big plastic pieces. But very small pieces can slip through. Filters can help but they can clog and cost a lot. They also make new waste that needs safe storage. Wastewater can also have extra nutrients, like nitrate, which is harmful to water systems.",
+          "cn": "这些微小塑料无处不在：海洋、土壤，甚至我们喝的水里都有。鱼类和其他动物（也包括人）可能会不小心吃下它们，从而生病。许多废水处理厂能去除较大的塑料碎片，但极小的碎片仍可能漏过去。滤网有所帮助，却可能堵塞、成本很高，还会产生需要安全储存的新废物。废水也可能含有过量营养物质，例如会危害水系统的硝酸盐。",
+          "notes": [
+            "which 指前面的“动物和人误食这些塑料”这一情况。",
+            "But 转折指出大塑料容易处理，而微小碎片会漏过。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wondered: could we use Nature to help us? Some microorganisms make sticky layers that can trap particles. But this process can take a long time. We focused on cyanobacteria. They are algae-like microorganisms that use sunlight like plants do. We wanted to see if we could engineer them to help us. Could these engineered cyanobacteria remove microplastics fast? Could they also help with nitrate? And could they help us reuse the captured plastics?",
+          "cn": "我们想知道：能不能借助大自然来帮忙？有些微生物会产生能困住颗粒的黏性层，但这一过程可能要花很长时间。我们把注意力放在蓝细菌上。它们是像藻类的微生物，像植物一样利用阳光。我们想看看能否通过工程改造让它们帮忙。这些改造后的蓝细菌能快速去除微塑料吗？它们还能处理硝酸盐吗？收集到的塑料是否也能再利用？",
+          "notes": [
+            "冒号后面的三个问句依次提出研究要回答的问题。",
+            "could 表示研究设想或待检验的可能性，不是已得到的结论。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": null,
+      "paras": [
+        {
+          "en": "First, we grew two kinds of cyanobacteria in the lab. The normal strain was our control. We used genetic engineering to produce a second strain. We changed the genes so the cells would produce limonene. This is an oily chemical that smells like oranges. Limonene acts like a tiny oily layer on the cell surface that repels water. Most plastics also repel water, so we hoped the cells would stick to the plastics.",
+          "cn": "首先，我们在实验室培养了两种蓝细菌。普通菌株作为对照。我们用基因工程制造了第二种菌株，改变基因，让细胞产生柠檬烯。这是一种闻起来像橘子的油性化学物质。柠檬烯在细胞表面形成一层微小油层，能排斥水。大多数塑料也排斥水，所以我们猜想细胞会粘住塑料。",
+          "notes": [
+            "so 引出改造细胞产生柠檬烯的目的和研究者的预期。",
+            "control 是用于比较的对照组，不是“控制细胞”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "For each kind of cyanobacteria, we mixed the cells with tiny plastic beads made of polystyrene, a common plastic. We mixed the samples and then waited about one hour. If the cells grabbed the plastics, we expected to see clumps sink. We also measured how “cloudy” the water looked (because cloudier water meant more particles still floating).",
+          "cn": "对每一种蓝细菌，我们都把细胞和聚苯乙烯小塑料珠混在一起。混合样本后，等待约一小时。如果细胞抓住了塑料，我们预计会看到团块沉下去。我们还测量水看起来有多“浑浊”（因为水越浑，表示仍漂浮着的颗粒越多）。",
+          "notes": [
+            "If 引出研究者预期会观察到的情况。",
+            "括号内解释浑浊度如何间接反映仍在水中漂浮的颗粒。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We then used different microscopes to look closely at the plastics and the cells. We checked whether plastic stuck to the cell surface. We also tested larger pieces of other common plastics.",
+          "cn": "接着，我们用不同的显微镜仔细观察塑料和细胞，检查塑料是否粘在细胞表面，也测试了其他常见塑料的较大碎片。",
+          "notes": [
+            "then 标记研究步骤的先后顺序。",
+            "whether 引出待确认的问题：塑料是否粘到细胞表面。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Next we tested real-world water. We added microplastics to surface water and wastewater samples. We repeated the mixing and checking steps. In the wastewater tests, we also measured nutrients (like nitrate) before and after the cells grew.",
+          "cn": "接下来，我们测试更接近现实情况的水样，把微塑料加入地表水和废水样本中，重复混合和检查步骤。在废水实验里，我们还测量细胞生长前后营养物质（如硝酸盐）的含量。",
+          "notes": [
+            "Next 标记新的研究阶段。",
+            "before and after 说明硝酸盐测量跨越了细胞生长前后。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Afterwards, we collected the material that sank (cyanobacteria cells + plastics). We used it to make thin plastic films. Finally, we tested how strong and stretchy those films were.",
+          "cn": "之后，我们收集沉下去的材料（蓝细菌细胞加塑料），并用它制成薄塑料膜。最后，我们测试这些薄膜有多结实、能拉伸多少。",
+          "notes": [
+            "it 指前句收集到的沉降材料。",
+            "Finally 表示方法流程的最后一步。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "Our engineered cyanobacteria removed microplastics quickly. In one hour, we removed about 91% of the polystyrene beads! The normal cyanobacteria removed much less (Figure 1). The water with engineered cells also looked clearer.",
+          "cn": "工程改造的蓝细菌很快就清除了微塑料。一小时内，我们去除了约 91% 的聚苯乙烯小珠！普通蓝细菌清除的少得多（见图 1）。加入改造细胞的水看起来也更清澈。",
+          "notes": [
+            "about 91% 是约数；removed 描述实验中的清除结果。",
+            "括号中的 Figure 1 指向原文图表证据。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Under the microscope, we saw many plastic beads attached to the engineered cells. We also saw the engineered cells stick to larger pieces of other plastics. The normal cells did not stick as strongly to plastic.",
+          "cn": "在显微镜下，我们看到许多塑料小珠附着在工程改造的细胞上。我们也看到改造细胞会粘住其他塑料的较大碎片。普通细胞与塑料粘得没有那么牢。",
+          "notes": [
+            "Under the microscope 交代研究者观察到这些现象的方式。",
+            "did not stick as strongly 表示程度较弱，并非完全不粘。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "In surface water and wastewater, our engineered cells still formed clumps, and many plastic pieces ended up in the clumps that sank. In wastewater, nitrate levels dropped after the cells grew.",
+          "cn": "在地表水和废水中，工程改造细胞仍然会形成团块，许多塑料碎片最终进入下沉的团块里。在废水中，细胞生长后硝酸盐含量下降了。",
+          "notes": [
+            "still 强调在含有其他物质的真实水样中仍观察到团块。",
+            "after 表明硝酸盐下降发生在细胞生长之后。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "What about the plastic films we made from the collected material? Some of these films stretched more and were harder to tear than our plastic-only control films.",
+          "cn": "我们用收集到的材料制成的塑料薄膜表现如何？其中一些比只用塑料制成的对照薄膜更能拉伸，也更难撕裂。",
+          "notes": [
+            "What about 用来引出下一个结果主题。",
+            "than 比较的是材料混合薄膜与纯塑料对照薄膜。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We think our engineered cyanobacteria worked well because they made microplastics clump and sink. The microplastics stuck to our engineered cells more than to the normal cells. As the clumps grew bigger, they became heavier. Then they sank to the bottom. This made the microplastics much easier to collect than trying to filter every tiny piece.",
+          "cn": "我们认为工程改造的蓝细菌效果不错，因为它们让微塑料结成团块并下沉。与普通细胞相比，微塑料更容易粘在改造后的细胞上。团块长大后会变重，接着沉到水底。相比逐个过滤每一片微小塑料，这样更容易把它们收集起来。",
+          "notes": [
+            "because 引出作者对实验结果的解释。",
+            "This 指前面“团块变大、变重并沉底”的过程。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "It also mattered that our method worked in real water, not just in the lab. Surface water and wastewater contain many other particles. We still saw sinking clumps even with that extra “mess”.",
+          "cn": "我们的方法能在真实水样中起作用也很重要，不只是能在实验室里操作。地表水和废水里还有许多其他颗粒。即使有这些额外的“杂质”，我们仍看到了下沉的团块。",
+          "notes": [
+            "not just ... 强调结果也出现在实验室以外的水样中。",
+            "that extra “mess” 指真实水样中混杂的其他颗粒。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The wastewater results showed another benefit. Wastewater often contains extra nitrate, which can harm water systems. The cyanobacteria in our tests removed nitrate while they grew. So, they could work on two problems at once!",
+          "cn": "废水实验还显示了另一项好处。废水通常含有过量硝酸盐，这会伤害水系统。在我们的实验里，蓝细菌生长时去除了硝酸盐。因此，它们可能同时处理两个问题！",
+          "notes": [
+            "which 指 extra nitrate，说明硝酸盐过量的影响。",
+            "could 表示根据实验结果推测的潜在用途。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We also liked that we could reuse what we collected. Instead of storing the captured plastics, we turned the clumps into new films with useful properties.",
+          "cn": "我们也很看重收集材料的再利用。我们没有把捕获的塑料储存起来，而是把团块制成具有实用特性的新薄膜。",
+          "notes": [
+            "what we collected 指前面提到的细胞和塑料沉降团块。",
+            "Instead of ... 强调改用材料再利用，而不是储存捕获物。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论与行动建议",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Microplastics are tiny, so it is best to stop them before they reach water. There are many ways you can help!",
+          "cn": "微塑料很小，所以最好在它们进入水体前就阻止它们。我们有很多办法可以帮忙！",
+          "notes": [
+            "so 引出微塑料很小之后提出的建议。",
+            "you can help 面向读者给出行动提醒。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Use fewer single-use plastics.",
+          "cn": "少用一次性塑料。",
+          "notes": [
+            "祈使句 Use fewer... 用动词原形开头，直接提出建议。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Pick up litter before it breaks into smaller pieces.",
+          "cn": "在垃圾碎成更小的塑料片之前把它捡起来。",
+          "notes": [
+            "before 引出建议的时间点：塑料垃圾碎裂之前。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Skip glitter.",
+          "cn": "尽量不用亮片。",
+          "notes": [
+            "Skip 在这里是“避开、不要用”的口语化建议。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Avoid facial or body scrubs with plastic beads.",
+          "cn": "避免使用含塑料颗粒的面部或身体磨砂产品。",
+          "notes": [
+            "with plastic beads 补充说明要避免的是哪类磨砂产品。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Wash clothes only when needed and clean the dryer lint trap. If you can, use a laundry filter or wash bag to catch any plastic microfibers.",
+          "cn": "只在需要时洗衣服，并清理烘干机的绒毛过滤器。如果条件允许，可以使用洗衣过滤器或洗衣袋来收集塑料微纤维。",
+          "notes": [
+            "and 连接两项日常建议。",
+            "If you can 表示在条件允许时可选择后面的做法。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Small changes can keep a lot of microplastics out of rivers and oceans.",
+          "cn": "小小的改变就能让许多微塑料远离河流和海洋。",
+          "notes": [
+            "keep ... out of 表示让某物不进入某个地方。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "培养普通蓝细菌和工程改造菌株，让后者产生柠檬烯",
+        "hint": "从实验室里准备两种不同蓝细菌开始。"
+      },
+      {
+        "id": "m2",
+        "text": "把两种细胞分别与聚苯乙烯小珠混合，并等待约一小时",
+        "hint": "回忆研究者给每种细胞加入了哪种塑料颗粒。"
+      },
+      {
+        "id": "m3",
+        "text": "测量水的浑浊程度，并用显微镜检查塑料是否粘到细胞上",
+        "hint": "水更清意味着仍悬浮的颗粒更少；显微镜帮助研究者直接观察附着。"
+      },
+      {
+        "id": "m4",
+        "text": "在地表水和废水样本中重复实验，并测量硝酸盐含量",
+        "hint": "这一步把测试扩展到含有其他颗粒的真实水样。"
+      },
+      {
+        "id": "m5",
+        "text": "收集下沉材料，制成薄膜并测试强度和拉伸性",
+        "hint": "最后研究者把沉降物变成材料，检验能否利用它。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "看图 1，哪一组水样看起来更清？",
+        "options": [
+          "普通蓝细菌细胞组",
+          "工程改造蓝细菌细胞组",
+          "两组一样浑浊",
+          "图中没有水样"
+        ],
+        "answer": 1,
+        "why": "工程改造细胞形成团块并带着微塑料下沉，因此上方水样看起来更清。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "图 1 中下沉的团块说明了什么？",
+        "options": [
+          "塑料颗粒仍均匀漂浮在水里",
+          "细胞和微塑料粘在一起并沉下去",
+          "普通细胞产生了塑料",
+          "水中的所有污染物都被完全清除"
+        ],
+        "answer": 1,
+        "why": "图注说明，工程改造细胞与微塑料形成团块，团块下沉并把微塑料带到下面；图没有证明所有污染物都被清除。",
+        "evidence": "results-2"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "Engineered cyanobacteria removed about 91% of the polystyrene beads in one hour.",
+        "cn": "工程改造的蓝细菌在一小时内清除了约 91% 的聚苯乙烯小珠。",
+        "answer": true,
+        "why": "结果部分报告，一小时后约 91% 的聚苯乙烯小珠被去除；这是实验结果。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "Normal cyanobacteria stuck to plastic just as strongly as the engineered cells.",
+        "cn": "普通蓝细菌和工程改造细胞粘住塑料的能力一样强。",
+        "answer": false,
+        "why": "研究者观察到普通细胞没有像工程改造细胞那样牢固地粘住塑料。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The team tested only clean laboratory water and did not test wastewater.",
+        "cn": "研究团队只在干净的实验室水中测试，没有测试废水。",
+        "answer": false,
+        "why": "研究者把微塑料加入地表水和废水样本，还测量了废水中的硝酸盐。",
+        "evidence": "methods-3"
+      },
+      {
+        "id": "tf4",
+        "statement": "The article proves that it is safe to release engineered cyanobacteria into the ocean.",
+        "cn": "这篇文章证明把工程改造的蓝细菌释放到海洋中是安全的。",
+        "answer": false,
+        "why": "文章报告的是受控实验和水样测试，没有研究向开放环境释放工程改造蓝细菌的安全性。",
+        "evidence": "introduction-2"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "用自己的话讲讲，柠檬烯怎样帮助蓝细菌把微塑料聚起来并沉下去。",
+        "en": "Explain how limonene may help cyanobacteria gather microplastics and sink with them.",
+        "tip": "说清楚细胞表面、水和塑料的关系，再描述团块形成后的变化。",
+        "from": "Methods · Results · Discussion"
+      },
+      {
+        "cn": "为什么研究者把实验从实验室水样扩展到地表水和废水？",
+        "en": "Why did the researchers test surface water and wastewater as well as lab samples?",
+        "tip": "想想真实水样里还有什么，以及他们在废水中额外测量了什么。",
+        "from": "Methods · Discussion"
+      },
+      {
+        "cn": "分别说出这项方法处理微塑料和再利用收集物的一个结果，并指出一个还没有回答的问题。",
+        "en": "Describe one result about removing microplastics and one result about reusing the collected material. Then name one question that remains unanswered.",
+        "tip": "可以提到去除比例、沉降、薄膜性质，以及工程改造细胞是否可在自然环境中释放。",
+        "from": "Results · Conclusion"
+      }
+    ]
+  }
+}
