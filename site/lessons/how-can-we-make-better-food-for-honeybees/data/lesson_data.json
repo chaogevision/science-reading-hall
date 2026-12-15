@@ -1,0 +1,563 @@
+{
+  "meta": {
+    "brandCn": "蜜蜂营养探究手账",
+    "brandEn": "Honeybee Nutrition Notebook",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · MAY 2026",
+    "title": "How can we make better food for honeybees?",
+    "titleCn": "蜜蜂的食物，怎样才能[[hl|更有营养]]？",
+    "subtitleCn": "从花粉里的固醇到工程酵母，看看研究者怎样测试一种蜂群营养补充方案。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "小小科学观察员在花园里观察蜜蜂、花粉、蜂巢和营养研究线索。",
+    "heroSticker": "蜂群营养 · 花粉固醇",
+    "heroPeekFigureId": "fig2",
+    "heroPeekLabel": "查看不同蜂粮的结果图",
+    "paperSource": "Moore et al. (2025), Nature, 646(8084), 365–371",
+    "paperUrl": "https://doi.org/10.1038/s41586-025-09431-y",
+    "researchAuthors": "Elynor Moore, Raquel T. de Sousa, Stella Felsinger, Jonathan A. Arnesen, Jane D. Dyekjær, Dudley I. Farman, Rui F. S. Gonçalves, Philip C. Stevenson, Irina Borodina, and Geraldine A. Wright",
+    "authors": "Geraldine Wright and others",
+    "editors": "Allison Gamzon and Rachel Watson",
+    "associateEditors": "Allison Gamzon and Rachel Watson",
+    "source": "Science Journal for Kids and Teens — May 2026",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-can-we-make-better-food-for-honeybees/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/05/bee-food_article.pdf",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "footerSource": "Geraldine Wright and others · 英文版编校 Allison Gamzon and Rachel Watson · How can we make better food for honeybees? · Science Journal for Kids and Teens (2026-05)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "蜜蜂营养小侦探",
+    "certificateCourse": "《蜜蜂的食物，怎样才能更有营养？》",
+    "target": "初中阶段（含高中低年级）",
+    "audioVoice": "en-US-AriaNeural"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "titleEn": "The Question",
+      "titleCn": "蜂粮里缺了什么",
+      "icon": "question",
+      "en": "Many flowering plants need pollen moved between flowers before they can make seeds and fruits. Honeybees help do this while they collect [[nectar|nectar]] and [[pollen|pollen]], so their colonies matter to crops people eat. But farms, cities, and changing weather can leave fewer flowers in some places or seasons. Beekeepers sometimes offer substitute food, yet flower pollen contains tiny nutrients that a substitute may miss. One group of these nutrients is [[sterols|sterols]]. Honeybees cannot make sterols themselves, so the researchers asked whether they could improve bee food by adding a carefully chosen nutrient source. Their question connects bee growth, plant biology, and the food supply.",
+      "cn": "许多开花植物需要花粉从一朵花传到另一朵花，才能结出种子和果实。蜜蜂采集花蜜和花粉时，也会帮助植物完成传粉，因此蜂群关系到人们种植的农作物。但农田、城市和天气变化可能让某些地方或季节里的花变少。养蜂人有时会提供替代饲料，不过花粉里有些微量营养成分，替代饲料可能没有。其中一类叫作固醇。蜜蜂不能自己制造固醇，于是研究者想知道，能不能在蜂粮里加入合适的营养来源来改善它。这个问题把蜂群生长、植物生物学和食物供应联系起来。"
+    },
+    {
+      "id": "w2",
+      "titleEn": "The Method",
+      "titleCn": "怎样设计和比较蜂粮",
+      "icon": "flask",
+      "en": "First, the team measured which [[sterols|sterols]] were present in developing bees and how much each group used. They studied queen, worker, and male [[pupa|pupae]]. Next, they engineered a common yeast so it would produce a mix of those sterols. The scientists grew the yeast, dried it, and ground it into powder that could be mixed into bee food. They prepared three diets: one with modified yeast, one with unmodified yeast, and one with no yeast. Small colonies received one diet for three months. The researchers counted eggs, [[larva|larvae]], and capped pupal cells every fifteen days, then compared the groups and other reference colonies.",
+      "cn": "研究团队先测量发育中的蜜蜂含有哪些固醇，以及不同蜂类需要多少固醇。他们研究了蜂王、工蜂和雄蜂的蛹。接着，研究者改造一种常见酵母，让它能制造多种固醇。科学家培养酵母，再把它干燥、磨成粉，便于混入蜂粮。他们准备了三种饮食：加入改造酵母、加入未改造酵母，以及不加酵母。小蜂群分别吃其中一种饮食三个月。研究者每隔十五天数一数蜂卵、幼虫和封盖的蛹房，再比较各组及其他参照蜂群。"
+    },
+    {
+      "id": "w3",
+      "titleEn": "The Discovery",
+      "titleCn": "有固醇的蜂粮帮助育幼",
+      "icon": "bulb",
+      "en": "The mixed-sterol group had more larvae by Day 75 and more pupae, too. At the end, those colonies had between 10 and 40 capped pupal cells. Colonies fed unmodified yeast had none, while those fed no yeast had only one to three. This evidence supports the idea that adding the right sterols can help bees produce young during a food shortage. It does not show that yeast food replaces flowers in every setting. The researchers also recommend planting bee-friendly flowers and protecting habitats. Small local choices can help [[pollinators|pollinators]], while scientists and beekeepers continue to improve food for colonies during [[dearth period|dearth periods]].",
+      "cn": "到第 75 天，混合固醇组的幼虫更多，蛹的数量也更多。实验结束时，这些蜂群有 10 到 40 个封盖蛹房。吃未改造酵母的蜂群没有封盖蛹房，而不吃酵母的蜂群只有 1 到 3 个。这些证据支持这样一种看法：在食物短缺时，补充合适的固醇能帮助蜜蜂繁育幼蜂。但研究并没有证明酵母饲料在任何环境下都能代替花朵。研究者也建议种植适合蜜蜂的花并保护栖息地。人们在当地做的小事可以帮助传粉动物，同时科学家和养蜂人还会继续改善蜂群在花源短缺期的食物。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "cell membrane",
+      "word": "cell membrane",
+      "ipa": "/ˈsɛl ˌmɛm.breɪn/",
+      "cn": "细胞膜",
+      "gloss": "the barrier surrounding a cell that controls the nutrients, waste, and signals into and out of the cell",
+      "glossCn": "围在细胞周围的屏障，控制营养物质、废物和信号进出细胞。",
+      "analogy": "像细胞外的一道门禁，选择什么可以进出。",
+      "forms": [
+        "cell membranes"
+      ],
+      "scene": "scene2",
+      "x": 15,
+      "y": 19,
+      "ax": 43,
+      "ay": 13
+    },
+    {
+      "id": "dearth period",
+      "word": "dearth period",
+      "ipa": "/ˈdɝːθ ˌpɪr.i.əd/",
+      "cn": "花源短缺期",
+      "gloss": "a time when there is a shortage of flowers used by honeybees for food; it can be caused by hot, dry conditions or seasonal changes",
+      "glossCn": "蜜蜂可采食的花朵短缺的一段时期，可能由炎热干燥的天气或季节变化造成。",
+      "analogy": "像食堂临时关门的一段时间，蜜蜂能找到的花食变少了。",
+      "forms": [
+        "dearth periods"
+      ],
+      "scene": "scene2",
+      "x": 85,
+      "y": 17,
+      "ax": 78,
+      "ay": 28
+    },
+    {
+      "id": "hormones",
+      "word": "hormones",
+      "ipa": "/ˈhɔr.moʊnz/",
+      "cn": "激素",
+      "gloss": "chemical messengers produced in the body to control many body functions",
+      "glossCn": "身体产生的化学信使，帮助调节许多身体功能。",
+      "analogy": "像身体里的小信使，把调节信息送到不同地方。",
+      "forms": [
+        "hormone"
+      ],
+      "scene": "scene2",
+      "x": 15,
+      "y": 46,
+      "ax": 23,
+      "ay": 50
+    },
+    {
+      "id": "larva",
+      "word": "larva",
+      "ipa": "/ˈlɑr.və/",
+      "cn": "幼虫",
+      "gloss": "the life stage of an insect between the egg and the pupa, when it is wingless and worm-like",
+      "glossCn": "昆虫从卵到蛹之间的阶段；通常没有翅膀，外形像蠕虫。",
+      "analogy": "像昆虫成长过程中的“宝宝阶段”，还没有长成带翅膀的成虫。",
+      "forms": [
+        "larvae"
+      ],
+      "scene": "scene1",
+      "x": 85,
+      "y": 18,
+      "ax": 70,
+      "ay": 42
+    },
+    {
+      "id": "micronutrient",
+      "word": "micronutrient",
+      "ipa": "/ˌmaɪ.kroʊˈnuː.tri.ənt/",
+      "cn": "微量营养素",
+      "gloss": "a vitamin or mineral that the body needs in tiny amounts for healthy growth, development, and disease prevention",
+      "glossCn": "身体只需要少量、却有助于健康生长、发育和预防疾病的维生素或矿物质。",
+      "analogy": "像一小撮就能派上大用场的调味料。",
+      "forms": [
+        "micronutrients"
+      ],
+      "scene": "scene1",
+      "x": 15,
+      "y": 75,
+      "ax": 34,
+      "ay": 64
+    },
+    {
+      "id": "nectar",
+      "word": "nectar",
+      "ipa": "/ˈnɛk.tər/",
+      "cn": "花蜜",
+      "gloss": "a sugary fluid found in flowers; honeybees collect it to make honey",
+      "glossCn": "花朵中的含糖液体，蜜蜂采集它来酿蜜。",
+      "analogy": "像花朵递给蜜蜂的一小口甜饮料。",
+      "forms": [],
+      "scene": "scene1",
+      "x": 15,
+      "y": 18,
+      "ax": 31,
+      "ay": 44
+    },
+    {
+      "id": "pollen",
+      "word": "pollen",
+      "ipa": "/ˈpɑː.lən/",
+      "cn": "花粉",
+      "gloss": "a yellow or green powder made by the male part of a plant; honeybees collect it as food, especially for larvae",
+      "glossCn": "由植物雄性部分产生的黄色或绿色粉末；蜜蜂采集它作食物，尤其供幼虫食用。",
+      "analogy": "像植物做成的小小营养粉，蜜蜂会把它带回蜂巢。",
+      "forms": [],
+      "scene": "scene1",
+      "x": 85,
+      "y": 75,
+      "ax": 44,
+      "ay": 50
+    },
+    {
+      "id": "pollinators",
+      "word": "pollinators",
+      "ipa": "/ˈpɑː.ləˌneɪ.tərz/",
+      "cn": "传粉动物",
+      "gloss": "animals that transfer pollen from the male part of a flower to the female part, helping seeds and fruits form",
+      "glossCn": "把花粉从花的雄性部分带到雌性部分、帮助植物形成种子和果实的动物。",
+      "analogy": "像来回送花粉的邮差。",
+      "forms": [
+        "pollinator"
+      ],
+      "scene": "scene1",
+      "x": 15,
+      "y": 48,
+      "ax": 54,
+      "ay": 32
+    },
+    {
+      "id": "pupa",
+      "word": "pupa",
+      "ipa": "/ˈpjuː.pə/",
+      "cn": "蛹",
+      "gloss": "the life stage of an insect after the larva, when it transforms into an adult, often inside a protective covering",
+      "glossCn": "幼虫之后、昆虫转变为成虫的阶段，通常在保护层内完成。",
+      "analogy": "像昆虫成长中的变身舱。",
+      "forms": [
+        "pupae"
+      ],
+      "scene": "scene2",
+      "x": 85,
+      "y": 47,
+      "ax": 68,
+      "ay": 56
+    },
+    {
+      "id": "sterols",
+      "word": "sterols",
+      "ipa": "/ˈstɪr.ɔːlz/",
+      "cn": "固醇",
+      "gloss": "substances in the body used to build cell membranes and make hormones; cholesterol is one example in animals",
+      "glossCn": "身体用来构成细胞膜和制造激素的物质；胆固醇就是动物体内的一种固醇。",
+      "analogy": "像细胞膜的建筑材料，也是制作某些调节信号的原料。",
+      "forms": [
+        "sterol"
+      ],
+      "scene": "scene2",
+      "x": 85,
+      "y": 76,
+      "ax": 43,
+      "ay": 74
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "Flowers, food, and growing bees",
+      "subtitle": "How nectar and pollen move from flowers into a growing colony",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "nectar",
+        "pollen",
+        "pollinators",
+        "micronutrient",
+        "larva"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "Inside the colony’s nutrition",
+      "subtitle": "Sterols support bee development, especially when flowers are scarce",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "cell membrane",
+        "dearth period",
+        "hormones",
+        "pupa",
+        "sterols"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/figure_1.png",
+      "title": "Egg, larva, and capped pupa",
+      "section": "methods",
+      "caption": "We counted the number of eggs, larvae, and pupae to determine the health of the colonies.",
+      "captionCn": "研究者数一数蜂卵、幼虫和蛹，借此判断蜂群的健康状况。"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/figure_2.png",
+      "title": "Capped pupal cells by diet",
+      "section": "results",
+      "caption": "The median number of capped pupal cells on Day 75 of the experiment. (Remember, the median is the middle number in each set.)",
+      "captionCn": "实验第 75 天封盖蛹房数量的中位数。（请记住，中位数是每组数据中间的那个数。）"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "Honeybees visit flowers to collect food for themselves and their colonies. When bees visit flowers, they also pollinate. Pollination is an important step that causes plants to make fruits. Many fruits that we eat, like apples and blueberries, need bees for pollination. Without bees, our food supplies would be in danger of not producing enough fruit. But human activities have reduced the abundance of flowering plants. That means bee colonies are more likely to starve every year.",
+          "cn": "蜜蜂到花朵上为自己和蜂群采集食物。它们拜访花朵时，也会帮助植物传粉。传粉是植物结出果实的重要环节。我们吃的许多水果，例如苹果和蓝莓，都需要蜜蜂帮助传粉。没有蜜蜂，我们的食物供应可能无法生产足够的水果。但人类活动减少了开花植物的数量，因此蜂群每年挨饿的可能性更高。",
+          "notes": [
+            "When bees visit flowers 从句交代蜜蜂访花时还会做什么。",
+            "That means 总结前句的后果；That 指开花植物变少。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Beekeepers feed honeybees human-made food. But this food is missing essential nutrients called sterols. Yeasts are genetically engineered by scientists to make all kinds of important compounds, like insulin. We engineered a common yeast using genes from plants to produce the correct sterols that bees need. When we added this modified yeast to the bees’ diet, we found that colonies could continue to produce young bees. If the sterols were not in the diet, the colonies stopped being able to do so. We hope that this innovative solution will be used by beekeepers worldwide to improve bee health.",
+          "cn": "养蜂人会给蜜蜂喂人造饲料，但这种饲料缺少一种叫固醇的重要营养物质。科学家可以通过基因工程让酵母制造各种重要化合物，例如胰岛素。我们利用植物基因改造了一种常见酵母，让它制造蜜蜂需要的固醇。把这种改造酵母加入蜜蜂饮食后，我们发现蜂群还能继续繁育幼蜂。如果饮食中没有固醇，蜂群就无法继续这样做。我们希望养蜂人将来能用这种新方法改善蜜蜂健康。",
+          "notes": [
+            "called sterols 修饰 nutrients，说明缺少的营养物质叫什么。",
+            "could continue 与 stopped being able to 对照的是实验中的繁育结果；最后一句是研究者的期望。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "paras": [
+        {
+          "en": "Good nutrition is as important for honeybees as it is for humans. Where do honeybees get their nutrition? Honeybees eat nectar and pollen from flowers. Pollen provides honeybees with nutrients including proteins, fats, and micronutrients. If honeybees cannot find enough food, they may become sick. Worker bees may stop taking care of larvae and pupae. They may even abandon the hive, leaving the queen and babies behind. When this occurs, the colony collapses.",
+          "cn": "良好营养对蜜蜂和人类同样重要。蜜蜂从哪里获得营养呢？蜜蜂吃花朵中的花蜜和花粉。花粉为蜜蜂提供蛋白质、脂肪和微量营养素等营养。如果蜜蜂找不到足够的食物，就可能生病。工蜂可能停止照料幼虫和蛹，甚至离开蜂巢，把蜂王和蜂宝宝留在后面。这样一来，蜂群就会崩溃。",
+          "notes": [
+            "as important for honeybees as it is for humans 用 as...as 比较两者同样重要。",
+            "If 引导条件；they 指 honeybees，When this occurs 中的 this 指食物不足导致的问题。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "When bees transition from a larva to an adult, they pass through a stage called pupation. In this stage, the bee larva stops eating, spins a cocoon, and the worker bees create a wax cover for the cell called a cap. One sign of a colony’s health is the number of capped pupal cells. These caps indicate that the larval bees received enough food from the workers and will become adult bees, too.",
+          "cn": "蜜蜂从幼虫变成成虫时，会经过一个叫作化蛹的阶段。在这个阶段，蜜蜂幼虫停止进食并结茧，工蜂会为蜂房做一个蜡质盖子，叫作封盖。封盖蛹房的数量是蜂群健康状况的一项指标。这些封盖表示幼虫从工蜂那里得到了足够食物，也会成长为成蜂。",
+          "notes": [
+            "called a cap 是过去分词短语，说明这个蜡质盖子的名称。",
+            "These caps 指前句的封盖；文章把封盖数量当作蜂群健康的一个信号。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Without healthy honeybee colonies, it is difficult to grow many crops that are important parts of human diet. That’s because honeybees are pollinators. When they gather food from flowers, honeybees transfer pollen from one part of the plant to another. This causes the flowers to produce seeds and fruit that we harvest. Without honeybees, orchards and fields would produce less food, and food prices would increase.",
+          "cn": "如果没有健康的蜂群，许多对人类饮食很重要的农作物就难以生长。这是因为蜜蜂是传粉动物。蜜蜂从花朵采食时，会把花粉从植物的一部分带到另一部分。这样会使花朵结出种子和我们收获的果实。如果没有蜜蜂，果园和农田的食物产量会下降，食品价格也会上涨。",
+          "notes": [
+            "that are important parts of human diet 修饰 crops。",
+            "would produce 和 would increase 描述没有蜜蜂时可能出现的后果。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "To maintain honeybee populations, beekeepers started feeding human-made pollen substitutes to their honeybees. But the food they use does not meet the nutritional needs of the honeybees. These substitutes do not include all the sterols found in flower pollen. Sterols are a group of chemicals used to build cell membranes and make hormones. Honeybees cannot make sterols on their own. They must get them from their diet. That is why we wanted to develop a new food additive for honeybees. We wanted to put this additive in the human-made food for honeybees so they can have the sterols they need to be healthy.",
+          "cn": "为了维持蜜蜂种群，养蜂人开始给蜜蜂喂人造花粉替代品。但这种食物并不符合蜜蜂的营养需求，因为替代品没有包含花粉里的全部固醇。固醇是一类用于构成细胞膜和制造激素的化学物质。蜜蜂不能自己制造固醇，必须从食物中获取。这就是研究者想开发一种蜜蜂食品添加剂的原因。他们想把添加剂放进人造蜂粮，让蜜蜂能获得维持健康所需的固醇。",
+          "notes": [
+            "To maintain... 表示目的；But 引出替代饲料的不足。",
+            "they / them 分别指 honeybees 和 sterols；That is why 总结前文并引出研究目标。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "paras": [
+        {
+          "en": "We analyzed honeybee tissue to determine the type and amount of sterols honeybees use. We measured the sterols in queen, worker, and male pupal tissue. Then we genetically engineered a type of yeast called Yarrowia lipolytica so that it would produce a mixture of these sterols. We grew the yeast to make enough to feed the honeybees. Then we dried and ground it into a powder to make it easy to add to honeybee food.",
+          "cn": "我们分析蜜蜂组织，以确定蜜蜂使用的固醇种类和数量。我们测量了蜂王、工蜂和雄蜂蛹组织里的固醇。接着，我们用基因工程改造一种叫作解脂耶氏酵母的酵母，让它制造多种固醇。我们培养酵母，获得足够喂给蜜蜂的量，再将其干燥并磨成粉末，方便加入蜂粮。",
+          "notes": [
+            "to determine 表示分析组织的目的。",
+            "Then... Then... 按先后顺序列出改造、培养、干燥和研磨步骤。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We fed small colonies of honeybees one of three diets for three months. All three diets included human-made honeybee food with important nutrients like protein. The test diet contained our modified yeast. The other two were our control groups: one diet contained unmodified yeast (without added sterols), and the other did not contain any yeast.",
+          "cn": "我们让小型蜜蜂群分别吃三种饮食中的一种，持续三个月。三种饮食都包含带有蛋白质等重要营养的人造蜂粮。实验组的饮食中加入了改造酵母。另两组是对照组：一组吃没有额外添加固醇的未改造酵母，另一组完全不含酵母。",
+          "notes": [
+            "one of three diets 表示三种饮食中的一种。",
+            "冒号后解释两个对照组各自的饮食差异。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "During the feeding period, we counted the number of eggs, larvae, and capped pupal cells every 15 days (Fig. 1). Then we compared the number of eggs, larvae, and pupae for the three diets from Day 45 to Day 91. We also compared the results to data from colonies fed with natural pollen and colonies starved of pollen.",
+          "cn": "喂食期间，我们每隔 15 天统计一次蜂卵、幼虫和封盖蛹房的数量（图 1）。随后，我们比较三种饮食组在第 45 天至第 91 天的蜂卵、幼虫和蛹数量。我们还把结果与喂食天然花粉的蜂群以及缺少花粉的蜂群数据作比较。",
+          "notes": [
+            "During the feeding period 交代计数发生的时间。",
+            "Then 和 also 标出先后比较与额外参照；starved of pollen 是缺少花粉的蜂群。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "paras": [
+        {
+          "en": "We learned that honeybees require six sterols from pollen. All honeybees used the same sterols, but the amounts of each differed in worker, queen, and male pupae.",
+          "cn": "我们发现，蜜蜂需要从花粉中获得六种固醇。所有蜜蜂使用的固醇种类相同，但工蜂、蜂王和雄蜂蛹体内每种固醇的含量不同。",
+          "notes": [
+            "require six sterols from pollen 概括研究发现的营养需求。",
+            "but 连接相同点和差异：固醇种类相同，含量不同。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We discovered that there was no relationship between the number of eggs and diet. However, by Day 75, the colonies fed the mixed-sterol diet had produced more larvae. We found that the mixed-sterol colonies had a greater number of pupae as well (Fig. 2). At the end of the experiment, the mixed-sterol colonies had between 10 and 40 capped pupal cells. There were no capped cells in the colonies that received an unmodified yeast diet. There were between one and three capped cells in colonies that received no yeast.",
+          "cn": "我们发现，蜂卵数量与饮食没有关系。不过，到第 75 天时，吃混合固醇饮食的蜂群产生了更多幼虫。混合固醇组的蛹数量也更多（图 2）。实验结束时，该组蜂群有 10 到 40 个封盖蛹房。吃未改造酵母的蜂群没有封盖蛹房；不吃酵母的蜂群有 1 到 3 个。",
+          "notes": [
+            "However 标出研究结果的转折；no relationship 只指蜂卵数量与饮食。",
+            "最后两句对照了两种对照饮食的封盖蛹房结果。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "Our mixed-sterol yeast provided essential nutrients to honeybees. Without the added sterols, the number of honeybees reaching the pupal stage was much lower. The numbers of pupae in the control groups at the end of our experiment matched the numbers in colonies starved of pollen. Adding a mixed-sterol yeast caused more honeybees to reach the pupal stage and survive into adulthood. This is comparable to colonies in similar conditions but who also had access to pollen.",
+          "cn": "我们的混合固醇酵母为蜜蜂提供了必需营养。没有额外添加固醇时，进入蛹阶段的蜜蜂少得多。实验结束时，对照组的蛹数量与缺少花粉的蜂群相近。加入混合固醇酵母后，更多蜜蜂进入蛹阶段并存活到成虫期。这与在相似条件下也能获得花粉的蜂群相当。",
+          "notes": [
+            "Without the added sterols 引出没有补充固醇时的较低结果。",
+            "This 指前句中混合固醇酵母组的繁育结果。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our honeybee food additive will be important for beekeepers to maintain their hives. It will help beekeepers provide food that promotes population growth during dearth periods. These are times when there are few to no blooming flowers. Dearth periods occur when it is too hot or too cold for plants to bloom. They also occur when there is a drought. While these periods occur naturally, climate change increases their frequency. Land use changes can also decrease the amount of pollen available. For example, transforming natural areas into cities or farms. Using mixed-sterol yeast will provide the honeybees with the food they need. This will help against the decline of honeybee populations.",
+          "cn": "研究者认为，这种蜂粮添加剂将帮助养蜂人维持蜂群。它能帮助养蜂人在花源短缺期提供促进蜂群增长的食物。花源短缺期就是几乎没有开花植物的时候；天气过热、过冷或干旱都可能造成这种情况。虽然花源短缺期本来就会自然发生，但气候变化使它们更频繁。土地利用变化也会减少花粉，例如把自然区域改建为城市或农田。研究者认为，混合固醇酵母能为蜜蜂提供所需食物，并帮助应对蜜蜂种群下降。",
+          "notes": [
+            "These 指前句的 dearth periods；While 在这里表示让步。",
+            "For example 后面补充土地利用变化的例子；结尾是作者对应用效果的判断。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "You can support honeybee populations in your own community. The next time you plant flowers, select bee-friendly plants. These plants will be pollen- and nectar-rich. And many will be native to your area. If you are not sure which plants are the best for your yard, garden, or window boxes, ask at a local garden store. They will help you pick the best plants. You can also keep honeybees healthy by protecting their habitat. Support organizations and government programs that protect open spaces. By making sure that there are plenty of bee-friendly flowers in your community, you can help keep local honeybees healthy.",
+          "cn": "你也可以在自己的社区帮助蜜蜂种群。下次种花时，可以选择适合蜜蜂的植物；它们会提供丰富的花粉和花蜜，而且许多是本地植物。如果你不确定哪些植物适合庭院、花园或窗台花箱，可以向当地园艺商店咨询。保护蜜蜂的栖息地也能帮助它们保持健康。支持保护开放空间的组织和政府项目，确保社区里有足够多适合蜜蜂的花，就能帮助当地蜜蜂保持健康。",
+          "notes": [
+            "The next time 引出具体建议；bee-friendly plants 是适合蜜蜂采食和传粉的植物。",
+            "By making sure... 表示通过确保社区花源充足来实现帮助蜜蜂的目的。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "测量蜂王、工蜂和雄蜂蛹组织中的固醇种类与含量",
+        "hint": "先分析蜜蜂组织，了解它们从花粉中需要哪些固醇。"
+      },
+      {
+        "id": "m2",
+        "text": "改造解脂耶氏酵母，让它制造多种蜜蜂需要的固醇",
+        "hint": "研究者利用基因工程让一种酵母生产固醇混合物。"
+      },
+      {
+        "id": "m3",
+        "text": "培养酵母，再把它干燥、研磨成可加入蜂粮的粉末",
+        "hint": "这是把实验室制备的酵母变成容易混入饲料的形态。"
+      },
+      {
+        "id": "m4",
+        "text": "让小蜂群分别吃三种饮食，持续三个月",
+        "hint": "三组的主要差别是改造酵母、未改造酵母或完全不加酵母。"
+      },
+      {
+        "id": "m5",
+        "text": "每隔 15 天计数，并比较三种饮食组与花粉参照数据",
+        "hint": "研究者记录蜂卵、幼虫和封盖蛹房，再比较不同饮食的结果。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "研究者通过数图 1 中的哪些发育阶段来判断蜂群健康？",
+        "options": [
+          "蜂卵、幼虫和蛹",
+          "花朵、花粉和花蜜",
+          "成年蜂的翅膀长度",
+          "蜂巢里储存的蜂蜜重量"
+        ],
+        "answer": 0,
+        "why": "图 1 的图注说明，研究者统计蜂卵、幼虫和蛹的数量来判断蜂群健康。",
+        "evidence": "methods-2"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "图 2 中哪种饮食对应的第 75 天封盖蛹房中位数最高？",
+        "options": [
+          "混合固醇饮食",
+          "未改造酵母饮食",
+          "不含酵母的饮食",
+          "三组完全相同"
+        ],
+        "answer": 0,
+        "why": "柱状图中混合固醇组的柱子最高，表示它在第 75 天有最多的封盖蛹房中位数。",
+        "evidence": "results-1"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "All honeybee groups used the same amounts of each sterol.",
+        "cn": "所有蜂类体内各种固醇的含量都相同。",
+        "answer": false,
+        "why": "研究者说不同蜂类使用同样的固醇种类，但每种的含量有所不同。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "By Day 75, colonies on the mixed-sterol diet had produced more larvae.",
+        "cn": "到第 75 天，混合固醇组蜂群已经产生了更多幼虫。",
+        "answer": true,
+        "why": "结果段明确指出，到第 75 天，混合固醇组的幼虫更多。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "Colonies fed no yeast had no capped pupal cells at the end of the experiment.",
+        "cn": "实验结束时，不吃酵母的蜂群没有封盖蛹房。",
+        "answer": false,
+        "why": "不吃酵母的蜂群有 1 到 3 个封盖蛹房；没有封盖蛹房的是未改造酵母组。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf4",
+        "statement": "Honeybees can make all the sterols they need without food.",
+        "cn": "蜜蜂不靠食物也能制造所需的全部固醇。",
+        "answer": false,
+        "why": "引言说蜜蜂不能自己制造固醇，必须从饮食中获得。",
+        "evidence": "introduction-3"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "用自己的话解释蜜蜂为什么需要固醇，以及固醇能帮助身体做什么。",
+        "en": "Why do honeybees need sterols, and what do sterols help their bodies build or make?",
+        "tip": "把花粉中的营养与细胞膜、激素联系起来。",
+        "from": "Introduction"
+      },
+      {
+        "cn": "研究者怎样比较三种蜂粮？他们用什么现象判断蜂群的繁育情况？",
+        "en": "How did the researchers compare the three diets, and what signs did they count?",
+        "tip": "说出三种饮食的差异，再提到蜂卵、幼虫和封盖蛹房。",
+        "from": "Methods · Results"
+      },
+      {
+        "cn": "如果社区想帮助蜜蜂，你会提出哪两项有原文依据的行动建议？",
+        "en": "What two actions could a community take to support honeybees, based on the article?",
+        "tip": "可以从种植本地且花粉、花蜜丰富的植物，以及保护栖息地来回答。",
+        "from": "Conclusion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "-10%",
+    "speeds": [
+      "slow",
+      "normal",
+      "fast"
+    ]
+  }
+}
