@@ -1,0 +1,12 @@
+{
+  "name": "science-reading-hall",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local browser verification for Science Reading Hall",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

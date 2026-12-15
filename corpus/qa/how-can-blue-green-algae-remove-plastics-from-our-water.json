@@ -1,0 +1,26 @@
+{
+  "slug": "how-can-blue-green-algae-remove-plastics-from-our-water",
+  "passed": true,
+  "lessonSha256": "88d76c4887fac3295a3031da5cd163a3c7bcf8201c679a4e19a7bbaab4d5e84d",
+  "checkedAt": "2026-12-11T18:50:28+08:00",
+  "checks": 34,
+  "output": "PASS narration and vocabulary MP3 preflight | []\nQA: darwin / Node v22.17.1 / Chromium 159.0.8154.6 / explicit executable\nPASS word-timing parity across all clips | []\nPASS 100% tap-to-read words mapped to Edge TTS MP3 | []\nPASS all mapped word MP3s are non-empty local files | []\nPASS warmup cards count\nPASS page 1 images load | []\nPASS Chinese aid toggles\nPASS font size lg active\nPASS speed switch\nPASS scene cards count\nPASS word bubbles count\nPASS page 2 images load | []\nPASS mastered meter full\nPASS gate CTA visible\nPASS page 3 active\nPASS paper sections count\nPASS paper paragraphs count\nPASS page 3 images load | []\nPASS read-along highlights active word while local MP3 plays\nPASS stop playback clears highlight\nPASS tap ordinary word plays mapped local MP3\nPASS highlighted term auto-plays local vocabulary MP3\nPASS term popup opens\nPASS term popup uses pure SVG icons | {\"hasEmoji\":false,\"svgCount\":3,\"imgsOk\":true,\"speakBtnPlaying\":true}\nPASS notebook count updates\nPASS M1 star awarded\nPASS all mission stamps awarded\nPASS badge card opens\nPASS tablet simulation: warmup visible and images load | []\nPASS tablet simulation: scene navigation and images load | []\nPASS tablet simulation: vocabulary tap updates progress\nPASS tablet simulation: reader navigation and images load | []\nNOTE: qa-ipad.png and qa-tablet-reader.png show a simulated Chromium viewport, not physical iPad or Safari evidence.\nPASS no external HTTP(S) requests (desktop and tablet) | []\nPASS no console/page errors (desktop and tablet) | []\n\nSUMMARY 34/34 checks passed",
+  "visualReview": {
+    "screenshots": [
+      "corpus/work/lessons/how-can-blue-green-algae-remove-plastics-from-our-water/assets/qa-home.png",
+      "corpus/work/lessons/how-can-blue-green-algae-remove-plastics-from-our-water/assets/qa-scenes.png",
+      "corpus/work/lessons/how-can-blue-green-algae-remove-plastics-from-our-water/assets/qa-reader.png",
+      "corpus/work/lessons/how-can-blue-green-algae-remove-plastics-from-our-water/assets/qa-ipad.png",
+      "corpus/work/lessons/how-can-blue-green-algae-remove-plastics-from-our-water/assets/qa-tablet-reader.png"
+    ],
+    "findings": [
+      "首页标题、课程封面与读前卡片显示完整。",
+      "场景页词泡可读，指向蓝绿藻、塑料颗粒与沉降团块等相应图示。",
+      "原文阅读页图表、图注、测验反馈和来源栏显示正常。",
+      "两张平板尺寸截图均显示对应课程页面，未见破图或明显遮挡。"
+    ],
+    "limitations": [
+      "平板截图是 Chromium 视口与触控模拟，不代表实体 iPad 或 Safari 验收。"
+    ]
+  }
+}

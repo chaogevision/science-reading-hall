@@ -1,0 +1,83 @@
+{
+  "slug": "can-living-in-a-multilingual-country-slow-down-aging",
+  "passed": true,
+  "lessonSha256": "2424ed615f8ab0394595c7d6f48cd1ecc0784dc2469f06b1bc9e7b55bc946166",
+  "verifiedAtLocalDate": "2026-12-11",
+  "method": "Science Journal for Kids notebook verify_app.mjs, file:// offline mode",
+  "browser": {
+    "node": "v22.17.1",
+    "playwright": "1.58.2, reused from local teardown workspace",
+    "chromium": "159.0.8154.6, existing local headless executable",
+    "desktopViewport": "1440x900",
+    "tabletViewportSimulation": "1194x834 with touch",
+    "physicalDeviceTest": false
+  },
+  "audio": {
+    "narrationClips": 20,
+    "vocabularyClips": 10,
+    "wordTapClips": 466,
+    "totalMp3Files": 496,
+    "preflightPassed": true,
+    "timingParityPassed": true,
+    "wordMapCoveragePassed": true,
+    "localPlaybackObserved": [
+      "paragraph narration with word highlighting",
+      "ordinary tap-to-read word",
+      "highlighted vocabulary term"
+    ]
+  },
+  "offline": {
+    "externalHttpRequests": 0,
+    "consoleOrPageErrors": 0,
+    "externalRequestsBlockedByVerifier": true
+  },
+  "checks": [
+    {"name": "narration and vocabulary MP3 preflight", "passed": true},
+    {"name": "word-timing parity across all clips", "passed": true},
+    {"name": "100% tap-to-read words mapped to Edge TTS MP3", "passed": true},
+    {"name": "all mapped word MP3s are non-empty local files", "passed": true},
+    {"name": "warmup cards count", "passed": true},
+    {"name": "page 1 images load", "passed": true},
+    {"name": "Chinese aid toggles", "passed": true},
+    {"name": "font size lg active", "passed": true},
+    {"name": "speed switch", "passed": true},
+    {"name": "scene cards count", "passed": true},
+    {"name": "word bubbles count", "passed": true},
+    {"name": "page 2 images load", "passed": true},
+    {"name": "mastered meter full", "passed": true},
+    {"name": "gate CTA visible", "passed": true},
+    {"name": "page 3 active", "passed": true},
+    {"name": "paper sections count", "passed": true},
+    {"name": "paper paragraphs count", "passed": true},
+    {"name": "page 3 images load", "passed": true},
+    {"name": "read-along highlights active word while local MP3 plays", "passed": true},
+    {"name": "stop playback clears highlight", "passed": true},
+    {"name": "tap ordinary word plays mapped local MP3", "passed": true},
+    {"name": "highlighted term auto-plays local vocabulary MP3", "passed": true},
+    {"name": "term popup opens", "passed": true},
+    {"name": "term popup uses pure SVG icons", "passed": true},
+    {"name": "notebook count updates", "passed": true},
+    {"name": "M1 star awarded", "passed": true},
+    {"name": "all mission stamps awarded", "passed": true},
+    {"name": "badge card opens", "passed": true},
+    {"name": "tablet simulation: warmup visible and images load", "passed": true},
+    {"name": "tablet simulation: scene navigation and images load", "passed": true},
+    {"name": "tablet simulation: vocabulary tap updates progress", "passed": true},
+    {"name": "tablet simulation: reader navigation and images load", "passed": true},
+    {"name": "no external HTTP(S) requests (desktop and tablet)", "passed": true},
+    {"name": "no console/page errors (desktop and tablet)", "passed": true}
+  ],
+  "summary": {"passed": 34, "total": 34},
+  "screenshots": [
+    {"file": "corpus/work/lessons/can-living-in-a-multilingual-country-slow-down-aging/assets/qa-home.png", "reviewed": true, "notes": "封面、标题、读前卡片排版清晰，图片载入正常。"},
+    {"file": "corpus/work/lessons/can-living-in-a-multilingual-country-slow-down-aging/assets/qa-scenes.png", "reviewed": true, "notes": "场景页词卡、引线与锚点显示正常；截图视口显示第一张场景卡的上部，自动检查确认两张场景卡和 10 个词泡均存在。"},
+    {"file": "corpus/work/lessons/can-living-in-a-multilingual-country-slow-down-aging/assets/qa-reader.png", "reviewed": true, "notes": "原文阅读区和图表侦探任务面板显示正常，答题反馈清楚。"},
+    {"file": "corpus/work/lessons/can-living-in-a-multilingual-country-slow-down-aging/assets/qa-ipad.png", "reviewed": true, "notes": "Chromium 平板视口模拟下首页导航和内容布局正常。"},
+    {"file": "corpus/work/lessons/can-living-in-a-multilingual-country-slow-down-aging/assets/qa-tablet-reader.png", "reviewed": true, "notes": "Chromium 平板视口模拟下原文与任务面板可读；不是实体 iPadOS/Safari 验收。"}
+  ],
+  "workRoute": "corpus/work/lessons/can-living-in-a-multilingual-country-slow-down-aging/index.html",
+  "limitations": [
+    "平板结果是 Chromium 视口/触控模拟，不代表实体设备或 Safari 测试。",
+    "已生成本篇验收报告，但尚未运行 --accept，课程尚未接入 ready.json。"
+  ]
+}

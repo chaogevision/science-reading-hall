@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.deps/
+*.zip
+/corpus/cache/
+/corpus/extracted/
+/corpus/work/*
+!/corpus/work/qa/
+/corpus/work/qa/*
+!/corpus/work/qa/scripts/
+!/corpus/work/qa/scripts/**
+/corpus/qa/*.png

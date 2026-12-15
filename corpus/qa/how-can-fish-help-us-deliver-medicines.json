@@ -1,0 +1,36 @@
+{
+  "slug": "how-can-fish-help-us-deliver-medicines",
+  "passed": true,
+  "lessonSha256": "9f87a3ad6ab7c9f7be692e00efcb4d43a0f5199a3ae5e58fd7f26b2da2895ff6",
+  "verification": {
+    "tool": "kids-science-notebook/scripts/verify_app.mjs",
+    "status": "34/34 checks passed",
+    "audioNarrations": 22,
+    "tapWords": 397,
+    "localAudioPreflight": "passed",
+    "wordTimingParity": "passed",
+    "localWordAudioMapping": "passed",
+    "localMp3Playback": "passed for narration, ordinary words, and highlighted terms",
+    "missionsAndCertificate": "passed",
+    "desktopAndTabletSimulation": "passed",
+    "externalRequests": 0,
+    "consoleOrPageErrors": 0,
+    "physicalDevice": "not tested; tablet checks are Chromium simulation"
+  },
+  "visualReview": {
+    "screenshots": [
+      "assets/qa-home.png",
+      "assets/qa-scenes.png",
+      "assets/qa-reader.png",
+      "assets/qa-ipad.png",
+      "assets/qa-tablet-reader.png"
+    ],
+    "result": "Reviewed all five; layout and images render cleanly. qa-scenes.png and qa-reader.png include short-lived QA interaction toasts; no content or rendering defect observed."
+  },
+  "runtime": {
+    "node": "v22.17.1",
+    "chromium": "159.0.8154.6",
+    "modulePath": "local Playwright installation",
+    "browser": "local Chromium executable"
+  }
+}

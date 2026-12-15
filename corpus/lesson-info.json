@@ -1,0 +1,337 @@
+{
+  "what-clues-does-an-asteroid-hold-about-life-on-earth": {
+    "titleCn": "小行星里藏着哪些关于地球生命的线索？",
+    "summaryCn": "研究人员分析了贝努小行星的样本，寻找生命所需分子在太阳系早期如何形成的线索。",
+    "authors": "Scott Sandford, Zack Gainsforth, Michel Nuevo, Matthew Marcus 等",
+    "paperSource": "Sandford et al. (2025), Nature Astronomy",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/11/space-gum_article.pdf",
+    "researchUrl": "https://www.nature.com/articles/s41550-025-02694-5",
+    "meta": {
+      "brandCn": "小行星科学手账",
+      "brandEn": "Science Detective",
+      "eyebrow": "SCIENCE JOURNAL FOR KIDS · NOVEMBER 2026",
+      "titleCn": "小行星里藏着哪些<br>关于[[hl|地球生命]]的线索？",
+      "subtitleCn": "贝努的岩石里有一种像塑料的物质。跟着科学家看看，它怎样帮我们理解生命所需的分子。",
+      "heroCover": "assets/ui/hero_bennu_watercolor.png",
+      "heroCoverAlt": "两位小科学家拿着放大镜观察贝努小行星的水彩插画",
+      "heroSticker": "贝努小行星",
+      "heroPeekFigureId": "bennu",
+      "heroPeekLabel": "看 NASA 原图",
+      "certificateHeading": "小小太空侦探",
+      "certificateCourse": "《小行星里藏着哪些关于地球生命的线索？》"
+    }
+  },
+  "how-can-magnets-help-deliver-medicines": {
+    "titleCn": "磁铁能帮忙把药送到身体里吗？",
+    "summaryCn": "研究人员测试磁场能否控制人造细胞中的蛋白质生产，为未来的药物递送提供思路。",
+    "authors": "Ellen Parkes, Michael Booth 等",
+    "paperSource": "Parkes et al. (2025), Nature Chemistry",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/10/magnetic-DNA_article.pdf",
+    "researchUrl": "https://www.nature.com/articles/s41557-025-01909-6",
+    "meta": {
+      "titleCn": "磁铁能帮忙<br>把药[[hl|送到身体里]]吗？",
+      "subtitleCn": "研究人员用实验测试，磁场能不能控制人造细胞生产蛋白质。看看他们怎样用荧光找到证据。",
+      "heroPeekLabel": "看实验室原图",
+      "certificateCourse": "《磁铁能帮忙把药送到身体里吗？》"
+    }
+  },
+  "what-can-we-learn-from-kids-in-the-galapagos-islands": {
+    "titleCn": "我们能从加拉帕戈斯群岛的孩子身上学到什么？",
+    "summaryCn": "研究人员采访群岛上的孩子，了解他们怎样认识、热爱和保护身边的自然。",
+    "authors": "Amelia Farber, Steve Puttick",
+    "paperSource": "Farber & Puttick (2026), Oxford Review of Education",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/11/Galapagos_article.pdf",
+    "researchUrl": "https://www.tandfonline.com/doi/full/10.1080/03054985.2026.2617945"
+  },
+  "how-do-animals-behave-during-a-solar-eclipse": {
+    "titleCn": "日食时，动物会有什么反应？",
+    "summaryCn": "研究人员对照动物平日的行为，观察日全食时动物园里 17 种动物有何变化。",
+    "authors": "Adam Hartstone-Rose, Ashley R. Deutsch 等",
+    "paperSource": "Hartstone-Rose et al. (2020), Animals",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2024/03/solar-eclipse_article.pdf",
+    "researchUrl": "https://ncbi.nlm.nih.gov/pmc/articles/PMC7222787/"
+  },
+  "what-can-rocks-tell-us-about-the-past": {
+    "titleCn": "岩石能告诉我们怎样的过去？",
+    "summaryCn": "地质学家从大峡谷的岩石里寻找矿物线索，推断不同岩块形成时承受的压力。",
+    "authors": "Suzanne Autrey-Mulligan, Chloe Bonamici, Michael Williams, Karl Karlstrom, Cailey B. Condit",
+    "paperSource": "Autrey-Mulligan et al. (2024), Geology",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/08/grand-canyon_article.pdf",
+    "researchUrl": "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/52/4/266/633577/Resolving-pressure-differences-within-the-Grand"
+  },
+  "what-do-trees-know-about-rain": {
+    "titleCn": "树木能告诉我们哪些关于降雨的事？",
+    "summaryCn": "科学家用澳大利亚柏松的年轮推测没有雨量计的年代下了多少雨。",
+    "authors": "Alison O’Donnell, Gerald Page, Pauline Grierson, Edward Cook, Jonathan Palmer, Chris Turney",
+    "adaptedBy": "Tanya Dimitrova",
+    "citationDate": "2015-08-22",
+    "paperSource": "O’Donnell et al. (2015), PLOS ONE",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2019/08/tree-rings-article.pdf",
+    "researchUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0128533"
+  },
+  "would-beavers-make-good-firefighters": {
+    "titleCn": "河狸能当好消防员吗？",
+    "summaryCn": "研究人员用卫星图像比较山火期间的溪流，发现有河狸坝的溪岸往往更绿。",
+    "authors": "Emily Fairfax, Andrew Whittle",
+    "paperSource": "Fairfax & Whittle (2020), Ecological Applications",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2021/12/beaver_article.pdf",
+    "researchUrl": "https://doi.org/10.1002/eap.2225"
+  },
+  "how-do-cuttlefish-trick-their-prey": {
+    "titleCn": "乌贼怎样骗过猎物？",
+    "summaryCn": "科学家在珊瑚礁观察到，乌贼会切换不同的体色和腕部动作来接近猎物。",
+    "authors": "Martin How, Matteo Santon 等",
+    "paperSource": "How et al. (2025), Ecology",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2025/11/cuttlefish_article.pdf",
+    "researchUrl": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70021"
+  },
+  "how-can-rivers-flow-through-the-air": {
+    "titleCn": "河流怎么会在天空中流动？",
+    "summaryCn": "科学家研究带着水汽的大气河，以及它们接连到来时怎样影响美国西海岸的降水。",
+    "authors": "Yang Zhou, Michael Wehner, William Collins",
+    "paperSource": "Zhou, Wehner & Collins (2024), Communications Earth & Environment",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2025/04/atmospheric-rivers_article.pdf",
+    "researchUrl": "https://www.nature.com/articles/s43247-024-01368-w",
+    "assetSources": [
+      {
+        "label": "州道照片 · King of Hearts（裁自原文版面）",
+        "url": "https://commons.wikimedia.org/wiki/File:CA-84_Woodside_April_2023_002.jpg"
+      },
+      {
+        "label": "州道照片授权 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "how-do-bumble-bees-play": {
+    "titleCn": "熊蜂是怎么玩耍的？",
+    "summaryCn": "科学家用可滚动和固定的木球做对照，观察熊蜂会不会主动滚动木球。",
+    "authors": "Hiruni Samadi Galpayage Dona, Cwyn Solvi, Amelia Kowalewska, Kaarle Mäkelä, HaDi MaBouDi, Lars Chittka",
+    "citationDate": "2024-04",
+    "paperSource": "Galpayage Dona et al. (2022), Animal Behaviour",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2024/04/bees-play_article.pdf",
+    "researchUrl": "https://doi.org/10.1016/j.anbehav.2022.08.013",
+    "assetSources": [
+      {
+        "label": "熊蜂照片 · Krzysztof Niewolny",
+        "url": "https://unsplash.com/photos/oxLHmTdk7k0"
+      }
+    ]
+  },
+  "why-do-ducklings-swim-in-a-line-behind-their-mother": {
+    "titleCn": "小鸭子为什么排成一列跟着妈妈游？",
+    "summaryCn": "研究人员通过模型分析鸭群编队产生的水波，发现小鸭在某些位置游泳受到的波阻更小。",
+    "authors": "Zhiming Yuan, Minglu Chen",
+    "paperSource": "Yuan et al. (2021), Journal of Fluid Mechanics",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2022/07/duckling_article_lower_level.pdf",
+    "researchUrl": "https://doi.org/10.1017/jfm.2021.820"
+  },
+  "what-if-a-hummingbird-wears-a-tiny-backpack": {
+    "titleCn": "如果蜂鸟背上一个小背包，会怎样？",
+    "summaryCn": "科学家对比蜂鸟戴上小追踪器前后的活动，观察它们如何分配飞行、停栖、进食和理羽的时间。",
+    "authors": "Alyssa J. Sargent, Ana Melisa Fernandes, Aeris Clarkson 等",
+    "paperSource": "Sargent et al. (2026), Animal Biotelemetry",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/08/hummingbird-backpacks_article.pdf",
+    "researchUrl": "https://link.springer.com/article/10.1186/s40317-026-00446-4"
+  },
+  "how-could-baby-dinosaurs-live-in-the-arctic": {
+    "titleCn": "小恐龙怎么能在北极生活？",
+    "summaryCn": "古生物学家用阿拉斯加岩层里发现的幼年恐龙化石，判断恐龙在那里繁殖，并探讨它们如何适应古北极。",
+    "citationDate": "2022-05"
+  },
+  "where-does-australias-wildlife-hide": {
+    "titleCn": "澳大利亚的野生动物藏在哪儿？",
+    "summaryCn": "研究人员把澳大利亚城市的分布和受威胁动植物的分布放在一起比较，了解城市里有哪些保护机会。",
+    "citationDate": "2016-02"
+  },
+  "what-can-we-learn-from-carbon-on-mars": {
+    "citationDate": "2023-05",
+    "researchUrl": "https://doi.org/10.1073/pnas.2201139119",
+    "assetSources": [
+      {
+        "label": "SAM 照片 NASA/GSFC",
+        "url": "https://science.nasa.gov/resource/sam-instrument-suite-at-nasa-goddard-space-flight-center/"
+      },
+      {
+        "label": "碳同位素图 Jansen Smith",
+        "url": "https://www.digitalatlasofancientlife.org/learn/paleoecology/biogeochemical-analysis/"
+      },
+      {
+        "label": "碳同位素图 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  "what-makes-you-choose-the-food-you-eat": {
+    "assetSources": [
+      {
+        "label": "超市照片 Jim.henderson · CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Super_Associated_East_Harlem_1968_2nd_Av_101_St_jeh.jpg"
+      }
+    ]
+  },
+  "how-do-smartphones-affect-our-sleep": {
+    "assetSources": [
+      {
+        "label": "候机照片 Kgbo",
+        "url": "https://commons.wikimedia.org/wiki/File:Young_people_texting_on_smartphones.jpg"
+      },
+      {
+        "label": "候机照片 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "what-do-parenting-and-brain-size-have-to-do-with-each-other": {
+    "assetSources": [
+      {
+        "label": "雏鸟成熟度图 · Di",
+        "url": "https://commons.wikimedia.org/wiki/File:Altricial_VS_Precocial_birds_diagram.png"
+      },
+      {
+        "label": "雏鸟成熟度图 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "how-much-plastic-from-the-pandemic-ends-up-in-the-ocean": {
+    "citationDate": "2022-06",
+    "assetSources": [
+      {
+        "label": "医疗照片 JC Gellidon",
+        "url": "https://unsplash.com/photos/xX0NVbJy8a8"
+      },
+      {
+        "label": "医疗照片 Unsplash 许可",
+        "url": "https://unsplash.com/license"
+      }
+    ]
+  },
+  "why-do-bats-need-more-food-to-call-louder": {
+    "citationDate": "2021-05"
+  },
+  "why-are-people-more-likely-to-get-sick-when-it-is-cold": {
+    "citationDate": "2023-02"
+  },
+  "what-can-graves-tell-us-about-gender-identity": {
+    "citationDate": "2022-06",
+    "researchUrl": "https://doi.org/10.1017/eaa.2021.30",
+    "assetSources": [
+      {
+        "label": "文物图来源与权属说明 · 原始研究",
+        "url": "https://doi.org/10.1017/eaa.2021.30"
+      }
+    ]
+  },
+  "how-can-we-protect-wildlife-through-ecotourism": {
+    "researchUrl": "https://doi.org/10.1371/journal.pone.0186133",
+    "assetSources": [
+      {
+        "label": "虎照片 · Ltshears（辛辛那提动物园）",
+        "url": "https://commons.wikimedia.org/wiki/File:Indo_Chinese_Tiger_045.jpg"
+      },
+      {
+        "label": "虎照片 CC BY-SA 3.0 许可",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  "can-materials-made-of-the-same-elements-have-different-properties": {
+    "citationDate": "2022-08",
+    "researchUrl": "https://doi.org/10.1021/jacs.1c10278"
+  },
+  "how-do-we-find-a-planet-in-another-galaxy": {
+    "citationDate": "2022-06",
+    "researchUrl": "https://doi.org/10.1038/s41550-021-01495-w",
+    "assetSources": [
+      {
+        "label": "望远镜图 NASA/CXC 来源",
+        "url": "https://www.chandra.harvard.edu/graphics/edu/pdf/trading_cards_hires.pdf#page=8"
+      },
+      {
+        "label": "M51 X 射线图与权属说明",
+        "url": "https://doi.org/10.1038/s41550-021-01495-w"
+      }
+    ]
+  },
+  "how-does-limiting-sugar-early-in-life-affect-adult-health": {
+    "researchUrl": "https://doi.org/10.1126/science.adn5421",
+    "assetSources": [
+      {
+        "label": "营养标签原图 · 美国 FDA",
+        "url": "https://www.fda.gov/media/135299/download"
+      },
+      {
+        "label": "FDA 网站内容政策",
+        "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+      }
+    ],
+    "citationDate": "2025-04"
+  },
+  "how-can-we-turn-ocean-water-into-renewable-energy": {
+    "citationDate": "2021-06",
+    "researchUrl": "https://doi.org/10.1073/pnas.2024855118"
+  },
+  "why-are-arctic-rivers-turning-orange": {
+    "citationDate": "2026-06",
+    "researchUrl": "https://doi.org/10.1073/pnas.2425644122",
+    "assetSources": [
+      {
+        "label": "原文照片 Ray Koleser 与研究图像来源",
+        "url": "https://doi.org/10.1073/pnas.2425644122"
+      }
+    ]
+  },
+  "why-is-new-orleans-sinking": {
+    "citationDate": "2017-02",
+    "researchUrl": "https://doi.org/10.1002/2015JB012636",
+    "assetSources": [
+      {
+        "label": "地面沉降图 NASA/JPL-Caltech、Esri",
+        "url": "https://www.jpl.nasa.gov/news/new-study-maps-rate-of-new-orleans-sinking/"
+      }
+    ]
+  },
+  "how-do-glassfrogs-become-transparent": {
+    "citationDate": "2023-05",
+    "researchUrl": "https://doi.org/10.1126/science.abl6620",
+    "assetSources": [
+      {
+        "label": "玻璃蛙照片 · Jesse Delia",
+        "url": "https://www.eurekalert.org/multimedia/969409"
+      },
+      {
+        "label": "光声图 · Junjie Yao、Duke University",
+        "url": "https://www.eurekalert.org/multimedia/969411"
+      },
+      {
+        "label": "玻璃蛙图片补充来源",
+        "url": "https://www.wamc.org/2022-12-26/the-astonishing-vanishing-act-of-the-glassfrog-revealed"
+      }
+    ]
+  },
+  "how-can-we-predict-extreme-winter-weather": {
+    "citationDate": "2025-05",
+    "researchUrl": "https://doi.org/10.1029/2023GL107567",
+    "assetSources": [
+      {
+        "label": "大气分层图 NOAA/JetStream",
+        "url": "https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere"
+      }
+    ]
+  },
+  "how-can-swimming-be-less-of-a-drag": {
+    "citationDate": "2026-08",
+    "researchUrl": "https://doi.org/10.1242/jeb.249330"
+  },
+  "how-do-dolphin-mothers-speak-with-their-babies": {
+    "citationDate": "2024-02",
+    "researchUrl": "https://doi.org/10.1073/pnas.2300262120",
+    "assetSources": [
+      {
+        "label": "野生海豚照片 Sarasota Dolphin Research Program",
+        "url": "https://www.sciencejournalforkids.org/wp-content/uploads/2024/02/bottlenose_article.pdf"
+      }
+    ]
+  }
+}
