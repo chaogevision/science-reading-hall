@@ -1,0 +1,811 @@
+{
+  "meta": {
+    "brandCn": "小鼠研究侦探手账",
+    "brandEn": "Mouse Study Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · NOVEMBER 2018",
+    "title": "What happens if we take laboratory mice outside?",
+    "titleCn": "把实验室小鼠带到[[hl|户外]]，<br>会发生什么？",
+    "subtitleCn": "同一遗传背景的小鼠住进不同环境。跟着三组数据，看肠道微生物、虫量和免疫反应怎样变化。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两只外形相近的研究小鼠分别在室内饲养盒和户外围栏里，前景摆着一本打开的观察笔记。",
+    "heroSticker": "小鼠 · 环境比较档案",
+    "heroPeekFigureId": "fig2",
+    "heroPeekLabel": "看真正的户外围栏",
+    "paperSource": "Leung et al. (2018), PLOS Biology",
+    "source": "Science Journal for Kids and Teens — November 2018",
+    "footerSource": "Jacqueline M. Leung、Sarah A. Budischak、Hao Chung The、Christina Hansen、Rowann Bowcutt、Rebecca Neill、Mitchell Shellman、P’ng Loke、Andrea L. Graham · What happens if we take laboratory mice outside? · Science Journal for Kids and Teens (2018-11)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "小鼠研究小侦探",
+    "certificateCourse": "《把实验室小鼠带到户外，会发生什么？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Jacqueline M. Leung、Sarah A. Budischak、Hao Chung The、Christina Hansen、Rowann Bowcutt、Rebecca Neill、Mitchell Shellman、P’ng Loke、Andrea L. Graham",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/what-happens-if-we-take-laboratory-mice-outside/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2019/09/wild_mice_article.pdf",
+    "researchUrl": "https://doi.org/10.1371/journal.pbio.2004108",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "小鼠换个住处会怎样",
+      "en": "Imagine two small mice that look almost alike. One stays in a clean room with bedding and food. This mouse belongs to the [[lab-group|lab group]]. The other spends time in an [[outdoor-enclosure|outdoor enclosure]], a protected pen with soil and plants. A wooden [[shelter|shelter]] gives it a place to hide. The mice are the same [[model-organism|model organism]], a species scientists study to explore how living things work. The two homes give them different things to touch and explore. Even their tiny [[gut-microbes|gut microbes]] may change. The team asked whether living in the two places could change how these mice deal with an intestinal worm.",
+      "cn": "想象两只长得很像的小鼠。一只待在干净的室内，有垫料和饲料，属于实验室组。另一只会到有泥土和植物的户外围栏里活动，还可以钻进小木窝躲藏。这些小鼠是同一种模式生物，科学家借助它们研究生物怎样运转。两种住处让小鼠接触到不一样的东西，连肠道里的微生物都可能改变。团队想知道，住处不同，会不会改变小鼠应对肠道寄生虫的方式？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "研究者怎样比较三组小鼠",
+      "en": "Three groups of mice were compared. Their [[genetics|genetics]] were similar because the mice came from the same laboratory strain. The mice in one group stayed in the lab. The short-term outdoor group moved outside later, while the long-term outdoor group lived outside from the start. The researchers recorded the [[worm-count|worm count]] and estimated the total [[biomass|biomass]] of the worms in each mouse. They also looked at signs of the [[immune-response|immune response]]. On a dot plot, each dot represents one mouse. The [[median|median]] is a middle value after all the values are ordered. Can you find the horizontal median marks and compare the groups in Figure 4?",
+      "cn": "研究者比较了三组小鼠。它们来自同一实验室品系，所以遗传背景相近。有一组一直留在实验室，短期户外组后来搬到户外，长期户外组从开始就住在户外。研究者记录每只小鼠肠道里的虫数，估算虫体加起来的质量，还观察了反映免疫反应的指标。点图上的每个点表示一只小鼠。把同一组的数据从小到大排起来，中位数表示中间的水平。你能在图 4 找到标记中位数的横线，并比较三组吗？"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "一张图里的虫数和质量",
+      "en": "On the two plots, the outdoor groups generally had more worms than the lab group. The long-term outdoor group had the highest median for total worm mass per mouse. Some mice in the short-term outdoor group had many worms, while others had only a few. Researchers also found differences in gut microbes and in how the mice responded to the worms. A change in microbes was one possible part of the explanation. The study helps us see why a laboratory result can depend on an animal’s surroundings. Imagine discussing this with a friend: what did we learn about these mice? What question would we still need to study in people?",
+      "cn": "对照两张点图，户外组的小鼠一般比室内组留下了更多虫。每只小鼠的虫体总质量，长期户外组的中位数最高。短期户外组里，有些小鼠肠道里有很多虫，也有些只有少数几条。研究者还发现，各组的肠道微生物和对寄生虫的免疫反应各有不同。微生物变化是其中一种可能的解释。这项研究提示，动物实验的结果可能受居住环境影响。试着和同桌讨论：我们对这些小鼠知道了什么？哪些和人有关的问题，还需要用人类研究来回答？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "model-organism",
+      "word": "model organism",
+      "ipa": "/ˈmɑːdəl ˈɔːrɡənɪzəm/",
+      "cn": "模式生物",
+      "gloss": "a species scientists study to learn how living things work",
+      "glossCn": "科学家常用来研究生物现象的一种生物，例如实验小鼠。",
+      "analogy": "像从熟悉的一个例子开始，寻找可以在其他生物中继续检验的线索。",
+      "scene": "scene1",
+      "x": 16,
+      "y": 10.5,
+      "ax": 15.4,
+      "ay": 30.2,
+      "forms": [
+        "model organisms",
+        "mouse model",
+        "mouse models"
+      ]
+    },
+    {
+      "id": "lab-group",
+      "word": "lab group",
+      "ipa": "/læb ɡruːp/",
+      "cn": "实验室组",
+      "gloss": "the group that stays in the laboratory for a study",
+      "glossCn": "本研究里一直在室内实验室饲养的一组小鼠。",
+      "analogy": "像在分组记录里，始终待在同一个室内地点的那一栏。",
+      "scene": "scene1",
+      "x": 43.5,
+      "y": 10.5,
+      "ax": 43.8,
+      "ay": 29.4,
+      "forms": [
+        "laboratory group",
+        "lab mice",
+        "indoor mice"
+      ]
+    },
+    {
+      "id": "outdoor-enclosure",
+      "word": "outdoor enclosure",
+      "ipa": "/ˈaʊtdɔːr ɪnˈkloʊʒər/",
+      "cn": "户外围栏",
+      "gloss": "a fenced outdoor space set aside for the animals being studied",
+      "glossCn": "用围栏划出来的户外活动区域。试验的小鼠可以在里面探索，研究者也可以照看它们。",
+      "analogy": "像草地上一处用护栏围起来的小活动场。",
+      "scene": "scene1",
+      "x": 79,
+      "y": 10.5,
+      "ax": 75.1,
+      "ay": 28.9,
+      "forms": [
+        "outdoor enclosures",
+        "open-air pens",
+        "enclosures"
+      ]
+    },
+    {
+      "id": "shelter",
+      "word": "shelter",
+      "ipa": "/ˈʃeltər/",
+      "cn": "遮蔽处",
+      "gloss": "a place where an animal can hide or be protected from the weather",
+      "glossCn": "动物可以躲藏或遮风挡雨的地方。",
+      "analogy": "像围栏中的小木窝，小鼠可以钻进去休息。",
+      "scene": "scene1",
+      "x": 21,
+      "y": 89,
+      "ax": 22.1,
+      "ay": 64.4,
+      "forms": [
+        "shelters",
+        "shed",
+        "sheds"
+      ]
+    },
+    {
+      "id": "gut-microbes",
+      "word": "gut microbes",
+      "ipa": "/ɡʌt ˈmaɪkroʊbz/",
+      "cn": "肠道微生物",
+      "gloss": "tiny organisms that live in the gut",
+      "glossCn": "生活在肠道里的微小生物，例如一些细菌和真菌。",
+      "analogy": "像住在肠道里面的一群微小邻居，种类各不一样。",
+      "scene": "scene1",
+      "x": 78.5,
+      "y": 89,
+      "ax": 84.0,
+      "ay": 70.6,
+      "forms": [
+        "gut microbe",
+        "gut microbiota",
+        "microbes"
+      ]
+    },
+    {
+      "id": "worm-count",
+      "word": "worm count",
+      "ipa": "/wɜːrm kaʊnt/",
+      "cn": "虫数",
+      "gloss": "the number of worms found in a sample or in one animal",
+      "glossCn": "在样本或一只动物体内数出来的虫子数量。",
+      "analogy": "像一条一条做计数记号，再把它们加起来。",
+      "scene": "scene2",
+      "x": 17,
+      "y": 10.5,
+      "ax": 15.3,
+      "ay": 34.0,
+      "forms": [
+        "worm counts",
+        "worm burden",
+        "worm burdens"
+      ]
+    },
+    {
+      "id": "biomass",
+      "word": "biomass",
+      "ipa": "/ˈbaɪoʊmæs/",
+      "cn": "生物量",
+      "gloss": "the combined mass of the living things being measured",
+      "glossCn": "要比较的生物合在一起的质量。这项试验估算每只小鼠肠道里虫体的总质量。",
+      "analogy": "像把几条虫子的质量合到一项记录里，用它比较不同小鼠的虫量。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 54.5,
+      "ax": 50.5,
+      "ay": 35.4,
+      "forms": [
+        "worm biomass",
+        "total worm biomass"
+      ]
+    },
+    {
+      "id": "immune-response",
+      "word": "immune response",
+      "ipa": "/ɪˈmjuːn rɪˈspɑːns/",
+      "cn": "免疫反应",
+      "gloss": "the ways the body's defenses react to something they recognize",
+      "glossCn": "身体的免疫系统识别某些外来东西后作出的反应。针对不同感染，可以有不同类型的反应。",
+      "analogy": "像遇到不同的来访者，身体的防御系统会用不同方式响应。",
+      "scene": "scene2",
+      "x": 83,
+      "y": 49,
+      "ax": 90.7,
+      "ay": 32.9,
+      "forms": [
+        "immune responses"
+      ]
+    },
+    {
+      "id": "median",
+      "word": "median",
+      "ipa": "/ˈmiːdiən/",
+      "cn": "中位数",
+      "gloss": "the middle value after values are arranged in order",
+      "glossCn": "把数据从小到大排好，取中间的数。如果中间有两个数，就取两者的平均值。",
+      "analogy": "像一排人按身高站好，看看站在队伍中间的人有多高。",
+      "scene": "scene2",
+      "x": 23,
+      "y": 90,
+      "ax": 27.8,
+      "ay": 72.0,
+      "forms": [
+        "medians",
+        "median value"
+      ]
+    },
+    {
+      "id": "genetics",
+      "word": "genetics",
+      "ipa": "/dʒəˈnetɪks/",
+      "cn": "遗传",
+      "gloss": "the study of how traits are passed from parents to offspring",
+      "glossCn": "研究生物的特征怎样从亲代传给后代。文中也用这个词谈遗传背景对身体反应的影响。",
+      "analogy": "像两只小鼠来自同一实验室品系，可以把它们的遗传背景控制得相近。",
+      "scene": "scene2",
+      "x": 79,
+      "y": 89,
+      "ax": 87.5,
+      "ay": 64.5,
+      "forms": [
+        "genetic",
+        "genetically"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "同类小鼠，不同住处",
+      "subtitle": "从左边的小鼠和饲养盒找起，再看户外围栏、木窝和肠道微生物的放大图。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "model-organism",
+        "lab-group",
+        "outdoor-enclosure",
+        "shelter",
+        "gut-microbes"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "研究者怎样比较读数",
+      "subtitle": "图标用来认识测量项目。天平表示合计质量，短横线表示中位数。试验的实际数据见图 4。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "worm-count",
+        "biomass",
+        "immune-response",
+        "median",
+        "genetics"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/mouse-model.png",
+      "title": "图 1 · 实验室小鼠",
+      "caption": "Figure 1: Scientists have been using mouse models for years to study the human body and diseases. But lab mice live in super clean conditions. This might influence how well these models mimic human lives.",
+      "captionCn": "科学家用小鼠模型研究人体和疾病已有多年。实验室小鼠的饲养条件很洁净，这可能影响模型在多大程度上反映人类生活。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/outdoor-enclosures.png",
+      "title": "图 2 · 实验用的户外围栏",
+      "caption": "Figure 2: Our unique escape-proof, open-air mice farm. We installed an electrical fence to keep the predators out. Here the mice faced many challenges that they have never experienced in the lab: finding their way outdoors, digging in dirt, and searching for food.",
+      "captionCn": "这是防止小鼠跑出去的露天试验区，另设有阻挡捕食者的电围栏。图中可以看到木窝、泥土上的洞和植物。小鼠要面对实验室里很少有的挑战，例如在室外找路、挖土和找食物。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig3",
+      "file": "assets/figures/three-group-timeline.png",
+      "title": "图 3 · 三组小鼠的时间线",
+      "caption": "Figure 3: Three mice groups and sampling times. This timing helped us to track the effects of gut microbes and immune responses to worms during different periods of T-muris growth.",
+      "captionCn": "时间线按从左到右标出三组小鼠的住处与取样时间。红实线表示实验室，蓝虚线表示户外。研究者借此对照鼠鞭虫不同生长阶段的肠道微生物和免疫反应。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig4",
+      "file": "assets/figures/worm-count-and-biomass.png",
+      "title": "图 4 · 虫数与虫体总质量的点图",
+      "caption": "Figure 4: Worm count and total worm biomass at 3 weeks after the infection. (Horizontal line through the dot plots represents the median value for each group.)",
+      "captionCn": "这是感染三周后的数据。左图比较每只小鼠的虫数，右图比较估算的虫体总质量（单位为纳克）。每个点是一只小鼠，同一组里的黑色横线标出中位数。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Do you know what a mouse model is? The bodies of humans and mice have a lot in common. So scientists often use mice (Mus musculus) as a model organism (or stand-in) to mimic human diseases and discover how the body can stay healthy. Scientists usually keep mice in super clean environments and test them under constant conditions. But most humans don’t live in labs! So how well can a mouse model represent real life? We decided to test how a realistic environment impacts the ability of mice to fight off intestinal worms. We took our laboratory-born mice outdoors to dig in dirt, search for food, and live like wild mice. But when we gave them intestinal worms, the mice that lived outdoors couldn’t clear the infection as well as indoor mice. In fact, the mice that lived outdoors the longest developed fatter and longer worms in their guts. Our outdoor mouse model shows the effects of the environment on experimental results.",
+          "cn": "你知道什么是小鼠模型吗？人和小鼠的身体有许多相似之处。科学家常用小鼠（Mus musculus）作模式生物，在动物研究中模拟某些疾病过程，了解身体是怎样保持健康的。科学家通常把小鼠养在很洁净的环境里，在条件相对固定时做试验。大多数人却生活在实验室之外。那么小鼠模型能在多大程度上反映真实生活呢？我们想检验更接近自然的环境怎样影响小鼠对付肠道蠕虫的能力。我们让实验室出生的小鼠到户外挖土、觅食，像野生小鼠那样活动。研究中的小鼠感染肠道蠕虫后，住在户外的组清除虫子的能力较弱。住在户外时间最长的组，肠道里的虫体更长、更粗。这个模型展示了环境会改变实验结果。",
+          "notes": [
+            "model organism 指常被用来研究生物现象的物种。",
+            "摘要报告的是小鼠应对鼠鞭虫的结果。人体如何应对寄生虫还需用人类研究来检验。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "研究缘起",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "Did you know that your body is a walking ecosystem? This ecosystem consists of millions of organisms (bacteria, virus, fungi, archaea, and parasites) that live in or on the human body. Some of these organisms are harmful and try to take over the body. Luckily your immune system defends your body against these pathogens by producing immune responses. When immune responses are not effective, pathogens can take over the body, making you sick with infectious diseases.",
+          "cn": "你知道自己的身体就像一个移动的生态系统吗？这个系统里有数以百万计的生物或微小颗粒，包括细菌、病毒、真菌、古菌及寄生虫，它们住在人体内或体表。某些会伤害人体。免疫系统会作出免疫反应来抵御病原体。如果免疫反应效果有限，病原体可能占据身体某些部位，使人患上传染病。",
+          "notes": [
+            "living in or on 指在身体里面或表面。immune system 是防御系统，immune responses 是它作出的反应。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Surprisingly, everybody’s susceptibility (vulnerability) to infections is different. Even when everyone has the same pathogen, some individuals become heavily infected while others stay resistant (don’t get sick). We know that genetics play a key role in host susceptibility. But does the environment also impact who gets sick?",
+          "cn": "每个人对感染的易感程度可能不同。即使遇到相同的病原体，有些人会严重感染，有些人能抵抗它。我们知道，遗传在宿主的易感程度中扮演重要角色。那么，环境也会影响谁容易生病吗？",
+          "notes": [
+            "susceptibility 表示受到某个因素影响的容易程度，这里特指感染。host 指病原体所处的宿主。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Here, we studied the effects of environment on host susceptibility to parasitic worms. We used a mouse model (Figure 1) infected with parasitic worms to mimic billions of people who have worms in their bellies, because it isn’t ethical to infect people for a study. Laboratory tests often run under super clean, microbe-free environmental conditions. But most of us don’t live in labs, so that’s not the best way to mimic human lives. That’s why we moved our mice outdoors to live like wild mice. This exposed the mice to environmental microbes so that their bodies could mimic the complex ecosystems of human bodies. We hypothesized that life outdoors would impact the parasitic worms in two ways:",
+          "cn": "我们研究环境怎样影响宿主对寄生虫的易感程度。为了了解肠道寄生虫感染，我们使用感染寄生虫的小鼠模型（见图 1），作为研究这类现象的参照。为了研究而使人感染寄生虫是不合伦理的。实验室测试往往在非常洁净、微生物接触较少的环境中进行。大多数人平常却生活在实验室之外。因此，我们让小鼠到户外像野生小鼠那样活动。这样，它们能接触到户外的微生物，体内的生态也有机会发生变化。我们提出，户外生活可能通过下面两种途径影响寄生虫。",
+          "notes": [
+            "hypothesized 引出研究者想检验的解释。",
+            "这里的洁净饲养条件是和户外条件比较。研究也在室内小鼠的肠道中记录到微生物。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1) by impacting worm hatching, growth, and development and",
+          "cn": "1）影响虫卵孵化、幼虫生长与发育，以及",
+          "notes": [
+            "impacting 指对一个过程产生影响。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "2) by changing the mice’s immune responses.",
+          "cn": "2）改变小鼠的免疫反应。",
+          "notes": [
+            "读出假设的两个方向：一条涉及虫的发育，另一条涉及宿主的反应。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": "fig3",
+      "paras": [
+        {
+          "en": "Outdoor enclosure: We designed 8 escape-proof, predator-proof, open-air pens (Figure 2). Each had plants and insects, a shed for shelter, and water and feeding stations serving lab-style mouse food.",
+          "cn": "户外围栏：我们设置了 8 个露天围栏（见图 2），防止小鼠逃走，也防止捕食者进入。每个围栏里有植物和昆虫，还设有供躲藏的小屋、给水点和投喂实验室鼠粮的设施。",
+          "notes": [
+            "open-air pens 指露天的围栏区域。a shed for shelter 说明小屋给动物提供栖身处。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Mice: We used genetically identical mice to eliminate any genetic factor contributing to host susceptibility. We infected each mouse with 200 Trichuris muris (T-muris) worm eggs. T-muris is an intestinal parasite for mice, and the lab mice we used are resistant to this dose of worms under laboratory conditions.",
+          "cn": "小鼠：我们使用遗传背景一致的小鼠，尽量减少遗传差异对感染结果的影响。原文描述，研究者让感染组的小鼠接触相同数量的鼠鞭虫卵，每只 200 枚。鼠鞭虫是小鼠的肠道寄生虫。在实验室条件下，这个品系的小鼠能较好地抵抗这种感染。",
+          "notes": [
+            "同一品系有助于把遗传背景控制得相近。",
+            "原研究另设未感染对照。这里讲的是三组里接受同一种鼠鞭虫感染的小鼠。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We split the mice into three environmental groups (Figure 3).",
+          "cn": "我们按居住环境把这些小鼠分成三组（见图 3）。",
+          "notes": [
+            "Figure 3 用两种线形表示小鼠住在不同地点的时段。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. Lab group: started, got infected and stayed in the lab",
+          "cn": "1. 实验室组：一直在实验室，感染阶段也在室内。",
+          "notes": [
+            "started 和 stayed 分别指出起点和后来所在的位置。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "2. Short-term outdoor group: started and got infected in the lab, but moved into the outdoor enclosures after T-muris eggs hatched (10 days after infection).",
+          "cn": "2. 短期户外组：先在实验室生活，并在室内感染鼠鞭虫。虫卵孵化后，也就是感染 10 天后，搬进户外围栏。",
+          "notes": [
+            "after 在这里指搬到户外的时间在前面事件之后。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "3. Long-term outdoor group: started, got infected, and stayed outdoors",
+          "cn": "3. 长期户外组：从开始就住在户外，感染阶段和之后也留在户外。",
+          "notes": [
+            "stayed outdoors 指其余时间继续住在户外。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Collecting samples: We caught, weighed, and took poop samples from the mice weekly. We identified the organisms in the gut of each mouse and kept track of changes in their gut ecosystem. Finally, we put the mice to sleep and removed their intestines. We counted the worms and measured the worms’ length and width to calculate the total worm biomass in each mouse. We also took cells from the gut of each mouse to measure their immune responses to worms.",
+          "cn": "收集样本：我们每周为小鼠称重并收集粪便样本，识别小鼠肠道中的微生物，记录肠道生态的变化。试验结束后，研究者让小鼠安乐死，再采集肠道样本。他们数出虫子的数量，测量虫体长宽来估算每只小鼠的虫体总质量，还测量了肠道细胞对寄生虫感染的免疫反应。",
+          "notes": [
+            "put the mice to sleep 在这个研究里指安乐死。",
+            "worm count 是虫数，biomass 是虫体合计质量。两项读数分别提供不同的信息。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig4",
+      "paras": [
+        {
+          "en": "Worm infection: As we expected, the indoor lab mice combatted the worms effectively (with less than 10 worms left in their guts). But the outdoor mice still had up to 105 worms each. And the long-term outdoor group had significantly longer and fatter worms in their guts than the short-term outdoor group. Thus, the longer the mice lived outdoors, the greater the number and biomass of the worms (Figure 4).",
+          "cn": "虫感染：正如研究者所预期，实验室组能较好地清除寄生虫，原文把它们剩下的虫数概括为少于 10 条。户外组单只小鼠最高仍有 105 条。长期户外组的虫体明显比短期户外组长而粗。科普文据此总结，住在户外的时间越长，肠道里虫的数量和总质量越大（见图 4）。",
+          "notes": [
+            "图 4 是感染后三周的数据，原研究三组样本分别为 8、10、10 只。实验室组多数点在 10 条以下。",
+            "原研究中两个户外组的虫数差异尚无明确统计证据。长期户外组的虫体总质量高于短期户外组。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Gut microbes: As we expected, there was a big difference between the ecosystems of microbes living in the lab mice and outdoor mice. The gut microbes of the mice that lived outdoors contained different types and a wider variety of bacteria.",
+          "cn": "肠道微生物：和预计的一样，实验室小鼠与户外小鼠的肠道微生物群落差异很大。住在户外的小鼠肠道里有不同种类的细菌，细菌的多样性也更高。",
+          "notes": [
+            "different types 说的是群落成员不同。a wider variety 说的是多样性。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Immune responses: The lab mice and outdoor mice also developed different immune responses. The lab mice made the right kind of immune response to fight off the worms quickly. For instance, their immune response was good at poking holes in worms and pushing them out of the gut. The outdoor mice, on the other hand, made an immune response that was better for fighting off bacteria and viruses. This type of immune response did not help them get rid of worm infections, however.",
+          "cn": "免疫反应：室内与户外小鼠产生了不同类型的免疫反应。实验室组的反应有利于快速清除肠道寄生虫。原文形容，这种反应能伤到虫体并把虫从肠道推挤出去。户外组的反应更接近常用于抵御细菌和病毒的类型。它们清除这种肠道虫的效果较弱。",
+          "notes": [
+            "研究实际比较的是肠道的免疫细胞和信号指标，感染对象是鼠鞭虫。",
+            "different 指反应类型不同。要比较清虫效果，可以接着看虫数和虫体质量。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "Here, we used a mouse model to study how a natural environment changes host susceptibility to intestinal worm infections. In the lab, mice were resistant to the worms. They developed the right kind of immune response a mouse needs to fight off the infection.",
+          "cn": "我们用小鼠模型研究自然环境怎样改变宿主对肠道蠕虫的易感程度。在实验室，小鼠对鼠鞭虫有较好的抵抗力，免疫反应也有利于清除这种感染。",
+          "notes": [
+            "resistant to 在这里指清除寄生虫的能力相对较强。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "However, when we moved the mice outdoors, they quickly became susceptible to the worms! Their gut microbes became more diverse and contained new types of bacteria. Some of these bacteria probably helped trigger worm eggs to hatch and provided food to growing worms. Additionally, changes in gut microbes impacted the immune systems of the mice. The outdoor mice produced immune responses effective to combat bacteria but NOT worms. As a result, the worms in the outdoor mice grew faster and survived better than the worms in indoor mice. Interestingly, the outdoor mice were still very healthy despite all their worms!",
+          "cn": "然而，移到户外的小鼠很快就更易受鼠鞭虫感染。它们的肠道微生物更丰富，也出现了新的细菌。研究者推测，其中一些细菌可能促进虫卵孵化，或为长大的虫提供食物。作者也认为微生物变化可能影响小鼠的免疫反应。户外组的反应更接近用来抵御细菌的类型，清除蠕虫的效果较弱。在户外组，虫生长更快，也更容易存活。有意思的是，作者仍观察到这些小鼠的整体状况良好。",
+          "notes": [
+            "probably 标明细菌促进虫发育是作者提出的机制。研究同时测量了微生物、免疫指标与虫量。",
+            "原论文还随访了体重等指标。整体状况的描述限于这批动物和这段试验时间。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our results show that the environment significantly changes host gut microbes and immune responses to parasitic worms. It is thus important for future studies to include diverse environmental conditions in their experimental design.",
+          "cn": "结果显示，环境能明显改变宿主的肠道微生物，以及对寄生虫感染的免疫反应。作者据此建议，在将来的实验设计中纳入多种环境条件。",
+          "notes": [
+            "It is thus important 引出研究者从实验中得到的建议。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结语",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Parasitic worms can live in your intestines and if you are infected with a lot of them, you can get sick. But most people are only infected with a few worms and often do not even realize they are infected. Worm infections are most common in hot and humid regions.",
+          "cn": "寄生虫可以住在人的肠道里。虫量较大时，可能引起身体不适。只有少量虫时，感染者可能没有察觉到症状。原文说，肠道蠕虫感染在温暖潮湿的地区更常见。",
+          "notes": [
+            "这段转到人类的公共卫生背景。感染风险还与安全用水、卫生设施和接触机会有关。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Here are some tips to avoid becoming a host to too many whipworms or pathogenic occupants of the gut ecosystem:",
+          "cn": "原文列出几条卫生做法，用来减少接触鞭虫及其他可能致病的肠道生物。",
+          "notes": [
+            "这段是原科普文给出的公共卫生建议。上文的实验对象是小鼠和鼠鞭虫。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Wash your hands, especially before handling food.",
+          "cn": "洗手，尤其是在处理食物前。",
+          "notes": [
+            "especially 强调原文特别提醒的时机。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Wash, peel, or cook food thoroughly before eating them.",
+          "cn": "把食物洗净、削皮或充分煮熟后再吃。",
+          "notes": [
+            "wash、peel 和 cook 是三种处理食物的方式。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "If you suspect contamination, boil or purify your drinking water.",
+          "cn": "如果怀疑饮用水受污染，可以按当地安全饮水指引煮沸或净化。",
+          "notes": [
+            "purify 指净化。原文这里说的是可能遭到污染的饮用水。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Don’t walk barefoot in places where the soil may be contaminated with poop.",
+          "cn": "在土壤可能被粪便污染的地方，避免赤脚行走。",
+          "notes": [
+            "这条卫生建议与一些可能从皮肤进入人体的土源性寄生虫有关。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Clean animal waste wherever possible (carefully!) and wash your hands afterward.",
+          "cn": "在可以安全清理动物排泄物的情况下，小心清理，并在之后洗手。",
+          "notes": [
+            "afterward 指清理完成之后。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "name": "Glossary of Key Terms",
+      "nameCn": "原版术语表",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Biomass – the mass of living matter (in grams or pounds, for example).",
+          "cn": "生物量，指活的生物物质的质量，可以用克、磅等单位记录。",
+          "notes": [
+            "图 4 用更小的单位纳克记录每只小鼠的虫体总质量。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ecosystem – a biological community of interacting organisms and their physical environment.",
+          "cn": "生态系统，指相互作用的生物群落和它们所处的物理环境。",
+          "notes": [
+            "interacting 表示生物之间能相互影响。肠道也可以作为研究群落的小环境。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Genetics – the study of characteristics that come from an organism’s parents or ancestors, and how the characteristics are passed on.",
+          "cn": "遗传学，研究生物的哪些特征来自亲代或祖先，以及这些特征怎样传给后代。",
+          "notes": [
+            "passed on 这里说的是特征随代际传递。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Host – an animal or plant on or in which a parasite lives.",
+          "cn": "宿主，指供寄生生物生活在体内或体表的动物或植物。",
+          "notes": [
+            "on or in 涉及体表和体内两种位置。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Immune response – how your body recognizes and defends itself against bacteria, viruses, and substances that appear foreign and harmful.",
+          "cn": "免疫反应，是身体识别并应对细菌、病毒等外来因素的过程。",
+          "notes": [
+            "recognizes and defends 说的是识别和防御两个方面。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Immune system – the body's defense against infectious diseases.",
+          "cn": "免疫系统，是人体抵御传染病的一套防御系统。",
+          "notes": [
+            "defense 指身体的防御。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Infection, infectious diseases – the invasion of an organism's body by disease-causing organisms. Infectious disease is illness resulting from an infection.",
+          "cn": "感染，指致病因素进入生物体并发生相互作用。感染性疾病由感染引发。",
+          "notes": [
+            "infection 指感染这个过程，infectious disease 指由感染引起的疾病。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Microbes – organisms that are so small that you have to use a microscope to look at them. (Sometimes they are so small that millions of them can fit in the eye of a needle.) They are bacteria, archaea, fungi or other tiny organisms.",
+          "cn": "微生物是体形小到通常要用显微镜才能观察的一类生物。针眼大小的空间甚至能容下数百万个极小的微生物。它们包括细菌、古菌、真菌以及其他微小生物。",
+          "notes": [
+            "micro 在这个单词里表示微小。许多微生物生活在人的肠道中。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Mimic – to appear similar to something else or to imitate something. In this case we used a mouse model placed in a natural environment to draw conclusions about human infections.",
+          "cn": "模拟，就是用某个事物呈现另一个事物的一些特征。本文用住在较自然环境中的小鼠，帮助研究感染时可能发生的变化。",
+          "notes": [
+            "小鼠模型能提供有关寄生虫与宿主相互作用的线索。涉及人的结论需靠人体或公共卫生研究验证。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Model organism – a species that has been widely studied, usually because it is easy to maintain and breed in a laboratory. We study these organisms because it is less expensive or more ethical. For example, it wouldn’t be right to infect some people with worms just to see how their immune systems respond! Scientific discoveries in model organisms can often tell us a lot about the workings of many other organisms, too. Some common model organisms are mice, fruit flies, zebrafish, the bacteria Escherichia coli, etc.",
+          "cn": "模式生物，是被科学家广泛研究的一种生物，常见原因是它较易在实验室养育和繁殖。研究它们可以降低成本，也有助于符合研究伦理。例如，为了观察人类免疫反应而故意使人感染寄生虫是不合伦理的。对模式生物的研究经常提供研究其他生物的线索。例子包括小鼠、果蝇、斑马鱼和大肠杆菌。",
+          "notes": [
+            "model 在此指研究用的参照。一种模型通常能帮助科学家了解某些过程。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Parasite –an organism that lives inside or attaches to another organism, called the host. The relationship is always the same – good for the parasite, bad for the host. Examples: whipworms, lice, tapeworms, and pinworms.",
+          "cn": "寄生生物，是住在另一种生物体内或体表的生物。被寄生的生物叫宿主。寄生生物从关系中获益，宿主受到影响。例子有鞭虫、虱子、绦虫和蛲虫。",
+          "notes": [
+            "attaches to 表示附着在另一种生物上。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Pathogen – a virus, bacteria or other tiny organisms that can cause disease in another organism; for example HIV, which causes AIDS; or Vibrio cholerae, that causes cholera.",
+          "cn": "病原体，指能使另一种生物患病的因素，例如能引起艾滋病的 HIV，或能引起霍乱的霍乱弧菌。",
+          "notes": [
+            "例如病毒和某些细菌。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Resistant – having the the power to resist or fight off something else. This word is often used medically, like when someone is resistant to a parasite or other infection: that means they can't get sick from the parasite.",
+          "cn": "有抵抗力的，指具备抵御某种影响的能力。医学里也常用它形容一个人抵御某种寄生虫或其他感染的情况。",
+          "notes": [
+            "抵抗力可以有程度的差别。图 4 的室内组虫数总体较低，仍有一些读数大于零。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Susceptibility – the state of being easily affected, influenced, or harmed by something. For example, some individuals are susceptible to parasitic worms.",
+          "cn": "易感性，指受到某个因素影响或伤害的容易程度。例如，某些个体容易受到寄生虫感染。",
+          "notes": [
+            "susceptible to 说明对哪类因素易感。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "给遗传背景相近的小鼠分组",
+        "hint": "选择尽量相近的研究对象，方便比较环境差异。"
+      },
+      {
+        "id": "m2",
+        "text": "安排三组小鼠的住处与移动时段",
+        "hint": "图 3 显示哪组一直在室内，哪两组有户外时段。"
+      },
+      {
+        "id": "m3",
+        "text": "定期记录体重，采集粪便样本",
+        "hint": "用这些样本观察肠道微生物。"
+      },
+      {
+        "id": "m4",
+        "text": "记录虫数、估算虫体质量，并测量免疫指标",
+        "hint": "准备好用来比较各组的多项数据。"
+      },
+      {
+        "id": "m5",
+        "text": "对照三组小鼠的观测结果",
+        "hint": "看看图 4 两张点图各反映了什么。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig3",
+        "q": "图 3 中，哪一组的线从开始到结束始终是表示户外的蓝色虚线？",
+        "options": [
+          "室内实验室组",
+          "短期户外组",
+          "长期户外组",
+          "三组都一样"
+        ],
+        "answer": 2,
+        "why": "看标为 Long-term outdoor 的一行。它从第一栏起就是蓝色虚线，图例说明虚线代表户外。",
+        "evidence": "methods-5"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig4",
+        "q": "图 4 中，哪一组在虫数图和虫体总质量图里的中位数都最高？",
+        "options": [
+          "长期户外组",
+          "短期户外组",
+          "室内实验室组",
+          "三组相同"
+        ],
+        "answer": 0,
+        "why": "在两个小图里找到各组的黑色短横线。两张图里，最右边一组的横线位置最高。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The researchers used mice with similar genetic backgrounds for the main comparison.",
+        "cn": "研究者用遗传背景相近的小鼠做主要的组间比较。",
+        "answer": true,
+        "why": "三组主要比较使用同一近交品系，研究者就可以更专注于比较生活环境。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "tf2",
+        "statement": "The blue dots in Figure 4 show estimated total worm biomass for individual mice.",
+        "cn": "图 4 的蓝点表示每只小鼠的估算虫体总质量。",
+        "answer": true,
+        "why": "右图纵轴是虫体总质量。每颗点表示一只小鼠的结果。",
+        "evidence": "methods-6"
+      },
+      {
+        "id": "tf3",
+        "statement": "The outdoor mice had no worms because they looked healthy.",
+        "cn": "户外小鼠看起来健康，所以肠道里没有虫。",
+        "answer": false,
+        "why": "研究者观察到这批小鼠整体状况良好，同时在一些小鼠肠道里发现了许多虫。",
+        "evidence": "discussion-1"
+      },
+      {
+        "id": "tf4",
+        "statement": "The mouse study proved that outdoor play makes children more likely to get human whipworms.",
+        "cn": "这项小鼠实验已经证实，在户外玩会让儿童更容易感染人的鞭虫。",
+        "answer": false,
+        "why": "试验观察特定品系的小鼠对鼠鞭虫的反应。判断人类的感染风险，需要人类研究和公共卫生资料。",
+        "evidence": "abstract-0"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "向同桌说清三组小鼠哪里相同，住处又是怎样安排的。为什么这有助于判断环境的作用？",
+        "en": "Explain what the mice had in common and how their living conditions differed.",
+        "tip": "先看图 3 的三行，再说为什么研究者选了同一个实验室品系。",
+        "from": "Methods · 图 3 与原文课后题 2"
+      },
+      {
+        "cn": "从图 4 找出一条观察结果，再说出一个作者提出、还需要继续研究的解释。",
+        "en": "Describe one observation from Figure 4 and one possible explanation that still needs testing.",
+        "tip": "先读点或中位数横线。解释可以想想微生物变化和免疫反应提供了什么线索。",
+        "from": "Results 与 Discussion · 图 4"
+      },
+      {
+        "cn": "小鼠能帮我们研究什么？如果想了解人的感染，还需要什么证据？",
+        "en": "What can this mouse model show, and what evidence would we need about people?",
+        "tip": "说出模型里测过的一项指标，再举一个需要人类研究才能回答的问题。",
+        "from": "原文课后题 5 · 模式生物"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}

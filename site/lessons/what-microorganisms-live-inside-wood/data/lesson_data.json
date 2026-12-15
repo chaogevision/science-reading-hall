@@ -1,0 +1,572 @@
+{
+  "meta": {
+    "brandCn": "木头里的微生物档案",
+    "brandEn": "Tree Trunk Microbiome Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · OCTOBER 2026",
+    "title": "What microorganisms live inside wood?",
+    "titleCn": "木材里住着哪些[[hl|微生物]]？",
+    "subtitleCn": "从树芯样本和 DNA 线索出发，看看不同树种和树干部位住着怎样的微生物。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两位学生用放大镜观察一段有年轮的树干，旁边展示细长树芯样本。",
+    "heroSticker": "Forest Core · 树木微生物档案",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "看看研究者怎样取树芯",
+    "paperSource": "Arnold et al. (2025), Nature",
+    "source": "Science Journal for Kids and Teens — October 2026",
+    "footerSource": "Jonathan Gewirtzman, Wyatt Arnold, Jordan Peccia, and others; underlying research by Wyatt Arnold et al. · What microorganisms live inside wood? · Science Journal for Kids and Teens (2026-10)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "树木微生物小侦探",
+    "certificateCourse": "《木材里住着哪些微生物？》",
+    "target": "初中（Middle School）",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Jonathan Gewirtzman, Wyatt Arnold, Jordan Peccia, and others; underlying research by Wyatt Arnold et al.",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/what-microorganisms-live-inside-wood/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "树干里藏着什么邻居",
+      "en": "When you think of tiny life, you may picture germs that make people sick. But a [[microorganism|microorganism]] can be helpful, too. All the tiny organisms and viruses sharing one place form a [[microbiome|microbiome]]. Scientists study microbiomes in oceans, soil, and human bodies. They asked what lives inside the wood of a living tree. From 150 trees in 16 species, they collected thin wood samples and studied the DNA inside. DNA helped reveal which fungi, bacteria, and archaea were present. The researchers found that each tree species had its own community, and that different parts of one trunk could host different communities. Could two trees that look alike hide different microscopic neighbors?",
+      "cn": "想到微小生命，你也许先想到让人生病的细菌。但有些微生物也能帮上忙。一个地方里各种微小生物和病毒组成的群落，叫作微生物组。海洋、土壤，甚至人的身体里都有微生物组。科学家想知道活树木材内部住着什么。他们从16个树种共150棵树上收集细小木样，并研究其中的DNA。DNA线索帮助他们找出样本里有哪些真菌、细菌和古菌。研究者发现，每个树种都有自己的微生物群落，同一棵树干的不同部位也可能住着不同群落。两棵看起来相似的树，藏着的微小邻居会一样吗？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "他们怎样检查树芯",
+      "en": "The team worked in a research forest in northeastern Connecticut. They sampled 150 trees from 16 species during the summer of 2021. A tool called an [[increment-borer|increment borer]] twisted into each trunk and removed a narrow wood [[core|core]]. The core stretched from the bark toward the [[pith|pith]], a soft center. Researchers separated outer [[sapwood|sapwood]] from inner [[heartwood|heartwood]]. They ground the pieces into powder, took out DNA, and sent it for sequencing. This method let them identify which kinds of fungi, bacteria, and archaea were in the samples. It also let them compare tree species and parts of the trunk, instead of guessing from how the wood looked.",
+      "cn": "研究团队在康涅狄格州东北部的一片研究林里工作。2021年夏天，他们从16个树种的150棵树上取样。一种叫生长锥的工具会旋进树干，取出一根细长的木芯。木芯从树皮一路取向树髓——树干中央柔软的部分。研究者把外侧的边材和内侧的心材分开，再分别磨成粉末。他们提取其中微生物的DNA并进行测序。这样就能识别样本里有哪些真菌、细菌和古菌。研究者由此比较不同树种，也比较同一树干的不同区域，而不是只凭木头外观看起来的样子来猜。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "树种和部位都很重要",
+      "en": "One average tree held nearly one trillion bacterial cells, and maples had the highest counts in this study. For 11 of the 16 tree species, heartwood and sapwood had about the same number of bacteria. In some species the counts differed, and the kinds differed too. The team found more [[anaerobic|anaerobic]] bacteria in heartwood, where little oxygen is available, and more [[aerobic|aerobic]] bacteria in sapwood, where oxygen is more available. Some fungi and bacteria may have a [[mutualistic-relationship|mutualistic relationship]] with trees: both partners benefit. But scientists need more research to understand these helpful microbes. The study points to a complex hidden community, not a simple rule that every microbe is good or that every tree is the same.",
+      "cn": "研究团队计算出，一棵树平均有接近一万亿个细菌细胞；在这项研究中，枫树的细菌数量最高。16个树种里有11种的心材和边材细菌数量大致相同。另一些树种的数量不同，细菌种类也不同。研究者在氧气很少的心材里发现更多厌氧细菌，在氧气较多的边材里发现更多需氧细菌。一些真菌和细菌可能与树木形成互利关系，也就是双方都受益。但科学家还需要更多研究，才能弄清这些有益微生物的作用。这项研究显示树木内部的群落很复杂；不能简单地说每种微生物都有益，或每棵树都一样。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "heartwood",
+      "word": "heartwood",
+      "ipa": "/ˈhɑːrtˌwʊd/",
+      "cn": "心材",
+      "gloss": "The older, harder wood near the center of a tree trunk, usually surrounded by sapwood.",
+      "glossCn": "树干靠内侧的老木质部分，通常比边材更硬，外面包着边材。",
+      "analogy": "像树干年轮里较老、较硬的内圈。",
+      "scene": "scene1",
+      "x": 83,
+      "y": 56,
+      "ax": 60,
+      "ay": 36,
+      "forms": [
+        "heartwoods"
+      ]
+    },
+    {
+      "id": "sapwood",
+      "word": "sapwood",
+      "ipa": "/ˈsæpˌwʊd/",
+      "cn": "边材",
+      "gloss": "The younger, softer wood around the heartwood that transports water and minerals.",
+      "glossCn": "心材外侧较新的木质部分，负责把水和矿物质向上运输。",
+      "analogy": "像树干外圈的运输通道，水分会从这里往上走。",
+      "scene": "scene1",
+      "x": 83,
+      "y": 77,
+      "ax": 69,
+      "ay": 55,
+      "forms": [
+        "sapwoods"
+      ]
+    },
+    {
+      "id": "pith",
+      "word": "pith",
+      "ipa": "/pɪθ/",
+      "cn": "髓心",
+      "gloss": "The soft, spongy tissue at the center of a tree trunk.",
+      "glossCn": "树干最中心柔软、疏松的组织。",
+      "analogy": "像年轮正中央一个小小的软芯。",
+      "scene": "scene1",
+      "x": 83,
+      "y": 35,
+      "ax": 57,
+      "ay": 55,
+      "forms": []
+    },
+    {
+      "id": "increment-borer",
+      "word": "increment borer",
+      "ipa": "/ˈɪŋkrəmənt ˌbɔːrər/",
+      "cn": "生长锥",
+      "gloss": "A corkscrew-like tool that twists into a tree trunk and removes a narrow wood core.",
+      "glossCn": "像螺旋钻一样旋入树干，取出一小段木芯的工具。",
+      "analogy": "像给树木做一次小小的“取芯检查”。",
+      "scene": "scene1",
+      "x": 13,
+      "y": 15,
+      "ax": 43,
+      "ay": 54,
+      "forms": []
+    },
+    {
+      "id": "core",
+      "word": "core",
+      "ipa": "/kɔːr/",
+      "cn": "树芯样本",
+      "gloss": "A narrow sample taken from inside a tree trunk; this study’s core was about the size of a pencil.",
+      "glossCn": "从树干内部取出的一条细长木样；这项研究中的木芯约有铅笔那么粗。",
+      "analogy": "像从一叠年轮里抽出的一根细长“样本棒”。",
+      "scene": "scene1",
+      "x": 82,
+      "y": 15,
+      "ax": 42,
+      "ay": 84,
+      "forms": [
+        "cores"
+      ]
+    },
+    {
+      "id": "microbiome",
+      "word": "microbiome",
+      "ipa": "/ˈmaɪkroʊˌbaɪoʊm/",
+      "cn": "微生物组",
+      "gloss": "A community of organisms and viruses living in a particular environment.",
+      "glossCn": "生活在某个特定环境中的生物与病毒群落。",
+      "analogy": "像一片小森林里的居民名单，记录着不同微小成员。",
+      "scene": "scene2",
+      "x": 14,
+      "y": 10,
+      "ax": 42,
+      "ay": 28,
+      "forms": [
+        "microbiomes"
+      ]
+    },
+    {
+      "id": "microorganism",
+      "word": "microorganism",
+      "ipa": "/ˌmaɪkroʊˈɔːrɡəˌnɪzəm/",
+      "cn": "微生物",
+      "gloss": "A living organism too small to see with the unaided human eye.",
+      "glossCn": "小到不用显微镜就无法用肉眼看见的生物。",
+      "analogy": "像一粒肉眼看不见、需要放大镜才能探索的微小居民。",
+      "scene": "scene2",
+      "x": 14,
+      "y": 30,
+      "ax": 53,
+      "ay": 40,
+      "forms": [
+        "microorganisms"
+      ]
+    },
+    {
+      "id": "aerobic",
+      "word": "aerobic",
+      "ipa": "/eəˈroʊbɪk/",
+      "cn": "需氧的",
+      "gloss": "Requiring oxygen.",
+      "glossCn": "需要氧气才能生存或进行某些活动的。",
+      "analogy": "像需要空气补给才能工作的潜水员。",
+      "scene": "scene2",
+      "x": 14,
+      "y": 50,
+      "ax": 73,
+      "ay": 37,
+      "forms": []
+    },
+    {
+      "id": "anaerobic",
+      "word": "anaerobic",
+      "ipa": "/ˌænəˈroʊbɪk/",
+      "cn": "厌氧的",
+      "gloss": "Occurring or living without oxygen.",
+      "glossCn": "在没有氧气的条件下发生或生存的。",
+      "analogy": "像不需要空气补给、能在封闭环境生活的居民。",
+      "scene": "scene2",
+      "x": 14,
+      "y": 70,
+      "ax": 85,
+      "ay": 55,
+      "forms": []
+    },
+    {
+      "id": "mutualistic-relationship",
+      "word": "mutualistic relationship",
+      "ipa": "/ˌmjuːtʃuəˈlɪstɪk rɪˈleɪʃənʃɪp/",
+      "cn": "互利关系",
+      "gloss": "A relationship in which two different species benefit one another.",
+      "glossCn": "两种不同生物彼此带来好处的关系。",
+      "analogy": "像两位互相帮忙的伙伴：双方都得到自己需要的东西。",
+      "scene": "scene2",
+      "x": 14,
+      "y": 90,
+      "ax": 60,
+      "ay": 83,
+      "forms": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "树干里的年轮与树芯",
+      "subtitle": "从树皮向中心看，找出取样器和不同木质部位",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "heartwood",
+        "sapwood",
+        "pith",
+        "increment-borer",
+        "core"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "树木内部的微生物群落",
+      "subtitle": "看看氧气和树根怎样连接起不同的微小生命",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "microbiome",
+        "microorganism",
+        "aerobic",
+        "anaerobic",
+        "mutualistic-relationship"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/tree_microbiome.jpg",
+      "title": "活树的木材里也住着微生物",
+      "caption": "The wood of a living tree is home to different microorganisms.",
+      "captionCn": "活树木材里也生活着不同的微生物。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/increment_borer.jpg",
+      "title": "图 1 · 用生长锥采集木样",
+      "caption": "Figure 1: We collected samples of the wood using an increment borer. We screwed the black end of the borer into the tree using the blue handle. You can see the wood sample sitting on the extraction spoon on the left of the photo. Photo: Jonathan Gewirtzman",
+      "captionCn": "图 1：我们用生长锥采集木样。握住蓝色手柄，把取芯器的黑色一端旋进树干。照片左侧的取芯匙上放着木样。摄影：Jonathan Gewirtzman。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/microbiome_chart.png",
+      "title": "图 2 · 心材和边材中的微生物",
+      "caption": "Figure 2: A comparison of the relative numbers of five types of microorganisms found in the heartwood and sapwood of our tree wood samples. Some of the microorganisms were aerobic, some anaerobic, and some both aerobic and anaerobic.",
+      "captionCn": "图 2：比较木样心材和边材中五类微生物的相对数量。有些微生物需氧，有些厌氧，也有些既能需氧也能厌氧。紫色柱表示心材，橙色柱表示边材；柱高是相对等级，不是精确细胞计数。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "When you think of microorganisms, what comes to mind? Sore throats, stuffy noses, and coughs? Some microorganisms can cause infections that make us sick. But many microorganisms help us stay healthy. All the microorganisms in a particular environment are part of its microbiome. There are microbiomes in the soil, the ocean, and even the human body! We wanted to explore the microbiomes found in the wood of living trees. We collected wood cores from 150 trees representing 16 species. Then we analyzed the DNA found in the wood. This told us which types of microorganisms lived there. We found that each tree species had its own unique microbiome. We also found that different parts of the wood had different microbiomes. Some of the microorganisms were types known to help plants and trees grow. Knowing more about tree microbiomes can help people maintain and conserve forests.",
+          "cn": "想到微生物时，你会想到什么？嗓子痛、鼻子堵、咳嗽？有些微生物会引起感染，让人生病。但很多微生物也能帮助我们保持健康。一个特定环境里的微生物都属于那里的微生物组。土壤、海洋，甚至人体里都有微生物组！我们想了解活树木材里的微生物组。我们从16个树种共150棵树上采集树芯，然后分析木材里的DNA。DNA告诉我们那里有哪些微生物。我们发现，每个树种都有自己独特的微生物组，木材的不同部位也有不同的微生物组。有些微生物属于已知能帮助植物和树木生长的类型。进一步了解树木微生物组，可以帮助人们维护和保护森林。",
+          "notes": [
+            "前四句先引出“微生物不全有害”，后文再说明研究问题与发现。",
+            "unique 表示每个树种都有不同的群落特征。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "A biome is a large area characterized by its climate and specific type of plants and animals. The major biomes include tropical rainforests and temperate forests. The main plants in these biomes are trees, which provide habitat for animals and other plants. These trees are also home to a variety of microorganisms. These organisms are too tiny to observe with the human eye. They are part of the tree's microbiome.",
+          "cn": "生物群系是一大片区域，以它的气候和特定种类的动植物为特征。主要生物群系包括热带雨林和温带森林。这些区域的主要植物是树木，它们为动物和其他植物提供栖息地。树木也是各种微生物的家园。这些生物太小了，肉眼看不见。它们是树木微生物组的一部分。",
+          "notes": [
+            "which 引导的从句补充说明树木为哪些生物提供栖息地。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Microbiomes are communities of organisms and viruses in a particular environment. The organisms of a microbiome can include fungi, bacteria, algae, protists, and archaea. Microbiomes are everywhere on Earth. They are even found on the outside and inside the human body! Many of these microorganisms help keep you healthy.",
+          "cn": "微生物组是特定环境中的生物和病毒群落。微生物组里的生物可以包括真菌、细菌、藻类、原生生物和古菌。地球各处都有微生物组，甚至人体内外也有！其中许多微生物能帮助你保持健康。",
+          "notes": [
+            "这里的 include 后面列举的是可能的成员，并不代表每个微生物组都包含所有类型。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We were interested in the microbiomes of trees. We wanted to find out the number and types of microorganisms in tree trunks, which are mostly made of wood. How do the microbiomes of different tree species compare? What about the microbiomes in different parts of the wood? Or the other parts of the tree? This is what we wanted to explore.",
+          "cn": "我们对树木的微生物组很感兴趣，想查明树干里有多少微生物、它们属于哪些类型。树干主要由木材组成。不同树种的微生物组有什么差别？木材不同部位的微生物组呢？树木其他部分又怎样？这些都是我们想探索的问题。",
+          "notes": [
+            "最后几句连续提出研究问题，分别指向树种、木材部位和树木其他部分。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We collected samples from a research forest in northeastern Connecticut. These samples came from 150 trees representing 16 different species. We took our samples between July 19 and August 12 of 2021.",
+          "cn": "我们在康涅狄格州东北部的一片研究林里采集样本。这些样本来自16个不同树种的150棵树。采样时间是2021年7月19日至8月12日。",
+          "notes": [
+            "representing 说明这150棵树合起来代表16个树种。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "For each tree, we collected wood samples using an increment borer, a type of drill that collects a core about the size of a pencil (Fig. 1). We took our samples from the bark surface to the pith, which is the soft, spongy tissue at the center of the tree. We processed the wood samples by splitting them into two sections. The sapwood is the outer part of the tree, closest to the bark. It consists of the new rings that trees grow every year to move water and sugar. The heartwood is near the pith, in the middle of the tree. Heartwood is old, non-living tissue, from rings many years old. We ground each section into a powder. We then used a kit to extract DNA from the microorganisms in the wood. We had the DNA sequenced. This told us the types of fungi, bacteria, and archaea, and the number of each present.",
+          "cn": "我们用生长锥（一种能取出铅笔粗细树芯的钻具）从每棵树上采集木样（图 1）。采样从树皮表面一直到树髓，也就是树木中央柔软、疏松的组织。我们把木样分成两部分。边材在树干外侧，离树皮最近；它由树木每年长出的新年轮组成，负责运输水和糖。心材靠近树髓，位于树干中部。心材是多年以前形成的老年轮，已经不再存活。我们把两部分分别磨成粉末，再用试剂盒提取木材中微生物的DNA，并对DNA进行测序。这样就能知道样本中有哪些真菌、细菌和古菌，以及它们各有多少。",
+          "notes": [
+            "which 从句解释 pith 的位置与质地；后面逐步说明取样、分样、提取和测序。",
+            "sapwood 与 heartwood 是木样的两类部位，不是两个不同树种。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "We calculated that the average tree has nearly one trillion bacterial cells. The number of bacteria was different among species. The trees with the highest number were maples. The lowest number occurred in the black cherry and the Eastern hemlock. There are even more cells when you count fungi, and even more still when you count the microbes living in leaves, branches, and roots.",
+          "cn": "我们计算出，一棵树平均有接近一万亿个细菌细胞。不同树种的细菌数量并不相同。枫树的数量最高，黑樱桃树和东部铁杉最低。把真菌细胞也算进去，数量还会更多；再把生活在树叶、树枝和树根里的微生物算上，就更多了。",
+          "notes": [
+            "nearly 表示“接近”，不是精确的一万亿。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found that the number of bacteria in the heartwood and sapwood was about the same for 11 of the 16 species. The red maple and black birch showed a much higher number of bacteria in their heartwood. White ash, Eastern white pine, and red oak showed a much higher number of bacteria in their sapwood. The type of microorganisms also differed. Heartwood had more anaerobic bacteria. Sapwood had more aerobic bacteria (Fig. 2).",
+          "cn": "我们发现，16个树种中有11种的心材和边材细菌数量大致相同。红枫和黑桦的心材细菌数量明显更多；白梣、东部白松和红橡的边材细菌数量明显更多。微生物的类型也有差异：心材里的厌氧细菌更多，边材里的需氧细菌更多（图 2）。",
+          "notes": [
+            "前几句比较不同树种的数量；最后两句转而比较木材部位中的微生物类型。",
+            "about the same 和 much higher 对比的是相对数量。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We found that tree species have their own unique microbiomes. Differences in wood composition could cause this. Maples contain more stored carbohydrates than other tree species. This encourages bacteria to grow because they can use these carbohydrates for energy. Other trees have high levels of antibacterial chemical substances. They kill bacteria or make it harder for them to grow. These trees had fewer bacteria.",
+          "cn": "我们发现不同树种各有独特的微生物组。木材成分的差异可能是原因之一。枫树储存的碳水化合物比其他树种多。细菌可以利用这些碳水化合物获取能量，因此它们会促进细菌生长。另一些树含有较多抗菌化学物质，会杀死细菌或抑制细菌生长。这些树的细菌就比较少。",
+          "notes": [
+            "could 表示一种可能解释，并未证明木材成分是唯一原因。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The oxygen levels in heartwood and sapwood can also help explain the differences in microbiomes. Heartwood has little to no oxygen available. That is why anaerobic bacteria are more common. Sapwood has more oxygen, so it has more aerobic bacteria. There were also differences in fungi between heartwood and sapwood.",
+          "cn": "心材和边材中的氧气含量也可能解释微生物组的差异。心材几乎没有可用氧气，所以厌氧细菌更常见。边材氧气较多，因此需氧细菌更多。心材和边材中的真菌也有差异。",
+          "notes": [
+            "That is why 指向前一句的低氧环境；作者用氧气差异解释细菌类型的差别。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found that some fungi and bacteria can form mutualistic relationships with trees. These microorganisms can produce substances that help the tree. These substances include chemical messengers that tell the tree to grow, make seeds, and respond to stress. They can also include substances that protect against disease. Scientists need to conduct more research about these beneficial bacteria and fungi. Understanding more about microbiomes can help us conserve forests in the future.",
+          "cn": "我们发现，有些真菌和细菌可以与树木形成互利关系。这些微生物能产生帮助树木的物质，例如促使树木生长、结籽和应对压力的化学信号，也可能产生有助于抵御疾病的物质。科学家还需要进一步研究这些有益的细菌和真菌。了解更多微生物组知识，未来或许能帮助我们保护森林。",
+          "notes": [
+            "some 表示部分真菌和细菌，不能推广成所有微生物都有益。",
+            "can help 表示可能带来的帮助，不是已经证明能保护所有森林。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Tree wood microbiomes are important for forest health. Similarly, your body’s microbiomes are important for your health. You can support healthy microbiomes inside and outside your body. How? By giving them the food and environment that they need. You can do this by:",
+          "cn": "树木木材中的微生物组对森林健康很重要。同样，你身体里的微生物组也关系到你的健康。你可以支持身体内外健康的微生物组：为它们提供所需的食物和环境。你可以这样做：",
+          "notes": [
+            "Similarly 把树木微生物组与人体微生物组并列比较。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "eating high-fiber foods, such as fruits and vegetables.",
+          "cn": "吃高纤维食物，例如水果和蔬菜。",
+          "notes": [],
+          "isList": true
+        },
+        {
+          "en": "choosing naturally sweet food, such as honey and berries, instead of processed sugars.",
+          "cn": "选择蜂蜜和浆果等天然甜味食物，少吃加工糖。",
+          "notes": [],
+          "isList": true
+        },
+        {
+          "en": "getting plenty of sleep.",
+          "cn": "保证充足睡眠。",
+          "notes": [],
+          "isList": true
+        },
+        {
+          "en": "keeping stress low whenever possible.",
+          "cn": "尽可能减轻压力。",
+          "notes": [],
+          "isList": true
+        },
+        {
+          "en": "By taking care of your body, you also take care of your microbiomes. And in return, these microorganisms will help keep you healthy!",
+          "cn": "照顾好身体，也是在照顾身体里的微生物组。作为回报，这些微生物会帮助你保持健康！",
+          "notes": [
+            "in return 表示前后互相作用：你提供合适环境，微生物也帮助身体。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "在康涅狄格州东北部的研究林中，从16个树种的150棵树上取样",
+        "hint": "先确定样本来自什么地方、多少棵树和多少个树种。"
+      },
+      {
+        "id": "m2",
+        "text": "用生长锥从树皮表面向树髓取出细长树芯",
+        "hint": "图 1 展示了旋入树干并取出树芯的工具。"
+      },
+      {
+        "id": "m3",
+        "text": "把每份木样分成外侧边材和内侧心材",
+        "hint": "先按木材所在位置分成两类。"
+      },
+      {
+        "id": "m4",
+        "text": "分别磨成粉末，提取微生物 DNA 并进行测序",
+        "hint": "粉末样本进入 DNA 提取和测序步骤。"
+      },
+      {
+        "id": "m5",
+        "text": "根据 DNA 识别真菌、细菌和古菌的类型与数量",
+        "hint": "最后利用测序信息判断样本里有什么、各有多少。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "图 1 左侧的木芯样本放在什么部件上？",
+        "options": [
+          "取芯匙",
+          "蓝色手柄",
+          "树皮外侧",
+          "钻头尖端"
+        ],
+        "answer": 0,
+        "why": "图注说明，木样放在照片左侧的 extraction spoon（取芯匙）上。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "根据图 2 的图例，哪一类微生物在心材中的相对数量高于边材？",
+        "options": [
+          "Gammaproteobacteria",
+          "Acidobacteria",
+          "Clostridia",
+          "Planctomycetes"
+        ],
+        "answer": 2,
+        "why": "紫色代表心材，橙色代表边材。Clostridia 的紫柱到达 High，橙柱约为 Medium，因此心材相对数量更高。",
+        "evidence": "results-1"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The samples came from 150 trees representing 16 species.",
+        "cn": "样本来自16个树种的150棵树。",
+        "answer": true,
+        "why": "研究方法明确记录了树木数量和树种数量。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "Heartwood is the younger wood closest to the bark.",
+        "cn": "心材是靠近树皮、较新的木质部分。",
+        "answer": false,
+        "why": "靠近树皮的较新木质部分是边材；心材靠近树干中央，来自较老的年轮。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The study found more aerobic bacteria in heartwood than in sapwood.",
+        "cn": "研究发现心材里的需氧细菌比边材更多。",
+        "answer": false,
+        "why": "结果正好相反：心材里厌氧细菌更多，边材里需氧细菌更多。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf4",
+        "statement": "The authors say that scientists need more research on bacteria and fungi that may benefit trees.",
+        "cn": "作者认为，可能有益于树木的细菌和真菌仍需要更多研究。",
+        "answer": true,
+        "why": "讨论部分明确说还需要更多研究来了解这些有益微生物。",
+        "evidence": "discussion-2"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "用自己的话说说，研究者为什么分析木样中的 DNA？他们从 DNA 里找到了哪些线索？",
+        "en": "Explain why the researchers analyzed DNA from the wood. What clues did DNA provide?",
+        "tip": "先说 DNA 测序帮助识别微生物类型，再说它让团队比较不同树种和木材部位。",
+        "from": "Abstract · Methods"
+      },
+      {
+        "cn": "比较心材和边材里的氧气，再解释为什么两处常见的细菌类型不同。",
+        "en": "Compare the oxygen in heartwood and sapwood. How does that help explain the different bacteria found there?",
+        "tip": "把“氧气少/多”和“厌氧/需氧”两组线索对应起来。",
+        "from": "Results · Discussion"
+      },
+      {
+        "cn": "什么叫互利关系？结合树木和微生物的例子说明双方可能得到什么，并说说为什么还需要更多研究。",
+        "en": "What is a mutualistic relationship? Explain how a tree and a microorganism might both benefit, and why more research is still needed.",
+        "tip": "先定义双方都受益，再用化学信号或抵御疾病举例；注意原文说的是 some。",
+        "from": "Discussion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}

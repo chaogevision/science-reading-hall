@@ -1,0 +1,663 @@
+{
+  "meta": {
+    "brandCn": "玛雅气候档案手账",
+    "brandEn": "Maya Climate Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · SEPTEMBER 2026",
+    "title": "How did the Maya civilization react to climate change?",
+    "titleCn": "玛雅文明怎样[[hl|应对气候变化]]？",
+    "subtitleCn": "从洞穴石笋中的雨水线索，到玛雅城市的历史记录，一起追踪干旱与文明变化的时间线。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两位学生在尤卡坦半岛的洞穴里观察石笋，远处可见古代阶梯金字塔。",
+    "heroSticker": "Maya · 气候档案",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "打开原文图 1 · 看研究者怎样采集滴水",
+    "paperSource": "Daniel James et al. (2025), “Classic Maya response to multiyear seasonal droughts in Northwest Yucatán, Mexico,” Science Advances, DOI: 10.1126/sciadv.adw7661.",
+    "source": "Science Journal for Kids and Teens — September 2026",
+    "footerSource": "Daniel James, Stacy Carolin, and others; underlying research by Daniel James, Stacy Carolin, Sebastian Breitenbach, Julie Hoggarth, Fernanda Lases-Hernández, Erin Endsley, Jason Curtis, Christina Gallup, Susan Milbrath, John Nicolson, James Rolfe, Ola Kwiecien, Christopher Ottley, Alexander Iveson, James Baldini, Mark Brenner, Gideon Henderson, and David Hodell · How did the Maya civilization react to climate change? · Science Journal for Kids and Teens (2026-09)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "玛雅文明小侦探",
+    "certificateCourse": "《玛雅文明怎样应对气候变化？》",
+    "target": "初中（Middle School）",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Daniel James, Stacy Carolin, and others; underlying research by Daniel James, Stacy Carolin, Sebastian Breitenbach, Julie Hoggarth, Fernanda Lases-Hernández, Erin Endsley, Jason Curtis, Christina Gallup, Susan Milbrath, John Nicolson, James Rolfe, Ola Kwiecien, Christopher Ottley, Alexander Iveson, James Baldini, Mark Brenner, Gideon Henderson, and David Hodell",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-did-the-maya-civilization-react-to-climate-change/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/09/mayan-droughts_article.pdf",
+    "paperUrl": "https://www.science.org/doi/10.1126/sciadv.adw7661",
+    "licenseUrl": "https://www.sciencejournalforkids.org/content-license.html",
+    "figureAttribution": "Figures 1 and 2 from Science Journal for Kids and Teens, “How did the Maya civilization react to climate change?” (September 2026), reused under the SJK CC BY 4.0 content policy. Figure 1 photos by Sebastian Breitenbach. Underlying research by James et al. (2025), Science Advances, DOI 10.1126/sciadv.adw7661."
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "十三年少雨，会发生什么？",
+      "en": "Imagine a place where almost no rain falls for 13 years. Crops may fail, drinking water may become scarce, and daily life can change. More than a thousand years ago, the [[maya-civilization|Maya civilization]] flourished in Mesoamerica. During the [[maya-terminal-classic|Maya Terminal Classic]], historians noticed fewer monuments were built. Could long [[drought|droughts]] have played a part? The researchers looked for clues in a cave. A [[stalagmite|stalagmite]] grows as mineral-rich [[drip-water|drip water]] leaves thin layers of [[calcite|calcite]]. Those layers can preserve clues about past rainfall. The team compared this natural record with dates carved on Maya monuments. Their evidence links repeated droughts with major changes, but it does not prove drought was the only cause.",
+      "cn": "想象一个地方，连续13年几乎没有雨。庄稼可能歉收，饮用水可能变少，日常生活也会改变。一千多年前，玛雅文明曾在中美洲繁盛。历史学家注意到，在一个变化时期，人们不再建造那么多纪念碑。长期干旱会不会是其中一个因素？研究者到洞穴里寻找线索。富含矿物质的滴水一层层留下方解石，石笋便逐渐长高。这些薄层能保存过去降雨的线索。团队把这份自然记录和玛雅纪念碑上的刻日期相比较。证据显示，反复干旱与重大变化在时间上相连，但不能证明干旱是唯一原因。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "石笋怎样留下气候线索",
+      "en": "The team studied a [[stalagmite|stalagmite]] from a cave in Mexico’s Yucatán Peninsula. It had broken off naturally, so the researchers collected it from the cave floor. They counted its thin [[calcite|calcite]] layers and used uranium and thorium isotopes to work out its age. Archaeologists also used [[radiocarbon-dating|radiocarbon dating]] to identify when building and making stopped. Then they measured oxygen isotopes in the layers to estimate whether each year was wetter or drier. For a year, they checked rainwater and [[drip-water|drip water]] monthly. This helped them test whether the isotope signal matched wet and dry seasons. A stalagmite is a natural archive: each layer is a clue, not a written diary. The scientists compared those clues with Maya history to ask how past [[climate|climate]] conditions may have affected people.",
+      "cn": "团队研究了一根来自墨西哥尤卡坦半岛洞穴的石笋。它是自然断裂后落在洞穴地面上的，研究者把它收集起来。他们数出石笋里的方解石薄层，并利用铀、钍同位素推算年代。接着，他们测量每层中的氧同位素，估计形成那一年的天气较湿还是较干。整整一年里，团队还每月检查雨水和滴水。这样可以检验同位素信号是否与雨季、旱季相符。石笋像一本自然档案：每层都是线索，却不是写好的日记。科学家把这些线索与玛雅历史相比较，探究过去的气候可能怎样影响人们。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "干旱与历史变化的时间线",
+      "en": "The researchers reported eight extreme droughts that each lasted at least three years. One began in 894 CE; the longest lasted 13 years, from 929 to 942 CE. Carved [[long-count|Long Count]] dates on a [[monument|monument]] show fewer were built after 900 CE; building stopped here by 925 CE. Historians place the collapse of the Classic Maya political system by 950 CE. These events happened close together in time. The pattern supports the idea that repeated droughts may have made life harder and contributed to change. But the Maya also used wells and canals, and the study cannot show that drought alone caused people to leave or political systems to collapse. Scientists and historians learn more when they compare different kinds of evidence.",
+      "cn": "研究者报告了八次极端干旱，每次至少持续三年。其中一次开始于公元894年；最长的一次持续13年，从公元929年到942年。刻在纪念碑上的长纪历日期显示，公元900年后纪念碑建造变少，到925年前后，这个地区已经停止建造。历史学家认为，古典玛雅政治体系到公元950年时已崩溃。这些事件在时间上相距很近。这个模式支持一种可能：反复干旱让生活更加艰难，并推动了变化。但玛雅人也使用水井和运河；这项研究不能证明干旱单独造成了迁离或政治体系崩溃。科学家和历史学家把不同证据放在一起，才能了解得更多。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "climate",
+      "word": "climate",
+      "ipa": "/ˈklaɪmət/",
+      "cn": "气候",
+      "gloss": "The usual pattern of weather in a place over a long time.",
+      "glossCn": "一个地方长期呈现的天气模式。",
+      "analogy": "像多年天气记录拼成的一张大地图。",
+      "scene": "scene1",
+      "x": 13,
+      "y": 12,
+      "ax": 68,
+      "ay": 12,
+      "forms": [
+        "climates"
+      ]
+    },
+    {
+      "id": "drought",
+      "word": "drought",
+      "ipa": "/draʊt/",
+      "cn": "干旱",
+      "gloss": "A long period with much less rain than usual.",
+      "glossCn": "很长一段时间里，降雨比平常少很多。",
+      "analogy": "像天空把水龙头关小了很久。",
+      "scene": "scene1",
+      "x": 13,
+      "y": 31,
+      "ax": 22,
+      "ay": 32,
+      "forms": [
+        "droughts"
+      ]
+    },
+    {
+      "id": "stalagmite",
+      "word": "stalagmite",
+      "ipa": "/stəˈlæɡmaɪt/",
+      "cn": "石笋",
+      "gloss": "A mineral column that grows upward from the floor of a cave.",
+      "glossCn": "从洞穴地面向上生长的矿物柱。",
+      "analogy": "像洞穴地板上慢慢长高的石头蜡烛。",
+      "scene": "scene1",
+      "x": 13,
+      "y": 51,
+      "ax": 71,
+      "ay": 60,
+      "forms": [
+        "stalagmites"
+      ]
+    },
+    {
+      "id": "drip-water",
+      "word": "drip water",
+      "ipa": "/ˈdrɪp ˌwɔːtər/",
+      "cn": "滴水",
+      "gloss": "Water that seeps through a cave roof and drips into the cave.",
+      "glossCn": "从洞顶渗出、滴进洞里的水。",
+      "analogy": "像从岩石屋顶慢慢落下的一滴滴雨水。",
+      "scene": "scene1",
+      "x": 13,
+      "y": 71,
+      "ax": 66,
+      "ay": 37,
+      "forms": []
+    },
+    {
+      "id": "calcite",
+      "word": "calcite",
+      "ipa": "/ˈkælsaɪt/",
+      "cn": "方解石",
+      "gloss": "A mineral left behind when cave water deposits tiny layers on a stalagmite.",
+      "glossCn": "洞穴水滴留下、构成石笋薄层的一种矿物。",
+      "analogy": "像石笋年轮里一页页薄薄的矿物纸。",
+      "scene": "scene1",
+      "x": 13,
+      "y": 90,
+      "ax": 71,
+      "ay": 88,
+      "forms": []
+    },
+    {
+      "id": "maya-civilization",
+      "word": "Maya civilization",
+      "ipa": "/ˈmaɪə ˌsɪvələˈzeɪʃən/",
+      "cn": "玛雅文明",
+      "gloss": "An ancient civilization in Mesoamerica with cities, rulers, calendars, and written records.",
+      "glossCn": "中美洲古代文明，拥有城市、统治者、历法和文字记录。",
+      "analogy": "像许多城邦、传统和知识连在一起的一张大网。",
+      "scene": "scene2",
+      "x": 13,
+      "y": 10,
+      "ax": 60,
+      "ay": 34,
+      "forms": []
+    },
+    {
+      "id": "monument",
+      "word": "monument",
+      "ipa": "/ˈmɑːnjəmənt/",
+      "cn": "纪念碑",
+      "gloss": "A stone structure built to remember or record an important person or event.",
+      "glossCn": "为纪念或记录重要人物、事件而建的石造建筑。",
+      "analogy": "像刻着历史线索的石头公告板。",
+      "scene": "scene2",
+      "x": 13,
+      "y": 27,
+      "ax": 79,
+      "ay": 24,
+      "forms": [
+        "monuments"
+      ]
+    },
+    {
+      "id": "long-count",
+      "word": "Long Count",
+      "ipa": "/ˈlɔːŋ kaʊnt/",
+      "cn": "长纪历",
+      "gloss": "A Maya calendar system used to record dates over long spans of time.",
+      "glossCn": "玛雅人用来记录较长时间跨度日期的一种历法。",
+      "analogy": "像一条可以继续往前数的大型历史计时尺。",
+      "scene": "scene2",
+      "x": 13,
+      "y": 44,
+      "ax": 52,
+      "ay": 64,
+      "forms": []
+    },
+    {
+      "id": "maya-terminal-classic",
+      "word": "Maya Terminal Classic",
+      "ipa": "/ˈmaɪə ˈtɜːrmənəl ˈklæsɪk/",
+      "cn": "玛雅终末古典期",
+      "gloss": "A period of major change in Maya history, roughly from 800 to 1000 CE in this article.",
+      "glossCn": "本文所说的约公元800年至1000年间，玛雅历史发生重大变化的时期。",
+      "analogy": "像历史年表上一段标出城市变化的时间带。",
+      "scene": "scene2",
+      "x": 13,
+      "y": 65,
+      "ax": 35,
+      "ay": 48,
+      "forms": []
+    },
+    {
+      "id": "radiocarbon-dating",
+      "word": "radiocarbon dating",
+      "ipa": "/ˌreɪdioʊˈkɑːrbən ˈdeɪtɪŋ/",
+      "cn": "放射性碳测年",
+      "gloss": "A way scientists estimate the age of once-living material by measuring radioactive carbon.",
+      "glossCn": "科学家测量曾经有生命的材料中的放射性碳，以估计它的年代。",
+      "analogy": "像用会随时间变化的微小线索给旧物估年龄。",
+      "scene": "scene2",
+      "x": 13,
+      "y": 89,
+      "ax": 80,
+      "ay": 82,
+      "forms": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "洞穴里的雨水档案",
+      "subtitle": "沿着干燥地表、滴水和石笋层，寻找气候线索",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "climate",
+        "drought",
+        "stalagmite",
+        "drip-water",
+        "calcite"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "玛雅城市里的历史线索",
+      "subtitle": "从古城、纪念碑和考古样本读出时间记录",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "maya-civilization",
+        "monument",
+        "long-count",
+        "maya-terminal-classic",
+        "radiocarbon-dating"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/stalagmite-and-drip-water.png",
+      "title": "图 1 · 石笋与洞穴滴水采集",
+      "caption": "Figure 1: A. A stalagmite forming in the cave where we found our stalagmite. The stalagmite we studied broke off naturally, and we collected it from the cave floor. This is the best way to preserve the cave environment. B. Ola Kwiecien and our drip water collection system. The box collects the water that seeps through the cave roof and drips into the cave where the stalagmite formed. Photos: Sebastian Breitenbach",
+      "captionCn": "图 1：A. 我们找到石笋的洞穴里正在形成的另一根石笋。研究的那根石笋是自然断裂后从洞穴地面收集的，这样最能保护洞穴环境。B. Ola Kwiecien 和滴水收集装置。箱子收集从洞顶渗出、滴入石笋所在洞穴的水。照片：Sebastian Breitenbach。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/maya-drought-chart.png",
+      "title": "图 2 · 石笋记录的干旱",
+      "caption": "Figure 2: We recorded the dry years in the stalagmite. We measured these using oxygen isotopes. Shading shows droughts lasting at least three years, and the numbers show how long each drought lasted.",
+      "captionCn": "图 2：研究团队用氧同位素记录石笋中的干旱年份。阴影标出至少持续三年的干旱，数字表示各次干旱持续的年数。纵轴的氧同位素测量从较湿到较干；图中还标出玛雅纪念碑日期、建造高峰结束和政治体系崩溃的大致时间。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Do you choose to do different activities on rainy days and sunny days? Much like we react to the weather day to day, humans also respond to the climate. The climate is the long-term pattern in weather. Changes in climate, such as long droughts, can affect how people live. It can even impact whole civilizations.",
+          "cn": "下雨天和晴天，你会选择做不同的活动吗？就像我们每天会根据天气调整行为，人类也会对气候作出反应。气候指天气长期呈现的模式。气候变化，例如长期干旱，会影响人们的生活，甚至影响整个文明。",
+          "notes": [
+            "开头用日常天气引出 climate（长期气候）；such as 后面举出长期干旱这个例子。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to find out whether climate change affected the Classic Maya civilization. This civilization lived in Mesoamerica over a thousand years ago. We studied the layers of a stalagmite pillar from a cave. These layers showed evidence of long, severe droughts. Soon after, the Maya people abandoned their cities in the area. We think the droughts might have forced people to leave and caused their political systems to collapse.",
+          "cn": "我们想弄清气候变化是否影响了古典玛雅文明。这个文明在一千多年前生活于中美洲。我们研究了一根洞穴石笋的层次。这些层显示出长期、严重干旱的证据。此后不久，当地玛雅人离开了他们的城市。我们认为，干旱可能迫使人们迁离，并导致其政治体系崩溃。",
+          "notes": [
+            "might 表示“可能”，这里提出的是解释，不是已经证明干旱单独造成了文明变化。",
+            "Soon after 表示时间上不久之后，不等于证明前一件事造成后一件事。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Can you imagine almost no rain falling for 13 years? Even with modern technology, life is difficult without rain. Farmers can’t grow crops, and there isn’t enough drinking water.",
+          "cn": "你能想象几乎连续13年没有雨吗？即使有现代科技，没有雨水，生活也会很困难。农民种不出庄稼，饮用水也不够。",
+          "notes": [
+            "almost no rain 表示雨少到几乎没有；后两句举出缺水带来的困难。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "People living in the ancient Maya civilization may have faced severe droughts. The Maya civilization peaked in Mesoamerica more than a thousand years ago. They built towering temples, used advanced math, and wrote in hieroglyphics. They lived in city-states, each with its own warrior-king and a council of advisors. They had a calendar system called the Long Count and carved important dates on monuments and buildings.",
+          "cn": "古代玛雅文明中的人们可能经历过严重干旱。一千多年前，玛雅文明在中美洲达到繁盛时期。他们建造高耸的神庙，运用先进的数学，并用象形文字书写。他们生活在城邦中，每个城邦都有自己的战士国王和顾问委员会。他们使用一种叫作长纪历的历法，并把重要日期刻在纪念碑和建筑上。",
+          "notes": [
+            "may have faced 表示“可能曾经面临”；作者没有把干旱说成确定事实。",
+            "each 指每个城邦；each with its own 描述各城邦有自己的统治安排。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Maya civilization changed a lot between the years 800 and 1000 CE. We call this period the Maya Terminal Classic. Historians and archaeologists noticed that there were fewer Long Count dates on monuments during this time. They also found that people stopped building and making things. This was based on radiocarbon dating. We think that the Maya people abandoned their cities to move further north, where they built new places to live.",
+          "cn": "公元800年至1000年间，玛雅文明发生了很大变化。我们把这一时期称为玛雅终末古典期。历史学家和考古学家注意到，这段时间纪念碑上的长纪历日期变少了。他们还发现，人们停止了建造和制作活动。这一判断依据包括放射性碳测年。我们认为，玛雅人离开城市，向更北方迁移，并在那里建造新的居住地。",
+          "notes": [
+            "between ... and ... 标出一个时间范围；CE 是公元纪年。",
+            "fewer 修饰可数名词 dates；作者用纪念碑日期和测年结果观察历史变化。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Why did this happen? Changes in the climate, such as long droughts, may have caused crops to fail and people to go hungry. But it’s hard to know if climate change caused these cities to collapse. We don’t have a written record of the climate from the period.",
+          "cn": "为什么会发生这些变化？气候变化，例如长期干旱，可能导致作物歉收、人们挨饿。但我们很难确定气候变化是否导致这些城市衰落。那个时期没有关于气候的文字记录。",
+          "notes": [
+            "may have caused 是对过去原因的推测；后两句明确说明证据有限。",
+            "作者接下来寻找另一种记录过去气候的线索。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Luckily, we have a natural record! In caves, there are mineral columns called stalagmites. When it rains, water seeps through the cave roof and drips into the cave. This water is called drip water. Stalagmites grow taller as drip water leaves behind layers of calcite. This is like a tree growing a new ring every year. Each new layer in the stalagmites holds information about the climate in the year it formed.",
+          "cn": "幸运的是，我们有一种自然记录！洞穴中有一种叫石笋的矿物柱。下雨时，水会渗过洞顶，滴入洞穴。这种水叫滴水。滴水留下方解石层，石笋便逐渐长高。这有点像树木每年长出一个新年轮。石笋的每一层都保存着它形成那一年气候的信息。",
+          "notes": [
+            "as 在这里表示“随着”；water leaves behind layers 说的是水留下矿物层。",
+            "作者用树木年轮作类比，帮助理解石笋薄层可能保留逐年线索。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wondered if we could see evidence of droughts in stalagmites. We wanted to compare this record with the human history of the Classic Maya civilization. This could help tell us more about the effects of drought on the Maya people.",
+          "cn": "我们想知道能不能从石笋中看到干旱的证据。我们想把这份记录和古典玛雅文明的人类历史相比较。这或许能帮助我们进一步了解干旱对玛雅人的影响。",
+          "notes": [
+            "if 引导“是否”的问题；could 表示研究者想尝试的可能性。",
+            "compare A with B 是把两种记录放在一起比较。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "The stalagmite we studied (Figure 1A) came from a cave in the Yucatán Peninsula in Mexico. This would have been near two major ancient Mayan cities.",
+          "cn": "我们研究的石笋（图1A）来自墨西哥尤卡坦半岛的一处洞穴。那里应该靠近两座古代玛雅大城市。",
+          "notes": [
+            "Figure 1A 指图 1 的 A 部分；would have been 表示对过去地点关系的推断。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "First, we had to work out the age and date of the stalagmite.",
+          "cn": "首先，我们要确定这根石笋的年龄和年代。",
+          "notes": [
+            "work out 在这里是“计算、确定”，不是“解决问题”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We ground up small sections into a powder. We measured chemical isotopes of the elements uranium and thorium. These isotopes change over time. By studying how much they have changed, we can figure out the age of the rock or object.",
+          "cn": "我们把石笋的小块磨成粉末，并测量其中铀和钍元素的化学同位素。这些同位素会随时间变化。通过研究变化了多少，我们可以推算岩石或物体的年龄。",
+          "notes": [
+            "ground 是 grind 的过去式；By studying... 表示“通过研究……”。",
+            "这一步使用铀、钍同位素推算石笋年代，不要与后文研究干旱用的氧同位素混为一谈。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We cut the stalagmite in half and used a video microscope to count all the calcite layers inside.",
+          "cn": "我们把石笋切成两半，用视频显微镜数出内部所有的方解石层。",
+          "notes": [
+            "to count 说明使用显微镜的目的；层数能帮助研究逐年记录。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Next, we looked for evidence of drought in the stalagmite layers.",
+          "cn": "接着，我们在石笋的层次中寻找干旱的证据。",
+          "notes": [
+            "Next 标出方法步骤顺序；研究者现在从年代转向气候线索。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We used chemical analysis to measure oxygen isotopes in the layers. This tells us how rainy or dry it was when each calcite layer formed.",
+          "cn": "我们用化学分析测量各层中的氧同位素。这能告诉我们每一层方解石形成时天气有多湿或多干。",
+          "notes": [
+            "This 指前一句的氧同位素测量；when 引出每层形成的时间。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Every month for a year, we measured the amount of rainwater and collected drip water (Figure 1B). We analyzed the oxygen isotopes in the drip water. This helped us check that changes in oxygen isotopes matched changes in the amount of rainfall.",
+          "cn": "整整一年里，我们每个月测量雨水量并收集滴水（图1B）。我们分析滴水中的氧同位素。这帮助我们检查氧同位素的变化是否与降雨量的变化相符。",
+          "notes": [
+            "Every month for a year 是连续一年的每月观测。",
+            "matched 表示两种变化相吻合；这一步帮助验证气候指标。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Finally, we compared our climate data to Long Count dates on carved monuments in the region.",
+          "cn": "最后，我们把气候数据与当地刻在纪念碑上的长纪历日期相比较。",
+          "notes": [
+            "Finally 标出最后一步；研究者把自然记录与人类历史记录放在一起比较。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "We found that part of the stalagmite spans the years 871-1021.",
+          "cn": "我们发现，石笋的一部分记录跨越公元871年至1021年。",
+          "notes": [
+            "spans 表示覆盖一个时间范围；原文说的是石笋的一部分。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "This means it was forming during the period when Mayan civilization was changing.",
+          "cn": "这表示石笋形成的时期，正是玛雅文明发生变化的时候。",
+          "notes": [
+            "This 指前一句的年代范围；时间重合为两类记录提供了比较基础。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "There were around 180 layers in the stalagmite. Each layer represents a year.",
+          "cn": "这根石笋里大约有180层。每一层代表一年。",
+          "notes": [
+            "around 表示大约；原文单独报告层数，不要自行把它换算成具体年代跨度。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We found evidence of drought in the stalagmite layers.",
+          "cn": "我们在石笋的层次中发现了干旱的证据。",
+          "notes": [
+            "这一句引出后面关于干旱次数和持续时间的具体结果。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our oxygen isotope measurements of the calcite layers showed eight extreme droughts of three or more years in a row. This included a 4-year drought starting in 894 CE and a 13-year drought from 929 to 942 CE (Figure 2).",
+          "cn": "我们对方解石层进行的氧同位素测量显示，出现过八次极端干旱，每次连续三年或更久。其中包括一次始于公元894年的四年干旱，以及一次从公元929年到942年的13年干旱（图2）。",
+          "notes": [
+            "three or more years in a row 表示连续至少三年；Figure 2 标出干旱时段。",
+            "starting in 894 CE 修饰四年干旱；from...to... 给出13年干旱的时间范围，按原文保留。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "The drip water we collected showed that our oxygen isotope measurements matched the rainy and dry seasons.",
+          "cn": "收集到的滴水显示，我们的氧同位素测量结果与雨季和旱季相吻合。",
+          "notes": [
+            "we collected 修饰 drip water；这项检查支持研究者对氧同位素指标的解释。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We know from Long Count dates that the Maya people did not build many monuments after 900 CE. They had stopped building in this region by 925 CE. This lines up with the droughts in the late 800s and early 900s.",
+          "cn": "从长纪历日期中我们知道，公元900年以后，玛雅人建造的纪念碑不多了。到公元925年，这个地区已经停止建造。这与公元9世纪末和10世纪初的干旱时间相近。",
+          "notes": [
+            "by 925 CE 表示到公元925年时已经停止；lines up with 表示时间相吻合。",
+            "时间吻合支持进一步比较，但单靠时间接近不能证明因果。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We learned that there were many long droughts in the region in the late 800s and early 900s. Not long after this, the Maya stopped building temples and monuments. Historians and archaeologists know from studying Long Count dates that the Classic Maya political system had collapsed by 950. This was 8 years after the end of the 13-year drought we found.",
+          "cn": "我们发现，这个地区在9世纪末和10世纪初出现了许多长期干旱。此后不久，玛雅人停止建造神庙和纪念碑。历史学家和考古学家研究长纪历日期后得知，古典玛雅政治体系到公元950年时已经崩溃。这比我们发现的13年干旱结束晚了8年。",
+          "notes": [
+            "Not long after 和 8 years after 都描述时间先后，不自动说明因果。",
+            "作者把石笋中的干旱记录和历史学家的政治变化记录相互对照。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The Maya had many strategies to deal with drought, like water wells and canals. But we think repeated long droughts were serious enough to cause crop failure and hunger. The droughts may also have led to conflict and disease, bringing political instability.",
+          "cn": "玛雅人有许多应对干旱的方法，例如水井和运河。但我们认为，反复出现的长期干旱可能严重到造成庄稼歉收和饥饿。干旱也可能引发冲突和疾病，带来政治不稳定。",
+          "notes": [
+            "But 转折到作者的推测；may also have led to 表示可能造成，并非已证实的直接结果。",
+            "作者承认玛雅人曾采取应对措施，讨论的是反复干旱仍可能带来的压力。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Studying the stalagmite gave us a natural record of droughts that happened in the 800s and 900s. Major political changes in the Maya civilization happened around the same time. This shows that our scientific evidence supports what historians already believed.",
+          "cn": "研究石笋为我们提供了一份自然记录，显示公元9世纪和10世纪曾发生干旱。玛雅文明的重大政治变化也发生在大致相同的时期。这说明科学证据支持了历史学家已有的认识。",
+          "notes": [
+            "around the same time 表示大致同期；支持某种解释不等于证明干旱是唯一原因。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "In school, science and history are often taught as separate subjects. But when we use them together, they can help us learn even more. Scientists can study rocks, tree rings, ice, or even old bones to understand what life was like long ago. What part of history interests you most? How could you use science to learn more about it?",
+          "cn": "在学校里，科学和历史常常分开教学。但把它们结合起来，能帮助我们学到更多。科学家可以研究岩石、树木年轮、冰，甚至古老的骨骼，了解很久以前的生活是什么样子。你对历史的哪一部分最感兴趣？你能怎样用科学来进一步了解它？",
+          "notes": [
+            "But 引出跨学科的好处；rocks、tree rings、ice、bones 是可研究的自然记录。",
+            "最后两个问题邀请读者提出自己的历史问题和证据计划。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "从墨西哥尤卡坦半岛洞穴地面收集自然断裂的石笋",
+        "hint": "原文说石笋自然断裂后被收集，以保护洞穴环境。"
+      },
+      {
+        "id": "m2",
+        "text": "用铀、钍同位素推算石笋年代，并在显微镜下数方解石层",
+        "hint": "先确定石笋年龄，再把薄层作为逐年线索。"
+      },
+      {
+        "id": "m3",
+        "text": "测量石笋层中的氧同位素，寻找干旱线索",
+        "hint": "氧同位素帮助估计形成时的湿润或干燥情况。"
+      },
+      {
+        "id": "m4",
+        "text": "连续一年每月测雨水、收集滴水，检验同位素与季节是否相符",
+        "hint": "这一步用实际雨季、旱季变化来检查指标。"
+      },
+      {
+        "id": "m5",
+        "text": "把气候记录与纪念碑上的长纪历日期比较",
+        "hint": "最后将洞穴中的自然记录与人类历史资料对照。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "图 1A 中，研究者怎样取得研究用的那根石笋？",
+        "options": [
+          "石笋自然断裂后，从洞穴地面收集",
+          "用锤子把完整石笋敲断",
+          "从地面往洞顶钻出石笋",
+          "从另一根石笋上切下一半"
+        ],
+        "answer": 0,
+        "why": "图注说研究的石笋自然断裂后被收集；作者说明这种做法最能保护洞穴环境。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "图 2 中最长的一次干旱持续多久，大约发生在什么时候？",
+        "options": [
+          "4年，约公元894年开始",
+          "7年，约公元1000年",
+          "13年，公元929年至942年",
+          "6年，约公元900年开始"
+        ],
+        "answer": 2,
+        "why": "图中最长的阴影段标着13；原文结果说明这次干旱从929年到942年。",
+        "evidence": "results-4"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "Each layer in the studied stalagmite represents one year.",
+        "cn": "研究的石笋中每一层代表一年。",
+        "answer": true,
+        "why": "结果部分直接说明每层代表一年。",
+        "evidence": "results-2"
+      },
+      {
+        "id": "tf2",
+        "statement": "The study proves that drought alone caused the Maya political system to collapse.",
+        "cn": "这项研究证明，单靠干旱就造成了玛雅政治体系崩溃。",
+        "answer": false,
+        "why": "作者提出干旱可能推动变化，但证据显示时间上的关联，不能证明它是唯一原因。",
+        "evidence": "abstract-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The researchers reported eight droughts that each lasted at least three consecutive years.",
+        "cn": "研究者报告了八次每次至少连续三年的干旱。",
+        "answer": true,
+        "why": "氧同位素测量显示八次持续三年或更久的极端干旱。",
+        "evidence": "results-4"
+      },
+      {
+        "id": "tf4",
+        "statement": "The Maya used water wells and canals to deal with drought.",
+        "cn": "玛雅人曾使用水井和运河来应对干旱。",
+        "answer": true,
+        "why": "讨论部分明确提到水井和运河是玛雅人的应对策略。",
+        "evidence": "discussion-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "用自己的话解释，石笋怎样成为过去降雨的自然记录？",
+        "en": "Explain in your own words how a stalagmite can act as a natural record of past rainfall.",
+        "tip": "从洞顶滴水、方解石逐层沉积，再说氧同位素如何帮助估计干湿。",
+        "from": "Introduction · Methods · Results"
+      },
+      {
+        "cn": "科学家怎样把洞穴里的气候线索和玛雅历史记录联系起来？",
+        "en": "How did the scientists connect climate clues from a cave with records of Maya history?",
+        "tip": "提到石笋氧同位素、长纪历日期，以及纪念碑建造时间。",
+        "from": "Methods · Results"
+      },
+      {
+        "cn": "为什么不能说干旱已经被证明是玛雅城市变化的唯一原因？",
+        "en": "Why can’t we say drought has been proven to be the only cause of changes in Maya cities?",
+        "tip": "区分时间上相近的证据和直接因果；留意 may、might 这些词。",
+        "from": "Abstract · Introduction · Discussion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

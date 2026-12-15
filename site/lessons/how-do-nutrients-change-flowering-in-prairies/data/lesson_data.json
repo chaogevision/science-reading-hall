@@ -1,0 +1,588 @@
+{
+  "meta": {
+    "brandCn": "草原花期观察手账",
+    "brandEn": "Prairie Flowering Field Notes",
+    "eyebrow": "ENVIRONMENTAL SCIENCE JOURNAL FOR TEENS · SEPTEMBER 2017",
+    "title": "How do nutrients change flowering in prairies?",
+    "titleCn": "养分会怎样改变<br>草原的[[hl|花期分布]]？",
+    "subtitleCn": "比较不同养分的样方，看看通常在春末和秋天开花的植物各占了多少地方。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两名孩子和研究者在高草草原的样方边俯身观察，木桩和细绳围出长着野花的一块草地。",
+    "heroSticker": "Prairie · 观察植物",
+    "heroPeekFigureId": "fig4",
+    "heroPeekLabel": "打开高草草原的花期比较图",
+    "paperSource": "Biederman et al. (2017), PLOS ONE",
+    "source": "Environmental Science Journal for Teens — September 2017",
+    "footerSource": "Lori Biederman, Brent Mortensen, Philip Fay, Nicole Hagenah, Johannes Knops, Kimberly La Pierre, Ramesh Laungani, Eric Lind, Rebecca McCulley, Sally Power, Eric Seabloom and Pedro Tognetti · How do nutrients change flowering in prairies? · Science Journal for Kids and Teens (2017-09)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "草原花期小研究员",
+    "certificateCourse": "《养分会怎样改变草原的花期分布？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Lori Biederman, Brent Mortensen, Philip Fay, Nicole Hagenah, Johannes Knops, Kimberly La Pierre, Ramesh Laungani, Eric Lind, Rebecca McCulley, Sally Power, Eric Seabloom and Pedro Tognetti",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-do-nutrients-change-flowering-in-prairies/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2019/09/flowers_article.pdf",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0178440",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "农田的肥料到了草原，会发生什么？",
+      "en": "Imagine a farm next to a [[prairie|prairie]], a wide area where grasses and other wild plants grow. Farmers sometimes add [[fertilizer|fertilizer]] to help their crops grow. Rain or wind can carry some of those extra nutrients past the edge of the farm. What happens when they reach wild plants? A group of scientists set up a test. They marked out square areas of prairie. Each square was a study [[plot|plot]]. They added different nutrients to some plots and left a [[control|control]] plot without added fertilizer. They also measured the [[relative-cover|relative cover]] of each kind of plant, or its share of the plant cover. That gave the team a way to compare the plots.",
+      "cn": "想象一块农田旁边就是草原，那里长着一大片草和别的野生植物。农民有时会施肥，帮助农作物生长。雨水或风可能把一部分养分带出农田。那些养分到达野生植物生长的地方，会发生什么？研究者在草原上划出一个个方形样方，在一些地方加入不同的养分，另留一个样方不加肥，作对照。他们还记录每类植物占全部植物覆盖的多大份额，也就是相对盖度。这样就能比较各个样方。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "记录哪种植物占多大地方",
+      "en": "Walk through a prairie in your mind. Some plants usually flower in May or June. The team calls them [[early-season|early-season]] plants. Others usually flower in September or October. These are [[late-season|late-season]] plants in this study. The number of different kinds gives us one way to describe [[biodiversity|biodiversity]]. A [[native-species|native species]] grows naturally in the region. An [[exotic-species|exotic species]] was brought there from somewhere else. The scientists measured how much plant cover came from each kind. Then they used books about local plants to find out which months each kind usually flowered. Putting those two pieces of information together helped them compare the seasons across different plots.",
+      "cn": "在脑海里走过一片草原。有些植物通常在五月或六月开花，研究者把它们叫作生长季早期开花的植物。另一些通常在九月或十月开花，在这项研究里属于生长季晚期开花的植物。生物的种类多少是衡量生物多样性的一种办法。原生物种在当地自然生长，外来物种则由人从别处带到这里。研究者测量各类植物占植被的多少，再查当地的植物志，了解每类植物通常在哪几个月开花。把这两份资料合起来，就可以比较不同样方的开花季节分布。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "加氮后，哪几个月的变化更明显？",
+      "en": "The clearest change appeared in tall-grass prairie. After nitrogen was added, more of the plant cover came from species that usually flower in May and June. Less came from species that usually flower in September and October. Imagine a class with more children who have spring birthdays. The group has changed even though nobody has changed their own birthday. In a similar way, the scientists studied a change in which plants took up space. They did not track the day that every plant opened its first flower. If fewer plants usually flower in fall, how might that affect animals that look for food late in the year?",
+      "cn": "高草草原的变化最明显。加氮后，通常在五月、六月开花的物种占了更多地方，通常在九月、十月开花的物种占的份额变小了。想象一个班里，春天过生日的同学变多了。班级成员的构成变了，每个人自己的生日还在原来那天。这项研究比较的也是哪些植物占了更多地方，并没有逐株去记第一朵花开在哪一天。通常在秋天开花的植物变少，可能会怎样影响秋天还要找食物的动物？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "prairie",
+      "word": "prairie",
+      "ipa": "/ˈpreri/",
+      "cn": "（北美）草原",
+      "gloss": "a large open area where grasses and other wild plants grow",
+      "glossCn": "北美的开阔草地，以禾草为主，也长着其他野生植物。",
+      "analogy": "像一片望过去以草和野花为主的开阔地。",
+      "scene": "scene1",
+      "x": 16.5,
+      "y": 17.4,
+      "ax": 15.8,
+      "ay": 35.55,
+      "forms": [
+        "prairies"
+      ]
+    },
+    {
+      "id": "fertilizer",
+      "word": "fertilizer",
+      "ipa": "/ˈfɜrtəlaɪzər/",
+      "cn": "肥料",
+      "gloss": "a material added to help plants get nutrients and grow",
+      "glossCn": "补充植物所需养分的物质，可以含氮、磷、钾等。",
+      "analogy": "像给土壤补上一份植物能用的养分。",
+      "scene": "scene1",
+      "x": 83.5,
+      "y": 53.2,
+      "ax": 84.8,
+      "ay": 26.7,
+      "forms": [
+        "fertilizers",
+        "fertiliser",
+        "fertilisers"
+      ]
+    },
+    {
+      "id": "plot",
+      "word": "plot",
+      "ipa": "/plɑt/",
+      "cn": "样方",
+      "gloss": "a marked piece of land used for a study",
+      "glossCn": "研究中划出来的一小块地，人们可以比较不同样方里的植物。",
+      "analogy": "像用绳子圈出一格草地，再调查这一格里有什么。",
+      "scene": "scene1",
+      "x": 50,
+      "y": 17.4,
+      "ax": 50.3,
+      "ay": 42.3,
+      "forms": [
+        "plots"
+      ]
+    },
+    {
+      "id": "control",
+      "word": "control",
+      "ipa": "/kənˈtroʊl/",
+      "cn": "对照样方",
+      "gloss": "a plot kept without the treatment for comparison",
+      "glossCn": "留作比较的一组样方。这次的对照样方没有另外加肥。",
+      "analogy": "像比较加不同调味料的菜时留下一份原味的。 插图用空量杯标示对照，实验时要用处理记录辨认各组样方。",
+      "scene": "scene1",
+      "x": 16.5,
+      "y": 56,
+      "ax": 17.8,
+      "ay": 78.6,
+      "forms": [
+        "controls",
+        "control plot",
+        "control plots",
+        "scientific control"
+      ]
+    },
+    {
+      "id": "relative-cover",
+      "word": "relative cover",
+      "ipa": "/ˈrelətɪv ˈkʌvər/",
+      "cn": "相对盖度",
+      "gloss": "a species’ share of the total plant cover in an area",
+      "glossCn": "把某一种植物的盖度和所有植物的盖度总和相比，得到它的份额。",
+      "analogy": "像在俯视图里量出每种植物的覆盖面积，再看其中一种占总盖度的几成。",
+      "scene": "scene1",
+      "x": 50.5,
+      "y": 75,
+      "ax": 77,
+      "ay": 77.3,
+      "forms": []
+    },
+    {
+      "id": "early-season",
+      "word": "early-season",
+      "ipa": "/ˈɜrli ˌsiːzən/",
+      "cn": "生长季早期的",
+      "gloss": "happening near the beginning of the growing season",
+      "glossCn": "这里说的是通常在生长季早期开花的植物，研究用五月和六月来表示。",
+      "analogy": "像春末的草地上先开放的那批花。",
+      "scene": "scene2",
+      "x": 16.4,
+      "y": 52.7,
+      "ax": 5.5,
+      "ay": 26.3,
+      "forms": [
+        "early-season plants",
+        "early season"
+      ]
+    },
+    {
+      "id": "late-season",
+      "word": "late-season",
+      "ipa": "/ˈleɪt ˌsiːzən/",
+      "cn": "生长季晚期的",
+      "gloss": "happening near the end of the growing season",
+      "glossCn": "这里说的是通常在生长季晚期开花的植物，研究用九月和十月来表示。",
+      "analogy": "像入秋后才开的一簇簇野花。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 30.7,
+      "ax": 50.8,
+      "ay": 3.5,
+      "forms": [
+        "late-season plants",
+        "late season"
+      ]
+    },
+    {
+      "id": "biodiversity",
+      "word": "biodiversity",
+      "ipa": "/ˌbaɪoʊdaɪˈvɜrsəti/",
+      "cn": "生物多样性",
+      "gloss": "the variety of living things in an area",
+      "glossCn": "一个地方生物有多丰富、多不相同。种类的多少是一种衡量办法。",
+      "analogy": "像同一片草地里能找到许多不同的草、花和昆虫。",
+      "scene": "scene2",
+      "x": 83.4,
+      "y": 25,
+      "ax": 67,
+      "ay": 29,
+      "forms": []
+    },
+    {
+      "id": "native-species",
+      "word": "native species",
+      "ipa": "/ˈneɪtɪv ˈspiːʃiːz/",
+      "cn": "原生物种",
+      "gloss": "a kind of living thing that naturally occurs in a region",
+      "glossCn": "在某个地区自然出现的物种。",
+      "analogy": "像原本就生长在这片草原上的大须芒草。",
+      "scene": "scene2",
+      "x": 49.4,
+      "y": 75,
+      "ax": 16.3,
+      "ay": 84.1,
+      "forms": []
+    },
+    {
+      "id": "exotic-species",
+      "word": "exotic species",
+      "ipa": "/ɪɡˈzɑtɪk ˈspiːʃiːz/",
+      "cn": "外来物种",
+      "gloss": "a kind of living thing brought to a region from somewhere else",
+      "glossCn": "被人有意或无意带到其他地区的物种。有些会在新地方快速扩张。",
+      "analogy": "像来自别处的植物种子随物品到了新地区，在那里发芽长大。",
+      "scene": "scene2",
+      "x": 83.4,
+      "y": 75,
+      "ax": 67.5,
+      "ay": 80,
+      "forms": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "怎样比较草原样方",
+      "subtitle": "找出加肥的材料、没有加肥的对照样方，以及观察植物覆盖的方格。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "prairie",
+        "fertilizer",
+        "plot",
+        "control",
+        "relative-cover"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "草原上的花在什么时候开",
+      "subtitle": "从春末和初秋的花草看季节变化，再找找原生和外来的植物。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "early-season",
+        "late-season",
+        "biodiversity",
+        "native-species",
+        "exotic-species"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/tall-grass-prairie.jpg",
+      "title": "美国中西部的原生高草草原",
+      "caption": "Figure 1: A tall-grass prairie, a native grassland, in the Midwestern United States.",
+      "captionCn": "图 1 是美国中西部的一处原生高草草原，草丛里也能看到开花的植物。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/prairie-plot-treatments.png",
+      "title": "草原样方的八种处理",
+      "caption": "Figure 2: Experimental setup of our prairie study plots. The control plot was left untouched, but we added different combinations of the following nutrients to our study plots: N = Nitrogen, P= Phosphorus, K= Potassium",
+      "captionCn": "图 2 展示八种样方处理。灰格 Control 是不加肥的对照。N 是氮、P 是磷、K 是钾，其余各格表示加入一种或几种养分。实验里的钾处理也包含微量养分，原版图例用 K 简写。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig3",
+      "file": "assets/figures/scientist-measuring-cover.jpg",
+      "title": "研究者在草原样方里记录植物",
+      "caption": "Figure 3: Scientist recording each plant species and and its relative cover in a prairie plot.",
+      "captionCn": "图 3 里，研究者在草原样方记录每种植物及其相对盖度。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig4",
+      "file": "assets/figures/tall-grass-flowering-pattern.png",
+      "title": "高草草原的植物覆盖和通常开花月份",
+      "caption": "Figure 4: Percent cover of the tall-grass prairie species flowering in each month depending on whether nitrogen has been added to the soil (black) or not (gray).",
+      "captionCn": "图 4 比较不同月份预计开花的物种占总盖度的百分比。黑线代表加氮的样方，灰线代表没加氮的样方。灰线还包括加过其他养分的样方。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Farmers today apply more synthetic fertilizers to farm fields than ever before – but not all of these nutrients are used by crops: some fertilizer escapes through the air, soil, or water. Nitrogen, phosphorous, and potassium flow off farm fields when it rains, billow into the air when fields are plowed, and drift with the wind to other areas. Extra nutrients are also released to the air when people burn fossil fuels. We wanted to find out: what happens when these extra nutrients land on wild prairie ecosystems? How do its wild plants respond?",
+          "cn": "原文写作时，农民在农田里用的合成肥料比以前更多。农作物只利用了其中一部分养分。有些肥料会进入空气、土壤或水。下雨时，含氮、磷、钾的养分会被雨水冲出农田。翻地时，有些会随扬尘飘到空中，再被风带到别处。人们燃烧化石燃料，也会向空气中排放带来额外养分的物质。我们想知道，这些额外养分到了野生草原，那里原来生长的植物会怎样？",
+          "notes": [
+            "nitrogen、phosphorus、potassium 分别是氮、磷、钾。正文有时把 phosphorus 拼作 phosphorous。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Do they all just grow better? Or could there be any negative side effects? To answer these questions, we systematically added nutrients to experimental patches of prairie. We found that these added nutrients (specifically nitrogen) made early-season plants thrive while reducing the amount of late-season plants, but only in some prairie types. This change could have serious implications for the way prairie ecosystems function.",
+          "cn": "这些植物都会长得更好吗？会不会产生不利影响？为了回答问题，我们有计划地把养分加到草原样方里。我们发现，额外的养分，尤其是氮，会使早期开花的植物长得更旺，而晚期开花的植物变少。这种变化只出现在部分草原类型中，可能影响整个草原生态系统的运作。",
+          "notes": [
+            "研究说的是植物群落中的盖度份额。比较的是通常早开花或晚开花的物种占多大比例。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "All living things use nutrients to grow. Nitrogen is one of the most important ones. In fact, the majority of the air we breathe (about 80%) is nitrogen gas. But neither animals nor plants can use it directly from the air. Instead, we (and other animals) have to get nitrogen from our food, and plants get it from the soil.",
+          "cn": "所有生物都需要养分来生长，氮是很重要的一种。我们呼吸的空气大部分是氮气，约占八成。但是，动物和植物不能直接利用空气里的氮气。人和其他动物要从食物中取得氮，植物主要从土壤中获取可以利用的氮。",
+          "notes": [
+            "空气中大约有八成是氮气。植物吸收的氮通常是根可以从土壤中吸收的形态。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Human activities have caused major changes to the nitrogen cycle. Many farmers today use synthetic fertilizers on their fields to make their crops grow bigger and faster. These are made by chemically converting nitrogen gas to forms of nitrogen that plants can use. However, not all fertilizer is used just by  the crops “to which it was applied. Some of this fertilizer floats through the air, gets into the soil, or flows into water. This has unintended consequences for different ecosystems, like causing overgrowth of algae in water (which can lead to fish dying), or polluting the drinking water for humans.",
+          "cn": "人类活动使氮循环发生了很大变化。很多农民在田地里施用合成肥料，让作物长得更快、更大。制作这种肥料时，会把氮气转变成植物能够利用的含氮物质。作物只吸收其中一部分肥料，剩下的可能飘进空气、进入土壤，也可能流进水里。这样会给一些生态系统带来意外的影响，例如让水中藻类长得过多，可能导致鱼类死亡，也可能污染饮用水。",
+          "notes": [
+            "氮循环说的是氮以不同形态在空气、土壤、水和生物之间转移。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "In addition, burning fossil fuels – whether as gasoline in cars or as coal in power plants – releases excess nitrogen. These particles of nitrogen drift through the air or get caught in raindrops, falling to the earth and also acting as unintentional fertilizers.",
+          "cn": "此外，无论是汽车烧汽油，还是电厂烧煤，燃烧化石燃料都会排放额外的含氮物质。其中一部分随空气飘移，也可能被雨滴带落到地面，像无意间施了肥一样。",
+          "notes": [
+            "unintentional fertilizers 指本来没人打算在这里施肥，含氮物质却到了这里。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We centered our research on prairies, which are open grasslands in the Midwestern United States (Fig. 1). Prairies consist mainly of grasses, but other small plants also grow there. Biodiversity (the number of different species) can be quite high. Most of the plants in prairies can survive on very few nutrients.",
+          "cn": "我们研究的是美国中西部开阔的草地，也就是草原（图 1）。这里主要长禾草，也有其他较矮小的植物。草原上的物种可相当丰富。这里的大部分植物在养分很少的条件下也能生长。",
+          "notes": [
+            "biodiversity 指生物多样性，物种种数是它的一种衡量方式。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to find out:",
+          "cn": "我们想弄清下面的问题。",
+          "notes": [
+            "接下来的两句先问草原会发生什么，再把问题聚焦到开花季节。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "• What happens when these extra nutrients land on wild prairies?",
+          "cn": "这些额外的养分到了野生草原，会发生什么？",
+          "notes": [
+            "额外养分可能从农田或空气来到原本没有施肥的野生草原。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Specifically, how do additional nutrients affect when prairies flower?",
+          "cn": "具体来说，多出来的养分会怎样影响草原里植物开花的季节分布？",
+          "notes": [
+            "Specifically 用来把前面的问题说得更具体。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "We worked with a group of scientists from around the world (called the Nutrient Network) to figure out how the addition of excess nutrients changes grassland plant communities. As part of this group we all did the same experiment. At each site we created 8 types of plots (5 meters by 5 meters in size). To each plot we added different fertilizers containing nitrogen, phosphorous, potassium, or combinations of all three nutrients (Fig. 2). We also left one of these plots untouched as a scientific control, so we had a baseline from which to measure the changes that added fertilizer caused in the prairie. At each site we replicated these plots at least three times to make sure we really understood what changes were caused by the added nutrients and we were not just measuring a random effect. Then we assessed the abundance (relative cover) of each plant species growing in each of the plots (Fig. 3).",
+          "cn": "我们和世界各地参与养分网络的科学家合作，看看加入过量养分会怎样改变草原植物群落。大家用了同一套实验方案。每个地点都设了八种样方处理，样方是五米见方。不同样方加入的肥料含氮、磷、钾中的一种或几种（图 2）。我们还留了一种样方不加肥，作为科学对照，用它来比较加肥造成的变化。每个地点都把这些处理至少重复三次，以便弄清哪些变化来自额外养分，减少偶然结果的干扰。随后，我们估计各个样方里每种植物的相对盖度（图 3）。",
+          "notes": [
+            "对照样方让研究者有比较基准。原论文先在固定小方格估计各物种盖度，再用每种盖度除以全部物种盖度的总和。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Why don’t you go out and observe, and try to notice all the biodiversity around you? There are so many different species of plants and animals! With a little practice you can learn to recognize some of them. Learning what’s around you will help you to connect with nature, which is the most important step for protecting it.",
+          "cn": "不妨走到户外，观察身边的生物多样性。这里有许多不同的动植物！稍加练习，你就能认出其中一些。认识周围的生物能帮助你与自然建立联系，这对保护自然十分重要。",
+          "notes": [
+            "这是原文图 3 旁的观察提示。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "For this study we used data from 11 sites in the Midwestern United States. These sites included three different types of prairies: short-, mixed-, and tall-grass prairies. (The amount of rain determines which type of grass grows in the prairie: the more rain, the taller the grass). We determined which months in the growing season (May through October) each plant normally flowered by consulting local floras. We also noted whether each plant species we found in our plots was native to the region or originated in another part of the world (known as exotic species). Back at our computers, we did statistical analyses on the data we had collected to see how added nutrients affected when the plants in the prairie produced flowers.",
+          "cn": "这项研究用了美国中西部 11 个地点的数据，涵盖低草、混合草和高草三类草原。当地雨量会影响草原的类型，通常雨水较多的地方，草可以长得更高。我们查阅当地的植物志，确定各类植物在五月到十月的生长季里，通常会在哪几个月开花。我们还记录样方里的每个物种是当地原生的，还是来自别的地区的外来物种。回到电脑前，我们分析收集到的数据，看增加养分会怎样改变草原里开花植物的季节分布。",
+          "notes": [
+            "研究把实地测得的相对盖度和植物志中记录的通常花期结合起来，用于比较整个植物群落。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": "fig4",
+      "paras": [
+        {
+          "en": "In one of the prairie types, the tall-grass prairie, we found that adding more nitrogen caused plants that flower in the spring (May and June) to flourish (Fig. 4). This allowed them to cover a greater area than usual. Moreover, nitrogen also decreased the relative cover of plants that flower in September and October. This pattern happened mainly because the plants that flowered early in the season (mainly exotic grasses) grew enthusiastically with all the excess nutrients and invaded the plots, leaving little room for the late-season grasses (some of them native species) to grow.",
+          "cn": "在高草草原里，我们发现，加氮后通常在五月、六月开花的植物长得更旺，占的面积比以往更大（图 4）。通常在九月、十月开花的植物，相对盖度则降低了。原文解释说，许多生长季早期开花的植物，主要是外来的禾草，利用额外养分扩张，挤占了晚期开花的禾草的生长空间，其中一些晚期开花的禾草是原生物种。",
+          "notes": [
+            "图 4 比较的是一群植物中不同花期物种的盖度。作者把早期开花的外来禾草扩张作为解释。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We think that the tall-grass prairie ecosystems are particularly vulnerable to nutrient additions because they don’t normally have many plant species that flower in the spring. It may be that adding nitrogen creates a window of opportunity for exotic species to invade, allowing them to take advantage of less competition from native plants. Mixed- and short-grass prairies have many native plant species that flower during the spring, which might make them more resistant to invasion from exotic species even when nutrients are added, because these early-season native plants can use the fertilizers and also crowd out the exotic species.",
+          "cn": "我们认为，高草草原特别容易受额外养分影响，因为那里原本很少有物种在春季开花。加氮可能给外来物种提供扩张的机会，因为它们遇到的原生植物竞争较少。混合草和低草草原有很多春季开花的原生植物。即使多了养分，这些草原也可能较能抵抗外来物种扩张，因为早期开花的原生植物也会利用肥料，占据生长空间。",
+          "notes": [
+            "it may be 和 might 表示可能。研究者用竞争差异来解释三类草原的结果。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The shifts in flowering we find in tall-grass prairie plant communities with added nitrogen could have serious ecological effects: animals and insects that rely on late-season prairie plants for food would find less of it and will have a harder making it through the winter. More early-season growth might cause plants to use up more water stored in the soil, leaving them vulnerable if rains don’t come later. Shifting when plants flower and die may also affect the timing and intensity of fires.",
+          "cn": "高草草原加氮后，开花植物在季节里的分布变化，可能带来重要的生态影响。以晚季草原植物为食的动物和昆虫，届时可能更难找到食物，过冬也更困难。生长季早期植物长得更多时，可能提前用掉土里更多的水。如果后来雨水没来得及补上，植物就更容易缺水。开花和枯死的时间发生变化，也可能影响火灾发生的时机和强度。",
+          "notes": [
+            "食物、水分和火灾都是作者在讨论中提出的可能后果。本文实验量化的是植物盖度与花期分布。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Though synthetic fertilizers can help crops grow bigger and faster, the nutrients in these fertilizers can escape into the air, soil, and water, where they can have undesirable effects in many different ecosystems. To prevent this, we can support organic farmers who don’t use synthetic fertilizers on their fields by buying their organic produce whenever possible. At home, we can use less fertilizer in our gardens. Finally, we can observe and document how nutrient addition changes ecosystems – the more we understand about the unintended consequences of nutrients on different ecosystems, the more we will be able to mobilize support to prevent negative side effects of nutrient overdose in the first place.",
+          "cn": "合成肥料虽然能让农作物长得更快、更大，其中的养分却可能进入空气、土壤和水，给不同生态系统带来不良影响。原文建议，有条件时可以购买有机农产品，支持种植时采用其他养分管理办法的农民。在家里，我们可以减少花园里的施肥。还可以观察和记录增加养分后生态系统怎样变化。越了解过量养分带来的意外影响，就越容易争取大家一起预防这些问题。",
+          "notes": [
+            "这是作者根据研究提出的日常建议。记录植物的种类、盖度和日期，可以帮助比较一处地方随时间的变化。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "选出高草、混合草和低草草原的研究地点",
+        "hint": "先确定要比较哪些草原，再在各地用同一套实验方案。"
+      },
+      {
+        "id": "m2",
+        "text": "在各地设置样方，留出不加肥的对照",
+        "hint": "用对照样方和添加不同养分的其他样方比较。"
+      },
+      {
+        "id": "m3",
+        "text": "在同一地点把各项处理重复至少三次",
+        "hint": "比较几次同样的处理，可以减少碰巧选到一块特殊草地的影响。"
+      },
+      {
+        "id": "m4",
+        "text": "记录各物种的盖度，并查植物志找通常开花的月份",
+        "hint": "要知道有哪些植物占多大地方，也要知道哪些月份通常会开花。"
+      },
+      {
+        "id": "m5",
+        "text": "比较不同处理下，各个月份预计开花物种的相对盖度",
+        "hint": "把加氮和没加氮的样方分开，再看早期和晚期物种的盖度变化。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig3",
+        "q": "图 3 的白色方框圈出一块草地。研究者在这种方框里记录什么？",
+        "options": [
+          "草原上今天落了多少雨",
+          "附近有多少只访花的鸟",
+          "每种植物是什么，以及它们分别盖住了多大面积",
+          "每一株植物第一朵花开放的准确日期"
+        ],
+        "answer": 2,
+        "why": "研究者先观察白框内有哪些植物，再估计每个物种的盖度，用来算相对盖度。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig4",
+        "q": "在高草草原里，加氮的黑线和不加氮的灰线相比，哪种说法符合图？",
+        "options": [
+          "五月和六月黑线较低，九月和十月黑线较高",
+          "五月和六月黑线较高，九月和十月黑线较低",
+          "三种草原的黑线在所有月份都较高",
+          "两条线表示每株植物第一次开花的日期"
+        ],
+        "answer": 1,
+        "why": "纵轴是通常在各月开花的物种占总盖度的百分比。高草草原加氮后，早季物种的份额增大，晚季物种的份额减小。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The researchers kept some plots without added fertilizer so they could compare the treatments.",
+        "cn": "研究者留了一些样方不加肥，用于比较各种处理。",
+        "answer": true,
+        "why": "不加肥的样方是对照。研究者可以把它和加了不同养分的样方比较。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "The study showed that each plant started flowering earlier after nitrogen was added.",
+        "cn": "这项研究表明，加氮后每一株植物都提前开花。",
+        "answer": false,
+        "why": "研究量的是各种植物的盖度，再用植物志里的通常花期来分组。图表反映的是植物群落的组成发生变化。",
+        "evidence": "methods-2"
+      },
+      {
+        "id": "tf3",
+        "statement": "After nitrogen was added, tall-grass prairie had more cover from species that usually flower in May and June.",
+        "cn": "加氮后，高草草原里通常在五月、六月开花的植物占了更多盖度。",
+        "answer": true,
+        "why": "图 4 中，五月、六月的黑线上两个点比灰线的点更高。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf4",
+        "statement": "The researchers measured how many animals survived the winter in the fertilized plots.",
+        "cn": "研究者测量了加肥样方中有多少动物活过冬天。",
+        "answer": false,
+        "why": "研究者调查植物盖度并分析花期。动物能否获得足够的晚季食物，是作者讨论的一个可能影响。",
+        "evidence": "discussion-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "如果有人说所有样方都该加肥，你怎样用图 2 解释为什么要留一个样方不加？",
+        "en": "Use Figure 2 to explain why the team needed a plot that did not get extra fertilizer.",
+        "tip": "先说其他样方加了什么，再说对照给大家提供了怎样的参照。",
+        "from": "Methods · Control plot"
+      },
+      {
+        "cn": "怎样给同学讲清楚，五月、六月常开花的植物占地更多，和一株植物提前开花有什么区别？",
+        "en": "Explain the difference between having more plants that usually flower early and seeing one plant flower earlier than usual.",
+        "tip": "可以借用生日的例子。想想植物志提供一项什么资料，研究者在样方里又另外量了什么。",
+        "from": "Methods / Results · Cover and flowering"
+      },
+      {
+        "cn": "如果通常在秋天开花的植物变少，哪种生物的食物可能受到影响？你会观察什么来检验这个想法？",
+        "en": "If plants that usually flower in autumn take up less space, which animals could be affected, and what could you observe to test your idea?",
+        "tip": "可以看看哪类昆虫会在秋天访花，再比较加肥和对照样方中这些昆虫的访问情况。",
+        "from": "Discussion · Possible effects"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

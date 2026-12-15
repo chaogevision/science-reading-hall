@@ -1,0 +1,642 @@
+{
+  "meta": {
+    "brandCn": "鲨鱼睡眠观察手账",
+    "brandEn": "Shark Sleep Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · OCTOBER 2022",
+    "title": "Why do sharks sleep?",
+    "titleCn": "鲨鱼为什么要[[hl|睡觉]]？",
+    "subtitleCn": "跟着研究人员观察七条真阴影绒毛鲨。从身体姿势和耗氧记录里找线索，看看它们睡着时怎样节省能量。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "一条有棋盘状斑纹的真阴影绒毛鲨躺在海底，两位潜水员从上方观察。",
+    "heroSticker": "Shark Sleep · 水下观察",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "看原版鲨鱼观察照片",
+    "paperSource": "Kelly et al. (2022), Biology Letters",
+    "source": "Science Journal for Kids and Teens — October 2022, lower reading level",
+    "footerSource": "Michael L. Kelly, Selwyn P. Collins, John A. Lesku, and others · Why do sharks sleep? · Science Journal for Kids and Teens (2022-11)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "鲨鱼睡眠小侦探",
+    "certificateCourse": "《鲨鱼为什么要睡觉？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Michael L. Kelly, Selwyn P. Collins, John A. Lesku, and others",
+    "associateEditors": "Miranda Wilson and Fiona Firth",
+    "researchAuthors": "Michael L. Kelly, Selwyn P. Collins, John A. Lesku, Jan M. Hemmi, Shaun P. Collin, and Craig A. Radford",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/why-do-sharks-sleep/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2022/11/shark_sleep_article_lower_level.pdf",
+    "paperUrl": "https://doi.org/10.1098/rsbl.2021.0259",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "平躺在海底的鲨鱼睡着了吗？",
+      "en": "Imagine looking at a rocky seabed in New Zealand. A spotted [[draughtsboard-shark|draughtsboard shark]] lies still near a rock. Its dark patches make it look as if it is wearing a checkerboard. This kind of shark is [[nocturnal|nocturnal]], which means it is usually more active at night. How could you tell if one is [[sleeping|sleeping]]? One shark may be [[swimming|swimming]] just above the bottom. Another may be [[resting|resting]], with its fins holding its body a little above the sand. A shark that has settled flat might be sleeping, even with its eyes open. Researchers watched this species over a whole day to see which clues helped them understand shark sleep.",
+      "cn": "想象你正看着新西兰沿岸的岩石海底。一条真阴影绒毛鲨一动不动地待在岩石旁，身上的深色斑块看起来有点像棋盘。这种鲨鱼是夜行性的，通常在夜里更活跃。怎样才能看出它睡着了？一条可能正贴着海底游动，另一条可能用鳍撑起身体，在沙地上歇一会儿。还有一条平躺着，眼睛虽然睁开，也可能正在睡觉。研究人员观察了这种鲨鱼一整天，想弄清哪些线索能帮他们判断鲨鱼的睡眠。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "从水里的氧气找线索",
+      "en": "Seven sharks took part in the study. Each swam in a special [[chamber|chamber]] where the researchers could watch and record it. A [[sensor|sensor]] measured how much [[oxygen|oxygen]] was in the water, and the team tracked how fast that amount fell. This helped them estimate the shark’s [[metabolic-rate|metabolic rate]], or how fast it was using energy. The team also recorded each shark’s [[body-position|body position]] and whether its eyes were open. They filmed twelve hours in light and twelve hours in darkness. In this study, a shark that stayed still for more than five minutes was counted as sleeping. Using a timer, a camera, and oxygen readings gave the team different ways to compare what the sharks were doing.",
+      "cn": "七条鲨鱼参加了这项研究。每条鲨鱼都在一个特殊的观察舱里游动，研究人员在那里观察并记录它的行为。传感器测量水中有多少氧气，团队再追踪氧气减少得有多快。这能帮助他们估算鲨鱼的代谢率，也就是鲨鱼消耗能量的快慢。他们还记下每条鲨鱼的身体姿势和眼睛是否睁开。录像包含十二小时有光照和十二小时无光照的时段。这项研究把静止超过五分钟的记录归为睡眠。有了计时、录像和氧气数据，团队可以从不同方面比较鲨鱼的活动状态。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "睁着眼，也可能正在睡",
+      "en": "The sharks were more active at night. Their [[metabolic-rate|metabolic rate]] was highest during swimming and lower when they were [[sleeping|sleeping]]. They often lay flat when asleep. The shark’s [[body-position|body position]] gave a better clue than its eyes. At night, the sharks sometimes slept with their eyes open. What about daytime swimming? Figure 3 says there were no data for that part of the comparison. This means the researchers had no qualifying measurements to plot for it. Taking several clues together helped the team study how these sharks save energy during sleep. They would also like to learn more about what happens inside a shark’s brain as it sleeps.",
+      "cn": "这些鲨鱼在夜间更活跃。游泳时，它们的代谢率最高；睡觉时，代谢率较低。它们睡着时往往平躺，身体姿势比眼睛是否睁开更能提供线索。夜里，它们有时会睁着眼睡。白天游泳的情况呢？图 3 标着“无数据”，研究人员没有可用来画出那根柱子的合格记录。把几种线索放在一起，团队就能研究这种鲨鱼睡觉时怎样节省能量。他们还想知道，鲨鱼睡觉时大脑里会发生什么。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "draughtsboard-shark",
+      "word": "draughtsboard shark",
+      "ipa": "/ˈdræftsˌbɔrd ʃɑrk/",
+      "cn": "真阴影绒毛鲨",
+      "gloss": "a bottom-dwelling shark with dark, checkerboard-like patches",
+      "glossCn": "研究观察的是一种生活在新西兰附近海域的鲨鱼。它身上有深色斑块，原论文把学名写作 Cephaloscyllium isabellum。",
+      "analogy": "像披着一件有深浅方块的外套，伏在岩石间时容易和背景融在一起。",
+      "scene": "scene1",
+      "x": 22,
+      "y": 8,
+      "ax": 23,
+      "ay": 36,
+      "forms": [
+        "draughtsboard sharks"
+      ]
+    },
+    {
+      "id": "nocturnal",
+      "word": "nocturnal",
+      "ipa": "/nɑkˈtɝnəl/",
+      "cn": "夜行性的",
+      "gloss": "usually more active at night than during the day",
+      "glossCn": "夜间比较活跃的。研究中的这种鲨鱼在黑暗时段更活跃。",
+      "analogy": "像把主要活动时段安排在太阳落山以后。",
+      "scene": "scene1",
+      "x": 64,
+      "y": 10,
+      "ax": 83,
+      "ay": 7,
+      "forms": []
+    },
+    {
+      "id": "swimming",
+      "word": "swimming",
+      "ipa": "/ˈswɪmɪŋ/",
+      "cn": "游泳",
+      "gloss": "moving actively through water",
+      "glossCn": "主动在水里移动。研究比较了游泳、静止休息和睡眠三种状态的代谢率。",
+      "analogy": "像一边摆动身体，一边从水里向前滑过去。",
+      "scene": "scene1",
+      "x": 83,
+      "y": 49,
+      "ax": 65,
+      "ay": 36,
+      "forms": [
+        "swam",
+        "swim"
+      ]
+    },
+    {
+      "id": "resting",
+      "word": "resting",
+      "ipa": "/ˈrɛstɪŋ/",
+      "cn": "休息",
+      "gloss": "being still for a short time, as recorded in this study",
+      "glossCn": "在这项研究的记录里，短时间不游动的状态归为休息。休息时有时会用胸鳍撑起身体。",
+      "analogy": "像在走了一段路之后停下来歇一歇。",
+      "scene": "scene1",
+      "x": 45,
+      "y": 58,
+      "ax": 27,
+      "ay": 77,
+      "forms": [
+        "rest"
+      ]
+    },
+    {
+      "id": "sleeping",
+      "word": "sleeping",
+      "ipa": "/ˈsliːpɪŋ/",
+      "cn": "睡眠",
+      "gloss": "a state of reduced activity that can help an animal save energy",
+      "glossCn": "研究人员把静止超过五分钟的记录归为睡眠。这种鲨鱼睡觉时往往身体平躺，眼睛仍有可能睁着。",
+      "analogy": "像把声音调轻，把活动量降下来，让身体歇得更久。",
+      "scene": "scene1",
+      "x": 86,
+      "y": 89,
+      "ax": 65,
+      "ay": 76,
+      "forms": [
+        "sleep",
+        "asleep"
+      ]
+    },
+    {
+      "id": "chamber",
+      "word": "chamber",
+      "ipa": "/ˈtʃeɪmbər/",
+      "cn": "观察舱",
+      "gloss": "a special enclosed space used to watch and measure something",
+      "glossCn": "研究中的观察舱装着海水，鲨鱼可以在里面游动，研究人员可以录像并测量水里的氧气。",
+      "analogy": "像一间能看见里面的水下观察室。",
+      "scene": "scene2",
+      "x": 17,
+      "y": 13,
+      "ax": 8,
+      "ay": 34,
+      "forms": [
+        "chambers"
+      ]
+    },
+    {
+      "id": "sensor",
+      "word": "sensor",
+      "ipa": "/ˈsɛnsər/",
+      "cn": "传感器",
+      "gloss": "a device that detects or measures a feature such as oxygen level",
+      "glossCn": "能探测和记录信息的小装置。这里的传感器测量水里的氧气含量。",
+      "analogy": "像一双能读出水中氧气变化的仪器眼睛。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 13,
+      "ax": 56,
+      "ay": 35,
+      "forms": [
+        "sensors"
+      ]
+    },
+    {
+      "id": "oxygen",
+      "word": "oxygen",
+      "ipa": "/ˈɑksɪdʒən/",
+      "cn": "氧气",
+      "gloss": "a gas that animals use when they breathe, including oxygen dissolved in water",
+      "glossCn": "很多动物呼吸时需要的气体。鲨鱼通过鳃利用溶解在海水中的氧。",
+      "analogy": "像看不见的原料，动物用它来帮助身体从食物中获得能量。",
+      "scene": "scene2",
+      "x": 83,
+      "y": 13,
+      "ax": 92,
+      "ay": 34,
+      "forms": []
+    },
+    {
+      "id": "metabolic-rate",
+      "word": "metabolic rate",
+      "ipa": "/ˌmɛtəˈbɑlɪk reɪt/",
+      "cn": "代谢率",
+      "gloss": "how fast a living thing uses energy",
+      "glossCn": "生物在一定时间内消耗能量的多少。这项研究根据耗氧速度估算代谢率。",
+      "analogy": "像看灯开一小时会用掉多少电，用得越多，消耗速度越快。",
+      "scene": "scene2",
+      "x": 38,
+      "y": 57,
+      "ax": 19,
+      "ay": 78,
+      "forms": [
+        "metabolic rates"
+      ]
+    },
+    {
+      "id": "body-position",
+      "word": "body position",
+      "ipa": "/ˈbɑdi pəˈzɪʃən/",
+      "cn": "身体姿势",
+      "gloss": "how the body is held, such as raised up or lying flat",
+      "glossCn": "研究人员观察这类鲨鱼是用鳍撑起身体，还是把身体平放在舱底。",
+      "analogy": "像同一个人可以撑着手坐起来，也可以把身体放平躺下。",
+      "scene": "scene2",
+      "x": 74,
+      "y": 55,
+      "ax": 76,
+      "ay": 86,
+      "forms": [
+        "body positions"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "同一种鲨鱼的三种状态",
+      "subtitle": "认出棋盘状斑纹，再看月光下鲨鱼怎样游动、用胸鳍撑起身体和伏在海底。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "draughtsboard-shark",
+        "nocturnal",
+        "swimming",
+        "resting",
+        "sleeping"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "研究室里怎样记录？",
+      "subtitle": "找一找观察舱、氧气探头和姿势对照。仪表上的柱形是教学示意，原版结果见图 3。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "chamber",
+        "sensor",
+        "oxygen",
+        "metabolic-rate",
+        "body-position"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/respirometry-chamber.jpg",
+      "title": "图 1 · 观察舱里的真阴影绒毛鲨",
+      "caption": "Figure 1: We put draughtsboard sharks inside special chambers to observe their breathing.",
+      "captionCn": "研究人员把真阴影绒毛鲨放进专用观察舱，观察它们的呼吸。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/shark-posture-and-eyes.png",
+      "title": "图 2 · 身体姿势和眼睛状态",
+      "caption": "Figure 2: The sharks showed different kinds of behavior.",
+      "captionCn": "上排画出用鳍撑起身体和平躺两种姿势。下排分别画了睁眼和闭眼。研究人员用录像记录这些线索。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig3",
+      "file": "assets/figures/metabolic-rate-by-activity.png",
+      "title": "图 3 · 游泳、休息和睡觉时的代谢率",
+      "caption": "Figure 3: Metabolic rate for each activity during the day and at night.",
+      "captionCn": "橙色表示白天，紫色表示夜间。图中用柱子高低比较不同活动的代谢率。白天游泳处标着“无数据”。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "We all know how it feels when we have not had enough sleep. You might feel tired or have trouble concentrating. You might even be grumpy or irritable. Even though sleep is important to our daily lives, it is still a bit of a mystery. Why do we sleep and how did sleep evolve? Scientists have started researching sleep in other animals to find out.",
+          "cn": "我们都知道没睡够是什么感觉。你可能会累，或者很难集中注意力，有时还会变得容易发脾气。睡眠对日常生活很重要，它的许多地方仍然是个谜。我们为什么需要睡眠，睡眠又是怎样演化出来的？科学家已经开始研究其他动物的睡眠，希望找到答案。",
+          "notes": [
+            "Even though 引出一个反差。睡眠对我们很重要，科学家却还有一些关于睡眠的问题要解开。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Sharks are hundreds of millions of years old. They are the oldest living group of vertebrates with jaws! We think sharks could help us figure out how sleep evolved. Only one study has looked at sleep in sharks. We wanted to change this!",
+          "cn": "鲨鱼的演化历史已有数亿年。它们属于现存有颌脊椎动物中最古老的类群。我们认为，鲨鱼可以帮助我们了解睡眠的演化。此前只有一项研究关注鲨鱼的睡眠，我们想继续寻找证据！",
+          "notes": [
+            "oldest living group 指这种演化类群出现得早。figure out 表示弄明白。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We looked at the sleeping behaviors of draughtsboard sharks over 24 hours. We found out that when sharks sleep, they usually lie flat and have a lower metabolic rate. This means that sleep can be important to help conserve energy. It also helps us understand the evolution of sleep.",
+          "cn": "我们连续 24 小时观察真阴影绒毛鲨的睡眠行为。我们发现，这种鲨鱼睡觉时通常平躺，代谢率较低。这表明睡眠可以帮助节省能量，也帮助我们了解睡眠是怎样演化的。",
+          "notes": [
+            "lie flat 是身体平放的姿势，lower metabolic rate 指能量消耗较慢。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We spend about a third of our day asleep. Have you ever wondered why? Scientists think that the main reason animals sleep is to save energy. The amount of energy we use is called our metabolic rate. Our breathing slows down and our body moves less when we sleep. Our temperature also drops. All these things decrease the amount of energy we use.",
+          "cn": "我们大约有三分之一的时间在睡眠中度过。你有没有想过为什么？科学家认为，节省能量是动物睡眠的一个主要原因。我们在一定时间内使用能量的多少，叫作代谢率。睡着时，呼吸变慢，身体动得更少，体温也会下降。这些变化会减少能量消耗。",
+          "notes": [
+            "metabolic rate 是消耗能量的速率，可以想成每小时用掉多少能量。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We study sleep by looking at sleeping behaviors. We look at how the body is positioned and at any changes in metabolic rate. We know that most animals sleep. We can see sleeping behavior in our pets at home. Sometimes we can even see them dreaming! But it is hard to measure what is happening inside the body while someone is sleeping. Researchers have studied sleep in lots of animals. They have found that sleep reduces the metabolic rate in humans, cats, rats, birds, and fruit flies.",
+          "cn": "我们通过观察睡眠行为来研究睡眠，包括身体摆成什么姿势，代谢率有没有变化。我们知道大多数动物会睡觉，在家也能看到宠物表现出睡眠行为。有时，甚至能看到像是在做梦的动作。不过，要测出动物睡着时身体里面发生了什么很困难。研究人员研究过许多动物的睡眠，发现睡眠会让人类、猫、大鼠、鸟和果蝇的代谢率下降。",
+          "notes": [
+            "while someone is sleeping 指观察发生的时段。原文区分了身体外面能看到的行为和身体内部的变化。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Studies have shown that draughtsboard sharks are nocturnal. This means they look like they are sleeping during the day and are awake at night. We wanted to study draughtsboard sharks more. We recorded their sleeping behavior over 24 hours (Fig. 1). We wanted to know more about the purpose of sleep in sharks.",
+          "cn": "已有研究表明，真阴影绒毛鲨是夜行性的。它们白天看起来像在睡觉，到了夜晚则醒着。我们想进一步了解这种鲨鱼，于是连续 24 小时记录它们的睡眠行为（图 1），想弄清鲨鱼睡觉有什么作用。",
+          "notes": [
+            "nocturnal 指在夜间相对活跃，look like 表示“看起来像”。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "We collected seven draughtsboard sharks from the ocean and kept them in tanks. We moved each shark into a special chamber two days before the experiment. The special chamber allowed us to measure how much the shark was breathing. This gave them time to get used to their new environment.",
+          "cn": "我们从海里采集了七条真阴影绒毛鲨，把它们暂养在水箱里。实验开始前两天，把每条鲨鱼分别移进一个特殊的观察舱。这种观察舱可以用来测量鲨鱼呼吸时耗掉的氧气。提前搬进去也给了鲨鱼时间适应新的环境。",
+          "notes": [
+            "two days before the experiment 指提前两天。get used to 表示适应。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The chamber was large enough for a shark to swim around in. We put a sensor in the water to measure the level of oxygen. When a shark is active, it will use up more oxygen from the water. We filled the chamber with fresh water when the oxygen levels got too low. Then we would start the measurement process again.",
+          "cn": "观察舱足够大，鲨鱼可以在里面游动。我们在水里放了一个传感器，测量氧气含量。鲨鱼活动时会消耗更多水中的氧气。氧气含量过低时，我们换入新鲜海水，再开始下一轮测量。",
+          "notes": [
+            "use up 是把某种东西消耗掉。原研究的水是海水，这里的 fresh 指更换进去的新水。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We video recorded the sharks for 24 hours while they were in the chamber. They were in daylight for 12 hours and in the dark for 12 hours. We looked at three different sleeping behaviors (Fig. 2).",
+          "cn": "鲨鱼在观察舱里时，我们连续拍摄了 24 小时的视频。其中有光照 12 小时，黑暗 12 小时。我们观察了三个方面的睡眠行为（图 2）。",
+          "notes": [
+            "连续记录覆盖有光照和黑暗两个时段。后面三个编号分别列出要观察哪些线索。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. Eyes – were they open or closed?",
+          "cn": "1. 眼睛的状态。眼睛是睁开还是闭上？",
+          "notes": [
+            "原文把睁眼和闭眼分别记下来，再对照其他行为。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. Body position – were they lying flat or were they raised up on their fins?",
+          "cn": "2. 身体姿势。鲨鱼是平躺，还是用鳍把身体撑起来？",
+          "notes": [
+            "raised up on their fins 指身体由鱼鳍撑离底面。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. Level of activity – were they swimming, resting, or sleeping? Sharks were resting if they didn’t move for up to 5 minutes. Sharks were sleeping if they didn’t move for more than 5 minutes.",
+          "cn": "3. 活动状态。鲨鱼是在游泳、休息还是睡觉？静止不超过五分钟，记作休息；静止超过五分钟，记作睡眠。",
+          "notes": [
+            "up to 是“最多”，more than 是“超过”。五分钟是这项研究用来记录活动状态的分界。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We used oxygen data from our special chamber to figure out the metabolic rate of the sharks. We used special computer software to help us. This allowed us to record the metabolic rate of the sharks and their behavior every second!",
+          "cn": "我们用观察舱的氧气数据来估算鲨鱼的代谢率，并用专门的计算机软件帮助处理。这让我们能够逐秒记录鲨鱼的代谢率和行为！",
+          "notes": [
+            "oxygen data 用来估算能量消耗，录像则用于观察每个时刻的行为。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": "fig3",
+      "paras": [
+        {
+          "en": "We confirmed that sharks were more active at night. Metabolic rate was highest when they were swimming. It was lowest when they were asleep. Sharks had the same metabolic rate during the day while they were resting or sleeping. But at night, their resting metabolic rate was more like when they were swimming. (Fig. 3) This means sharks might be more “awake” than we thought.",
+          "cn": "我们确认，这些鲨鱼在夜间更活跃。游泳时的代谢率最高，睡着时最低。白天，休息和睡眠时的代谢率相近。夜里，休息时的代谢率更接近游泳时的水平（图 3）。这说明夜间仍在休息的鲨鱼，可能比我们原先猜的更清醒。",
+          "notes": [
+            "图 3 用颜色区别白天和夜间。“无数据”表示原研究在白天没有符合测量条件的游泳记录。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found that body position was the best way to see if a shark was asleep. Sharks that were asleep often had their eyes closed during the day. At night their eyes were open 38% of the time while sleeping. Sharks might close their eyes because it is bright outside, not because they are asleep.",
+          "cn": "我们发现，在这些记录里，身体姿势是判断鲨鱼是否睡着最有用的线索。白天睡着的鲨鱼常会闭眼。到了夜里，它们在睡眠时有 38% 的时间睁着眼。鲨鱼有时可能是因为周围太亮才闭眼，闭眼也可能出现在其他状态。",
+          "notes": [
+            "38% 的范围是夜间的睡眠记录。把身体姿势、静止时间和眼睛状态放在一起看，会更容易理解作者怎样判断。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "We found the first metabolic evidence of sleep in sharks. Sharks have a lower metabolic rate when they are asleep. This supports the idea that sleep is important to help save energy.",
+          "cn": "我们找到了鲨鱼睡眠的第一份代谢证据。睡着时，这种鲨鱼的代谢率下降。这支持了一个想法，睡眠有助于节省能量。",
+          "notes": [
+            "supports 表示这份数据为节省能量的解释提供了证据。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Sharks have lived for millions of years. They could help us learn more about how sleep evolved. In the future, we should look at other things like how the brain acts during sleep. This could help us learn more about how sharks and humans sleep.",
+          "cn": "鲨鱼的演化历史很长，可以帮助我们了解睡眠是怎样演化出来的。将来还可以观察其他线索，例如睡觉时大脑有哪些活动。这样可能让我们更好地理解鲨鱼和人的睡眠。",
+          "notes": [
+            "In the future 提示大脑活动是作者提出的后续研究方向。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "Sleep is important to our lives. While we are sleeping, our body resets and checks in on all its vital systems. These include our circulation, growth, and our immune system. Sleep is also important for our brain function. It helps to improve memory and can even improve your creative ability!",
+          "cn": "睡眠对生活很重要。睡着时，身体会调整许多重要的过程，包括血液循环、生长和免疫系统的工作。睡眠对大脑的功能也很重要，有助于记忆，还有可能让我们更有创意。",
+          "notes": [
+            "循环、生长、免疫和记忆是作者列出的睡眠作用。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Here are some top tips to help improve your sleep routine:",
+          "cn": "下面是原文给出的几条改善睡眠作息的建议。",
+          "notes": [
+            "sleep routine 包括每天怎样安排就寝、起床和睡前活动。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "• Put away electronic devices an hour before bedtime.",
+          "cn": "• 睡前一小时收起电子设备。",
+          "notes": [
+            "before bedtime 标出是在上床睡觉以前。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Go to bed and wake up around the same time each day.",
+          "cn": "• 每天尽量在差不多的时间睡觉和起床。",
+          "notes": [
+            "around the same time 表示时间大致相同。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Avoid foods or drinks that have caffeine in the late afternoon or evening.",
+          "cn": "• 在下午较晚的时候和晚上，尽量避开含咖啡因的食物或饮料。",
+          "notes": [
+            "in the late afternoon or evening 限定了这条建议所说的时段。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Keep your bedroom quiet, cool, and dark.",
+          "cn": "• 让卧室保持安静、凉爽和昏暗。",
+          "notes": [
+            "quiet、cool 和 dark 并列描述睡眠环境。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Exercise for at least 30 minutes a day.",
+          "cn": "• 每天运动至少三十分钟。",
+          "notes": [
+            "at least thirty minutes 的意思是三十分钟或更长。"
+          ],
+          "isList": true
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "把每条鲨鱼移进观察舱，让它提前适应",
+        "hint": "研究人员在正式实验前两天做了这一步。"
+      },
+      {
+        "id": "m2",
+        "text": "准备氧气传感器，记录水中氧气含量的变化",
+        "hint": "传感器和摄像机都用于正式观察。耗氧数据之后用来估算代谢率。"
+      },
+      {
+        "id": "m3",
+        "text": "录像观察完整的二十四小时",
+        "hint": "录像包含十二小时有光照和十二小时无光照。"
+      },
+      {
+        "id": "m4",
+        "text": "按眼睛、姿势和是否静止给行为做记录",
+        "hint": "用记录规则分辨游泳、休息、睡眠三种状态。"
+      },
+      {
+        "id": "m5",
+        "text": "用氧气数据估算代谢率，和行为记录一起比较",
+        "hint": "把水里的测量数据与录像里的状态对应起来。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig2",
+        "q": "看图 2 的上排。哪幅图显示鲨鱼把身体撑离底面？",
+        "options": [
+          "左图，鲨鱼用鳍把身体撑起",
+          "右图，鲨鱼的身体贴平",
+          "下排左图，鲨鱼睁着眼睛",
+          "下排右图，鲨鱼闭着眼睛"
+        ],
+        "answer": 0,
+        "why": "左上角写着 Upright body position，能看出它用胸鳍把身体撑起来。右上角是平躺的姿势。",
+        "evidence": "methods-4"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig3",
+        "q": "按图 3 的柱高，哪一种时段和活动组合的代谢率最高？",
+        "options": [
+          "白天睡眠",
+          "夜间游泳",
+          "白天休息",
+          "夜间睡眠"
+        ],
+        "answer": 1,
+        "why": "最高的柱子位于 swimming 那一组。按图例，紫色表示夜间，因此是夜间游泳。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "In this study, sharks that stayed still for more than five minutes were recorded as sleeping.",
+        "cn": "这项研究把静止超过五分钟的鲨鱼记录为睡眠状态。",
+        "answer": true,
+        "why": "方法段明确用静止时间来划分休息和睡眠。超过五分钟计入睡眠。",
+        "evidence": "methods-5"
+      },
+      {
+        "id": "tf2",
+        "statement": "Sharks that were asleep at night always had their eyes closed.",
+        "cn": "夜里睡着的鲨鱼总是闭着眼睛。",
+        "answer": false,
+        "why": "在这些鲨鱼的夜间睡眠记录中，约 38% 的时间眼睛睁着。研究者还观察了身体姿势。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The researchers used changes in the water’s oxygen level to estimate how fast the sharks used energy.",
+        "cn": "研究人员用水中的氧气变化来估算鲨鱼消耗能量的快慢。",
+        "answer": true,
+        "why": "传感器记录氧气含量，研究团队根据耗氧的速度估算代谢率。",
+        "evidence": "methods-6"
+      },
+      {
+        "id": "tf4",
+        "statement": "The missing daytime swimming bar in Figure 3 shows a metabolic rate of zero.",
+        "cn": "图 3 白天游泳处没有柱子，表示代谢率是零。",
+        "answer": false,
+        "why": "图上的 no data 指没有可用测量值。白天游泳的记录未达到原研究的测量条件。",
+        "evidence": "results-0"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "一条鲨鱼平躺着但睁着眼，你还想了解哪一条线索，再判断它是否在睡？为什么？",
+        "en": "A shark is lying flat with its eyes open. What additional clue would you check before deciding whether it is asleep?",
+        "tip": "想想研究者怎样记录静止的时间，以及为什么夜里睁着眼也可能已经睡着。",
+        "from": "Methods · 原文课后题 3"
+      },
+      {
+        "cn": "如果同桌问起鲨鱼睡觉为什么会省能量，你会用图 3 的哪几根柱子解释？",
+        "en": "Which bars in Figure 3 would help you explain how sleeping can save a shark energy?",
+        "tip": "可以先找同一时段的游泳、休息和睡眠，再用柱子的高低说明。",
+        "from": "图 3 · Discussion"
+      },
+      {
+        "cn": "研究人员同时看录像和测水里的氧气。你能给同桌讲讲，这两种记录各提供什么线索吗？",
+        "en": "What different clues did the video and the water’s oxygen readings give the researchers?",
+        "tip": "录像能让人看见动作、姿势和眼睛。氧气数据能帮人估算能量消耗的快慢。",
+        "from": "Methods"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

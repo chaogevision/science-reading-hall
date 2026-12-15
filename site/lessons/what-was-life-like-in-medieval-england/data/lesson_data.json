@@ -1,0 +1,575 @@
+{
+  "meta": {
+    "brandCn": "剑桥考古侦探手账",
+    "brandEn": "Cambridge History Detectives",
+    "eyebrow": "BIOMEDICAL SCIENCE JOURNAL FOR TEENS · JANUARY 2023",
+    "title": "What was life like in medieval England?",
+    "titleCn": "中世纪的英格兰人<br>过着[[hl|怎样的生活]]？",
+    "subtitleCn": "一枚腰带扣、两处墓地和几张显微镜照片，带你追查数百年前英国剑桥人的生活。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "博物馆里，两名孩子和讲解员一起看展柜里的腰带扣和虫卵图片，窗外是剑桥街景。",
+    "heroSticker": "Cambridge · 剑桥考古",
+    "heroPeekFigureId": "fig2",
+    "heroPeekLabel": "打开两组墓葬的比较图",
+    "paperSource": "Wang et al. (2022), International Journal of Paleopathology",
+    "source": "Biomedical Science Journal for Teens — January 2023",
+    "footerSource": "Tianyi Wang and Piers Mitchell at University of Cambridge, and others · What was life like in medieval England? · Science Journal for Kids and Teens (2023-01)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "剑桥考古小侦探",
+    "certificateCourse": "《中世纪的英格兰人过着怎样的生活？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Tianyi Wang and Piers Mitchell at University of Cambridge, and others",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/what-was-life-like-in-medieval-england/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2023/01/helminths_article.pdf",
+    "paperUrl": "https://doi.org/10.1016/j.ijpp.2022.06.001",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "骨头和腰带扣能告诉我们什么？",
+      "en": "Imagine looking through a glass case in a museum. A small [[belt-buckle|belt buckle]] lies beside a drawing of a [[skeleton|skeleton]]. These clues come from a [[cemetery|cemetery]], a place where people are buried. A guide shows you a picture of a [[friar|friar]], a man who belonged to a religious community. Then you see a picture of a [[laborer|laborer]] at work. Some laborers in medieval Cambridge worked on farms or helped build houses. The two groups in our story had different food and different places to live and work. Did they also have different health problems? The research team looked for tiny clues that had stayed in the soil for hundreds of years.",
+      "cn": "想象你透过玻璃看博物馆的展柜。一枚小小的腰带扣放在骨骼图旁。这些线索来自安葬人们的墓地。讲解员给你看了一幅修士的画。修士是宗教团体的成员。你又看见一幅劳动者干活的画。中世纪的剑桥有些劳动者在农田干活，有些帮忙盖房子。故事里的两组人吃的食物不同，住处和工作也不同。他们遇到的健康问题一样吗？研究者在土里寻找已经保存了几百年的微小线索。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "为什么要比较两处的土？",
+      "en": "The researchers studied soil from old burials in Cambridge. They compared soil near two parts of the same person. One was the [[pelvis|pelvis]], a ring of bones below the belly. The other was the [[skull|skull]], the bony part of the head. The sample from the head was the [[control|control]]. It helped the team check whether the same clues were already in the soil away from the belly. With a [[microscope|microscope]], the team could see tiny things in the old soil. One of those finds was a [[parasite-egg|parasite egg]], a trace left by a worm. The researchers used the finds to compare the two groups of people.",
+      "cn": "研究者观察了剑桥古墓葬里的土样。他们比较同一具遗骸两个位置的土。一处是肚子下方环状的骨盆，另一处是头部的颅骨。头部土样用作对照，帮助研究者检查离腹部较远的土里是否也有同样的线索。他们用显微镜看清了古土里很小的东西，其中就有寄生虫留下的虫卵。研究者用这些发现比较两组人。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "研究者为什么感到意外？",
+      "en": "The team found eggs in eleven of nineteen friar burials. They found them in eight of twenty-five burials from the other cemetery. The share was higher for friars, and that surprised the team. The friars had better toilets and rules about washing their hands. What else might explain the difference? The researchers wondered about the friars’ vegetable gardens. That idea would need more evidence. Try explaining the difference between the finding and the idea to someone else. A finding describes what the team saw in the samples. An idea offers a possible reason for it. What other clues would you want to look for in old Cambridge?",
+      "cn": "研究者在十九名修士的墓葬里，有十一处发现了虫卵。另一处墓地的二十五份样本里，八份有这样的发现。修士这组的检出比例更高，团队觉得很意外。原来，他们的厕所条件更好，也有洗手的规矩。还有什么可能解释这个差别？研究者想到了修院的菜园。这需要更多证据来检验。试着把发现和想法的区别讲给别人听。发现说的是研究者在样本中看到了什么，想法为现象提出一种可能的原因。你还想在旧剑桥找什么线索？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "friar",
+      "word": "friar",
+      "ipa": "/ˈfraɪər/",
+      "cn": "修士",
+      "gloss": "a man who belongs to a religious community",
+      "glossCn": "加入宗教团体、按团体规矩生活的人。文章研究的是奥古斯丁会修士。",
+      "analogy": "像穿着团体服装、和其他成员一起生活的修院住客。",
+      "scene": "scene1",
+      "x": 9,
+      "y": 35,
+      "ax": 26,
+      "ay": 49,
+      "forms": [
+        "friars"
+      ]
+    },
+    {
+      "id": "laborer",
+      "word": "laborer",
+      "ipa": "/ˈleɪbərər/",
+      "cn": "体力劳动者",
+      "gloss": "someone whose job involves physical work",
+      "glossCn": "主要靠体力工作的人，例如在田里劳动或参与建筑。",
+      "analogy": "像用工具搬石块、盖房子或种地的工人。",
+      "scene": "scene1",
+      "x": 84,
+      "y": 19.5,
+      "ax": 83,
+      "ay": 44,
+      "forms": [
+        "laborers",
+        "labourer",
+        "labourers"
+      ]
+    },
+    {
+      "id": "cemetery",
+      "word": "cemetery",
+      "ipa": "/ˈseməteri/",
+      "cn": "墓地",
+      "gloss": "a place where people are buried",
+      "glossCn": "安葬逝者的地方。一块墓地可以有不同身份的埋葬者。",
+      "analogy": "像图中有墓碑、有石墙围起来的那片安葬地。",
+      "scene": "scene1",
+      "x": 50,
+      "y": 19.5,
+      "ax": 54.6,
+      "ay": 42,
+      "forms": [
+        "cemeteries"
+      ]
+    },
+    {
+      "id": "belt-buckle",
+      "word": "belt buckle",
+      "ipa": "/ˈbelt ˌbʌkəl/",
+      "cn": "腰带扣",
+      "gloss": "the part that holds the ends of a belt together",
+      "glossCn": "扣住腰带的部件。修士制服上的腰带扣是辨认身份的线索之一。",
+      "analogy": "像你的书包扣，能把两端扣在一起。",
+      "scene": "scene1",
+      "x": 42,
+      "y": 80,
+      "ax": 22,
+      "ay": 75.2,
+      "forms": [
+        "belt buckles"
+      ]
+    },
+    {
+      "id": "skeleton",
+      "word": "skeleton",
+      "ipa": "/ˈskelətən/",
+      "cn": "骨骼",
+      "gloss": "all the bones that form a body’s frame",
+      "glossCn": "人体里彼此相连、支撑身体的骨头。旧伤有时会在骨骼上留下痕迹。",
+      "analogy": "像模型里撑住整个人体形状的硬架子。",
+      "scene": "scene1",
+      "x": 84,
+      "y": 80,
+      "ax": 66.4,
+      "ay": 76,
+      "forms": [
+        "skeletons"
+      ]
+    },
+    {
+      "id": "pelvis",
+      "word": "pelvis",
+      "ipa": "/ˈpelvɪs/",
+      "cn": "骨盆",
+      "gloss": "the ring of bones below the belly",
+      "glossCn": "躯干与双腿之间的一圈骨头。研究者查看这里附近的土样。",
+      "analogy": "像人体骨架中间托着腹部的一圈骨头。",
+      "scene": "scene2",
+      "x": 16,
+      "y": 19,
+      "ax": 23.1,
+      "ay": 41,
+      "forms": []
+    },
+    {
+      "id": "skull",
+      "word": "skull",
+      "ipa": "/skʌl/",
+      "cn": "颅骨",
+      "gloss": "the bones that form the head",
+      "glossCn": "构成头部的骨头，其中一部分包围并保护大脑。",
+      "analogy": "像脑袋自带的一顶硬头盔。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 19,
+      "ax": 44.8,
+      "ay": 39.2,
+      "forms": [
+        "skulls"
+      ]
+    },
+    {
+      "id": "control",
+      "word": "control",
+      "ipa": "/kənˈtroʊl/",
+      "cn": "对照样本",
+      "gloss": "a sample used for comparison in a study",
+      "glossCn": "拿来比较的一份样本。这篇文章用颅骨里的土查看周围土里是否也有相同的虫卵。",
+      "analogy": "像看一道印子是否只在纸的一角时，还要比一比纸的另一角。",
+      "scene": "scene2",
+      "x": 84,
+      "y": 19,
+      "ax": 69.8,
+      "ay": 40.4,
+      "forms": [
+        "controls"
+      ]
+    },
+    {
+      "id": "microscope",
+      "word": "microscope",
+      "ipa": "/ˈmaɪkrəskoʊp/",
+      "cn": "显微镜",
+      "gloss": "a tool that makes tiny things look much bigger",
+      "glossCn": "把极小的东西放大到能够看清的仪器。",
+      "analogy": "像能让肉眼看不清的小东西显出细节的高倍放大镜。",
+      "scene": "scene2",
+      "x": 42,
+      "y": 80,
+      "ax": 25,
+      "ay": 74,
+      "forms": [
+        "microscopes"
+      ]
+    },
+    {
+      "id": "parasite-egg",
+      "word": "parasite egg",
+      "ipa": "/ˈpærəsaɪt eɡ/",
+      "cn": "寄生虫卵",
+      "gloss": "an egg laid by a parasite",
+      "glossCn": "寄生虫产下的卵。研究者用保存下来的虫卵寻找多个世纪前的感染线索。",
+      "analogy": "场景画的是虫卵示意图。要看这项研究里找到的蛔虫卵长什么样，可以打开原版图 1。",
+      "scene": "scene2",
+      "x": 84,
+      "y": 76,
+      "ax": 64.8,
+      "ay": 69.6,
+      "forms": [
+        "parasite eggs",
+        "worm egg",
+        "worm eggs"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "走进中世纪的剑桥",
+      "subtitle": "找一找两类居民、他们的墓地，以及考古学家留下的线索。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "friar",
+        "laborer",
+        "cemetery",
+        "belt-buckle",
+        "skeleton"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "看清埋在土里的线索",
+      "subtitle": "找出土样要比较的两个位置，再凑近看看显微镜里的发现。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "pelvis",
+        "skull",
+        "control",
+        "microscope",
+        "parasite-egg"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/cambridge-street.jpg",
+      "title": "今天的剑桥街景",
+      "caption": "The town of Cambridge, about an hour north of London, England, has been inhabited for over 2,000 years. It is home to one of the oldest universities in the world. Photo: Cajeo Zhang",
+      "captionCn": "剑桥位于伦敦以北约一小时路程的地方，已有两千多年的人居历史，坐落着世界上最古老的大学之一。摄影为 Cajeo Zhang。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/roundworm-egg.png",
+      "title": "显微镜下的一枚蛔虫卵",
+      "caption": "Figure 1: One of the parasitic worm eggs found at the parish cemetery. This egg comes from a roundworm, which was the most common type of parasitic worm in medieval people in Cambridge. It’s seen under a microscope.",
+      "captionCn": "图 1 是在教区墓地发现的一枚寄生虫卵，图像由显微镜拍摄。这是一枚蛔虫卵，蛔虫是研究者在中世纪剑桥样本中发现最多的寄生蠕虫。黑色标尺代表 20 微米。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/worm-eggs-by-burial-group.png",
+      "title": "两组墓葬样本的虫卵检出比例",
+      "caption": "Figure 2: The percentage of friars and common people with intestinal worm infections",
+      "captionCn": "图 2 比较两组的检出比例。紫柱是修士，19 份里有 11 份检出，约为 58%。橙柱是普通居民，25 份里有 8 份检出，为 32%。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We looked for signs of parasitic worm infection in people who lived in Cambridge, England during the Middle Ages. We compared two groups of people who had very different lifestyles: Augustinian friars and common laborers. The friars had better food and lived longer than the common people. They also were more likely to have access to running water and better toilets. Surprisingly, the friars had a higher worm infection rate! We think the reason might be that the friars used human poop to fertilize their vegetable gardens.",
+          "cn": "我们研究了中世纪英格兰剑桥居民留下的寄生蠕虫感染迹象。我们比较了生活方式很不一样的两组人：奥古斯丁会修士和普通劳动者。修士吃得更好，寿命更长，也更容易用到流水和条件更好的厕所。令人意外的是，修士这组的寄生虫感染比例反而更高！我们推测，这可能和修士在菜园里用人类粪便施肥有关。",
+          "notes": [
+            "这项研究从两组墓葬中寻找感染的迹象。菜园的说法是研究者提出的一种解释。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "If you could step into a time machine and travel to England in the Middle Ages, what kind of people would you meet? What would the town look like? If you visit Cambridge today, you can see tall university buildings and beautiful churches. But those buildings tell us more about the lives of the rich and powerful than about the typical inhabitants of the city. To learn about the lives of regular people, you have to dig deeper – literally!",
+          "cn": "如果你能坐上时光机回到中世纪的英格兰，会遇见什么样的人？城镇又会是什么样子？现在去剑桥，你能看到高大的大学建筑和美丽的教堂。不过，这些建筑能告诉我们的，主要是富人和掌权者的生活。要了解普通居民的日子，还真得往地底下挖得更深一点！",
+          "notes": [
+            "dig deeper 一般指深入追查。在这里，考古学家也真的往地里挖。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We’ve learned a lot about life in medieval Cambridge by looking at bones from different cemeteries. Your skeleton gives many clues about your life. Bones show scars where they have broken. Your body uses nutrients from food you eat to grow and repair your skeleton, so bones offer clues about the kinds of food you have eaten. Even the amount of exercise and hard work that you do can leave signs in your bones.",
+          "cn": "观察不同墓地的骨骼，让我们更了解中世纪剑桥人的生活。人的骨骼能留下很多线索。骨头断过的地方会有痕迹。身体用食物里的营养长骨头、修复骨头，骨骼因此也能提供过去饮食的线索。运动的多少和体力活的强度，甚至也可能在骨骼上留下痕迹。",
+          "notes": [
+            "骨折愈合的痕迹可以直接看到。饮食和工作是研究者结合多个线索推断的。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "People buried at the All Saints by the Castle parish cemetery were poorer than average. They had dangerous jobs, like farming and construction. Men living at the Augustinian Friary led a different lifestyle. Their environment was more protected and their food more nutritious. They lived together with other friars, wearing the same style of clothes, eating the same food, and doing much of the same work.",
+          "cn": "安葬在城堡旁诸圣教区墓地的人比当时一般居民更穷。他们干过种地、建筑等有危险的工作。奥古斯丁会修院的男人过着另一种生活。他们的环境受到更多保护，食物也更有营养。修士住在一起，穿同样式样的衣服，吃同样的食物，做的工作也多半相同。",
+          "notes": [
+            "All Saints by the Castle 是墓地所属教区的名字。这里描述的是两群人的总体生活背景。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Both the common people and the friars suffered from diseases and infections. Parasitic worm infections are common in places without clean drinking water and with poor sanitation. Worms lay eggs in the intestines of their host. When an infected person poops, the worm eggs are carried out of the body.",
+          "cn": "普通百姓和修士都曾受疾病和感染困扰。缺少清洁饮用水、卫生条件差的地方，寄生蠕虫感染很常见。这些虫在宿主的肠道里产卵，受到感染的人排便时，虫卵会随粪便排出体外。",
+          "notes": [
+            "host 指寄生虫生活在其中的宿主。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The eggs can then get onto food or into the water. Common people and the friars had different diets and lifestyles. Could that mean they also have had different struggles with worm infections? That’s what we wanted to find out.",
+          "cn": "虫卵之后可能沾到食物上，或者进入水里。普通百姓和修士吃的食物、过的生活都不同。两组人的寄生虫感染情况也会有差别吗？这就是我们想弄清的问题。",
+          "notes": [
+            "原文用 could 提问，接下来才用样本来比较。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We examined the burials of 44 people: 19 friars from the friary cemetery and 25 people from the common cemetery. These people lived between 1100 and 1500 CE. Friars weren’t the only people buried in the friary cemetery. But we could tell which skeleton belonged to friars because the skeletons still had the belt buckles from their uniforms.",
+          "cn": "我们研究了 44 人的墓葬，其中 19 名修士来自修院墓地，25 人来自普通居民的墓地。这些人生活在公元 1100 至 1500 年间。修院墓地还葬有其他人。修士制服上的腰带扣随遗骸保存了下来，我们据此辨认出修士的遗骸。",
+          "notes": [
+            "腰带扣是身份线索。墓地的名字本身无法辨认每一位埋葬者。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "At each burial, we took two soil samples: one from inside the pelvis and one from inside the skull. We expected that if a person had intestinal worms when they were alive, we would find worm eggs in the soil inside the pelvis – where the intestines were located. We would not expect to find such eggs inside the head. So that second sample was our control. If we found worm eggs inside the skull, we would know the soil overall probably had poop in it.",
+          "cn": "在每一处墓葬，我们取了两份土样，一份来自骨盆内，一份来自颅骨内。假如那个人生前有肠道寄生虫，我们预期会在靠近原来肠道位置的骨盆内土样里发现虫卵。头部原本没有肠道，因此颅骨内的土样用作对照。假如颅骨内也发现虫卵，就提示墓葬里的土原先可能已混入粪便。",
+          "notes": [
+            "control 指对照。比较两处土样可以帮助判断虫卵更可能来自什么地方。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We dissolved each soil sample in a mixture of water and a special salt. We poured the mixture through a series of three sieves. The sieves were in order of largest holes to smallest holes. The larger holes captured the soil particles but let through the parasite eggs. The sieve with the smallest holes collected the parasite eggs. Its holes were as small as the thinnest human hairs.",
+          "cn": "我们把每份土样放进水和一种特殊盐的混合液里，再依次经过三个筛子。筛孔从大到小排列。大孔筛会留下土粒，让寄生虫卵通过。孔最小的筛子把虫卵留下来，它的筛孔小得像最细的头发丝那么宽。",
+          "notes": [
+            "sieve 是筛子。原文介绍研究者如何从古土中分出很小的物体。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "To look for eggs, we used a microscope that magnified objects to 400 times their actual size. Finally, we counted the number of parasite eggs in each sample (Fig. 1).",
+          "cn": "我们用显微镜寻找虫卵，显微镜能把物体放大到原来的 400 倍。最后，我们统计了每个样本中的寄生虫卵数量（图 1）。",
+          "notes": [
+            "图 1 的黑线在实物中长 20 微米，帮助我们判断图中虫卵的大小。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "We found intestinal parasite eggs in 11 of the Augustinian friars. We found such eggs in only 8 of the poor laborers. (Fig. 2)",
+          "cn": "我们在 11 名奥古斯丁会修士的墓葬样本里发现了肠道寄生虫卵，而普通劳动者这组有 8 人的墓葬样本里发现了这样的虫卵（图 2）。",
+          "notes": [
+            "两组总人数不同。修士是 11/19，约 58%。普通劳动者是 8/25，即 32%。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We were surprised that the friars were more likely to be infected than the common people. The friars lived in a friary, where they had more sanitary toilets than the townspeople would have had. Friars also followed rules about hand washing. So why might they have had more infections?",
+          "cn": "令人惊讶的是，修士这组的感染迹象更常见。修士住在修院，厕所比城里普通居民用的更卫生，修院里也有洗手的规矩。那么，为什么修士这一组的感染迹象更多呢？",
+          "notes": [
+            "这只是这批样本里的比较，研究者接着讨论可能的原因。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "One possibility is gardening! If you have gone to a gardening store, you may have noticed some stinky smells next to bags of manure. Manure is animal poop. Today, gardeners and farmers spread cow and horse manure around plants.",
+          "cn": "一种可能和种菜有关！如果你去过园艺用品店，可能留意到袋装粪肥旁边有一股臭味。动物粪便可以当粪肥。如今有些园艺爱好者和农民会在植物周围施用牛粪或马粪做的肥料。",
+          "notes": [
+            "manure 在这里指用来施肥的粪便。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Manure has nutrients that plants need to grow. In the Middle Ages, it was common to take poop from the toilet and use it to fertilize fields. The problem is that parasite eggs from human poop can stick to plants. If the friars used human poop for their gardens, they would have been more likely to eat vegetables with parasite eggs on them. Then they would get infected with intestinal parasites when the eggs hatched in their stomachs.",
+          "cn": "粪肥里有植物生长需要的养分。中世纪时，人们常用厕所里收集的人类粪便给田地施肥。问题是，粪便里的寄生虫卵可能沾到植物上。如果修士在菜园用过这种粪肥，他们就更有可能吃到沾有虫卵的蔬菜。虫卵进入体内后孵化，就可能引起肠道寄生虫感染。",
+          "notes": [
+            "if 引出一个假设。墓葬结果无法单独确认修士用过什么肥料。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Having worms inside you is not a nice thought! Sometimes they can make you sick. Luckily, there are things you can do to avoid getting infected. If you get a turn to help with cooking, you can make sure that fruits and vegetables are washed thoroughly. If you see animal poop in a place where you are playing, let an adult know so they can clean it up. And most importantly, always wash your hands after using the toilet and before you eat!",
+          "cn": "想到身体里有寄生虫可不舒服！有时它们会让人生病。幸好，我们可以采取一些办法来避免感染。如果轮到你帮忙做饭，把水果和蔬菜洗干净。如果在玩耍的地方看见动物粪便，就告诉大人，请他们清理。最重要的是，上完厕所和吃饭前都要洗手！",
+          "notes": [
+            "thoroughly 表示彻底地，指把果蔬认真洗干净。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "选出两个墓地里要比较的 44 人",
+        "hint": "先确定修士组和普通居民组。制服上的腰带扣提供了身份线索。"
+      },
+      {
+        "id": "m2",
+        "text": "按位置记录两份土样，一份来自骨盆，一份来自颅骨",
+        "hint": "两份土样来自同一处墓葬。颅骨内的土样用来对照。"
+      },
+      {
+        "id": "m3",
+        "text": "从古土样中分出可能含有极小虫卵的部分",
+        "hint": "古土里有很多大小不同的颗粒。研究者先把它们分开。"
+      },
+      {
+        "id": "m4",
+        "text": "用显微镜观察，并记录每份样本中发现的虫卵",
+        "hint": "虫卵很小，要看得很清楚才能计数。"
+      },
+      {
+        "id": "m5",
+        "text": "算出两组的检出比例，再进行比较",
+        "hint": "两个墓地被研究的人数不同。每组检出人数要除以各自的总人数。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "只看图 1 和图注，我们能确认哪条线索？",
+        "options": [
+          "这枚蛔虫卵来自教区墓地",
+          "这枚虫卵来自修院的菜园",
+          "两组人的感染比例相同",
+          "照片中的虫卵来自一只活成虫"
+        ],
+        "answer": 0,
+        "why": "图注指出它来自教区墓地。图中的椭圆是显微镜下的虫卵，黑色标尺代表 20 微米。",
+        "evidence": "methods-3"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "图 2 中，两组被研究的墓葬样本分别有多大比例检出虫卵？",
+        "options": [
+          "修士 11%，普通居民 8%",
+          "修士约 58%，普通居民 32%",
+          "修士 32%，普通居民约 58%",
+          "两组都约为 50%"
+        ],
+        "answer": 1,
+        "why": "紫柱是 11 ÷ 19，约为 58%。橙柱是 8 ÷ 25，也就是 32%。用各组总人数作分母才能正确比较。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "Every person buried at the friary cemetery was a friar.",
+        "cn": "葬在修院墓地里的人都是修士。",
+        "answer": false,
+        "why": "修院墓地还有其他埋葬者。团队根据遗骸旁制服上的腰带扣来辨认修士。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "The soil from the skull gave the researchers a sample to use for comparison.",
+        "cn": "颅骨内的土为研究者提供了一份用来比较的样本。",
+        "answer": true,
+        "why": "颅骨离原本的肠道位置较远。用这份土对照，可以检查墓葬里其他地方是否也有虫卵。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The friar group in this study had a higher share of burials with worm eggs.",
+        "cn": "在这项研究的样本中，修士这组检出虫卵的比例更高。",
+        "answer": true,
+        "why": "修士这组约有 58% 检出虫卵，普通劳动者这组是 32%。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf4",
+        "statement": "The burial results proved that the friars caught worms from their gardens.",
+        "cn": "墓葬结果证明修士是在菜园感染寄生虫的。",
+        "answer": false,
+        "why": "图表显示的是两组检出比例的差别。菜园是作者提出的一个可能解释。",
+        "evidence": "discussion-2"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "假如你是博物馆讲解员，怎样用一枚腰带扣向同学解释考古学家如何辨认修士？",
+        "en": "Imagine you are a museum guide. How would you explain why a belt buckle helped the team identify a friar?",
+        "tip": "先说出土了什么，再说这个物件和修士的衣服有什么关系。",
+        "from": "Methods · Belt buckles"
+      },
+      {
+        "cn": "请向同学解释，研究者为什么要把颅骨里的土和骨盆里的土放在一起比较？",
+        "en": "Explain why the team compared soil from the skull with soil from the pelvis.",
+        "tip": "先在骨骼图上指出肠道原先的位置，再说远离它的土样可以用来检查什么。",
+        "from": "Methods · Control sample"
+      },
+      {
+        "cn": "请分别说出图 2 支持的一个发现，以及原文提出的一个可能解释。你还想找什么线索？",
+        "en": "Tell a friend one finding from Figure 2 and one possible reason from the article. What other clue would you look for?",
+        "tip": "从两个比例说起。你还可以想想，修院过去的园艺记录能帮助回答什么问题。",
+        "from": "Results · Figure 2 / Discussion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

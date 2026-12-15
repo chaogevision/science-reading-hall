@@ -1,0 +1,717 @@
+{
+  "meta": {
+    "brandCn": "海洋塑料追踪手账",
+    "brandEn": "Ocean Plastic Trackers",
+    "eyebrow": "ENVIRONMENTAL SCIENCE JOURNAL FOR KIDS · JUNE 2022",
+    "title": "How much plastic from the pandemic ends up in the ocean?",
+    "titleCn": "有多少疫情相关的<br>[[hl|塑料垃圾]]流入海洋？",
+    "subtitleCn": "看看研究者怎样从医院、检测和网购资料估算塑料垃圾，再推算它可能去哪里。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两个孩子站在海湾边的木栏旁，其中一个拿着记录本。沙滩潮线附近散落少量塑料，远处水中有一只海龟。",
+    "heroSticker": "Ocean · 追踪塑料",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "打开河流与海滩的推算图",
+    "paperSource": "Peng et al. (2021), PNAS",
+    "source": "Environmental Science Journal for Kids — June 2022 PDF (July 2022 online listing)",
+    "footerSource": "Yiming Peng, Peipei Wu, Amina Schartup, and Yanxu Zhang · 英文版编校 Lois Flounders and Fiona Firth · How much plastic from the pandemic ends up in the ocean? · Science Journal for Kids and Teens (2022-06)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "海洋塑料小追踪员",
+    "certificateCourse": "《有多少疫情相关的塑料垃圾流入海洋？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Yiming Peng, Peipei Wu, Amina Schartup, and Yanxu Zhang",
+    "editors": "Lois Flounders and Fiona Firth",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-much-plastic-from-the-pandemic-ends-up-in-the-ocean/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2022/07/medical_waste_article.pdf",
+    "paperUrl": "https://doi.org/10.1073/pnas.2111530118",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "疫情为什么会多出塑料垃圾？",
+      "en": "Think of a mask you might see on the ground. During the pandemic, people used more plastic in several places. Hospitals produced [[medical-waste|medical waste]] while caring for patients. A [[test-kit|test kit]] can leave some plastic behind once it has been used. Masks and gloves are examples of [[ppe|PPE]], which helps protect the people wearing it. More shopping from home could also mean more plastic [[packaging|packaging]]. Some waste is safely collected. When waste is poorly handled, scientists call it [[mismanaged-waste|mismanaged waste]]. A piece of plastic left outside might wash into water when it rains. Where did the extra plastic come from, and how much of it might reach the sea? The researchers wanted to find out.",
+      "cn": "想一想，你可能见过掉在地上的口罩。疫情期间，好几个地方用的塑料都多了。医院在照料病人时会产生医疗废物，检测用品用过后也可能留下塑料。口罩和手套属于个人防护用品，可以保护使用者。在家网购变多，也可能增加塑料包装。有些垃圾得到安全收集，另一些没有妥善处理。下雨时，留在户外的塑料就可能被冲进水里。多出来的塑料从哪里来？又有多少可能流进海里？研究者想弄清这些问题。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "怎么算出塑料可能去了哪里？",
+      "en": "The team looked at records from health organizations and shopping companies. They estimated how much extra plastic waste was made and how much was poorly handled. Then they considered 369 major rivers. A [[river|river]] can carry loose plastic toward the sea. After plastic reaches the [[coast|coast]], it can wash up on a beach or move with an ocean [[current|current]], a flow of water. Scientists made a computer [[model|model]] to estimate how the plastic could move. They used information about wind, water movement, and how debris breaks into smaller pieces. This helped them find places where [[marine-wildlife|marine wildlife]], such as sea turtles and fish, might run into the waste.",
+      "cn": "团队查看卫生组织和购物公司的记录，估算多出了多少塑料垃圾，以及其中多少没有得到妥善处理。接着，他们考虑了 369 条主要河流。河流可能把散落的塑料带向大海。抵达海岸后，塑料可能被冲上沙滩，也可能跟着洋流继续漂移。研究者用计算机模型推算它们可能怎么移动，模型里的资料包括风、水流，以及垃圾怎样碎成小块。这样就能估算海龟、鱼等海洋野生动物可能会在哪里遇见塑料垃圾。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "八百多万吨，和约两万六千吨分别指什么？",
+      "en": "The estimates used records from 193 countries through August 23, 2021. The team estimated about 8.4 million tons of poorly managed plastic waste related to the pandemic. They estimated that about 26,000 tons had reached the ocean by rivers. These numbers describe two different steps in the journey. Hospitals were the biggest estimated source of the waste. The model also suggested that much of the plastic that reached the sea could end up on beaches. A map in the article shows a prediction for 2025, made years before. If you could collect new data, where would you look to see whether the model matched what happened?",
+      "cn": "这项估算使用了 193 个国家截至 2021 年 8 月 23 日的资料。团队估计，疫情相关、未得到妥善处理的塑料垃圾约有 840 万吨，其中通过河流进入海洋的约有 2.6 万吨。这两个数说的是塑料垃圾去向的不同环节。医院是估算中最大的来源。模型还提示，不少已经入海的塑料可能被冲上沙滩。文中的地图是研究者几年前对 2025 年作的预测。如果能收集新的资料，你会去哪里看看模型和实际情况是否吻合？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "medical-waste",
+      "word": "medical waste",
+      "ipa": "/ˈmedɪkəl weɪst/",
+      "cn": "医疗废物",
+      "gloss": "materials thrown away after they have been used in health care",
+      "glossCn": "医院或其他医疗场所产生的废物，有一部分由塑料制成，需要专门收集和处理。",
+      "analogy": "像用过的医疗用品要放进专用废物容器。",
+      "scene": "scene1",
+      "x": 15,
+      "y": 15,
+      "ax": 26.5,
+      "ay": 33.8,
+      "forms": [
+        "hospital-generated medical waste"
+      ]
+    },
+    {
+      "id": "test-kit",
+      "word": "test kit",
+      "ipa": "/ˈtest kɪt/",
+      "cn": "检测试剂盒",
+      "gloss": "a set of tools and materials used for a test",
+      "glossCn": "用来做一类检测的一套用品，例如盒子和其中的检测材料。",
+      "analogy": "像一套装在同一个盒子里、配合用的检查用品。",
+      "scene": "scene1",
+      "x": 50,
+      "y": 10,
+      "ax": 50.5,
+      "ay": 31,
+      "forms": [
+        "test kits",
+        "testing kit",
+        "testing kits"
+      ]
+    },
+    {
+      "id": "ppe",
+      "word": "PPE",
+      "ipa": "/ˌpiː piː ˈiː/",
+      "cn": "个人防护用品",
+      "gloss": "clothing or gear that protects the person who wears it",
+      "glossCn": "个人防护用品的英语简称。口罩、手套和护目镜都是例子。",
+      "analogy": "像医护人员用来保护自己的口罩和眼部护具。",
+      "scene": "scene1",
+      "x": 83,
+      "y": 47,
+      "ax": 87,
+      "ay": 35.5,
+      "forms": [
+        "personal protective equipment"
+      ]
+    },
+    {
+      "id": "packaging",
+      "word": "packaging",
+      "ipa": "/ˈpækɪdʒɪŋ/",
+      "cn": "包装材料",
+      "gloss": "material used to protect or hold things that are sold or sent",
+      "glossCn": "用来保护或盛放商品的材料，包括快递里的塑料膜和填充物。",
+      "analogy": "像快递箱里面防止东西撞坏的薄膜和气囊。",
+      "scene": "scene1",
+      "x": 16,
+      "y": 56,
+      "ax": 33.7,
+      "ay": 73.7,
+      "forms": [
+        "packaging material",
+        "packaging materials"
+      ]
+    },
+    {
+      "id": "mismanaged-waste",
+      "word": "mismanaged waste",
+      "ipa": "/ˌmɪsˈmænɪdʒd weɪst/",
+      "cn": "处理不当的垃圾",
+      "gloss": "waste that has not been collected or handled properly",
+      "glossCn": "未得到妥善收集、处理或回收的垃圾。有些会散落到陆地或水里。",
+      "analogy": "像散在桶外、下雨时可能被冲走的包装袋。",
+      "scene": "scene1",
+      "x": 84,
+      "y": 70,
+      "ax": 70.6,
+      "ay": 86.2,
+      "forms": [
+        "mismanaged plastic waste"
+      ]
+    },
+    {
+      "id": "river",
+      "word": "river",
+      "ipa": "/ˈrɪvər/",
+      "cn": "河流",
+      "gloss": "a large natural flow of water across land",
+      "glossCn": "沿陆地流动的天然水流，有些一直流入海洋。",
+      "analogy": "像由小溪慢慢汇成、一路流向海边的水道。",
+      "scene": "scene2",
+      "x": 16,
+      "y": 13,
+      "ax": 17,
+      "ay": 32,
+      "forms": [
+        "rivers"
+      ]
+    },
+    {
+      "id": "current",
+      "word": "current",
+      "ipa": "/ˈkɜrənt/",
+      "cn": "水流／洋流",
+      "gloss": "water flowing in a direction",
+      "glossCn": "持续流动的水。海里的水流叫洋流，可以带着漂浮的垃圾一起移动。",
+      "analogy": "像一条藏在海里的流动路线，会推着浮在水面上的东西走。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 10,
+      "ax": 54,
+      "ay": 25.5,
+      "forms": [
+        "currents",
+        "ocean current",
+        "ocean currents"
+      ]
+    },
+    {
+      "id": "coast",
+      "word": "coast",
+      "ipa": "/koʊst/",
+      "cn": "海岸",
+      "gloss": "land next to the ocean",
+      "glossCn": "海和陆地相接的地带，可能有沙滩、礁石或泥滩。",
+      "analogy": "像在地图上用手指沿着陆地碰到海水的地方划一圈。",
+      "scene": "scene2",
+      "x": 84,
+      "y": 14,
+      "ax": 84.8,
+      "ay": 28,
+      "forms": [
+        "coasts",
+        "coastal"
+      ]
+    },
+    {
+      "id": "marine-wildlife",
+      "word": "marine wildlife",
+      "ipa": "/məˈriːn ˈwaɪldlaɪf/",
+      "cn": "海洋野生动物",
+      "gloss": "wild animals that live in or depend on the ocean",
+      "glossCn": "在海里生活或依靠海洋生活的野生动物，如海龟、鱼和海鸟。",
+      "analogy": "像在海湾觅食的海龟和成群游动的鱼。",
+      "scene": "scene2",
+      "x": 41,
+      "y": 58,
+      "ax": 24,
+      "ay": 70.3,
+      "forms": []
+    },
+    {
+      "id": "model",
+      "word": "model",
+      "ipa": "/ˈmɑdəl/",
+      "cn": "模型",
+      "gloss": "a simplified way to work out how something might happen",
+      "glossCn": "这里指计算机根据已有资料和设定条件推算塑料去向的方法。",
+      "analogy": "像电脑里的海图，用箭头模拟水流会把塑料带到哪里。",
+      "scene": "scene2",
+      "x": 62,
+      "y": 52,
+      "ax": 80.6,
+      "ay": 67.3,
+      "forms": [
+        "models"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "这些塑料从哪里来",
+      "subtitle": "找出四种来源，再看看没有妥善收集的垃圾会留在哪里。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "medical-waste",
+        "test-kit",
+        "ppe",
+        "packaging",
+        "mismanaged-waste"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "从河流到海洋",
+      "subtitle": "沿着河流和海里的水流，找一找塑料可能经过哪些地方。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "river",
+        "current",
+        "coast",
+        "marine-wildlife",
+        "model"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/healthcare-worker-ppe.jpg",
+      "title": "医护人员穿戴个人防护用品",
+      "caption": "A healthcare worker in personal protective equipment carrying out a COVID-19 test. (Image: JC Gellidon)",
+      "captionCn": "一位穿戴个人防护用品的医护人员正在进行新冠检测。照片署名为 JC Gellidon，原文图注链接到 Unsplash。",
+      "section": "Introduction",
+      "credit": "JC Gellidon via Unsplash",
+      "sourceUrl": "https://unsplash.com/photos/xX0NVbJy8a8",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/plastic-discharge-and-beach-model.png",
+      "title": "河流入海估算与 2025 年海滩分布推算",
+      "caption": "Figure 1: Our models show where plastic waste could end up on the world’s beaches in 2025. The different colors show the amount of plastic per square kilometer of beach.The pins show the rivers that carry the most waste.",
+      "captionCn": "图 1 的色块表示模型推算 2025 年每平方千米海滩上可能有多少塑料。红色标记指出运送废物较多的河流，图下方列出估算的入海吨数。这些数值和色块分别表示入海量和海滩分布。",
+      "section": "Methods"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Have you ever noticed facemasks littering the streets? They’ve become a part of day-to-day life, but where do they end up? It’s estimated that around 1.5 billion facemasks entered the oceans in 2020! And it’s not just masks. During the COVID-19 pandemic, we have made a lot more plastic for different uses.",
+          "cn": "你看到过随意丢在街上的口罩吗？口罩已经成了日常用品，但最后会去哪里？有一项估算认为，2020 年约有 15 亿个口罩进入海洋。疫情期间，人们还为很多其他用途使用了更多塑料。",
+          "notes": [
+            "约 15 亿个口罩来自 OceansAsia 对 2020 年的估算。下文的吨数来自另一项研究，统计对象和时间段不同。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to find out how much extra plastic waste there is due to the pandemic. We also wanted to find out how much enters the ocean, and where it eventually ends up.",
+          "cn": "我们想弄清疫情让塑料垃圾增加了多少，也想知道有多少进入海洋，最后会到哪里。",
+          "notes": [
+            "问题分三个环节：增加多少、入海多少、入海后去哪里。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We used data from lots of different sources to work out how much extra plastic has been made for the pandemic. We then used scientific models to work out how much of this plastic ended up in rivers and then the ocean. We found out that over 8 million tons of extra plastic waste has been made globally due to the pandemic. Over 25,000 tons of this has entered the ocean, where it can harm marine wildlife.",
+          "cn": "我们用了来自多个方面的数据，估算疫情造成的额外塑料垃圾，再用科学模型推算这些垃圾有多少进入河流并流入海洋。估算显示，全球疫情相关的额外塑料垃圾有 800 多万吨。其中超过 2.5 万吨进入海洋，可能危害海洋野生动物。",
+          "notes": [
+            "原论文估算的是未妥善处理的疫情相关塑料垃圾，纳入 193 个国家截至 2021 年 8 月 23 日的资料。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "You might have seen photos of turtles accidentally eating plastic bags, or with plastic straws stuck up their noses. Shocking, right? Politicians thought so too. So, many countries today have bans on some plastic products. But now we have a new plastic problem – plastic waste from the pandemic.",
+          "cn": "你可能看过海龟误吃塑料袋，或者塑料吸管卡进海龟鼻孔的照片。很让人吃惊吧？一些决策者也深受触动，不少国家陆续限制使用部分塑料制品。疫情又带来新的塑料垃圾问题。",
+          "notes": [
+            "原文用海龟的例子介绍塑料垃圾可能对动物造成的伤害。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We already have an out-of-control global plastic waste problem. Imagine the weight of every single human on the planet put together. It’s about 300 million tons – close to the weight of plastic waste that we produce every year. And the COVID-19 pandemic has only made this worse!",
+          "cn": "全球塑料垃圾原本就已经很多。想象把全世界所有人的体重加在一起，约为 3 亿吨，和原文举出的全球每年塑料垃圾重量接近。新冠疫情又让问题加重了。",
+          "notes": [
+            "约 3 亿吨是原文用来帮助想象重量的例子。本文研究的是疫情额外带来的部分。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "It all comes down to why we love plastic so much. It’s strong, it lasts a long time, and it’s cheap. Plastic is important in healthcare, where we need disposable items for safety. As COVID-19 cases have increased, so has the amount of plastic waste. We even got rid of some rules on single-use plastics to keep up with the need for personal protective equipment!",
+          "cn": "为什么塑料用得这么多？它结实、耐用，而且便宜。塑料在医疗中很重要，一次性用品能满足一些安全需要。疫情时，病例增多，塑料垃圾也随之增加。为了满足个人防护用品的需求，一些地方还放宽了部分一次性塑料用品的规定。",
+          "notes": [
+            "disposable 和 single-use 都指用一次即可丢弃的用品。这里介绍的是原文写作时的背景。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "How we manage plastic waste hasn’t kept up. A portion of this waste is not handled or recycled. We call this mismanaged plastic waste. After we are done using it, this waste goes on a journey of its own. Some of it ends up in the ocean, where it can injure or kill marine wildlife.",
+          "cn": "塑料垃圾处理没有跟上垃圾增加的速度。有一部分没有得到妥善处置或回收，因此被称为处理不当的塑料垃圾。东西用完以后，这些塑料可能被带到别处。其中有些会进入海洋，伤害甚至杀死海洋野生动物。",
+          "notes": [
+            "mismanaged plastic waste 专指管理或处置不当的塑料垃圾。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "But we still don’t know much about plastic waste from the pandemic. We wanted to find out:",
+          "cn": "我们对疫情带来的塑料垃圾还了解不多，想弄清下面几个问题。",
+          "notes": [
+            "下面的问题分别问总量和塑料的去向。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "• How much extra plastic waste is being made due to the pandemic?",
+          "cn": "疫情多带来了多少塑料垃圾？",
+          "notes": [
+            "这里想知道的是疫情相关的额外部分。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• How much enters the ocean? Where does it come from, and where does it go?",
+          "cn": "有多少塑料垃圾进入海洋？它们从哪里来，又去了哪里？",
+          "notes": [
+            "研究者会把垃圾来源、河流运输和入海后的去向接起来看。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "First, we calculated how much extra plastic waste is being made due to the COVID-19 pandemic.",
+          "cn": "首先我们估算了新冠疫情带来的额外塑料垃圾有多少。",
+          "notes": [
+            "calculated 在这里指用已有记录和研究假设进行计算。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We investigated four sources of plastic:",
+          "cn": "我们调查了四种塑料来源。",
+          "notes": [
+            "接下来的四项列出资料来源类别和相关问题。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. Hospital-generated medical waste → How many COVID-19 patients are in hospitals across the world? And how much plastic waste is created by caring for one patient?",
+          "cn": "1. 医院产生的医疗废物。世界各地有多少新冠患者住院？照料一位患者会产生多少塑料垃圾？",
+          "notes": [
+            "研究会把住院统计和每位患者对应的医废量结合起来估算。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2.  Virus testing kits → How many COVID-19 tests have been produced? And how much plastic waste comes out from each test?",
+          "cn": "2. 病毒检测试剂盒。一共生产了多少份新冠检测用品？每次检测会留下多少塑料垃圾？",
+          "notes": [
+            "这里比较的是检测用品的数量和每份留下的塑料量。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3.  Personal protective equipment (PPE) → How many facemasks are being made? And how often does each person use a new mask?",
+          "cn": "3. 个人防护用品。生产了多少口罩？平均一个人多久用一个新口罩？",
+          "notes": [
+            "PPE 是 personal protective equipment 的缩写，意思是个人防护用品。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "4.  Online-shopping packaging → How has online shopping changed due to the pandemic? And how much plastic waste is in packaging materials?",
+          "cn": "4. 网购包装。疫情让人们的网购习惯发生了哪些变化？包装材料里有多少最终成了塑料垃圾？",
+          "notes": [
+            "online-shopping packaging 指给网上买到的商品使用的包装。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We used different sources of data to answer these questions. We used data from the World Health Organization and shopping reports from big companies like Amazon. We then worked out how much extra plastic waste has been made due to the pandemic, and how much of it is mismanaged.",
+          "cn": "我们用多种数据来回答这些问题，包括世界卫生组织的统计，以及亚马逊等大公司的网购报告。接着，我们估算疫情产生了多少额外的塑料垃圾，其中又有多少没得到妥善处理。",
+          "notes": [
+            "这些资料是估算的输入。算出的塑料吨数会随所用数据和假设而变化。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Next, we looked at 369 major rivers to see how they would transport the plastic waste. We calculated how much plastic each river would carry to the ocean (Fig.1). Finally, we worked out where in the ocean this mismanaged plastic waste from the pandemic would end up. We did this by using a plastic circulation computer model.",
+          "cn": "接着，我们查看了 369 条主要河流，估算它们各自可能把多少塑料垃圾带进海里（图 1）。最后，我们用塑料输运计算机模型，推算这些没有妥善处理的疫情塑料入海后可能去哪里。",
+          "notes": [
+            "模型用河流、洋流和风等资料推算去向，还考虑塑料随时间破碎等变化。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We found that:",
+          "cn": "估算得到以下结果。",
+          "notes": [
+            "这几项分别描述来源、入海量和模型计算的去向。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "• People produced more than 8 million tons of extra plastic waste due to the pandemic. 87% of this comes from hospitals!",
+          "cn": "疫情相关、未妥善处理的额外塑料垃圾估计超过 800 万吨，其中约 87% 来自医院。",
+          "notes": [
+            "约 840 万吨是论文给出的中心估计值。87% 的分母是全球估计产生的这部分垃圾。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• 26,000 tons of this has been released into the ocean. Most of the plastic waste came from Asia (72%). That’s roughly 2,000 fully loaded large garbage trucks' worth!",
+          "cn": "这批塑料垃圾估计约有 2.6 万吨经河流进入海洋。其中约 72% 由亚洲河流带入海。2.6 万吨大约相当于 2,000 辆装满的大垃圾车。",
+          "notes": [
+            "论文的入海量估计约为 25,900 吨。72% 是入海部分的比例。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• PPE (like facemasks) only contributed to 7.6% of the total excess plastic waste.",
+          "cn": "公众使用的个人防护用品（例如口罩）约占这批额外塑料垃圾的 7.6%。",
+          "notes": [
+            "7.6% 对应论文里单独统计的个人防护用品。医院用品通常计入医院废物那一类。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Most of this plastic waste will end up on the beach (71%) and in the coastal environment.",
+          "cn": "模型推算，入海的这批垃圾中，很多会留在海岸附近，约 71% 会被冲上海滩。",
+          "notes": [
+            "71% 是原研究对 2021 年底分布的模拟结果。分母是研究估计经河流入海的疫情相关垃圾。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Even worse, in 3 to 4 years the impact could spread into the open ocean. By 2025, a lot of plastic will end up in the Arctic Ocean.",
+          "cn": "模型还预测，影响可能在三到四年内扩展到远离陆地的海域。研究者当时推算，到 2025 年，部分塑料可能聚集到北冰洋。",
+          "notes": [
+            "2025 是模型当时的预测年份。图上的分布来自计算，实地调查资料可用于检验这个推算。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "The COVID-19 pandemic has shown us how important plastic is in healthcare. But the extra plastic is not managed properly. A lot of mismanaged plastic waste from the pandemic ends up in the ocean. There it can injure and even kill marine wildlife.",
+          "cn": "新冠疫情让我们看见，塑料在医疗中有重要用途。额外的垃圾却有一部分没有得到妥善处理。没有妥善处置的垃圾有些会流入海洋，伤害甚至杀死野生动物。",
+          "notes": [
+            "收集和处理的方式会影响塑料会不会进入河流和海。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Fish, seabirds, turtles, and marine mammals all accidentally eat plastic waste. It’s thought that half of all turtles worldwide have eaten plastic. And it’s not just them – some of the plastic breaks up into tiny pieces that can end up in the food we eat, too.",
+          "cn": "鱼、海鸟、海龟和海洋哺乳动物都可能误食塑料。有研究估计，全世界大约一半的海龟吃进过塑料。一些塑料还会碎成很小的颗粒，也可能进入人们吃的食物。",
+          "notes": [
+            "It's thought 表示基于研究资料作出的估计。这里的海龟例子说明塑料的潜在危害。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ocean currents direct plastic from all over the world to the Arctic Ocean. This is especially worrying because the Arctic ecosystem is very vulnerable. It may seem far away, but plastic from all over the globe will end up trapped there.",
+          "cn": "洋流能把来自其他海域的塑料带向北冰洋。这让研究者担心，因为北冰洋生态系统很容易受到影响。即使离污染来源很远，塑料也可能沿着洋流到达那里并积聚下来。",
+          "notes": [
+            "洋流可以长距离运输塑料。原研究提出的北冰洋积聚是基于模型的推算。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "So, we need better management of medical waste in developing countries. New technologies for plastic waste collection and recycling could help this. We should also focus on creating new, more environmentally friendly materials. For our plastic problem to end, we need everyone to be on board – can you help us to spread the word?",
+          "cn": "所以，原文建议支持发展中国家改进医疗废物的管理。改进收集和回收技术可能会有帮助，也可以开发更环保的材料。要解决塑料污染，需要大家参与。你能帮着把这个问题介绍给更多人吗？",
+          "notes": [
+            "be on board 在这里表示赞同并愿意参与。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "There are lots of actions you can take to help reduce the plastic problem:",
+          "cn": "减少塑料垃圾有很多做法。下面是一些你能做的事。",
+          "notes": [
+            "接下来是文章给日常生活提出的建议。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1.  Reduce your use of single-use plastics, like water bottles and takeout containers. If you can, buy reusable alternatives.",
+          "cn": "1. 少用一次性的塑料用品，比如塑料水瓶和外卖盒。有条件时可以选能反复使用的用品。",
+          "notes": [
+            "reusable 指可以多次使用。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2.  Recycle properly. Find out what you can and can’t be recycled in your local area, and make sure that you recycle everything that you can.",
+          "cn": "2. 按当地的规则回收垃圾。先弄清哪些东西能进入当地的回收系统，再把可以回收的东西分类投放。",
+          "notes": [
+            "回收规则因地而异，原文建议查看居住地的规定。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3.   Organize or take part in a beach or river clean-up. Help to remove plastics from the ocean and stop them from getting there in the first place!",
+          "cn": "3. 组织或参加海滩、河边的垃圾清理活动。可以移走岸边的塑料，也可以防止更多塑料流进水里。",
+          "notes": [
+            "参加有大人组织的清理活动。遇到针头或疑似医疗垃圾时，请活动工作人员处理。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "4.   Spread the word! Help others to be part of the solution.",
+          "cn": "4. 把这个问题讲给别人听，邀请更多人一起想办法。",
+          "notes": [
+            "spread the word 指把消息告诉更多人。"
+          ],
+          "isList": true
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "列出医院、检测用品、个人防护和网购包装四类来源",
+        "hint": "先定义哪些额外的疫情相关塑料要纳入研究。"
+      },
+      {
+        "id": "m2",
+        "text": "整理卫生组织数据和购物报告等已有记录",
+        "hint": "这些资料帮助估计使用了多少相关的塑料制品。"
+      },
+      {
+        "id": "m3",
+        "text": "估算塑料垃圾总量和其中处理不当的部分",
+        "hint": "再区分哪些塑料得到处置，哪些可能散落到环境里。"
+      },
+      {
+        "id": "m4",
+        "text": "估算 369 条主要河流可能把多少废物带进海里",
+        "hint": "有些塑料随河流流到河口，这一步估的是入海量。"
+      },
+      {
+        "id": "m5",
+        "text": "用海洋输运模型推算塑料可能留在哪里",
+        "hint": "根据风、水流和塑料特性，模拟入海以后怎样移动。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "按图下方的吨数，估算带入海洋的塑料最多的三条河是哪三条？",
+        "options": [
+          "多瑙河、黑龙江和印度河",
+          "阿拉伯河、印度河和长江",
+          "长江、恒河—布拉马普特拉河和多瑙河",
+          "多瑙河、长江和黑龙江"
+        ],
+        "answer": 1,
+        "why": "阿拉伯河约 5,200 吨，印度河约 4,000 吨，长江约 3,700 吨。图里的 Other global rivers 是其余河流的合计。",
+        "evidence": "methods-7"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "图 1 中海岸附近的颜色表示什么？",
+        "options": [
+          "检测地点报告的新冠病例数",
+          "不同颜色的塑料被扔掉多少",
+          "模型推算 2025 年每平方千米海滩上可能有的塑料量",
+          "研究人员在 2025 年逐段海岸数到的垃圾"
+        ],
+        "answer": 2,
+        "why": "图注说明这些颜色来自模型推算。河流名称下面的吨数则是每条河估计带入海洋的量。",
+        "evidence": "methods-7"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The estimates for the extra waste used data through August 23, 2021.",
+        "cn": "额外塑料垃圾的估算使用了截至 2021 年 8 月 23 日的资料。",
+        "answer": true,
+        "why": "原论文按这个日期汇总了 193 个国家的数据，再估算疫情相关、未妥善处理的塑料垃圾。",
+        "evidence": "abstract-2"
+      },
+      {
+        "id": "tf2",
+        "statement": "The researchers estimated that all 8.4 million tons of poorly managed plastic reached the ocean.",
+        "cn": "研究者估计，约 840 万吨未妥善处理的塑料全部进入了海洋。",
+        "answer": false,
+        "why": "约 840 万吨是未妥善处理的估算总量。经河流进入海洋的估算量约为 2.6 万吨。",
+        "evidence": "results-2"
+      },
+      {
+        "id": "tf3",
+        "statement": "Hospital medical waste was the largest estimated source of the extra waste in this study.",
+        "cn": "在这项研究里，医院医疗废物是估算出的最大来源。",
+        "answer": true,
+        "why": "论文估计，逾八成疫情相关、未妥善处理的塑料垃圾来自医院。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf4",
+        "statement": "The map shows what the team directly measured on beaches in 2025.",
+        "cn": "这张地图展示了团队在 2025 年从海滩直接测得的结果。",
+        "answer": false,
+        "why": "这是 2021 年研究的模型预测图。2025 是模型推算的年份。",
+        "evidence": "results-5"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "给同学讲一讲，一张散落在地面的塑料包装怎样可能被河流带进海里。",
+        "en": "Explain one way a piece of plastic packaging on land could travel by river to the sea.",
+        "tip": "从下雨和地表水讲起，再想想塑料到了河口和海岸后会去哪里。",
+        "from": "Introduction / Methods · Transport"
+      },
+      {
+        "cn": "为什么研究会有约 840 万吨和约 2.6 万吨两个数？用自己的话讲讲。",
+        "en": "Explain why the study gives one number near eight million tons and another near twenty-six thousand tons.",
+        "tip": "先说哪一个是研究估算的未妥善处理总量，再说哪一个是模型算出经河流入海的量。",
+        "from": "Results · Total waste and ocean discharge"
+      },
+      {
+        "cn": "要检验 2025 年的海滩推算图，可以收集什么资料？",
+        "en": "What new observations could help you check the model’s prediction for beaches in 2025?",
+        "tip": "想想可以记录哪段岸线、哪一天、走了多大面积，以及发现了多少或多重的塑料。",
+        "from": "Methods · Figure 1"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

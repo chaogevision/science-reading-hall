@@ -1,0 +1,642 @@
+{
+  "meta": {
+    "brandCn": "大峡谷岩石侦探手账",
+    "brandEn": "Grand Canyon Rock Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR TEENS · SEPTEMBER 2026",
+    "title": "What can rocks tell us about the past?",
+    "titleCn": "岩石能告诉我们<br>[[hl|过去发生了什么]]？",
+    "subtitleCn": "走进美国大峡谷，从石榴石里的一颗微小石英晶体，追查 17 亿年前岩石经历的变化。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "三位探访者在大峡谷上方观察岩石，身后是层层岩壁和谷底的科罗拉多河。",
+    "heroSticker": "Grand Canyon · 岩石档案",
+    "heroPeekFigureId": "fig0",
+    "heroPeekLabel": "看峡谷与岩石照片",
+    "paperSource": "Autrey-Mulligan et al. (2024), Geology",
+    "source": "Science Journal for Kids and Teens — September 2026",
+    "footerSource": "Suzanne Autrey-Mulligan, Chloe Bonamici, Michael Williams, Karl Karlstrom, Cailey B. Condit · What can rocks tell us about the past? · Science Journal for Kids and Teens (2026-09)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "大峡谷岩石小侦探",
+    "certificateCourse": "《岩石能告诉我们过去发生了什么？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Suzanne Autrey-Mulligan, Chloe Bonamici, Michael Williams, Karl Karlstrom, Cailey B. Condit",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/what-can-rocks-tell-us-about-the-past/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/08/grand-canyon_article.pdf",
+    "researchUrl": "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/52/4/266/633577/Resolving-pressure-differences-within-the-Grand",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "峡谷里的老岩石经历了什么",
+      "en": "Imagine looking down into the Grand Canyon. Its walls are built from one [[rock-layer|rock layer]] after another. Near the bottom, some older rocks have wavy bands. They are [[metamorphic|metamorphic]] rocks. Heat and [[pressure|pressure]] changed them long ago. Think back about 1.7 billion years, before the canyon existed. Moving [[tectonic-plate|tectonic plates]] brought a chain of volcanic islands against an ancient continent called [[laurentia|Laurentia]]. The collision helped build mountains. Today, blocks of rock sit next to one another in the canyon, although some formed in hotter places than others. Did the hotter rocks also form under greater pressure? And how did all these rocks end up side by side? These are the questions the researchers set out to answer.",
+      "cn": "想象你从高处望进大峡谷。谷壁由一层又一层的岩石组成。靠近谷底，有些老岩石带着弯弯曲曲的条纹。它们是很久以前在高温和压力下发生改变的变质岩。把时间拨回大约 17 亿年前，那时还没有今天的大峡谷。移动的板块把一串火山岛推向名叫劳伦古陆的古老大陆。碰撞促成了山脉的形成。如今，有些岩块紧挨在一起，形成时的温度却有高有低。温度更高的岩石也承受了更大的压力吗？这些岩石最后又怎样挨到了一起？研究者就想弄清这两个问题。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "用光读懂岩石里的线索",
+      "en": "The scientists took five rock samples. They used two ways to read the clues inside them. First, they used [[x-ray|X-rays]] on one sample from a cold block and one from a hot block. The minerals gave off different patterns of X-rays, so the team could tell which minerals were there. The team also studied [[garnet|garnet]] from all five samples. Some pieces had tiny [[quartz-crystal|quartz crystals]] trapped inside. A green laser hit a crystal and produced [[scattered-light|scattered light]] that went in different directions. The researchers measured the light’s [[wavelength|wavelengths]] and compared them with the laser’s. The differences helped them estimate how much pressure the rocks had experienced.",
+      "cn": "科学家取了五份岩石样本，用两种办法读出岩石里的线索。他们先用 X 射线照射冷岩块和热岩块各一份样本。不同的矿物会发出不同的 X 射线信号，研究者凭这些信号认出样本里有哪些矿物。团队还研究了全部五份样本中的石榴石。有些石榴石里面包着微小的石英晶体。用绿色激光照到晶体上时，光会朝不同方向散开。研究者测量这些散射光的波长，再与原来的激光波长比较。两者的差异让他们可以估算这些岩石曾承受的压力。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "原先一深一浅，后来走到一起",
+      "en": "Look at the two marks on the team’s graph. The mark for Cold Block 1 is near five kilobars. The mark for Hot Block 1 is near seven kilobars. A kilobar is a unit of [[pressure|pressure]]. That difference suggests that the hotter rock formed deeper, beneath more rock pushing down on it. Why are the two kinds of rock close together now? The team’s evidence supports a story with two mountain-building events. During the first, the rocks changed into [[metamorphic|metamorphic]] rocks. In a later event, the blocks moved. The new measurements also helped the researchers revise their timeline. A good science story can change as new clues arrive.",
+      "cn": "看看研究团队画出的两个点。冷岩块 1 的点大约在 5 千巴，热岩块 1 的点大约在 7 千巴。千巴是表示压力的单位。这道差距提示研究者，温度更高的岩石可能形成在更深的地方，上面有更多岩石压着它。那么，两种岩石为什么现在挨在一起？证据显示，第一次造山可能使原有岩石变成了变质岩。之后的另一次造山让岩块移动了位置。新测量也帮助研究者调整了事件发生的时间范围。科学解释会随着新线索不断更新。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "rock-layer",
+      "word": "rock layer",
+      "ipa": "/rɑːk ˈleɪər/",
+      "cn": "岩层",
+      "gloss": "a sheet or band of rock that can lie above or below other bands",
+      "glossCn": "由岩石组成的一层。大峡谷的岩壁上可以看见上下叠着的多层岩石。",
+      "analogy": "像切开的千层蛋糕，一层贴在另一层上。",
+      "scene": "scene1",
+      "x": 12,
+      "y": 12,
+      "ax": 12,
+      "ay": 33,
+      "forms": [
+        "rock layers",
+        "layers of rock"
+      ]
+    },
+    {
+      "id": "metamorphic",
+      "word": "metamorphic",
+      "ipa": "/ˌmetəˈmɔːrfɪk/",
+      "cn": "变质的",
+      "gloss": "describes rocks that changed from older rocks under heat and pressure",
+      "glossCn": "用来描述在热和压力的作用下，由原有岩石改变而成的岩石。板岩和大理石是例子。",
+      "analogy": "像把叠起来的彩色黏土压出波浪纹，可以用这种形状变化来想象岩石受到挤压。",
+      "scene": "scene1",
+      "x": 14,
+      "y": 90,
+      "ax": 15,
+      "ay": 71,
+      "forms": [
+        "metamorphic rock",
+        "metamorphic rocks"
+      ]
+    },
+    {
+      "id": "pressure",
+      "word": "pressure",
+      "ipa": "/ˈpreʃər/",
+      "cn": "压力",
+      "gloss": "a push on a surface, measured for a given area",
+      "glossCn": "这里指单位面积承受的挤压有多强。地下岩石受到上方岩石等施加的压力。",
+      "analogy": "像把书一本本叠到手心上，同一块手掌感到的压迫越来越大。",
+      "scene": "scene1",
+      "x": 50,
+      "y": 12,
+      "ax": 46,
+      "ay": 36,
+      "forms": [
+        "pressures"
+      ]
+    },
+    {
+      "id": "tectonic-plate",
+      "word": "tectonic plate",
+      "ipa": "/tekˈtɑːnɪk pleɪt/",
+      "cn": "板块",
+      "gloss": "a large moving piece of Earth’s solid outer shell",
+      "glossCn": "地球坚硬外层的一大片岩体。它会缓慢移动，遇上别的板块时可能促成山脉和火山的形成。",
+      "analogy": "像拼图中的一大片，只是这些岩石块会在很长时间里缓慢移动。",
+      "scene": "scene1",
+      "x": 63,
+      "y": 90,
+      "ax": 43,
+      "ay": 74,
+      "forms": [
+        "tectonic plates"
+      ]
+    },
+    {
+      "id": "laurentia",
+      "word": "Laurentia",
+      "ipa": "/lɑˈɹɛnʃə/",
+      "cn": "劳伦古陆",
+      "gloss": "an ancient continent whose rocks now form parts of North America and Greenland",
+      "glossCn": "一块古老大陆，构成今天北美洲和格陵兰的一部分。课文里的火山岛链后来与它连在一起。",
+      "analogy": "像一幅老拼图上保留下来的大片拼块，后来又成了新图的一部分。",
+      "scene": "scene1",
+      "x": 88,
+      "y": 12,
+      "ax": 73,
+      "ay": 37,
+      "forms": []
+    },
+    {
+      "id": "garnet",
+      "word": "garnet",
+      "ipa": "/ˈɡɑːrnət/",
+      "cn": "石榴石",
+      "gloss": "one of a group of minerals that can grow as crystals in rocks",
+      "glossCn": "一组能在岩石中结晶的矿物。图中的石榴石是深红色的，研究看到一些石榴石内部包着小石英晶体。",
+      "analogy": "图里的红色石榴石像一颗石榴籽，但摸起来是硬的。",
+      "scene": "scene2",
+      "x": 10,
+      "y": 12,
+      "ax": 16,
+      "ay": 51,
+      "forms": [
+        "garnets"
+      ]
+    },
+    {
+      "id": "quartz-crystal",
+      "word": "quartz crystal",
+      "ipa": "/kwɔːrts ˈkrɪstəl/",
+      "cn": "石英晶体",
+      "gloss": "a crystal made of the mineral quartz",
+      "glossCn": "石英这种矿物长成的晶体。文中有些很小的石英晶体被包在石榴石里。",
+      "analogy": "像一粒清亮的糖晶被夹在较大的硬糖里面。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 12,
+      "ax": 50,
+      "ay": 39,
+      "forms": [
+        "quartz crystals",
+        "quartz"
+      ]
+    },
+    {
+      "id": "x-ray",
+      "word": "X-ray",
+      "ipa": "/ˈeks reɪ/",
+      "cn": "X 射线",
+      "gloss": "a kind of invisible radiation with shorter wavelengths than visible light",
+      "glossCn": "波长比可见光更短的一种电磁辐射。科学家在实验室用它识别样本中的矿物。",
+      "analogy": "像眼睛看不到的探测信号，仪器靠样本发出的信号来判断里面有什么。",
+      "scene": "scene2",
+      "x": 90,
+      "y": 12,
+      "ax": 80,
+      "ay": 51,
+      "forms": [
+        "X-rays"
+      ]
+    },
+    {
+      "id": "scattered-light",
+      "word": "scattered light",
+      "ipa": "/ˈskætərd laɪt/",
+      "cn": "散射光",
+      "gloss": "light that goes in different directions after hitting something",
+      "glossCn": "光碰到物体后向不同方向散开。图中绿光打到晶体，散射光从晶体处朝几个方向射出。",
+      "analogy": "像一束光照到有雾的空气里，站在侧面也能看到光。",
+      "scene": "scene2",
+      "x": 15,
+      "y": 89,
+      "ax": 35,
+      "ay": 79,
+      "forms": [
+        "scattered"
+      ]
+    },
+    {
+      "id": "wavelength",
+      "word": "wavelength",
+      "ipa": "/ˈweɪvleŋθ/",
+      "cn": "波长",
+      "gloss": "the distance from one wave peak to the next, or from one trough to the next",
+      "glossCn": "相邻两个波峰之间的距离，也可以量相邻两个波谷。图上的曲线用来说明怎样看波长。",
+      "analogy": "像池塘里排着一圈圈波纹，从一圈的最高处量到下一圈的最高处。",
+      "scene": "scene2",
+      "x": 58,
+      "y": 90,
+      "ax": 81,
+      "ay": 75,
+      "forms": [
+        "wavelengths"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "峡谷剖面和古老大陆",
+      "subtitle": "先看今天峡谷里的岩层，再读古老大陆相撞的示意图",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "rock-layer",
+        "metamorphic",
+        "pressure",
+        "tectonic-plate",
+        "laurentia"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "用光读岩石",
+      "subtitle": "从样品里的小晶体找到研究者量的那束光",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "garnet",
+        "quartz-crystal",
+        "x-ray",
+        "scattered-light",
+        "wavelength"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/upper-granite-gorge.png",
+      "title": "上花岗岩峡谷与变质岩照片",
+      "caption": "(A) We went down into the Upper Granite Gorge in the Grand Canyon. (B) A photo of metamorphic rocks we found there.",
+      "captionCn": "A 图是研究者走进的大峡谷上花岗岩峡谷。B 图是他们在那里找到的变质岩。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/sample-map.png",
+      "title": "图 1 · 五处取样点",
+      "caption": "Figure 1: We took five samples from different blocks in Upper Granite Gorge.",
+      "captionCn": "黄色星星标出取样位置。五份样本中，两份来自同一个冷岩块，其余三份分别来自三个热岩块。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/pressure-temperature-graph.png",
+      "title": "图 2 · 石榴石形成时的温度与压力",
+      "caption": "Figure 2: The estimated average pressure and temperature conditions for garnet samples from Cold Block 1 and Hot Block 1.",
+      "captionCn": "图中给出冷岩块 1 和热岩块 1 石榴石样本经历的估算平均温度和压力。横轴是温度，纵轴是压力。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Did you know the Grand Canyon can help us figure out what happened on Earth long ago? As in, 1.7 billion years ago? As we go down into the Grand Canyon, we find older and older rocks. Some of the oldest rocks are in a section of the canyon called the Upper Granite Gorge. These blocks of metamorphic rock formed when older rocks experienced extreme heat and pressure. We wanted to figure out the pressure experienced by four of the blocks. We collected five samples and analyzed them. We used the minerals in the rocks to determine the pressure each block experienced. We learned that the blocks formed under different pressures. We also found out that the blocks that formed at higher temperatures experienced higher pressure than blocks that formed at lower temperatures. The difference in pressure made us realize the blocks formed at different depths. Then they moved when tectonic plates pushed together to form mountains.",
+          "cn": "你知道大峡谷能帮助我们弄清地球在很久以前发生了什么吗？这里说的是大约 17 亿年前！往大峡谷深处走，我们会发现越来越古老的岩石。其中一些最老的岩石位于一段叫作上花岗岩峡谷的地方。这里的变质岩块，是更早的岩石经历高温和强大压力后形成的。我们想弄清其中四个岩块承受过多大的压力。我们采集并分析了五份样本，用岩石中的矿物来判断各岩块经历过的压力。我们发现，这些岩块形成时的压力不同。形成温度较高的岩块，经历的压力也比形成温度较低的岩块大。压力差让我们推断这些岩块形成于不同深度。后来，板块相互挤压并形成山脉，岩块也随之移动。",
+          "notes": [
+            "older and older 表示“越来越老”。这里说的是越往峡谷深处看到的岩石越古老。",
+            "figure out 是“弄清楚”。这项研究要找的是岩块形成时的压力。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "The Grand Canyon is famous for its natural beauty. Layers of rock make up the canyon's walls. These layers give the Grand Canyon its vibrant colors. Also, these same rock layers give scientists a window into Earth’s past. As we go deeper into the canyon, we find older rocks that look different than those above. Analyzing these rocks tells us how they formed and how things changed over time.",
+          "cn": "大峡谷以自然美景闻名。一层层岩石构成峡谷的岩壁，也赋予它鲜明的色彩。这些岩层又为科学家打开了一扇了解地球过去的窗。往峡谷更深处走，可以看到比上面更古老、外观也不同的岩石。分析这些岩石可以帮我们了解它们怎样形成，以及这里随着时间发生了哪些变化。",
+          "notes": [
+            "a window into Earth’s past 是比喻，意思是岩层保留了地球过去的线索。",
+            "how they formed 和 how things changed 是分析岩石可以回答的两个问题。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Upper Granite Gorge is a part of the Grand Canyon. It contains rocks from more than 1.7 billion years ago. The section contains seven rock blocks. Some of the blocks seem to have formed under different conditions than the others. These rocks are metamorphic. That means they experienced extreme heat and pressure. Scientists think these metamorphic rocks formed during a major mountain-building event. During this event, the movement of tectonic plates caused a volcanic island chain to collide with the ancient continent of Laurentia. The volcanic island chain became a part of Laurentia.",
+          "cn": "上花岗岩峡谷是大峡谷的一部分，那里有 17 亿多年前的岩石，也有七个岩块。有些岩块看起来是在不同于其他岩块的条件下形成的。这些岩石属于变质岩，也就是说，它们经历过高温和强大压力。科学家认为，这些变质岩形成于一次大规模造山事件。那时板块移动，带动一串火山岛与古老的劳伦古陆发生碰撞。火山岛链随后成为劳伦古陆的一部分。",
+          "notes": [
+            "seem to 表示“看起来似乎”，说明这是需要检验的初步判断。",
+            "mountain-building event 指形成山脉的地质事件。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The blocks that make up Upper Granite Gorge experienced different temperatures and pressures. We classify some of the blocks as hot blocks and some as cold blocks. Hot blocks formed at higher temperatures than cold blocks. We wanted to determine and compare the pressure experienced by the hot and cold blocks. Also, how could these blocks be near each other if they formed under different pressure conditions?",
+          "cn": "组成上花岗岩峡谷的岩块曾经历不同的温度和压力。我们把其中一些归为热岩块，另一些归为冷岩块。热岩块形成时的温度比冷岩块高。我们想确定并比较两类岩块经历的压力。我们还想弄清，如果这些岩块形成时的压力不同，为什么它们现在能靠得这么近？",
+          "notes": [
+            "hot blocks 和 cold blocks 比较的是形成时的温度。",
+            "experienced by the hot and cold blocks 修饰 pressure，指两类岩块曾经承受的压力。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We collected five samples from different blocks in Upper Granite Gorge (Figure 1). Two samples came from the same cold block. Three samples came from hot blocks. Then we conducted two types of analyses.",
+          "cn": "我们在上花岗岩峡谷的不同岩块中采集了五份样本（图 1）。其中两份来自同一个冷岩块，三份来自热岩块。之后，我们做了两类分析。",
+          "notes": [
+            "samples 数的是取出的样本，blocks 数的是岩块。一个岩块可以取出多份样本。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We identified the minerals that one sample from Cold Block 1 contained. We also identified the minerals that the Hot Block 1 sample contained. We shined high-energy X-rays on each sample. The minerals in the samples then released a unique set of X-rays. We analyzed the sets of X-rays to determine which minerals the samples contained. We also used a computer program to figure out the temperature and pressure needed for this group of minerals to form.",
+          "cn": "我们识别了冷岩块 1 一份样本中的矿物，也识别了热岩块 1 样本中的矿物。我们用高能 X 射线照射每个样本，样本中的矿物随后发出各有特征的一组 X 射线。我们分析这些射线信号，辨认出样本中含有哪些矿物。我们还用计算机程序推算形成这组矿物所需要的温度和压力。",
+          "notes": [
+            "a unique set of X-rays 指能反映矿物特征的一组射线信号。",
+            "needed for this group of minerals to form 描述形成这组矿物所需的条件。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We analyzed garnets from all five samples. Some of these garnets had quartz crystals trapped inside. We used a special probe to determine the composition of the garnets. Then we shined a green laser on the quartz crystals. The light scattered off these crystals. We determined the wavelengths of the scattered light. Then we compared these wavelengths to the wavelength of the laser. We used how much they differed to figure out the amount of pressure the rocks experienced.",
+          "cn": "我们分析了五份样本里的石榴石。有些石榴石内部包着石英晶体。我们用特制探针测定石榴石的成分，然后把绿色激光照到石英晶体上。光碰到晶体后散向不同方向。我们测出散射光的波长，与激光原来的波长比较，再根据波长差异推算这些岩石经历过多大的压力。",
+          "notes": [
+            "trapped inside 表示石英晶体被包在石榴石里面。",
+            "how much they differed 中的 they 指这里比较的波长。波长差是用来估算过去压力的线索。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "The sample from Cold Block 1 contained seven minerals. Some of these minerals were garnet, staurolite, and quartz. The highest temperature that Cold Block 1 experienced was 625°C. It experienced low to medium pressure.",
+          "cn": "冷岩块 1 的样本含有七种矿物，其中包括石榴石、十字石和石英。冷岩块 1 经历的最高温度是 625°C，承受的压力处于低到中等水平。",
+          "notes": [
+            "highest temperature 表示整块岩石经历过的最高温度。下面还有石榴石和其中包裹体的温度估计，两者对应不同的分析。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The sample from Hot Block 1 contained six minerals. Some of these minerals were garnet, cordierite, and quartz. It also contained partially melted minerals. This block experienced temperatures greater than 700°C. It experienced medium to high pressure.",
+          "cn": "热岩块 1 的样本含有六种矿物，其中包括石榴石、堇青石和石英。样本中还有曾部分熔融的矿物。这块岩块经历过高于 700°C 的温度和中等到较高的压力。",
+          "notes": [
+            "partially melted 指发生了部分熔融。",
+            "greater than 700°C 的含义是“大于 700°C”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Garnets and trapped quartz crystals from Cold Block 1 experienced temperatures between 530°C and 555°C (Figure 2). The pressure was about 5 kbars. The samples from Hot Block 1 and Hot Block 3 were similar. The outer layers of the garnets formed between 720°C and 730°C. This part of the garnets formed at about 7 kbars. The garnets in Hot Block 2 formed at lower pressures or higher temperatures than the other two hot blocks.",
+          "cn": "冷岩块 1 中的石榴石及其包裹的石英晶体，经历的温度为 530°C 至 555°C（图 2），压力约为 5 千巴。热岩块 1 和热岩块 3 的样本情况相似。它们的石榴石外层形成于 720°C 至 730°C，形成压力约为 7 千巴。与另两个热岩块相比，热岩块 2 中的石榴石形成于较低的压力或较高的温度。",
+          "notes": [
+            "kbar 是 kilobar 的缩写，中文叫“千巴”，用于表示很高的压力。",
+            "lower pressures or higher temperatures 中，or 表示这里列出的是两种可能。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We learned that the cold and hot blocks experienced different pressures. Cold blocks formed under pressures that were about 2 kbars lower than the hot blocks. This pressure difference tells us that the blocks were originally located at different depths. The hot blocks were deeper, causing them to experience higher pressure. But if the blocks were at different depths, how are they next to each other today?",
+          "cn": "我们发现冷岩块和热岩块经历了不同的压力。冷岩块形成时的压力比热岩块约低 2 千巴。这一压力差提示它们最初处在不同的深度。热岩块位置更深，承受的压力更高。不过，如果它们原先的深度不同，为什么今天会相邻？",
+          "notes": [
+            "were about 2 kbars lower than 说的是两组的差值，约为 2 千巴。",
+            "originally 和 today 把岩块起初的位置与现在的位置放在一起对照。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our analysis supports the idea that the blocks moved after they became metamorphic. That means there were two mountain-building events that occurred. The first one caused the rocks in the blocks to form. The second one caused the blocks to move.",
+          "cn": "我们的分析支持岩块先发生变质、后来才移动的解释。也就是说，这里有过两次造山事件。第一次使岩块里的变质岩形成，第二次使岩块移位。",
+          "notes": [
+            "supports the idea that 表示证据支持这项解释。",
+            "after they became metamorphic 标明先后顺序。岩石变质在前，岩块移动在后。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Before we conducted this research, scientists thought that the blocks changed between 1.71 and 1.69 billion years ago. The pressure data we collected allowed us to adjust this time to an earlier range. Now we think the rocks changed between 1.75 and 1.70 billion years ago. This means that the data give a more detailed timeline for the area.",
+          "cn": "在这项研究之前，科学家认为这些岩块是在约 17.1 亿至 16.9 亿年前发生变化的。我们收集到的压力数据让我们把时间范围调整得更早。现在我们认为，岩石发生变化的时间约在 17.5 亿至 17.0 亿年前。借助这些数据，我们可以把这里的地质历史排得更详细。",
+          "notes": [
+            "billion 是十亿，1.75 billion years ago 是 17.5 亿年前。",
+            "时间数值越大，表示离今天越远。新范围把较早的边界从 17.1 亿年前推到了 17.5 亿年前。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Studying the rocks in the Upper Granite Gorge of the Grand Canyon helped us adjust our thinking. As you explore the world around you, it is important to think like a scientist. Collect data to better understand what is happening and why it is happening. Keep an open mind and adjust your thinking as you collect more evidence about an event or situation. Remember: just like rocks change, so does our understanding of the world!",
+          "cn": "研究大峡谷上花岗岩峡谷的岩石，帮助我们调整了原来的想法。探索身边的世界时，像科学家一样思考很重要。收集数据，认真弄清发生了什么、为什么会发生。对新发现保持开放，在拿到更多证据后调整自己的看法。记住，岩石会变，我们对世界的认识也会变！",
+          "notes": [
+            "what is happening 和 why it is happening 依次问“发生了什么”和“为什么发生”。",
+            "so does our understanding 承接前文的 change，意思是“我们的认识也会变化”。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "name": "Glossary of Key Terms",
+      "nameCn": "原版术语表",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Kilobar (kbar) - a unit of pressure used to describe extremely high pressures.",
+          "cn": "千巴（kbar）是一种表示极高压力的单位。",
+          "notes": [
+            "在图 2 里，纵轴用 kbar 表示压力。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Laurentia - an ancient continent that was made up of part of North America and Greenland.",
+          "cn": "劳伦古陆是古老的大陆，构成了今天北美洲和格陵兰的一部分。",
+          "notes": [
+            "an ancient continent 意思是“一块古老大陆”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Metamorphic - describes a type of rock that forms when an older rock experiences extreme heat and pressure. Examples include slate and marble.",
+          "cn": "变质的，形容原有岩石经历高温和强大压力后形成的一类岩石，例如板岩和大理石。",
+          "notes": [
+            "Examples include 后面列出例子。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Scattered - when light hits a surface or particle and goes in many different directions.",
+          "cn": "散射的，指光碰到某个表面或颗粒后，向多个方向传播。",
+          "notes": [
+            "in many different directions 表示“朝许多不同方向”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Tectonic plates - large pieces of solid rock that move and interact, causing the formation of features such as mountains and volcanoes.",
+          "cn": "板块，指能够移动并相互作用的大块坚硬岩体。这些相互作用能形成山脉、火山等地形。",
+          "notes": [
+            "move and interact 表示板块既会移动，也会相互影响。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Wavelength - the distance between two peaks or two troughs of a wave. This determines the color of light.",
+          "cn": "波长是相邻两个波峰之间或相邻两个波谷之间的距离。不同波长的可见光呈现不同颜色。",
+          "notes": [
+            "peak 是波峰，trough 是波谷。波长要量从一个波的某处到下一个波相同位置的距离。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "X-ray - a type of electromagnetic radiation with shorter wavelengths than visible light.",
+          "cn": "X 射线是一种波长比可见光短的电磁辐射。",
+          "notes": [
+            "shorter ... than 说明这里比较的是两种辐射的波长。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "在上花岗岩峡谷采集五份岩石样本",
+        "hint": "Methods 开头先说研究者怎样取样。"
+      },
+      {
+        "id": "m2",
+        "text": "挑出包有石英晶体的石榴石，并用探针测定石榴石的成分",
+        "hint": "石英晶体像小夹心，包在石榴石里面。"
+      },
+      {
+        "id": "m3",
+        "text": "用绿色激光照射石英晶体，让光朝不同方向散开",
+        "hint": "绿光碰到晶体后产生散射光。"
+      },
+      {
+        "id": "m4",
+        "text": "测量散射光的波长，对比激光原来的波长",
+        "hint": "要先知道两种波长的差异。"
+      },
+      {
+        "id": "m5",
+        "text": "根据波长的差异，估算岩石过去承受的压力",
+        "hint": "估算出过去的压力是这条分析路径的结果。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "图 1 中，哪一块岩块的范围里画了两颗取样星？",
+        "options": [
+          "热岩块 1",
+          "热岩块 2",
+          "冷岩块 1",
+          "热岩块 3"
+        ],
+        "answer": 2,
+        "why": "按照图例，黄色星星标出取样地点。标着 Cold Block 1 的紫色块里有两个取样点。这说明五份样本可以来自四个岩块。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "图 2 中橙色圆点代表热岩块 1，紫色方块代表冷岩块 1。沿纵轴读取，两者的压力怎样比较？",
+        "options": [
+          "热岩块 1 大约高 2 千巴",
+          "冷岩块 1 大约高 2 千巴",
+          "两块岩石都约为 5 千巴",
+          "两块岩石都约为 7 千巴"
+        ],
+        "answer": 0,
+        "why": "橙色圆点的纵坐标约为 7 千巴，紫色方块约为 5 千巴。相减得到大约 2 千巴。横轴是温度。",
+        "evidence": "results-2"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The five samples came from five different rock blocks.",
+        "cn": "五份样本分别来自五个不同的岩块。",
+        "answer": false,
+        "why": "两份样本取自同一个冷岩块。其他三份样本来自三个热岩块。一共是四个岩块、五份样本。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "In this article, hot blocks formed at higher temperatures than cold blocks.",
+        "cn": "文中的热岩块形成时，温度比冷岩块高。",
+        "answer": true,
+        "why": "引言按岩块形成时的相对温度区分两类岩块。冷岩块的形成条件也可以有几百度。",
+        "evidence": "introduction-2"
+      },
+      {
+        "id": "tf3",
+        "statement": "The researchers used light scattered by quartz to estimate past pressure.",
+        "cn": "研究者利用石英散射的光，估算岩石承受过的压力。",
+        "answer": true,
+        "why": "他们测出散射光的波长，把它与入射激光的波长比较，用测到的差异推算过去的压力。",
+        "evidence": "methods-2"
+      },
+      {
+        "id": "tf4",
+        "statement": "The researchers concluded that these rock blocks stayed in their original positions.",
+        "cn": "研究者得出的解释是，岩块始终待在原来的位置。",
+        "answer": false,
+        "why": "研究团队认为压力差记录了岩块曾经的不同深度。数据支持岩块先发生变质并在后续造山活动中移位。",
+        "evidence": "discussion-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "用自己的话说说，为什么上花岗岩峡谷里的许多古老岩石叫作变质岩？",
+        "en": "Why are many old rocks in the Upper Granite Gorge called metamorphic rocks?",
+        "tip": "说清楚原来就有岩石，后来它们经历了什么，又变成了什么。",
+        "from": "原文课后题 1 · Introduction"
+      },
+      {
+        "cn": "指着图 2 给同桌解释，研究者为什么推断热岩块 1 原先可能在更深的地方。",
+        "en": "Point to Figure 2 and explain why the team inferred that Hot Block 1 originally lay deeper.",
+        "tip": "先指出两个点的压力，再解释为什么压在上面的岩石越多，下面的岩石承受的压力会越大。",
+        "from": "图 2 · Discussion"
+      },
+      {
+        "cn": "画一条由早到晚的时间线，说清岩石变质、岩块移位，以及今天在峡谷里看到相邻岩块的顺序。",
+        "en": "Draw a timeline showing when the rocks changed, when the blocks moved, and what we can see in the canyon today.",
+        "tip": "科学家认为第一次造山形成了变质岩，第二次造山让岩块移动。最后再画研究者今天能看到的样子。",
+        "from": "原文课后题 3、4 · Discussion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}

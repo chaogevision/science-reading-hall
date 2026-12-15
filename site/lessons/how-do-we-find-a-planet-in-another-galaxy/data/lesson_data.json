@@ -1,0 +1,643 @@
+{
+  "meta": {
+    "brandCn": "星光追踪手账",
+    "brandEn": "Planet Transit Notebook",
+    "eyebrow": "ASTRO · SCIENCE JOURNAL FOR KIDS AND TEENS · JUNE 2022",
+    "title": "How do we find a planet in another galaxy?",
+    "titleCn": "怎样寻找[[hl|银河系外]]的行星？",
+    "subtitleCn": "追踪旋涡星系的一次 X 射线变暗，看看天文学家如何发现一颗候选行星的线索。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "暮色山坡上，大人和两名孩子坐在小望远镜旁仰望星空。远处的旋涡图案是星系示意。",
+    "heroSticker": "M51 · 一次亮度下降",
+    "heroPeekFigureId": "fig2",
+    "heroPeekLabel": "查看旋涡星系的原图",
+    "paperSource": "Di Stefano et al. (2021), Nature Astronomy",
+    "paperUrl": "https://doi.org/10.1038/s41550-021-01495-w",
+    "researchAuthors": "Rosanne Di Stefano, Julia Berndtsson, Ryan Urquhart, Roberto Soria, Vinay L. Kashyap, Theron W. Carmichael, and Nia Imara",
+    "authors": "Rosanne Di Stefano, Liesa Ziegler, and others",
+    "editors": "Alexandra Appleton",
+    "associateEditors": "Alexandra Appleton",
+    "source": "Science Journal for Kids and Teens — June 2022",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-do-we-find-a-planet-in-another-galaxy/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2022/06/exoplanet_article.pdf",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "footerSource": "Rosanne Di Stefano, Liesa Ziegler, and others · 英文版编校 Alexandra Appleton · How do we find a planet in another galaxy? · Science Journal for Kids and Teens (2022-06)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "星光追踪小侦探",
+    "certificateCourse": "《怎样寻找银河系外的行星？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "titleEn": "The Question",
+      "titleCn": "太阳系外面，还有多远？",
+      "icon": "question",
+      "en": "Look at the sky and find one bright point. Many points of light are stars in our Milky Way galaxy. Earth is a [[planet|planet]] that moves around one of those stars, the Sun. The path it follows is its [[orbit|orbit]]. Our [[solar-system|solar system]] includes the Sun, the planets, and many other objects that go around the Sun. Much farther away is M51, a [[spiral-galaxy|spiral galaxy]] also called the Whirlpool Galaxy. To talk about these vast distances, astronomers use the [[light-year|light-year]]. It is the distance light travels in one year. Astronomers wondered whether a planet in M51 could leave a clue bright enough for us to notice from Earth.",
+      "cn": "抬头看天，找一颗亮点。夜空中的许多亮点是我们银河系里的恒星。地球是一颗行星，它绕着其中一颗恒星，也就是太阳运行，走过的路线叫轨道。太阳系里有太阳、行星，还有许多绕着太阳运行的其他天体。远得多的地方有另一个星系 M51，也叫旋涡星系。为了说清这样遥远的距离，天文学家会用光年这个单位。一光年就是光在一年里走过的距离。天文学家想知道，M51 里的行星会不会留下地球这边也能察觉的线索。"
+    },
+    {
+      "id": "w2",
+      "titleEn": "The Method",
+      "titleCn": "亮点变暗了，再看它怎样回来",
+      "icon": "flask",
+      "en": "Some distant objects give off [[x-ray|X-rays]], a kind of light our eyes cannot see. A space [[x-ray-telescope|X-ray telescope]] can record them. In M51, a bright source called M51-ULS-1 sent X-rays from a very small region. The researchers made a [[light-curve|light curve]] showing how bright the source looked as time passed. In a Chandra observation, the signal fell to nearly nothing and rose again. The whole dip lasted about three hours. If a small object moves between the source and a telescope, it can hide part or all of that bright region for a while. Astronomers call such a crossing a [[transit|transit]]. The team asked whether a transit could explain this dip.",
+      "cn": "有些遥远的天体会发出 X 射线，人眼看不到，但太空中的 X 射线望远镜可以记录它们。M51 里有一处叫 M51-ULS-1 的亮源，X 射线来自很小的一片区域。研究者把望远镜接收到的信号随时间的变化画成光变曲线。在钱德拉望远镜的一次观测中，信号一度弱到与背景难以区分，随后又升了回来。整个下降与恢复过程约持续三小时。如果有小天体从发光处和望远镜之间经过，就可能暂时挡住一部分或全部发光区域。天文学家把这样的经过叫作凌星。团队想看看，这次亮度变暗是否能用这种遮挡来解释。"
+    },
+    {
+      "id": "w3",
+      "titleEn": "The Discovery",
+      "titleCn": "一条线索，为什么还要等？",
+      "icon": "bulb",
+      "en": "A cloud of gas could make a signal weaker, and a source might get dimmer on its own. To tell these ideas apart, scientists looked at how the X-rays changed as the signal faded and came back. The pattern fit well with an object passing in front of the source. If the object is a planet, it could be roughly the size of Saturn. The team called it a planet [[candidate|candidate]]. That means they found a clue worth testing further. They did not get a picture of the object itself. A second crossing would help test the idea, but if the orbit is as wide as the team estimates, that could take many decades.",
+      "cn": "气体云可能削弱信号，发光源也可能自己变暗。为了分辨这些解释，科学家查看亮度下降和恢复时 X 射线怎样变化。看到的曲线很符合一个天体从发光源前方经过的解释。如果这个天体是一颗行星，它可能与土星差不多大。研究团队称它为候选行星，意思是找到了一条值得继续检验的线索。他们没有拍到天体本身。再观测到一次这样的经过，将有助于检验这个解释。如果实际轨道有研究者估计的那么大，可能还要等上几十年。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "solar-system",
+      "word": "solar system",
+      "ipa": "/ˈsoʊlər ˌsɪstəm/",
+      "cn": "太阳系",
+      "gloss": "the Sun and all the objects held around it by gravity",
+      "glossCn": "太阳、绕它运行的八颗行星，以及其他受太阳引力约束的天体组成的系统。",
+      "analogy": "像一个以太阳为中心、有许多成员的天体大家庭。",
+      "forms": [
+        "our solar system"
+      ],
+      "scene": "scene1",
+      "x": 18,
+      "y": 46,
+      "ax": 18.2,
+      "ay": 24
+    },
+    {
+      "id": "planet",
+      "word": "planet",
+      "ipa": "/ˈplænɪt/",
+      "cn": "行星",
+      "gloss": "a large, round object that can orbit a star",
+      "glossCn": "地球就是一颗绕恒星运行的行星。图中的地球只用来说明行星是什么。",
+      "analogy": "地球绕着太阳转，就像绕着操场的中心沿跑道走一圈。",
+      "forms": [
+        "planets"
+      ],
+      "scene": "scene1",
+      "x": 55,
+      "y": 47,
+      "ax": 55,
+      "ay": 25
+    },
+    {
+      "id": "orbit",
+      "word": "orbit",
+      "ipa": "/ˈɔrbɪt/",
+      "cn": "轨道 / 绕行",
+      "gloss": "the path an object follows as it goes around another object",
+      "glossCn": "由引力约束的运行路线。orbit 也可作动词，如 Earth orbits the Sun。",
+      "analogy": "像能反复走回同一处的环形跑道。",
+      "forms": [
+        "orbits",
+        "orbiting"
+      ],
+      "scene": "scene1",
+      "x": 84,
+      "y": 46,
+      "ax": 90.6,
+      "ay": 12.15
+    },
+    {
+      "id": "spiral-galaxy",
+      "word": "spiral galaxy",
+      "ipa": "/ˈspaɪrəl ˈɡæləksi/",
+      "cn": "旋涡星系",
+      "gloss": "a group of stars, gas, and dust with arms that curl around its center",
+      "glossCn": "拥有旋臂的一类星系。银河系和 M51 都属于这一类。",
+      "analogy": "从上方看，旋臂像水面逐渐向外展开的旋纹。",
+      "forms": [
+        "spiral galaxies",
+        "Whirlpool Galaxy"
+      ],
+      "scene": "scene1",
+      "x": 34.5,
+      "y": 90,
+      "ax": 23.5,
+      "ay": 68.5
+    },
+    {
+      "id": "light-year",
+      "word": "light-year",
+      "ipa": "/ˈlaɪt ˌjɪr/",
+      "cn": "光年",
+      "gloss": "the distance light travels in one year",
+      "glossCn": "用来量很远的距离。一光年约为 9.46 万亿千米。",
+      "analogy": "像用“走一小时能到多远”当尺子，这把尺子按照光走过的距离来定。",
+      "forms": [
+        "light-years",
+        "light year",
+        "light years"
+      ],
+      "scene": "scene1",
+      "x": 78,
+      "y": 90,
+      "ax": 73,
+      "ay": 71.3
+    },
+    {
+      "id": "x-ray-telescope",
+      "word": "X-ray telescope",
+      "ipa": "/ˈɛks reɪ ˈtɛləskoʊp/",
+      "cn": "X 射线望远镜",
+      "gloss": "an instrument that detects X-rays from objects in space",
+      "glossCn": "记录天体发出的 X 射线的仪器。这里用钱德拉和 XMM-Newton 两台太空望远镜的资料。",
+      "analogy": "像给太空信号装了一只专门接收 X 射线的耳朵。",
+      "forms": [
+        "X-ray telescopes",
+        "telescopes"
+      ],
+      "scene": "scene2",
+      "x": 19,
+      "y": 47.5,
+      "ax": 21.7,
+      "ay": 22.2
+    },
+    {
+      "id": "x-ray",
+      "word": "X-ray",
+      "ipa": "/ˈɛks reɪ/",
+      "cn": "X 射线",
+      "gloss": "a high-energy kind of light that human eyes cannot see",
+      "glossCn": "一种能量比可见光高的电磁辐射，需要专门的仪器探测。插画里的亮线只是用来表示它。",
+      "analogy": "像收音机得调到能接收的频道，天文望远镜也要选能记录 X 射线的仪器。",
+      "forms": [
+        "X-rays"
+      ],
+      "scene": "scene2",
+      "x": 54,
+      "y": 48,
+      "ax": 53.5,
+      "ay": 29.8
+    },
+    {
+      "id": "transit",
+      "word": "transit",
+      "ipa": "/ˈtrænzɪt/",
+      "cn": "凌星",
+      "gloss": "an object crossing in front of a light source as seen by an observer",
+      "glossCn": "从观察者的位置看，一个天体恰好从发光天体前方经过并挡住一些光。",
+      "analogy": "像一颗小球从灯和你的眼睛之间经过，在某个角度暂时遮住灯光。",
+      "forms": [
+        "transits",
+        "transiting"
+      ],
+      "scene": "scene2",
+      "x": 85,
+      "y": 47.5,
+      "ax": 88.2,
+      "ay": 30.7
+    },
+    {
+      "id": "light-curve",
+      "word": "light curve",
+      "ipa": "/ˈlaɪt kɝv/",
+      "cn": "光变曲线",
+      "gloss": "a graph of how an object’s brightness changes over time",
+      "glossCn": "记录天体亮度随时间改变的曲线。这里关注 X 射线信号何时下降、何时恢复。",
+      "analogy": "像每隔一会儿记下房间有多亮，再把每次的记录画成一条线。",
+      "forms": [
+        "light curves"
+      ],
+      "scene": "scene2",
+      "x": 17,
+      "y": 79,
+      "ax": 30.5,
+      "ay": 84.6
+    },
+    {
+      "id": "candidate",
+      "word": "candidate",
+      "ipa": "/ˈkændɪdət/",
+      "cn": "候选对象",
+      "gloss": "something that may fit an explanation and still needs to be checked",
+      "glossCn": "信号符合一颗行星经过的情况，所以研究者把这个可能的天体称为候选行星。",
+      "analogy": "像答题时圈出最合适的一项，再继续用证据检查。",
+      "forms": [
+        "candidates",
+        "planet candidate"
+      ],
+      "scene": "scene2",
+      "x": 85,
+      "y": 90,
+      "ax": 67,
+      "ay": 79.5
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "从太阳系到另一个星系",
+      "subtitle": "两颗星之间的亮线表示光走过的距离。图中天体的大小、轨道和远近都用插画示意。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "solar-system",
+        "planet",
+        "orbit",
+        "spiral-galaxy",
+        "light-year"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "一次变暗留下什么线索？",
+      "subtitle": "蓝色亮线示意望远镜接收到的 X 射线，曲线简化了观测形状。虚线圈表示尚未直接拍到的候选天体。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "x-ray-telescope",
+        "x-ray",
+        "transit",
+        "light-curve",
+        "candidate"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/chandra-spacecraft-illustration.png",
+      "title": "图 1 · 钱德拉太空望远镜想象图",
+      "section": "Methods",
+      "caption": "Figure 1: An artist illustration of the Chandra spacecraft in orbit. Photo credit: NASA/CXC",
+      "captionCn": "艺术家绘制的在轨钱德拉太空望远镜。原图署名 NASA/CXC。钱德拉记录了这次 X 射线信号的下降和恢复。"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/m51-chandra-x-ray-source.png",
+      "title": "图 2 · 旋涡星系里的 X 射线源",
+      "section": "Results",
+      "caption": "Figure 2: Here you can see an image of the Whirlpool Galaxy. That’s where we may have found the extroplanet M51-1. We think the planet is orbiting M51-ULS-1 (the orange source in the white box) like Earth orbits the Sun.",
+      "captionCn": "旋涡星系 M51 的钱德拉 X 射线合成图。颜色表示探测到的不同能量范围。白色虚线框内的橙色光点是 X 射线源 M51-ULS-1。研究者从源的亮度变化推测附近可能有行星，候选天体尚无直接影像。图源为 Di Stefano 等（2021）原研究 Fig. 2a 所用的 Chandra/ACIS-S 数据图。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "Have you ever looked up at the sky on a dark, clear night and wondered about all those beautiful, shining stars above you? How many are there? What would they look like if we were able to see them up close? Is there another form of life somewhere out there, also looking at the night sky and asking the same questions?",
+          "cn": "你有没有在一个晴朗的夜晚，抬头望着美丽的星光发呆？天上有多少颗星？凑近些看，它们又会是什么样子？宇宙的某个地方，会不会有别的生命也在望着夜空，问着同样的问题？",
+          "notes": [
+            "looked up at the sky 是“抬头仰望天空”。if we were able to 让我们想象一种现在做不到的情形。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We were once children too, standing outside on a cold night, marveling at the sky and all the secrets out there still left to uncover. And now, we are the first scientists to discover a planet that is not in our solar system, not even in the Milky Way – but in another galaxy!",
+          "cn": "我们也曾是孩子，在冷冷的夜里站在户外，惊叹于天空和有待发现的秘密。现在，我们从观测中找到了可能的行星线索。它远在太阳系之外，也在银河系之外，也就是在另一个星系里！",
+          "notes": [
+            "原文在摘要里用 discover 表达发现线索时的兴奋。原研究把天体称为候选行星，结果一节会说明为什么还不能确认。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "paras": [
+        {
+          "en": "To find a planet in a different galaxy, we first have to understand some basics about the galaxy we live in. So, what do you know about the Milky Way?",
+          "cn": "要在另一个星系寻找行星，我们得先了解自己的星系。那么，你对银河系了解多少呢？",
+          "notes": [
+            "the galaxy we live in 意为“我们生活的星系”。we live in 在这里给 galaxy 提供更多信息。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "You surely know that the planet we live on is called Earth and that it is one of eight planets orbiting the Sun. The Sun (the central star in our solar system) gives off energy, mainly in the form of light. Without this energy, life on Earth would not be possible.",
+          "cn": "我们脚下的行星叫地球，是绕太阳运行的八颗行星之一。太阳是太阳系中心的恒星，会以光的形式释放大量能量。地球上的生命离不开这些能量。",
+          "notes": [
+            "one of eight planets 是“八颗行星之一”。orbiting the Sun 说明八颗行星都在绕太阳运行。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The star in our neighboring solar system is called Proxima Centauri. It is around 4.25 light-years away from us. This is roughly 270,000 times the distance between the Sun and the Earth. And this is just our nearest neighbor!",
+          "cn": "离太阳最近的另一颗恒星叫比邻星，离我们约 4.25 光年。这个距离大约相当于日地距离的 27 万倍。可它已经是离我们最近的恒星邻居了！",
+          "notes": [
+            "light-year 是距离单位。一光年就是光在一年里走过的距离。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Most of the other stars you see in the night sky are part of the Milky Way, the galaxy in which we live. The Milky Way is a spiral galaxy. Its center is a black hole and the spiral arms form a flat disc – a bit like a ninja star. In those arms are hundreds of billions of stars like our sun. At this point, it gets quite hard to imagine how far away from us some of those stars must be if they are at the other end of our home galaxy.",
+          "cn": "你在夜空中看到的其他恒星，大多数都在银河系。银河系属于旋涡星系，中心有一个黑洞，旋臂分布在一个扁平的盘上，稍有点像手里剑的形状。银河系有数以千亿计的恒星，太阳也是其中一颗。从我们的太阳系望出去，很难想象银河系另一端的恒星究竟有多远。",
+          "notes": [
+            "at the other end of our home galaxy 是“在我们星系的另一端”。句中 flat disc 描述旋臂所在的盘。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "But this is nowhere near the greatest possible distance in the Universe!",
+          "cn": "可这个距离在整个宇宙里，还远远算不上最大。",
+          "notes": [
+            "nowhere near 在这里表示“远远不及”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "There are hundreds of billions of galaxies like the Milky Way in the Universe. The one we looked at is called M51, often referred to as the Whirlpool Galaxy. It is also known as Messier 51 and was discovered by Charles Messier in 1773. It is around 31 million light-years away from us! Despite being so far away from Earth, we wanted to know if we could discover another planet in the Whirlpool Galaxy.",
+          "cn": "宇宙中有数以千亿计的星系。我们看的那一个叫 M51，常被称为旋涡星系，也叫梅西耶 51。夏尔·梅西耶于 1773 年发现了它。它离我们大约 3100 万光年！尽管它这么远，我们还是想看看能不能找到那里的行星。",
+          "notes": [
+            "Despite being so far away 表示“尽管离得那么远”。此处的 3100 万光年采用少儿原文的估计。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "paras": [
+        {
+          "en": "M51 contains very bright sources that give off X-rays as well as visible light. We studied all the bright X-rays in the Whirlpool Galaxy. Among these, we found one special source: M51-ULS-1. You can compare M51-ULS-1 to our Sun because it is also a source of light, as well as X-rays.",
+          "cn": "M51 有一些很亮的辐射源，会发出 X 射线，也会发出可见光。我们研究了旋涡星系里亮的 X 射线源，留意到一个特别的源 M51-ULS-1。可以借太阳来理解，因为太阳也发出光和 X 射线。",
+          "notes": [
+            "a source 是“发出辐射的源”。M51-ULS-1 是一个双星系统，强 X 射线来自其中很小的一片热区域。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We used two telescopes that were able to measure X-rays coming from M51-ULS-1 over several years (Figure 1). Looking at the data, we found that there was a short time frame of around 3 hours in which the X-rays from M51-ULS-1 did not get through to our telescopes. This means that something must have blocked the X-rays during this time – just like your bones block X-rays during an examination to check if your arm is broken.",
+          "cn": "我们用两台可以测量 X 射线的望远镜，分析多年间对 M51-ULS-1 的观测（图 1）。数据显示，有一次信号在大约三小时的过程中变得很弱，探测器一度无法把它与背景区分开。遮挡是一种解释。想想手臂拍 X 光片时，骨头会挡住更多 X 射线。",
+          "notes": [
+            "did not get through to … 指“没有到达……”。钱德拉捕捉到这次下降和恢复。XMM-Newton 的资料为比较其他类似事件提供了证据。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We got really excited because it was very possible that the signal blockage was due to a planet orbiting M51-ULS-1 (like Earth orbits the Sun). We believe that it blocked the signal by passing between M51-ULS-1 and our telescopes! But as we had no way to prove it, we had to first rule out other possible causes of the signal blockage.",
+          "cn": "我们很兴奋，因为这次信号变弱，很可能与一颗绕 M51-ULS-1 运行的行星有关，就像地球绕着太阳转。这样的行星如果正好从发光区和望远镜之间经过，就可能挡住信号。我们还没有办法证实，所以得先比较其他可能的原因。",
+          "notes": [
+            "by passing between … 说明遮挡可能怎样发生。rule out 意为“排除”。判断要依据观测能分辨出哪些变化。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig1"
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "paras": [
+        {
+          "en": "After comparing our data with that from other established X-ray sources, we found that:",
+          "cn": "我们把这次数据和其他已知 X 射线源的资料作了比较，得到了以下发现。",
+          "notes": [
+            "After comparing … 交代研究者先做了什么。用其他亮度下降作对照，可以检验这一次有什么不同。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. The signal blockage was not due to dust found in the Universe. By going through dust (or gas), the X-rays would not have been completely blocked but instead would have changed in color.",
+          "cn": "第一，原文认为普通尘埃很难造成这样的信号下降。X 射线穿过气体或尘埃时，不同能量的射线减弱的程度常常不同，测到的“颜色”就会变。",
+          "notes": [
+            "这里的 color 指不同能量的 X 射线各占多少。原研究没有观察到明显变化，也保留了某些特殊气体云造成遮挡的可能。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. The signal blockage was not due to a change of M51-ULS-1 itself. We were able to measure the heat of M51-ULS-1 and it did not change significantly. To the best of our knowledge, it is not possible for an energy source to change one of its radiation forms without affecting the other in only three hours. So if the heat did not change, it is very likely that the X-rays also did not change.",
+          "cn": "第二，原文认为信号变化不太像 M51-ULS-1 自身发生的短时变化。研究者根据测得的辐射估计发光区的温度，发现它没有明显变化。如果只用光源自身变化来解释，短短三小时里出现这样的下降和回升，会很难说明。",
+          "notes": [
+            "To the best of our knowledge 是“就我们所知”。原研究比较了下降前后能收到的 X 射线光谱，温度是根据光谱推估的。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. We would expect the data to look exactly like it does if the signal blockage really was due to a transiting planet. We calculated that it is probably the size of Saturn by comparing existing data for planets of different sizes with our new planet’s data.",
+          "cn": "第三，如果是一颗行星从前方经过造成了遮挡，研究者预期看到的就是这一类变化。把不同大小的行星可能造成的遮挡和这次记录对照，研究者估算这个天体可能与土星差不多大。",
+          "notes": [
+            "if … really was 提出一种解释。这里的大小由数据和模型估算，土星只是比较的对象。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "So, we cannot prove that we found a planet in another galaxy – this is just not possible with the techniques we have right now! However, we can show that it is the most likely explanation for the observed event. We called the candidate extroplanet M51-1 (Figure 2).",
+          "cn": "所以，现有技术还无法让我们证实在另一个星系找到了行星。根据这次观测，研究者认为这是最可能的解释。我们把这颗可能在银河系外的行星叫作 M51-1（图 2）。",
+          "notes": [
+            "candidate 意为“有待确认的候选对象”。M51-1 是候选天体的名字，图 2 框出的是发光源 M51-ULS-1 的位置。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Why is the candidate M51-1 called an extroplanet?",
+          "cn": "为什么说候选天体 M51-1 可能是一颗银河系外行星？",
+          "notes": [
+            "extroplanet 是这份教材用来指“银河系外行星”的词。科学论文用 extragalactic planet 表达同一概念。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig2"
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "Isn’t it amazing that we found such a small thing as a planet (on an astronomical scale of course!) in another galaxy that is so far away from us? The countless lights you see in the night sky are the visible stars in our galaxy, like our Sun. Each of them could have planets orbiting them, as the Earth orbits the Sun. Imagine, there are so many other galaxies out there that are just as full of stars and planets as the Milky Way! And we were the first to discover a potential planet in one of them.",
+          "cn": "在那么遥远的另一个星系，居然能找出一颗行星大小的天体留下的线索，想想有多惊人！当然，这里的“小”是按天文学的尺度说的。夜空里数不清的光点，许多是银河系中像太阳一样的恒星。恒星周围也可能有行星，像地球绕太阳那样运行。再想想宇宙中还有那么多星系，也可能拥有许多恒星和行星。我们的团队率先在其中一个星系找到了可能的行星线索。",
+          "notes": [
+            "could 表示“有可能”。potential planet 指可以继续寻找证据的候选天体。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Thanks to the teamwork of X-ray astronomers and a lot of hard work, we discovered evidence of the first planet found in another galaxy. But we also created a new discovery method. With this new method of analyzing X-ray sources, we might discover many more extroplanets over the next few years!",
+          "cn": "许多做 X 射线观测的天文学家共同努力，找到了可能有银河系外行星的证据，也发展了一种寻找方法。以后研究别的 X 射线源时，我们或许还能找到更多银河系外行星的线索。",
+          "notes": [
+            "might 表达作者对未来的期待。这个候选天体再经过发光区的时间，很可能还要等几十年。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "If you look up at the stars and feel excited about all the wonders that are still out there, why not start learning more about the Universe we live in?",
+          "cn": "如果你望着星空，感到宇宙中还有许多奇妙事物等着你了解，何不现在就开始认识这个宇宙呢？",
+          "notes": [
+            "why not start … 是邀请对方试试“何不开始……”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Visit the nearest observatory and have a look through a telescope.",
+          "cn": "去附近的天文台看看，通过望远镜观察夜空。",
+          "notes": [
+            "have a look through 意为“透过……看看”。原 PDF 的观测提醒说，直视太阳会伤害眼睛。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Ask your teacher to organize a trip with the whole class so you can share your excitement with your friends!",
+          "cn": "可以请老师组织班级参观，和同学们一起分享这份兴奋。",
+          "notes": [
+            "so 在这里说明组织参观的目的。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Download the official NASA app and/or visit their website for stargazing information and much more.",
+          "cn": "可以使用 NASA 官方应用或访问其网站，查找观星资料和其他天文资讯。",
+          "notes": [
+            "stargazing 是“观星”。their website 指 NASA 的网站。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Maybe you can even become an astronomer and discover something new about our Universe!",
+          "cn": "说不定，你也能成为天文学家，发现一些关于宇宙的新东西！",
+          "notes": [
+            "Maybe 表示“说不定”。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "在旋涡星系的亮源中选出 M51-ULS-1",
+        "hint": "先明确要关注哪个发光源。"
+      },
+      {
+        "id": "m2",
+        "text": "查看两台 X 射线望远镜存档中的观测",
+        "hint": "钱德拉和 XMM-Newton 的观测记录涵盖了多个时段。"
+      },
+      {
+        "id": "m3",
+        "text": "在钱德拉的一段记录中找出约三小时的亮度变化",
+        "hint": "多看一会儿，找出亮度开始下降、接近背景并恢复的过程。"
+      },
+      {
+        "id": "m4",
+        "text": "用其他亮度下降的记录作比较，检验不同原因",
+        "hint": "除了有天体经过，气体云或者发光源自身变化也有可能影响亮度。"
+      },
+      {
+        "id": "m5",
+        "text": "用天体经过的模型与数据对照，提出候选行星",
+        "hint": "拟合得到大致尺寸。接下来的观测还能检验这个解释。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "原版图 1 中，带有两边伸展面板的是哪一种物体？",
+        "options": [
+          "一颗候选行星",
+          "一个星系的旋臂",
+          "钱德拉太空望远镜",
+          "造成遮挡的气体云"
+        ],
+        "answer": 2,
+        "why": "图 1 的图注说明，这是画家画出的在轨钱德拉太空望远镜。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "原版图 2 的白色虚线框圈出了什么？",
+        "options": [
+          "发出 X 射线的 M51-ULS-1 所在区域",
+          "候选行星表面的环",
+          "旋涡星系的全部范围",
+          "一颗照片中清晰可见的太阳系行星"
+        ],
+        "answer": 0,
+        "why": "白框中的橙色光点标记发光源。研究者根据该源的亮度变化寻找候选行星。",
+        "evidence": "results-4"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "A light-year measures a distance.",
+        "cn": "光年用来量距离。",
+        "answer": true,
+        "why": "一光年就是光在一年里走过的距离。教材用它比较恒星和星系离我们有多远。",
+        "evidence": "introduction-2"
+      },
+      {
+        "id": "tf2",
+        "statement": "M51 is part of our Milky Way galaxy.",
+        "cn": "M51 是银河系的一部分。",
+        "answer": false,
+        "why": "M51 又叫旋涡星系，是银河系之外的另一个星系。",
+        "evidence": "introduction-5"
+      },
+      {
+        "id": "tf3",
+        "statement": "The X-ray signal dropped and then returned in the Chandra record.",
+        "cn": "钱德拉的记录里，X 射线信号下降后又恢复。",
+        "answer": true,
+        "why": "这次事件历时约三小时。信号先变弱到难与背景区分，随后又升到与原来相近的水平。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "tf4",
+        "statement": "This single event proved that a planet orbits M51-ULS-1.",
+        "cn": "这一次亮度变化证实了有行星绕 M51-ULS-1 运行。",
+        "answer": false,
+        "why": "天体经过的模型与观测吻合，研究者因此提出候选天体。还需要更多证据来检验这个解释。",
+        "evidence": "results-4"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "想象一颗小球从灯前经过。用这个例子解释，为什么远处一小片区域发出的 X 射线会暂时变弱。",
+        "en": "Use a ball moving past a lamp to explain how a distant X-ray source could temporarily look dimmer.",
+        "tip": "先确定灯、球和观察者的位置，再说球什么时候会挡住光。",
+        "from": "Methods · 原文课后题 4"
+      },
+      {
+        "cn": "看到信号突然变弱，为什么研究者还要看其他 X 射线源的观测资料？",
+        "en": "Why did the researchers compare their signal with other X-ray observations?",
+        "tip": "想想气体、发光源自身变化和天体经过，分别可能怎样改变我们收到的信号。",
+        "from": "Results · 原文课后题 2"
+      },
+      {
+        "cn": "有人说图 2 就是拍到了那颗行星。请指着图里的白框，讲讲图中能看见什么、我们是怎样知道可能有行星的。",
+        "en": "Someone says Figure 2 shows a picture of the planet. How would you explain what the white box and the dip tell us?",
+        "tip": "分别说出橙色光点的名字、亮度变化给出的线索，以及为什么还叫候选行星。",
+        "from": "Results · 图 2"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "-10%",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

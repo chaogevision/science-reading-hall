@@ -1,0 +1,756 @@
+{
+  "meta": {
+    "brandCn": "食物选择侦探手账",
+    "brandEn": "Food Choice Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · JULY 2022",
+    "title": "What makes you choose the food you eat?",
+    "titleCn": "你为什么会选<br>[[hl|这些食物]]？",
+    "subtitleCn": "从货架、价格到朋友和广告，看看不同环境里的青少年怎样选择食物。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "几位青少年站在食堂柜台前看着食物和餐盒，一位学生手心里放着零钱。",
+    "heroSticker": "青少年 · 食物选择档案",
+    "heroPeekFigureId": "fig0",
+    "heroPeekLabel": "看超市的原版配图",
+    "paperSource": "Neufeld et al. (2021 online; 2022 issue), The Lancet",
+    "source": "Science Journal for Kids and Teens — July 2022",
+    "footerSource": "Lynnette M. Neufeld、Allison Gamzon、Eduardo B. Andrade、Ahna Ballonoff Suleiman、Mary Barker、Ty Beal、Lauren S. Blum、Kathrin M. Demmler、Surabhi Dogra、Polly Hardy-Johnson、Anwesha Lahiri、Nicole Larson、Christina A. Roberto、Sonia Rodríguez-Ramírez、Vani Sethi、Teresa Shamah Levy、Susie Weller、Sofia Strömmer、Alison Tumilowicz、Zhiyong Zou · What makes you choose the food you eat? · Science Journal for Kids and Teens (2022-07)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "食物选择小侦探",
+    "certificateCourse": "《你为什么会选这些食物？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Lynnette M. Neufeld、Allison Gamzon、Eduardo B. Andrade、Ahna Ballonoff Suleiman、Mary Barker、Ty Beal、Lauren S. Blum、Kathrin M. Demmler、Surabhi Dogra、Polly Hardy-Johnson、Anwesha Lahiri、Nicole Larson、Christina A. Roberto、Sonia Rodríguez-Ramírez、Vani Sethi、Teresa Shamah Levy、Susie Weller、Sofia Strömmer、Alison Tumilowicz、Zhiyong Zou",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/what-makes-you-choose-the-food-you-eat/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2022/07/nutrition_choice_article.pdf",
+    "researchUrl": "https://doi.org/10.1016/S0140-6736(21)01687-1",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "买同一份点心，条件会一样吗",
+      "en": "You and a friend leave school at the same time. You both want a snack, but your choices may be different. What shops or food stalls are nearby? The places and conditions that shape your choices are part of your [[food-environment|food environment]]. [[availability|Availability]] means what is there to get. [[price|Price]] matters when you have only a little money. [[convenience|Convenience]] matters when you have five minutes before the bus. You might want a [[nutrient-rich-food|nutrient-rich food]] such as fruit, yogurt, or beans. It has to be there, and you have to be able to buy or bring it. Researchers asked how those conditions help explain the different foods young people eat around the world.",
+      "cn": "你和朋友同时放学，都想吃点东西，但你们能买到的可能不一样。附近有什么店和摊位？这些地点及其条件，会影响你在什么地方、用什么方式得到食物。这就是食物环境的一部分。有没有货关系到食物的供应，手里只有一点钱时要看价格，离公交发车只剩五分钟时要看方不方便。你可能想吃水果、酸奶或豆子这类富含营养的食物，也得在附近找得到、买得到，或者能从别处带来。研究者想知道，这些条件能怎样帮助解释各地青少年吃的东西为什么不同。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "想吃什么，能不能真的吃到",
+      "en": "Imagine a student looking at two lunch pictures. The student can decide which meal to have. That ability is called [[autonomy|autonomy]]. If the student can also get the chosen meal, they have the [[agency|agency]] to act on the choice. The student might see their [[peers|peers]] eating together, a food [[advertisement|advertisement]] on the wall, or a friend’s post on [[social-media|social media]]. The research team wanted to hear why choices like these make sense to young people. They used previous surveys to learn what students eat and read interviews from eleven studies to hear what young people and adults say influences those choices. These records answered different parts of the researchers’ question.",
+      "cn": "想象一个学生在看两张午餐图片。能自己决定想吃哪一份，叫自主决定。决定之后又确实能拿到这份午餐，就有条件把决定付诸行动。这个学生还可能看到同伴一起吃饭、墙上贴着食物广告，或者朋友在社交媒体上发的照片。研究团队想听听青少年怎么解释自己的选择。他们用以往的问卷了解学生吃什么，又读了十一项研究中的访谈，了解青少年和成年人认为哪些因素影响这些决定。这些记录回答了两个不同的问题。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "给校园午餐出个主意",
+      "en": "Look at the three panels in Figure 1. Each uses colors to show themes researchers heard in interviews. In one panel, how much young people wanted a food stood out. In another, whether the food was available and affordable stood out. The chart gives you a way to think about what limits or opens up a food choice. A student might care about what friends eat, what they can bring home that evening, or what fits the time and money they have. The authors suggested inviting young people into conversations about food programs. If your school wanted to change what students can get at lunch, what would you ask the students first?",
+      "cn": "看图 1 的三组小图。不同颜色代表研究者从访谈中整理出的不同因素。有一组里，年轻人特别看重想不想吃。有一组里，能不能买到、买不买得起更突出。用这张图想一想，什么条件会让选项变多或变少？一个学生可能在意朋友吃什么、晚饭能带什么回家，或哪种食物买得起、来得及买。研究者建议，请青少年参加学校或社区关于食物计划的讨论。如果学校想调整午餐能提供的选项，你会先问同学什么？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "food-environment",
+      "word": "food environment",
+      "ipa": "/ˈfuːd ɪnˈvaɪrənmənt/",
+      "cn": "食物环境",
+      "gloss": "the places and conditions in which people get, prepare, and eat food",
+      "glossCn": "获取、准备和吃食物时会遇到的地点与条件，例如学校食堂供应哪些餐点。",
+      "analogy": "像每天上学路上那几家店和学校的午餐窗口，它们一起影响有哪些选择。",
+      "scene": "scene1",
+      "x": 17,
+      "y": 22,
+      "ax": 31.6,
+      "ay": 43.6,
+      "forms": [
+        "food environments"
+      ]
+    },
+    {
+      "id": "availability",
+      "word": "availability",
+      "ipa": "/əˌveɪləˈbɪləti/",
+      "cn": "能不能买到",
+      "gloss": "whether something is present and can be found or obtained",
+      "glossCn": "需要某种食物时，附近是否有供应，或是否能拿到它。",
+      "analogy": "像菜单上有某种水果，走到货架时还要看看有没有货。",
+      "scene": "scene1",
+      "x": 52,
+      "y": 55,
+      "ax": 64.4,
+      "ay": 33.8,
+      "forms": [
+        "available"
+      ]
+    },
+    {
+      "id": "price",
+      "word": "price",
+      "ipa": "/praɪs/",
+      "cn": "价格",
+      "gloss": "the amount of money someone has to pay for something",
+      "glossCn": "买下某种东西需要付的钱。",
+      "analogy": "像价签上的数字，能让人知道手里的钱够不够。",
+      "scene": "scene1",
+      "x": 84,
+      "y": 20,
+      "ax": 84.7,
+      "ay": 39.1,
+      "forms": [
+        "prices"
+      ]
+    },
+    {
+      "id": "convenience",
+      "word": "convenience",
+      "ipa": "/kənˈviːniəns/",
+      "cn": "便利程度",
+      "gloss": "how easy or quick it is to get, prepare, or use something",
+      "glossCn": "这里指一份食物有多容易买到、带走或准备好。",
+      "analogy": "像校门口顺路就能拿到饭盒，省下走到远处或等很久的时间。",
+      "scene": "scene1",
+      "x": 17.5,
+      "y": 79,
+      "ax": 34.3,
+      "ay": 63.8,
+      "forms": [
+        "convenient"
+      ]
+    },
+    {
+      "id": "nutrient-rich-food",
+      "word": "nutrient-rich food",
+      "ipa": "/ˈnuːtriənt rɪtʃ fuːd/",
+      "cn": "富含营养",
+      "gloss": "a food that provides plenty of useful nutrients, such as vitamins, minerals, or protein",
+      "glossCn": "能提供较多人体所需营养成分的食物，例如豆类、蔬菜和水果等。",
+      "analogy": "像图里的豆子和蔬果，各自能提供不同的营养。",
+      "scene": "scene1",
+      "x": 84,
+      "y": 74,
+      "ax": 59.0,
+      "ay": 75.0,
+      "forms": [
+        "nutrient-rich foods",
+        "nutrient-rich"
+      ]
+    },
+    {
+      "id": "autonomy",
+      "word": "autonomy",
+      "ipa": "/ɔːˈtɑːnəmi/",
+      "cn": "自主决定",
+      "gloss": "the ability to make a decision for yourself",
+      "glossCn": "自己能决定想选什么。",
+      "analogy": "像在两份午餐之间想一想，然后自己指出想要的一份。",
+      "scene": "scene2",
+      "x": 22,
+      "y": 45,
+      "ax": 22.2,
+      "ay": 26.9,
+      "forms": [
+        "autonomous"
+      ]
+    },
+    {
+      "id": "agency",
+      "word": "agency",
+      "ipa": "/ˈeɪdʒənsi/",
+      "cn": "行动能力",
+      "gloss": "the ability to take action on a decision",
+      "glossCn": "有条件把自己做的决定变成实际行动。",
+      "analogy": "像选好一份午餐后，有时间、材料或机会把它准备好。",
+      "scene": "scene2",
+      "x": 54,
+      "y": 38.5,
+      "ax": 48.9,
+      "ay": 67.7,
+      "forms": []
+    },
+    {
+      "id": "peers",
+      "word": "peers",
+      "ipa": "/pɪrz/",
+      "cn": "同龄伙伴",
+      "gloss": "people of about the same age or at the same stage of life",
+      "glossCn": "年龄或成长阶段相近的人，例如班上的同学。",
+      "analogy": "像围桌聊天的一群同学，他们能分享各自吃什么、喜欢什么。",
+      "scene": "scene2",
+      "x": 84,
+      "y": 19.5,
+      "ax": 79.4,
+      "ay": 36.6,
+      "forms": [
+        "peer"
+      ]
+    },
+    {
+      "id": "advertisement",
+      "word": "advertisement",
+      "ipa": "/ˌædvərˈtaɪzmənt/",
+      "cn": "广告",
+      "gloss": "a message or picture that tries to get people interested in a product, service, or idea",
+      "glossCn": "吸引别人注意产品、服务或想法的信息或图像。",
+      "analogy": "像墙上醒目的食物海报，让经过的人多看一眼。",
+      "scene": "scene2",
+      "x": 18,
+      "y": 80,
+      "ax": 6.9,
+      "ay": 54.3,
+      "forms": [
+        "advertisements",
+        "advertising",
+        "advertised"
+      ]
+    },
+    {
+      "id": "social-media",
+      "word": "social media",
+      "ipa": "/ˌsoʊʃəl ˈmiːdiə/",
+      "cn": "社交媒体",
+      "gloss": "online services where people share messages, photos, videos, or ideas",
+      "glossCn": "人们可以在线分享文字、照片或视频的平台。",
+      "analogy": "像手机上朋友分享的一张午餐照片，其他人也能留言和转发。",
+      "scene": "scene2",
+      "x": 75,
+      "y": 79.5,
+      "ax": 90.6,
+      "ay": 67.8,
+      "forms": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "食物从哪里来",
+      "subtitle": "看看学校食堂、菜筐和钱币价签。校门旁的餐盒和右下角的食物也有线索。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "food-environment",
+        "availability",
+        "price",
+        "convenience",
+        "nutrient-rich-food"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "同伴与讯息",
+      "subtitle": "找找指餐图、往餐盒夹食物的学生，再看看同桌伙伴、广告海报和手机照片。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "autonomy",
+        "agency",
+        "peers",
+        "advertisement",
+        "social-media"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/supermarket-produce.png",
+      "title": "原版配图 · 超市货架与价签",
+      "caption": "The food a person buys depends on food availability, price, and convenience. Source: Wikicommons",
+      "captionCn": "人买什么食物，会受附近有没有货、价格和是否方便等因素影响。照片由 Jim.henderson 拍摄，来源为 Wikimedia Commons，CC0 1.0。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/factors-in-food-environments.png",
+      "title": "图 1 · 三种食物环境里，受访者看重什么",
+      "caption": "Figure 1: What young people from different food environments said determines their food choices.",
+      "captionCn": "图 1 整理了生活在不同食物环境的年轻人提到的食物选择因素。橙色代表买不买得到，浅紫色代表买不买得起，淡橙色代表方不方便，深紫色代表想不想吃。条的高度是访谈中表现出的相对重视程度。上方的气泡各引述一位青少年的话。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Have you ever thought about why you eat what you eat? Is it because it’s tasty? Healthy? Trendy? There are many factors that influence what an adolescent eats. But health is not always the most important one. We wanted to better understand these factors. So we did a scientific review of surveys and studies to see what adolescents eat worldwide. We also explored how economic status and food environment affect food choices. We learned that many adolescents value food as a way to express their individuality. It also gives them a sense of belonging with their peers. We also discovered that limited access to healthy food is a problem in many areas. So are advertisements promoting unhealthy food. That is why countries all over the world need nutrition programs that make healthy food more available, affordable, and appealing to adolescents.",
+          "cn": "你想过自己为什么会吃某样食物吗？因为好吃、对身体有益，还是因为它正流行？有很多因素影响青少年的选择，健康并不总是最重要的。为了进一步了解这些因素，我们对以往的调查和研究做了一项科学综述，了解世界各地的青少年吃些什么，也了解经济状况和食物环境怎样影响选择。我们发现，很多青少年会用食物表达自己的特点，也借此感觉自己是同伴群体的一员。我们还发现，很多地区的人很难得到有营养的食物，推广营养价值较低食物的广告也是个问题。因此，作者建议各国制定营养计划，让有营养的食物更容易得到、买得起，也更能吸引青少年。",
+          "notes": [
+            "a scientific review 指汇总并分析已有研究。available、affordable、appealing 分别对应供应、价格和吸引力。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "研究缘起",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "Adolescence is a transformative time. Not only does the body grow and develop, but children gain more control over their choices. And the food habits we develop as adolescents often continue. So, they can influence our health and food choices as adults.",
+          "cn": "青春期是变化很大的阶段。身体不断生长发育，孩子也渐渐能自己做更多决定。青少年时养成的饮食习惯往往会延续下去，因此可能影响成年后的健康和食物选择。",
+          "notes": [
+            "Not only… but… 把两项变化连在一起。as adults 指长大成人以后。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "A food environment is where we make decisions about getting, preparing, and eating food. Food availability, price, and convenience all impact our choices. Cultural, political, and economic systems determine an area’s food environment. An adolescent can experience many food environments – at home, at school, and at work.",
+          "cn": "食物环境是人们决定怎样取得、准备和吃食物的环境。食物的供应、价格和便利程度都会影响我们的选择。一个地方的文化、政策和经济制度决定了当地的食物环境。青少年在家里、在学校、在工作的地方，可能遇到多种食物环境。",
+          "notes": [
+            "availability 问“有没有”，price 问“多少钱”，convenience 问“方便吗”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to provide information to help the world improve the diets of adolescents. That’s why we used existing scientific research to answer two new questions:",
+          "cn": "我们想为世界各地改善青少年饮食提供资料，所以借助已有的科学研究来回答两个新问题。",
+          "notes": [
+            "used existing scientific research 提醒读者，这项文章综合了已经开展的研究。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "What do adolescents eat around the world?",
+          "cn": "世界各地的青少年吃些什么？",
+          "notes": [
+            "around the world 表示研究看了多个国家和地区。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "What factors influence these food choices?",
+          "cn": "哪些因素影响这些食物选择？",
+          "notes": [
+            "factors 是可能影响一个结果的条件。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We then used our analysis to suggest how society can support adolescents to make better food choices.",
+          "cn": "然后我们根据分析，提出社会怎样支持青少年作出更有益的食物选择。",
+          "notes": [
+            "used our analysis to suggest 表示研究者根据分析提出建议。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Question 1: Patterns in adolescent eating",
+          "cn": "问题 1：青少年的饮食模式",
+          "notes": [
+            "patterns 指在许多记录里看得到的共同规律，也可以用来比较差异。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We explored three data sources:",
+          "cn": "我们研究了三类资料。",
+          "notes": [
+            "data sources 指可以用来回答问题的信息来源。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Large surveys of what adolescents eat in China, Mexico, and India over time.",
+          "cn": "关于中国、墨西哥和印度青少年饮食情况的大规模调查。",
+          "notes": [
+            "over time 表示资料涉及不同年份。研究论文用中国和墨西哥的多期调查分析变化，并另分析了印度的调查。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "The Global School-based Student Health Surveys (GSHS) from 72 countries.",
+          "cn": "来自 72 个国家的全球学校学生健康调查（GSHS）。",
+          "notes": [
+            "GSHS 是一种在学校开展的学生健康调查。这里的 72 指这部分分析纳入的国家数。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "A review of scientific and gray literature about dietary intake. This included information from 249 countries and territories from 2010 to 2020.",
+          "cn": "一项针对食物摄入的科学文献和灰色文献的回顾，涉及 2010 年到 2020 年间 249 个国家和地区的信息。",
+          "notes": [
+            "gray literature 包括机构报告和工作文件。原研究的检索范围包括 249 个国家和地区，在其中 154 个找到了某类青少年饮食记录。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Question 2: Factors that affect food choice",
+          "cn": "问题 2：影响食物选择的因素",
+          "notes": [
+            "第二个问题关注人们怎样解释自己的选择。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We pooled and analyzed data from eleven scientific studies. These studies interviewed adolescents and adults from eight countries. They asked them:",
+          "cn": "我们合并并分析了十一项科学研究的数据。这些研究访谈了八个国家的青少年和成年人，向他们询问以下内容。",
+          "notes": [
+            "pooled and analyzed 表示把已有研究的数据汇总后一起分析。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "what factors influence their food choices, and",
+          "cn": "哪些因素影响他们选什么食物，以及",
+          "notes": [
+            "what factors 引出访谈中的第一个问题。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "what other things motivate them.",
+          "cn": "还有什么会促使他们选某种食物。",
+          "notes": [
+            "motivate 表示某个理由让人想去做一件事。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We classified our findings based on the food environment: traditional, mixed, and modern.",
+          "cn": "我们按食物环境把发现分为三类：传统、混合和现代。",
+          "notes": [
+            "classified 表示分组整理。这三类描述取得和选择食物的环境。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "1. Patterns in adolescent eating",
+          "cn": "1. 青少年的饮食模式",
+          "notes": [
+            "下面介绍来自调查和文献的结果。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We learned that economic status influences what adolescents eat. Adolescents with more money eat more nutrient-rich foods. These foods include fruits, vegetables, dairy, meat and eggs. They also consume nutrient-poor foods like sugar-sweetened beverages, fried foods, and sweets. Adolescents with less money eat fewer nutrient-rich foods. They also eat high-sugar and high-fat foods less often.",
+          "cn": "我们发现，经济状况与青少年的饮食有关。手头更宽裕的青少年会吃更多富含营养的食物，比如水果、蔬菜、乳制品、肉和蛋。他们也会吃喝含糖饮料、油炸食品和甜食等营养价值相对较低的食物。手头不那么宽裕的青少年吃到的富含营养的食物较少，高糖和高脂肪食物吃得也不那么频繁。",
+          "notes": [
+            "这段在比较不同经济状况的群体。可以同时看看两类食物随经济条件发生了怎样的变化。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The survey revealed that adolescent diets are very different around the world. It also showed that adolescents in only 2 of the 72 countries eat enough fruits and vegetables. But adolescents in most countries drink carbonated beverages at least once a day. They also eat fast food once a week on average.",
+          "cn": "调查显示，世界各地青少年的饮食差别很大。这篇科普文说，72 个国家中只有两个国家的青少年吃到了足够的水果和蔬菜。它还报告，多数受调查国家的青少年平均每天至少喝一次碳酸饮料、平均每周吃一次快餐。",
+          "notes": [
+            "核对蔬果这一句时，研究论文说的是两国的部分受调查群体平均接近所引用的蔬果摄入频率。调查记录总结的是群体情况。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "2. Factors affecting food choice",
+          "cn": "2. 影响食物选择的因素",
+          "notes": [
+            "下面介绍访谈中人们提到的理由和条件。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "In all food environments, adolescents have the ability to make food decisions (autonomy). They also have the ability to act on those decisions (agency). But the amount of autonomy and agency adolescents have differs among the environments, and this affects food choice (Fig.1).",
+          "cn": "在各种食物环境中，青少年都能做出关于食物的决定，也有一定的机会把决定付诸行动。能自己做决定叫自主决定，能把决定变成行动叫行动能力。青少年拥有的这两种能力程度会随环境而不同，从而影响食物选择（见图 1）。",
+          "notes": [
+            "make food decisions 指做决定。act on those decisions 指把已经做好的决定变成行动。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Traditional food environments",
+          "cn": "传统食物环境",
+          "notes": [
+            "这是研究用来归纳一些访谈背景的类别。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Many traditional food environments are in areas experiencing extreme poverty and food insecurity. According to interviews, adolescents in this environment value eating with peers. But they don’t always have the chance to. That is because they often have other tasks taking up their time, including obtaining and preparing food.",
+          "cn": "许多传统食物环境分布在面临极端贫困和粮食不安全的地方。访谈显示，身处这类环境的青少年看重和同龄伙伴一起吃饭，但他们不一定有机会这样做，因为还有其他事情占去时间，其中包括取得和准备食物。",
+          "notes": [
+            "According to interviews 标明信息来自访谈。taking up their time 表示这些任务占用了时间。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Mixed food environments",
+          "cn": "混合食物环境",
+          "notes": [
+            "接着读访谈中有关这类环境的说法。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Many adolescents in a mixed environment think of non-traditional foods, such as pizza, as a symbol of being modern. Some adults reported that their adolescents skip meals. Instead, they eat unhealthy snacks. But in many countries, adolescents still want to eat at home. That's because they think meals at home are safe and healthy.",
+          "cn": "在混合食物环境中，许多青少年把比萨等非传统食物看作现代生活的象征。一些成年人报告，他们家里的青少年会漏掉正餐，改吃营养价值相对较低的零食。不过在许多国家，青少年仍然愿意在家吃饭，因为他们认为家里的饭菜安全、有益健康。",
+          "notes": [
+            "Some adults reported 引出一部分成年受访者的说法。think 引出青少年对家里饭菜的感受。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Modern food environments",
+          "cn": "现代食物环境",
+          "notes": [
+            "继续看这类环境里的自主决定、行动机会和广告。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Adolescents in a modern environment have a lot of autonomy and agency. Many of them purchase a lot of their own food. Advertisements for nutrient-poor foods are also a characteristic of this food environment. Studies show that social media plays a big role in promoting unhealthy foods. Social media also tags vegan and vegetarian diets as healthy. While this is sometimes true, all people need to be careful to eat a balanced, nutritious diet. This is especially true for adolescents.",
+          "cn": "现代食物环境中的青少年有较多自己做决定和付诸行动的机会，许多人会自己买不少食物。这类环境还有一个特点，就是营养价值相对较低的食物经常出现在广告里。研究指出，社交媒体会大力推广这些食物，也会给纯素和素食饮食贴上“健康”的标签。原文指出，这种说法有时成立，并强调人们需要关注饮食的均衡和营养，尤其是处在成长阶段的青少年。",
+          "notes": [
+            "tag… as… 指给……贴上某种标签。原文把社交媒体上的描述列为可能影响选择的信息。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论与建议",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Current food environments do not promote healthy food choices. In some mixed and modern environments, nutrient-rich foods are more difficult to get. Nutrient-poor foods are easy to access, inexpensive, and highly advertised. In some traditional environments, poverty and food insecurity put adolescent health at risk.",
+          "cn": "当前的食物环境并不总能帮助人们作出有益于健康的选择。在一些混合和现代食物环境中，富含营养的食物较难得到；营养价值相对较低的食物却容易买到、价格较低，广告也多。在一些传统食物环境中，贫困和粮食不安全使青少年的健康面临风险。",
+          "notes": [
+            "留意原文用 in some 限定所说的环境。get、inexpensive 和 advertised 分别涉及供应、价格和宣传。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Many adolescents do not choose food based on how healthy it is. Instead, food is an important way to express uniqueness. It also provides a sense of belonging, since eating is often a social experience. That is why countries need policies and programs that enable and encourage healthy food.",
+          "cn": "许多青少年选食物时，并不主要考虑它对健康有什么影响。食物是他们表达个性的重要方式。吃饭也是社交活动，因此食物可以让他们感到自己属于某个群体。作者据此建议，各国通过政策和计划让有营养的食物更容易获得，并鼓励人们选择。",
+          "notes": [
+            "sense of belonging 指感觉自己是某个群体的一员。That is why 把观察和研究者的建议连起来。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "To do this, we need more research to find ways to make nutritious foods more appealing. Adolescents have a lot to say about why they eat what they eat and what will motivate them to make changes. That means we must involve them in the conversations to create food programs. Only then can we help them navigate towards a healthy and socially appealing diet.",
+          "cn": "为此，我们还需要研究怎样让富含营养的食物更有吸引力。青少年对自己为什么这样吃、什么会促使他们改变，有许多话想说。所以，在制定有关食物的计划时，需要邀请他们参与讨论。这样才有可能帮助他们找到兼顾营养、也能融入日常社交的饮食方式。",
+          "notes": [
+            "involve them in the conversations 的 them 指青少年。文中建议他们参与下一步计划的讨论。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结语",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Becoming an adult means you have more control over what you eat. But what you eat also determines your current and future health. As you go through your day, think about what influences your food choices. Think about why you value your food. Is it to express your autonomy? Is it to fit in with your friends? Is it because someone online likes a particular food? Once you have figured it out, discuss it with a doctor or trusted adult. Think about ways that you can be yourself, feel like you belong, and eat healthy food.",
+          "cn": "长大成人意味着你能更自主地决定吃什么。你吃的食物也会影响现在和将来的健康。平时可以想一想，什么在影响你的选择，你为什么看重这些食物。是为了自己作决定？为了更容易融入朋友？还是因为网上有人喜欢某种食物？想清楚之后，可以和医生或你信任的成年人聊聊。想想怎样既能做自己、感到自己是群体的一员，也能吃到有益健康的食物。",
+          "notes": [
+            "As you go through your day 指在一整天的日常生活里。三个问题提供了回想选择理由的角度。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "name": "Glossary of Key Terms",
+      "nameCn": "原版术语表",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Agency - the ability to take action.",
+          "cn": "行动能力，指能把决定付诸行动。",
+          "notes": [
+            "take action 表示实际做起来。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Autonomy - the ability to make decisions for yourself.",
+          "cn": "自主决定，指能够自己做决定。",
+          "notes": [
+            "for yourself 意为由自己想清楚、自己作主。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Extreme poverty - the condition of living on less than $1.90 per person per day.",
+          "cn": "极端贫困，原文使用每人每天生活费用低于 1.90 美元这一衡量标准。",
+          "notes": [
+            "原文沿用当时按购买力换算的国际贫困线。世界银行会更新标准，比较数据时要看采用的年份。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Food environment - where people make decisions about getting, preparing, and eating food.",
+          "cn": "食物环境，是人们决定怎样取得、准备和吃食物的环境。",
+          "notes": [
+            "getting、preparing 和 eating 依次表示取得、准备和食用。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Food insecurity - not having consistent access to enough food to live an active and healthy life.",
+          "cn": "粮食不安全，指无法持续获得足以维持活跃和健康生活所需的食物。",
+          "notes": [
+            "consistent access 指能稳定地、持续地取得需要的食物。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Gray literature - information published by non-governmental organizations (NGOs), industry, government organizations, and inter-governmental agencies. Examples of this type of literature include reports, policy literature, working papers, newsletters, government documents, and speeches.",
+          "cn": "灰色文献，是非政府组织、行业机构、政府部门及政府间机构发布的资料，例如报告、政策文件、工作论文、简报、政府文件和公开讲话。",
+          "notes": [
+            "原文列出的例子中有多种由机构发布的资料。读的时候可以看看是谁发布的，以及依据从哪里来。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "提出两个研究问题",
+        "hint": "先问青少年吃什么，再问他们怎样作出选择。"
+      },
+      {
+        "id": "m2",
+        "text": "用调查和文献整理各地青少年的饮食情况",
+        "hint": "第一个问题需要知道不同地方的青少年平时吃什么。"
+      },
+      {
+        "id": "m3",
+        "text": "汇总十一项研究中的访谈材料",
+        "hint": "接着听青少年和成年人怎样解释食物选择。"
+      },
+      {
+        "id": "m4",
+        "text": "按三类食物环境归纳访谈中的因素",
+        "hint": "把各地报告的条件放在一起比较。"
+      },
+      {
+        "id": "m5",
+        "text": "结合发现提出支持青少年选择的办法",
+        "hint": "最后把研究里的线索变成可讨论的建议。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "在图 1 的现代食物环境里，哪一个因素的色条最高？",
+        "options": [
+          "买不买得起",
+          "想不想吃",
+          "方不方便",
+          "有没有供应"
+        ],
+        "answer": 1,
+        "why": "左边一组的深紫色条最高。图例的 Desirable 指食物有多吸引人、想不想吃。",
+        "evidence": "results-4"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "图 1 的传统食物环境里，并列更受重视的是哪两个因素？",
+        "options": [
+          "想不想吃、方不方便",
+          "方不方便、有没有供应",
+          "想不想吃、买不买得起",
+          "买不买得起、有没有供应"
+        ],
+        "answer": 3,
+        "why": "右边一组最高的是浅紫色和橙色，分别对应 Affordable 和 Available。纵轴是访谈主题的相对重视程度。",
+        "evidence": "results-4"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "Availability, price, and convenience can affect food choices.",
+        "cn": "供应、价格和便利程度都会影响食物选择。",
+        "answer": true,
+        "why": "文章把这三个条件都列为食物环境的一部分。",
+        "evidence": "introduction-1"
+      },
+      {
+        "id": "tf2",
+        "statement": "The researchers changed what students could buy to test their food choices.",
+        "cn": "研究者改变了学生能买到的东西，再测试他们怎样选。",
+        "answer": false,
+        "why": "研究者汇总了已有的调查、文献和访谈，整理其中的饮食记录和受访者的解释。",
+        "evidence": "methods-6"
+      },
+      {
+        "id": "tf3",
+        "statement": "Some adolescents said that eating with peers mattered to them.",
+        "cn": "有些青少年表示，他们看重跟同龄伙伴一起吃饭。",
+        "answer": true,
+        "why": "研究引用了传统食物环境中的访谈，这些青少年说他们重视一起吃饭，有时也会被别的事情占去时间。",
+        "evidence": "results-6"
+      },
+      {
+        "id": "tf4",
+        "statement": "If you can decide what to eat, you can always get the food you choose.",
+        "cn": "只要能决定想吃什么，你就一定能拿到选中的食物。",
+        "answer": false,
+        "why": "做决定和实际拿到食物是两步。时间、钱和供应条件都可能影响后一步。",
+        "evidence": "results-4"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "假如你选好了一份午餐，窗口却卖完了。用这件事给同桌解释做决定和付诸行动的区别。",
+        "en": "You choose a lunch, but it sells out. Use this example to explain autonomy and agency.",
+        "tip": "先说你做了哪个决定，再说实现它需要哪些条件。",
+        "from": "Results · Factors affecting food choice"
+      },
+      {
+        "cn": "从图 1 选两组小图，说出一个差异。它能帮你想到什么会影响食物选择？",
+        "en": "Compare two panels in Figure 1 and explain one difference in what young people valued.",
+        "tip": "先按颜色找同一因素，再比较那两根色条的高低。",
+        "from": "图 1 · 原文课后题 2、3"
+      },
+      {
+        "cn": "如果学校要调整午餐，你会先问同学一个什么问题？说说答案会怎样影响计划。",
+        "en": "What would you ask students before changing the school lunch choices, and why?",
+        "tip": "可以问条件和理由，例如在哪儿买、等多久，或为什么愿意和别人一起吃。",
+        "from": "Discussion · 原文课后题 4"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}

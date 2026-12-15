@@ -1,0 +1,740 @@
+{
+  "meta": {
+    "brandCn": "地面沉降侦探手账",
+    "brandEn": "Ground Movement Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · FEBRUARY 2017",
+    "title": "Why is New Orleans sinking?",
+    "titleCn": "新奥尔良为什么<br>在[[hl|下沉]]？",
+    "subtitleCn": "沿着密西西比河，用两次机载雷达测量找出地面在哪里下降，再追踪水和土壤的线索。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "河湾旁的防洪堤上，孩子们用仪器和地图观察地面变化，远处有一架飞机。",
+    "heroSticker": "2009–2012 · 雷达测量档案",
+    "heroPeekFigureId": "fig3",
+    "heroPeekLabel": "看原版沉降速率地图",
+    "paperSource": "Jones et al. (2016), Journal of Geophysical Research: Solid Earth · DOI 10.1002/2015JB012636",
+    "source": "Science Journal for Kids and Teens · February 2017",
+    "footerSource": "Cathleen Jones、Karen An、Ronald Blom、Joshua Kent、Erik Ivins、David Bekaert · 英文版编校 Gogi Kalka · Why is New Orleans sinking? · Science Journal for Kids and Teens (2017-02)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "地面沉降小侦探",
+    "certificateCourse": "《新奥尔良为什么在下沉？》",
+    "target": "小学高年级 / 初中",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Cathleen Jones、Karen An、Ronald Blom、Joshua Kent、Erik Ivins、David Bekaert",
+    "editors": "Gogi Kalka",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/why-is-new-orleans-sinking/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2019/09/nola_article.pdf",
+    "researchUrl": "https://doi.org/10.1002/2015JB012636",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "河边街道在慢慢变低吗？",
+      "en": "Walk beside the Mississippi River in New Orleans. A grassy [[levee|levee]] stands between the river and nearby streets. Beyond the city, the river carries sand and mud toward the Gulf of Mexico. Over time, sediment builds land at the river mouth called a [[river-delta|river delta]]. A [[floodplain|floodplain]] is low, flat land beside a river that can flood when the water rises. Under some of these streets, water is stored in an [[aquifer|aquifer]], a layer with spaces that can hold and transmit water. When layers of earth compress, the surface can slowly get lower. That change is called [[subsidence|subsidence]]. During the study, did the ground go down equally fast everywhere?",
+      "cn": "沿着新奥尔良的密西西比河走一走。河和街道之间有一座长着草的防洪堤。出了城，河水继续把泥沙带向墨西哥湾。时间久了，泥沙在河口堆出新的陆地，叫河流三角洲。河边还有一些平坦低洼的土地，水涨时它们可能被淹，叫洪泛平原。有些街道下面，有能储水和通水的含水层。如果地下的土层被压紧，地表就可能慢慢变低，这叫地面沉降。在这项研究中，各处地面下沉的速度一样吗？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "飞机为什么还要再飞一次？",
+      "en": "Imagine a research plane flying over a town. On board, a [[radar|radar]] sends a kind of signal called a [[radio-wave|radio wave]] toward the land. Some of the signal bounces from a roof or the ground back to the plane. The returning signal is a [[reflection|reflection]]. The scientists matched that signal with a location on the ground. A [[repeat-flight|repeat flight]] let them measure the same place again. They compared measurements from 2009 and 2012 to estimate changes in [[elevation|elevation]], or height above a shared reference level. A few years of change can be hard to see from the street. How could a map show which places moved downward most quickly?",
+      "cn": "想象一架研究飞机飞过小镇。机上的雷达向地面发出无线电波。有一部分信号会碰到屋顶或地面，反射回飞机。研究者把收到的反射信号和它在地面上的位置对应起来。再沿同样的路线飞一次，就能再次测量同一个地方。他们比较 2009 年与 2012 年的测量，用同一个参考高度来判断各处的高程变了多少。短短几年里的变化，从街上可能看不出来。怎么画图，才能看出哪些地方降得最快？"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "地图上，哪里降得更快？",
+      "en": "The map showed different rates of sinking in and around the city. Some places near industrial sites sank faster than others between the two flights. In the study, one of the highest measured rates was about fifty millimeters a year, or roughly two inches. The team looked at other records, such as where water was pumped and what the soil was like. Pumping groundwater can lower the pressure of the water in spaces between soil grains. The layers can then squeeze together, and the surface may sink. That explanation fit the pattern in several places. Which piece of evidence comes from the radar, and which helps explain the pattern?",
+      "cn": "地图显示，城里和周围地区的下沉速度各不相同。两次飞行之间，一些工业设施附近的地方降得特别快。研究测到的较大速度之一约是每年 50 毫米，也就是大约 2 英寸。团队还查看了当地在哪里抽水、土壤是什么样的。抽取地下水能降低土粒孔隙里的水压，土层可能因此被压紧，地面也可能跟着降低。这个解释符合几个地点的沉降分布。哪条线索来自雷达，哪条线索帮助解释为什么会这样？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "river-delta",
+      "word": "river delta",
+      "ipa": "/ˈrɪvɚ ˈdeltə/",
+      "cn": "河流三角洲",
+      "gloss": "Land built by sediment where a river reaches a sea or other body of water.",
+      "glossCn": "河水入海或进入其他宽阔水域时，沉积物逐渐堆出的陆地。",
+      "analogy": "像小溪入池时把携带的沙粒留在池边，慢慢积出一片新地。",
+      "scene": "scene1",
+      "x": 39,
+      "y": 15.5,
+      "ax": 15.8,
+      "ay": 21.1
+    },
+    {
+      "id": "floodplain",
+      "word": "floodplain",
+      "ipa": "/ˈflʌdpleɪn/",
+      "cn": "洪泛平原",
+      "gloss": "Flat land beside a river that can flood when the river rises.",
+      "glossCn": "河岸附近较平坦的地面，河水涨得很高时可能被淹。",
+      "analogy": "像河边低而平的一段草地，涨水时水会漫上去。",
+      "scene": "scene1",
+      "x": 16,
+      "y": 62,
+      "ax": 26.5,
+      "ay": 43.8
+    },
+    {
+      "id": "levee",
+      "word": "levee",
+      "ipa": "/ˈlevi/",
+      "cn": "防洪堤",
+      "gloss": "A raised bank along a river that helps keep high water from spilling onto nearby land.",
+      "glossCn": "沿河修起的土堤或挡墙，帮助挡住涨高的河水。河岸也可能形成天然堤。",
+      "analogy": "像沿着河岸抬高的一道长垄。",
+      "scene": "scene1",
+      "x": 58.5,
+      "y": 23,
+      "ax": 55.3,
+      "ay": 38
+    },
+    {
+      "id": "aquifer",
+      "word": "aquifer",
+      "ipa": "/ˈɑːkwəfɚ/",
+      "cn": "含水层",
+      "gloss": "A layer of rock or sediment that can store and transmit groundwater.",
+      "glossCn": "地下能够存住和传输水的岩石或沉积物层。有的水在砂砾的孔隙里，有的在岩石裂缝里。",
+      "analogy": "像一层湿沙，水可以从沙粒之间流过。",
+      "scene": "scene1",
+      "x": 42.5,
+      "y": 67,
+      "ax": 39.3,
+      "ay": 81.5
+    },
+    {
+      "id": "subsidence",
+      "word": "subsidence",
+      "ipa": "/səbˈsaɪdəns/",
+      "cn": "地面沉降",
+      "gloss": "The gradual lowering of an area of ground.",
+      "glossCn": "一片地面缓慢降低的现象。有时是因为下方的土层变得更紧密。",
+      "analogy": "像一堆松土在一段时间里被压紧，顶部高度一点点降低。",
+      "scene": "scene1",
+      "x": 86.5,
+      "y": 71,
+      "ax": 83.7,
+      "ay": 53.2
+    },
+    {
+      "id": "radar",
+      "word": "radar",
+      "ipa": "/ˈreɪdɑːr/",
+      "cn": "雷达",
+      "gloss": "A system that sends radio waves and studies the signals that return.",
+      "glossCn": "发出无线电波并分析返回信号的设备。研究里的设备装在飞机上。",
+      "analogy": "像设备在听回声，只是雷达接收的是无线电波。",
+      "scene": "scene2",
+      "x": 15.5,
+      "y": 65,
+      "ax": 15.7,
+      "ay": 37.8
+    },
+    {
+      "id": "radio-wave",
+      "word": "radio wave",
+      "ipa": "/ˈreɪdioʊ weɪv/",
+      "cn": "无线电波",
+      "gloss": "An electromagnetic wave that can carry a signal.",
+      "glossCn": "能够传递信号的一种电磁波，眼睛看不见。",
+      "analogy": "像图中从飞机向地面出发的波纹，用来示意波的传播。",
+      "scene": "scene2",
+      "x": 28.2,
+      "y": 88.5,
+      "ax": 40.6,
+      "ay": 72.7
+    },
+    {
+      "id": "reflection",
+      "word": "reflection",
+      "ipa": "/rɪˈflekʃən/",
+      "cn": "反射",
+      "gloss": "The return of part of a wave after it meets a surface.",
+      "glossCn": "波遇到表面后，有一部分能向外反弹。文中雷达会接收地面或屋顶返回的信号。",
+      "analogy": "像在山谷里发出声音，听到声音从远处返回。",
+      "scene": "scene2",
+      "x": 61.7,
+      "y": 47,
+      "ax": 50.4,
+      "ay": 36.6
+    },
+    {
+      "id": "repeat-flight",
+      "word": "repeat flight",
+      "ipa": "/rɪˈpiːt flaɪt/",
+      "cn": "重复飞行",
+      "gloss": "A later flight over the same area to make another measurement.",
+      "glossCn": "之后沿相同路线再次飞过同一地区，重新取得可比较的测量。",
+      "analogy": "像隔一段时间从同一个位置再拍一张照片。",
+      "scene": "scene2",
+      "x": 86,
+      "y": 45.5,
+      "ax": 86,
+      "ay": 30.1
+    },
+    {
+      "id": "elevation",
+      "word": "elevation",
+      "ipa": "/ˌeləˈveɪʃən/",
+      "cn": "高程",
+      "gloss": "The height of a place measured from a reference level.",
+      "glossCn": "从一个参考高度量起，到地面的高度。常用海平面作参考。",
+      "analogy": "像先画一条基准线，再量地面到它的竖直距离。",
+      "scene": "scene2",
+      "x": 81,
+      "y": 89.5,
+      "ax": 82.6,
+      "ay": 68.8
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "河边的土地怎样变低",
+      "subtitle": "左上小图是河口三角洲。剖面里，蓝色表示砂砾孔隙中的水。街面的虚线代表原来的地面高度，向下箭头表示沉降。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "river-delta",
+        "floodplain",
+        "levee",
+        "aquifer",
+        "subsidence"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "飞机怎样测出地面变化",
+      "subtitle": "蓝线示意雷达波发出，红线示意回波。右上两行是同一路线的两次飞行，右下紫线是测高程的参考线。波纹和比例为教学示意。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "radar",
+        "radio-wave",
+        "reflection",
+        "repeat-flight",
+        "elevation"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/new-orleans-east-subsidence.png",
+      "title": "图 1 · 新奥尔良东部的地面沉降",
+      "caption": "Figure 1: New Orleans East: Houses built on piles (45ft deep) in 1964. The driveway, yard, and street have subsided over 2 ft (0.5 in/yr).",
+      "captionCn": "这些房屋于 1964 年建在深约 45 英尺（约 14 米）的桩上。按原图注，车道、院子和街面下沉超过 2 英尺（约 61 厘米），沉降速度约为每年 0.5 英寸。两幅照片可看出房屋旁的地面低了。",
+      "section": "Abstract"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/uavsar-aircraft.png",
+      "title": "图 2 · 搭载 UAVSAR 的飞机",
+      "caption": "Figure 2: UAVSAR, when flown over the same area multiple times, is uniquely designed to detect tiny changes.",
+      "captionCn": "研究飞机装有 UAVSAR 雷达。反复飞过同一个地区，可以用获得的信号比较地面发生的细小变化。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig3",
+      "file": "assets/figures/harahan-subsidence-map.jpg",
+      "title": "图 3 · 哈拉汉的垂直变化速率",
+      "caption": "Figure 3: Map of Harahan, Louisiana: using radar data, we could tell how much has each individual building subsided. What is the sink rate (aka vertical velocity) of the buildings in orange in the center of the map?",
+      "captionCn": "路易斯安那州哈拉汉的雷达图。颜色标记 2009–2012 年期间推算的垂直变化速率，单位是毫米/年。负数表示向下。测到的变化可以包含地面沉降，也可以包含建筑本身的变形。地图署名 NASA/JPL-Caltech、Esri。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "Imagine living in a city where the ground is slowly sinking under your feet. Now picture this city below sea level, surrounded by water, and kept dry by a system of surrounding walls (levees). This is normal life for residents of New Orleans, a city of over 350,000 people in the US state of Louisiana built on the original floodplain of the Mississippi River.",
+          "cn": "想象你住在一座地面正从脚下慢慢往下沉的城市。再想象城市的低处低于海平面，附近有大片水域，靠一系列防洪堤阻挡洪水。这是路易斯安那州新奥尔良部分居民面临的情况。原刊介绍，这座有超过 35 万居民的城市建在密西西比河原来的洪泛平原上。",
+          "notes": [
+            "picture 在这里是动词，表示想象。原刊的人口数字反映写作时的背景。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Previous studies showed that New Orleans is slowly sinking into the ground (Fig. 1), increasing an already high flood risk from storms like Hurricane Katrina.",
+          "cn": "此前的研究发现，新奥尔良正在缓慢下沉（图 1）。这增加了卡特里娜飓风这类风暴带来洪水的风险。",
+          "notes": [
+            "increasing an already high flood risk 补充说明沉降可能带来的后果。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Is that really the case? And if so, at what rate is it sinking? We set out to answer these important questions by using improved radar technology. We further investigated to what extent natural or human processes contribute to the sinking of the city. Our results show that sinking is real and in some areas worse than previously measured. We also found that human actions – mainly pumping of ground and surface water – are worsening the situation.",
+          "cn": "情况真是这样吗？如果是，地面下沉有多快？我们想用改进的雷达技术回答这些问题，并进一步研究自然过程和人类活动各起了多大作用。结果发现确实存在沉降，一些地方的沉降还比以往测得的更快。我们的数据也表明，人类活动，尤其是抽取地下水与排走地表水，正在加重一些地方的沉降。",
+          "notes": [
+            "to what extent 问的是影响有多大。研究关注的是所测地区和观测期间。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Coastal cities are facing increased risks of floods all over the world. River deltas – the area where rivers deposit sediment before flowing into the ocean or a bay – protect inland areas from flooding by absorbing the brunt of the waves from storms. However, deltas are disappearing at an alarming rate. Predicted sea level rise accompanying global climate change further increases flood risk. But to what extent are humans themselves directly contributing to this problem? We picked the Mississippi River Delta and the city of New Orleans to examine this question.",
+          "cn": "世界各地沿海城市正面临更高的洪水风险。河流在进入海洋或海湾前会留下泥沙，堆出三角洲。三角洲能减弱风暴浪对内陆的冲击，帮助保护内陆。然而，三角洲的陆地正快速减少。在全球气候变化的背景下，预计海平面会上升，让洪水风险变大。那么，人类活动直接造成了多大的影响？我们选择了密西西比河三角洲与新奥尔良来研究。",
+          "notes": [
+            "deposit sediment 表示把所携带的沙泥等沉积物留下。absorbing the brunt 指承受最主要的冲击。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The Mississippi River stretches from Minnesota to the Gulf of Mexico, where it forms the Mississippi river delta. Before humans settled in the area, the naturally occurring sinking of the ground was offset by natural deposition of sediment by the river as well as new soil added by decomposing wetland plants and animals.",
+          "cn": "密西西比河从明尼苏达州一直流到墨西哥湾，在那里形成密西西比河三角洲。在大规模开发以前，地面会自然下沉，但河流带来的新泥沙，以及湿地动植物分解后形成的土壤，会抵消一部分沉降。",
+          "notes": [
+            "was offset by 表示这种变化被另一种变化抵消。这里是沉降与新沉积物累积的平衡。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "However, once people moved in, they built levees (walls made of earth and/or concrete) to protect the areas from flooding. In fact, New Orleans is protected by one of the most extensive levee systems in the world. However, the levees also stopped the natural deposition of sediment (aka sand or mud) by the river, causing the elevation of the city and its surroundings to decline even further. But is this all that is happening?",
+          "cn": "后来，人们修建了用土或混凝土做的防洪堤，把洪水挡在居住区之外。新奥尔良有一套规模很大的防洪堤系统。堤坝也限制了河水把泥沙带到一些岸边地区，使城市和周围一些地方的地面更容易降低。还有别的原因吗？",
+          "notes": [
+            "aka 是 also known as 的缩写。这里用 sand 和 mud 举例说明 sediment。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Previous studies confirmed the sinking of the city of New Orleans, but they did not have high spatial resolution or try to evaluate probable causes. In our study, we used a new NASA radar flown on an aircraft to get additional data from both the city and some of the industrial areas nearby, to understand at what rate New Orleans is sinking into the ground, and why.",
+          "cn": "早期研究确认了新奥尔良有沉降，但空间分辨率较低，对具体原因也没有做详细分析。在这项研究中，我们用一套装在飞机上的 NASA 雷达，在城里和附近的部分工业区取得了更多资料，想知道地面下沉的速度以及可能原因。",
+          "notes": [
+            "spatial resolution 可理解为地图能把相距多近的两个地点区分开。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "We used a technique called InSAR (Interferometric Synthetic Aperture Radar) with radar data from UAVSAR to measure sink rates in and around New Orleans. UAVSAR stands for “Uninhabited Aerial Vehicle Synthetic Aperture Radar”. It is essentially a radar mounted on an airplane (Fig. 2). The radar sends electromagnetic (radio) waves down to the ground. We then processed the measured reflections (kind of like our ear hears and our brain processes an echo).  By making repeat flights with UAVSAR and processing via the InSAR technique, we can calculate changes in distance to (and therefore changes in the elevation of) the Earth’s surface and its objects such as trees, buildings, or the ground with the precision of just a few centimeters!",
+          "cn": "我们把 UAVSAR 的雷达数据用干涉合成孔径雷达技术（InSAR）处理，测量新奥尔良及周边的沉降速率。UAVSAR 是 Uninhabited Aerial Vehicle Synthetic Aperture Radar 的缩写，本研究把这套雷达装在飞机上（图 2）。雷达向地面发出电磁波，也就是这里的无线电波，再处理测到的反射信号，类似耳朵听到回声、大脑理解它。带着 UAVSAR 多次飞过同一地区，再用 InSAR 处理，就能算出地表、树木、建筑等对象的距离变化，从而估算它们的高程变化。原刊说，这一技术能测到厘米量级的变化。",
+          "notes": [
+            "kind of like 表示打比方。声波可以产生回声，这台雷达发射和接收的是无线电波。",
+            "UAVSAR 是雷达设备的名称，原图中承载它的是有人驾驶的研究飞机。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "People have used radar data analyzed by the InSAR method before. The difference was that the radar systems were usually mounted on space satellites, not airplanes, and the UAVSAR radar has a longer wavelength of the electromagnetic waves, making it better at seeing below vegetation like shrubs, grass, and trees to measure the movement of the ground.  This gave them less accurate information because the satellites are so much farther away and the signal impeded by the vegetation. Our novel technique allowed us to take elevation measurements about every 6 m (20 feet), providing data even for single buildings! Pretty impressive given that the airplane flies roughly 13 km (8 miles) above ground!",
+          "cn": "此前人们也用 InSAR 分析雷达数据。不同的是，以前的雷达通常装在卫星上。UAVSAR 用较长波长的电磁波，更有机会接收到灌木、草和树等植被下方地面的回波。原刊介绍，卫星离地面较远，植被也会影响回波，而本次机载方法的地图可以做到约 6 米（20 英尺）的空间分辨率，甚至看出单栋建筑的变化。飞机大约在距地面 13 千米（8 英里）的高度飞行。",
+          "notes": [
+            "约 6 米是地图在地面上的空间分辨率。厘米是地面高度变化的量级，两者表达不同的测量维度。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We matched each radar beam reflection and resulting elevation measurement with its exact location on the ground, which we determined by tracking both the location of the aircraft with the GPS (= Global Position System) constellation of instruments and by precisely measuring how the aircraft tilted (attitude angles of yaw, pitch, and roll). We then compared two radar measurements taken about 3 years apart (in 2009 & 2012). This allowed us to detect sink rates – changes in elevation of the area over time.",
+          "cn": "我们把每个雷达回波及给出的高程测量，与地面上的位置对应起来。我们用全球定位系统（GPS）记录飞机在哪，也仔细测量飞机朝向和倾斜的角度。接着比较大约相隔三年的两次测量，分别在 2009 年与 2012 年。这样就能计算这段时间内的高程变化速率。",
+          "notes": [
+            "taken about 3 years apart 指两次测量的间隔。原论文给出 2009 年 6 月和 2012 年 7 月的日期。",
+            "GPS 的标准全称是 Global Positioning System。原刊中的简称解释用 Global Position System。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Finally, we looked at other relevant information for the sinking areas available from GIS (= Geographic Information System) data sets, such as soil structure and age, building materials, to pinpoint the root of the problem.",
+          "cn": "最后，我们从地理信息系统（GIS）资料中找了发生沉降地区的其他信息，比如土壤的结构与年代，以及建筑用的材料，希望找出可能的原因。",
+          "notes": [
+            "pinpoint the root of the problem 指尽量找准问题的根本原因。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": "fig3",
+      "paras": [
+        {
+          "en": "Our radar allowed us to create some birds’ eye view maps with color coded sink rates of New Orleans and some nearby areas along the Mississippi River (Fig. 3).",
+          "cn": "我们用雷达资料画出从高处俯看的地图，用不同颜色标记新奥尔良和密西西比河沿岸一些地区的沉降速率（图 3）。",
+          "notes": [
+            "color coded 表示用颜色区分数值。读图 3 时，先对照图例的颜色和单位。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Interestingly, we found the highest rates of sinking were near major industrial areas, such as an oil refinery and chemical plants in Norco and Taft, and a power plant and an industrial facility in Michoud. These areas were sinking up to 50 mm (2 inches) per year! We also found impressive sinking (10-20 mm a year) near the Lower 9th Ward, one of the hardest hit area during the major flooding caused by Hurricane Katrina in 2005.",
+          "cn": "我们的结果显示，一些较大沉降速率出现在工业区附近，比如诺科和塔夫特的炼油厂与化工厂，以及米舒地区的电厂和工业设施。研究期内，其中某些位置的下沉速率可达到每年 50 毫米（约 2 英寸）。原刊也介绍了下九区附近每年约 10–20 毫米的明显沉降。下九区在 2005 年卡特里娜飓风引发的洪水中受灾严重。",
+          "notes": [
+            "up to 表示观测到的较大数值。原论文在米舒的某些位置测到约 50 毫米/年，在第九区上段及其东面部分地区测得约 10–20 毫米/年。",
+            "两次飞行比的是 2009 至 2012 年的地表。2005 年洪水属于更早的事件。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "So we showed that New Orleans and surrounding areas were in fact sinking faster than previously known. But what was the cause? Both natural and human-induced (called ‘anthropogenic’) factors could be at play. But how could we disentangle them? In order to solve this mystery, we examined a lot of different types of information. (Just like every good detective would do!)",
+          "cn": "研究发现，新奥尔良及周边有些地方确实下沉得比以往测得的更快。原因是什么呢？自然因素与人类活动都可能起作用。要判断各自的影响，我们像侦探一样查阅了许多不同的资料。",
+          "notes": [
+            "anthropogenic 指由人类活动带来的。disentangle 在这里指从多种线索中分辨可能原因。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We looked at:",
+          "cn": "我们查阅了以下资料。",
+          "notes": [
+            "looked at 在这里指团队纳入分析的线索。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "· soil age and composition",
+          "cn": "土壤的年代和组成",
+          "notes": [
+            "composition 指里面有什么成分。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "· Earth’s movement along faults",
+          "cn": "地球沿断层发生的移动",
+          "notes": [
+            "fault 是两侧岩石能相对移动的断裂。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "· longer term viscous motions of the earth's mantle (on 1,000 to 100,000 years time scale)",
+          "cn": "地幔在更长时间内缓慢流动的情况，尺度约为 1,000 至 100,000 年",
+          "notes": [
+            "viscous motions 指地幔物质在很长时间尺度上的缓慢流动。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "· age of built structures",
+          "cn": "已建成的构筑物有多久",
+          "notes": [
+            "built structures 指房屋等人造结构。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "· human actions and behavior.",
+          "cn": "人类的活动和行为",
+          "notes": [
+            "包括作者接下来讨论的排水和抽地下水。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We concluded that neither plate tectonics (movements of the Earth crust) nor other geophysical factors (things related to the property of the Earth) contributed much to the sinking we observed in the areas showing the highest subsidence rates.",
+          "cn": "我们认为，在测到最快沉降的地点，板块构造运动等地球物理因素对观测到的变化贡献较小。",
+          "notes": [
+            "the areas showing the highest subsidence rates 把这个判断限定在沉降速率最大的地方。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Instead, we realized that human actions were mostly responsible, specifically the pumping of ground and surface water.",
+          "cn": "这些地点的人类活动更可能起主要作用，特别是抽取地下水和排走地表水。",
+          "notes": [
+            "specifically 引出作者根据比较强调的两种活动。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Remember that New Orleans is mostly surrounded by water? Lake Pontchartrain to the North, the Gulf of Mexico to the South, and the Mississippi river flows right through it!",
+          "cn": "还记得新奥尔良周围有不少水域吗？北面有庞恰特雷恩湖，南向是墨西哥湾，密西西比河也穿过城市。",
+          "notes": [
+            "flows right through it 中的 it 指这座城市。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "And to make (flood) matters worse: most of the city lies about 2 meters (6 feet) below sea level! So it is very prone to flooding, and people have pumped water out for ages to keep it dry.",
+          "cn": "还有一点使洪水风险更高。原刊介绍，城里许多低洼地带大约低于海平面 2 米（约 6 英尺）。这些地带容易被淹，人们长久以来靠排水保持地面干燥。",
+          "notes": [
+            "prone to flooding 表示容易受淹。各处高程不同，低洼地带只是城市的一部分。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Moreover, industries in the area are also extracting large amounts of groundwater, that is the water contained in the deeper aquifers below the city. This causes the soil above to fill part of the space where the water used to be, making the surface above sink. So it was mostly human action that caused the sinking! How do we know this for sure? Well, we saw the highest sink rates right next to pump stations and next to industries, and were able to exclude other factors such as soil composition and plate tectonics for these areas. So draining water to stay dry and extracting it for work actually made the city sink!",
+          "cn": "当地工业也从地下较深的含水层大量抽水。水压下降后，上方部分土层会压紧，地面也可能下降。那我们怎么知道人为活动起了重要作用？我们测到的一些最快沉降区就在泵站或工业设施旁，并判断土壤组成、板块运动等因素很难单独解释这些位置的变化。因此，排水和用水是这些地方下沉的重要原因。",
+          "notes": [
+            "aquifer 是含水层。水原本在沉积物孔隙里，抽水后土层可能变得更紧密。",
+            "雷达用来测量变化。泵站位置、产业记录和地质资料一起帮助研究者判断可能的原因。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "In order to better protect coastal cities like New Orleans from floods, city planners and engineers need to know accurate sink rates and their likely causes. Our novel radar technology linked with rigorous data analysis indicates that human actions, such as pumping ground and surface water can cause cities to sink, therefore increasing their likelihood of flooding. Groundwater is naturally recharged by rain, so careful pumping can prevent permanent subsidence by not withdrawing so much that the water storage capability of an aquifer is lost. This shows that when we humans use or extract a natural resource such as water, we need to try to fully understand the role this resource plays in nature so that we can assess the impact of our actions. Otherwise, we might unknowingly cause the ground under our feet to sink!",
+          "cn": "为了更好地保护新奥尔良这样的沿海城市，规划人员和工程师需要知道各处的准确沉降速率以及可能原因。新的雷达技术和细致的数据分析表明，抽取地下水、排走地表水等活动可能造成城市地面下沉，增加洪水风险。降雨可以补充地下水。谨慎抽水有助于避免含水层的储水能力下降，从而减轻永久性沉降的风险。使用水等自然资源时，要了解它在自然界中的作用，才能评估使用带来的影响。这样就能少一些无意中让脚下地面下沉的情况。",
+          "notes": [
+            "recharged by rain 指降雨入渗后补充地下水。具体补给量因地而异。",
+            "likely causes 指最符合现有证据的原因。速率图仍需配合其他资料使用。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "name": "Glossary of Key Terms",
+      "nameCn": "关键词释义",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Floodplain: An area of land adjacent to a river that stretches from the banks of its channel to the base of the enclosing valley walls and experiences flooding during periods of high flow discharge",
+          "cn": "洪泛平原。位于河流附近，从河槽河岸向外延伸至谷坡底部，在水流量很大时会被淹的一片土地。",
+          "notes": [
+            "high flow discharge 指很大的河流流量。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "River delta: land that forms at the mouth of a river where it flows into the ocean or the bay through deposition of sediment",
+          "cn": "河流三角洲。河水流入海洋或海湾时，泥沙在河口逐渐堆积形成的陆地。",
+          "notes": [
+            "deposition of sediment 指沉积物逐渐沉下来并堆积。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Global sea level rise: As our global climate is getting warmer, ice that is trapped on land begins to melt, and causes sea level rise. Additionally, as the ocean water itself heats up, it expands, and that also causes the sea level to go up. A small change in sea level such as a single inch can have a huge impact on coastlines, especially if they are low elevation.",
+          "cn": "全球海平面上升。全球气候变暖时，陆地上的冰开始融化，使海平面上升。海水本身受热也会膨胀，让海面升高。海平面变化即使只有一英寸，也可能强烈影响海岸，尤其是海拔很低的地区。",
+          "notes": [
+            "这条讲的是海面升高。本课的沉降讲的是地表降低，两种变化都能增大沿海低地面临的洪水风险。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "UAVSAR: Uninhabited Aerial Vehicle Synthetic Aperture Radar. One of the NASA radar instruments, which is mounted on an airplane. In this study we used it to measure the change in elevation of the land surface in and near New Orleans.",
+          "cn": "UAVSAR。NASA 的一种机载合成孔径雷达设备。本研究把它装在一架飞机上，用来测量新奥尔良及附近的地表高程变化。",
+          "notes": [
+            "前缀 UAV 指 Uninhabited Aerial Vehicle。设备名称保留了最初的设计用途。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Radar: an object-detection system that uses radio waves to determine the distance or speed of objects.",
+          "cn": "雷达。一种用无线电波探测物体的系统，可以判断物体的距离或速度。",
+          "notes": [
+            "distance 指距离，speed 指速度。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Levee: a human made wall to prevent flooding by a river or other body of water. Natural levees can also form along water channels",
+          "cn": "防洪堤。人们用来挡住河流或其他水体涨水的长堤。河道两边也可以自然形成堤。",
+          "notes": [
+            "human made 表示人建造的。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Subsidence: the gradual sinking of an area of land",
+          "cn": "地面沉降。一片地面逐渐往下沉。",
+          "notes": [
+            "gradual 表示逐渐发生。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "name": "Check your understanding",
+      "nameCn": "原刊阅读题",
+      "figure": null,
+      "paras": [
+        {
+          "en": "How deep will the industrial areas in Norco near New Orleans have sunk 10 years from now if they keep sinking at the current rate?",
+          "cn": "如果新奥尔良附近诺科工业区按照原文里给出的速率继续下沉，十年后累计会下沉多少？",
+          "notes": [
+            "这是假定速率不变的计算。课文数字来自 2009–2012 年观测。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "In this paper, our research shows that human water extraction caused most of the sinking of New Orleans. Can you think of two other ways that could be responsible for sinking of cities or landscapes?",
+          "cn": "这项研究讨论了抽水怎样导致部分地区的沉降。你还能想到另外两种可能让城市或地面下沉的过程吗？",
+          "notes": [
+            "可以回到讨论，找一找研究者比较过的自然因素。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Describe two mechanisms that cause sea levels to rise.",
+          "cn": "描述两种能使海平面上升的过程。",
+          "notes": [
+            "在术语表里比较陆地上的冰与海水升温。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "What is the difference between this study and previous studies of sink (subsidence) rates in New Orleans?",
+          "cn": "本研究和过去研究新奥尔良沉降速率的做法有什么不同？",
+          "notes": [
+            "看看用什么平台搭载雷达，以及地图能分辨多小的地面区域。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our elevation measurements are done by radar in this study, which emits radio waves to detect elevation changes in landscapes. Can you think of detection systems that emits sounds waves instead? Which animals use such a system for catching prey or finding their way around?",
+          "cn": "我们用雷达发出的无线电波测出地表高程变化。你能想到采用声波的探测系统吗？哪些动物会用类似办法找路或捕捉猎物？",
+          "notes": [
+            "想想声音遇到物体后会怎样。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "用飞机搭载雷达飞过研究区并记录回波",
+        "hint": "先为地面和建筑取得第一批数据。"
+      },
+      {
+        "id": "m2",
+        "text": "用飞机的位置和姿态判断回波来自哪里",
+        "hint": "两次数据只有对准同一个位置才可以比较。"
+      },
+      {
+        "id": "m3",
+        "text": "沿同类路线再次测量并比较 2009 年和 2012 年的数据",
+        "hint": "把同一个地方的两次测量放在一起。"
+      },
+      {
+        "id": "m4",
+        "text": "换算垂直变化速率，并用颜色画地图",
+        "hint": "在图例里看颜色所对应的速度。"
+      },
+      {
+        "id": "m5",
+        "text": "对照土壤、泵站和工业资料，寻找可能原因",
+        "hint": "从速率图找到地点，再用其他资料查是什么在起作用。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig2",
+        "q": "图 2 里的设备为什么要反复飞过同一个地区？",
+        "options": [
+          "同一个地点有两次数据，才能比较它的变化",
+          "为了拍到不同城市的不同建筑",
+          "为了让河水流得更快",
+          "为了用飞机测量下雨多少"
+        ],
+        "answer": 0,
+        "why": "比较同一地点的回波，能够估算一段时间内地表向上或向下动了多少。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig3",
+        "q": "按照图例，图 3 中橙色位置的垂直变化速率是多少？",
+        "options": [
+          "每年上升约 30–34.9 毫米",
+          "每年下沉约 3–5.9 毫米",
+          "每年下沉约 30–34.9 毫米",
+          "三年只下沉约 0.5 毫米"
+        ],
+        "answer": 2,
+        "why": "图例中橙色对应 −34.9 至 −30，单位是毫米/年。负号表示垂直向下。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The researchers compared radar measurements from 2009 and 2012.",
+        "cn": "研究者比较了 2009 年和 2012 年的雷达测量。",
+        "answer": true,
+        "why": "相隔约三年的两次测量可以用来估算研究时段内的沉降速率。",
+        "evidence": "methods-2"
+      },
+      {
+        "id": "tf2",
+        "statement": "The whole city sank at fifty millimeters a year in the study.",
+        "cn": "研究期间，整个新奥尔良每年都下沉了 50 毫米。",
+        "answer": false,
+        "why": "约 50 毫米/年是一些特定位置的较大速率。不同位置的结果由地图上的多种颜色表示。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The team's radar measurements alone identified the cause of the sinking.",
+        "cn": "研究者只凭雷达测量就查清了地面下沉的原因。",
+        "answer": false,
+        "why": "雷达测出哪里改变了。团队还查阅水泵、工业、土壤和地质资料来解释变化。",
+        "evidence": "discussion-11"
+      },
+      {
+        "id": "tf4",
+        "statement": "Pumping groundwater can contribute to a lowering of the ground surface.",
+        "cn": "抽取地下水可能使地表降低。",
+        "answer": true,
+        "why": "地下水压力降低后，有些沉积物层会压紧，使上面的地面下降。",
+        "evidence": "discussion-11"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "用一张画说说飞机为什么要飞两次。两次测量怎样帮助人们知道某个地方下沉了？",
+        "en": "Use a drawing to explain how two flights can reveal a change in the same place.",
+        "tip": "画出同一个屋顶或同一块地面，两次都测这个位置。",
+        "from": "Methods"
+      },
+      {
+        "cn": "用图 3 的一种颜色向同学解释沉降速率。讲清方向、数值范围和单位。",
+        "en": "Choose a color in Figure 3 and explain what it tells you about movement over time.",
+        "tip": "用图例找到对应的数，先读正负号，再解释毫米/年。",
+        "from": "Results · 图 3"
+      },
+      {
+        "cn": "想象你发现两个地方下沉得很快。你会找哪些额外资料，来判断其中有没有抽水的影响？",
+        "en": "What additional evidence could help you decide whether pumping water contributed to sinking?",
+        "tip": "可以查水井或泵站的位置，也可以查土层是否容易压紧。",
+        "from": "Discussion"
+      }
+    ]
+  },
+  "audio": {}
+}

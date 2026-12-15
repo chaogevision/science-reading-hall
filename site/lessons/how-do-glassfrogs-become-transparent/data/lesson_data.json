@@ -1,0 +1,599 @@
+{
+  "meta": {
+    "brandCn": "雨林伪装手账",
+    "brandEn": "Rainforest Camouflage Notebook",
+    "eyebrow": "BIOMEDICAL SCIENCE JOURNAL FOR TEENS · MAY 2023",
+    "title": "How do glassfrogs become transparent?",
+    "titleCn": "玻璃蛙是怎样<br>变得更[[hl|透明]]的？",
+    "subtitleCn": "从叶背寻找玻璃蛙，再对照照片和扫描图，追踪睡着时的红细胞。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "雨林小溪边，两个戴帽子的孩子仰看一片大叶子。玻璃蛙趴在叶背上，朝向孩子的绿色背部与叶色相近。",
+    "heroSticker": "Glassfrogs · 雨林观察",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "看看叶子下的玻璃蛙",
+    "paperSource": "Taboada, Delia, Chen, et al. (2022), Science",
+    "source": "Biomedical Science Journal for Teens — May 2023",
+    "footerSource": "Junjie Yao, Carlos Taboada, Jesse Delia, and others · 英文版编校 Mary Bates, Fiona Firth, and James Wang · How do glassfrogs become transparent? · Science Journal for Kids and Teens (2023-05)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "雨林观察小研究员",
+    "certificateCourse": "《玻璃蛙是怎样变得更透明的？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Junjie Yao, Carlos Taboada, Jesse Delia, and others",
+    "editors": "Mary Bates, Fiona Firth, and James Wang",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-do-glassfrogs-become-transparent/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2023/05/glassfrogs_article.pdf",
+    "paperUrl": "https://doi.org/10.1126/science.abl6620",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "睡着的玻璃蛙为什么更难找？",
+      "en": "Imagine you are a bird looking down at a big green leaf. Something is sleeping on the other side. Can you spot it? The tiny glassfrog has a green back, so it can blend in with leaves. That is one kind of [[camouflage|camouflage]]. The frog also has [[transparent|transparent]] skin on its belly, so light can pass through it. But this is a hard trick for a [[vertebrate|vertebrate]], an animal with a backbone. A bright [[red-blood-cell|red blood cell]] helps carry oxygen, but its color can give a frog away to a [[predator|predator]]. The scientists noticed that a sleeping glassfrog is harder to see. Where do those red cells go?",
+      "cn": "想象你是一只鸟，正俯视一片大绿叶。有什么小动物在叶子的另一面睡觉。你找得到它吗？小玻璃蛙的背是绿色的，能融进叶子的颜色里。这就是一种伪装。玻璃蛙的肚皮还能让光穿过。不过，对有脊柱的动物来说，这一招不好使。红细胞负责运送氧气，鲜明的颜色却可能让捕食者发现这只蛙。科学家发现，玻璃蛙睡着时更难被看见。那么，红细胞去了哪里？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "怎么追踪身体里的红细胞？",
+      "en": "The team started with color pictures. They lit the glassfrogs from behind to see how much light passed through them when they were asleep, moving, or under anesthesia. Then they used a scanner called [[photoacoustic-microscopy|photoacoustic microscopy]] to follow the red blood cells. In the scanner, the cells absorb green light and give off tiny [[ultrasonic|ultrasonic]] waves. A sensor picks up the waves and helps make a map of where the cells are. The team also looked at other kinds of frogs as a [[control-group|control group]]. Their bodies do not let much light through. Comparing these frogs helped the team tell whether the glassfrogs did something different.",
+      "cn": "研究小组先拍彩色照片。他们从玻璃蛙身后打光，看看它在睡眠、活动和麻醉时，各有多少光穿过身体。接着，他们用光声显微镜追踪红细胞。红细胞吸收绿光，发出很微弱的超声波。仪器接收声波，就能画出红细胞在哪里。研究小组还选了几种身体很少透光的蛙做对照。把这些蛙和玻璃蛙放在一起比较，有助于找出玻璃蛙的特别之处。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "红细胞去了哪里？",
+      "en": "When these glassfrogs slept, most of their red blood cells moved into the [[liver|liver]]. Think of it as a short stay for cells that usually travel around the body. The liver grew larger during sleep and became smaller again as the frogs woke up. A thin layer around the liver contains tiny reflective crystals. A [[nanocrystal|nanocrystal]] acts like a speck of mirror. This shiny coating helps hide the pool of red cells from view. When the frogs became active, the cells flowed back into the rest of the body, and the frogs looked less see-through. Researchers still want to know how the cells can gather in the liver without forming a dangerous clot.",
+      "cn": "这些玻璃蛙睡着时，大部分红细胞跑进了肝脏。平时在全身各处流动的红细胞，暂时在这里停一停。睡着时肝脏变大，醒来后又变小。肝脏外面那层薄薄的膜里，有许多会反光的小晶体。每个纳米晶体都像一小片镜子，合在一起把红细胞遮住了。玻璃蛙一活动，红细胞又从肝脏流回全身，蛙看起来也没那么透明了。研究者还想知道，这么多细胞聚在一起，为什么没有形成危险的血栓？"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "树叶下的隐身术",
+      "subtitle": "上方对照绿背和透光的腹面。下方画的是蛙的脊柱和放大的红细胞。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "camouflage",
+        "transparent",
+        "predator",
+        "vertebrate",
+        "red-blood-cell"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "用光和声音追踪红细胞",
+      "subtitle": "左上示意从腹面成像，波纹代表超声信号，右下是放大的晶体。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "photoacoustic-microscopy",
+        "ultrasonic",
+        "control-group",
+        "liver",
+        "nanocrystal"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "camouflage",
+      "word": "camouflage",
+      "ipa": "/ˈkæməflɑːʒ/",
+      "cn": "伪装",
+      "gloss": "a color, pattern, or behavior that makes an animal hard to notice",
+      "glossCn": "动物通过颜色、花纹或动作让自己更难被发现。玻璃蛙的绿背和绿叶颜色相近。",
+      "analogy": "像穿了件跟草丛颜色一样的外套。",
+      "scene": "scene1",
+      "x": 14,
+      "y": 47.8,
+      "ax": 17.3,
+      "ay": 22.9,
+      "forms": []
+    },
+    {
+      "id": "transparent",
+      "word": "transparent",
+      "ipa": "/trænˈspɛrənt/",
+      "cn": "透明的",
+      "gloss": "clear enough for light to pass through",
+      "glossCn": "能让光穿过。玻璃蛙的腹部皮肤会透光，有时隔着肚皮能看见里面的器官。",
+      "analogy": "像一扇让阳光透进来的玻璃窗。",
+      "scene": "scene1",
+      "x": 48,
+      "y": 48.6,
+      "ax": 48.0,
+      "ay": 28.2,
+      "forms": [
+        "transparency"
+      ]
+    },
+    {
+      "id": "predator",
+      "word": "predator",
+      "ipa": "/ˈprɛdətɚ/",
+      "cn": "捕食者",
+      "gloss": "an animal that hunts other animals for food",
+      "glossCn": "捕捉其他动物来吃的动物。吃蛙的鸟和蛇都可以是蛙的捕食者。",
+      "analogy": "像在水边耐心等小鱼的白鹭。",
+      "scene": "scene1",
+      "x": 86,
+      "y": 44.5,
+      "ax": 84.6,
+      "ay": 22.2,
+      "forms": [
+        "predators"
+      ]
+    },
+    {
+      "id": "vertebrate",
+      "word": "vertebrate",
+      "ipa": "/ˈvɝːtəbrət/",
+      "cn": "脊椎动物",
+      "gloss": "an animal with a backbone",
+      "glossCn": "有脊柱的动物。蛙、鸟、鱼和人都属于这个大类。",
+      "analogy": "像下雨时撑开的伞，骨架从中间撑起整个伞面。",
+      "scene": "scene1",
+      "x": 42.2,
+      "y": 79.9,
+      "ax": 23.7,
+      "ay": 68.1,
+      "forms": [
+        "vertebrates"
+      ]
+    },
+    {
+      "id": "red-blood-cell",
+      "word": "red blood cell",
+      "ipa": "/ˌrɛd ˈblʌd sɛl/",
+      "cn": "红细胞",
+      "gloss": "a cell in the blood that carries oxygen",
+      "glossCn": "血液里负责运输氧气的细胞。蛙的红细胞通常是椭圆形，中间有细胞核。",
+      "analogy": "像一辆载着氧气的小货车。",
+      "scene": "scene1",
+      "x": 87,
+      "y": 89,
+      "ax": 81.8,
+      "ay": 71.6,
+      "forms": [
+        "red blood cells"
+      ]
+    },
+    {
+      "id": "photoacoustic-microscopy",
+      "word": "photoacoustic microscopy",
+      "ipa": "/ˌfoʊtoʊəˈkuːstɪk maɪˈkrɑːskəpi/",
+      "cn": "光声显微成像",
+      "gloss": "an imaging method that uses light to make sound waves, then uses the waves to see inside a sample",
+      "glossCn": "组织吸收短促的光后会发出超声波，仪器用收到的声波定位。插画从腹面示意成像原理，真实扫描图见图 3。",
+      "analogy": "像用光拍一下门，再凭屋里传来的声音判断是哪里响。",
+      "scene": "scene2",
+      "x": 44.7,
+      "y": 61,
+      "ax": 20.4,
+      "ay": 27.0,
+      "forms": []
+    },
+    {
+      "id": "ultrasonic",
+      "word": "ultrasonic",
+      "ipa": "/ˌʌltrəˈsɑːnɪk/",
+      "cn": "超声的",
+      "gloss": "describing sound waves that vibrate too fast for people to hear",
+      "glossCn": "指振动频率高到人耳听不见的声波。仪器的感应器能接收到这样的信号。",
+      "analogy": "像一声比人耳能听到的最高音还要高的哨声。",
+      "scene": "scene2",
+      "x": 52,
+      "y": 37,
+      "ax": 50,
+      "ay": 20.4,
+      "forms": [
+        "ultrasound"
+      ]
+    },
+    {
+      "id": "control-group",
+      "word": "control group",
+      "ipa": "/kənˈtroʊl ɡruːp/",
+      "cn": "对照组",
+      "gloss": "a group used for comparison in a study",
+      "glossCn": "研究中用来比较的一组对象。这里研究者观察了几种不透明蛙，看看它们睡着时是否出现相似的变化。",
+      "analogy": "像想知道哪支笔写得粗，用另一支笔画一条线作参照。",
+      "scene": "scene2",
+      "x": 83.3,
+      "y": 36,
+      "ax": 77.6,
+      "ay": 16.3,
+      "forms": []
+    },
+    {
+      "id": "liver",
+      "word": "liver",
+      "ipa": "/ˈlɪvɚ/",
+      "cn": "肝脏",
+      "gloss": "an organ that helps process nutrients and other substances in the body",
+      "glossCn": "身体里帮助处理养分等物质的器官。玻璃蛙睡着时，大部分红细胞会暂时待在肝脏里。",
+      "analogy": "在这个故事里，像一间可以暂存红细胞的小仓库。",
+      "scene": "scene2",
+      "x": 12.6,
+      "y": 66.5,
+      "ax": 25.7,
+      "ay": 65.7,
+      "forms": [
+        "livers"
+      ]
+    },
+    {
+      "id": "nanocrystal",
+      "word": "nanocrystal",
+      "ipa": "/ˈnænoʊˌkrɪstəl/",
+      "cn": "纳米晶体",
+      "gloss": "a crystal so small that its size is measured in nanometers",
+      "glossCn": "大小以纳米计的微小晶体。玻璃蛙肝脏外层的纳米晶体会反光，图中把它们画大了方便观察。",
+      "analogy": "像许多肉眼看不清的小镜片铺在一起。",
+      "scene": "scene2",
+      "x": 87,
+      "y": 88.5,
+      "ax": 65,
+      "ay": 68.8,
+      "forms": [
+        "nanocrystals"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "paras": [
+        {
+          "en": "Glassfrogs earned their name not because they are fragile, but because they are see-through! These tropical frogs have transparent skin and muscles. When sleeping on green leaves, their bodies are almost impossible to see. This form of camouflage is rare. Most animals have colorful red blood cells that would be visible under transparent skin and give them away to predators. We used a special scanner to figure out how glassfrogs overcome this challenge. We discovered that these frogs are more transparent when they sleep than when they are active. They do this by hiding most of their red blood cells in their livers during sleep! This makes them nearly transparent to predators. Our results help explain how glassfrogs can manage this unusual kind of camouflage. This finding may also help doctors treat medical conditions in humans.",
+          "cn": "玻璃蛙叫这个名字，是因为身体能透光，让人想起玻璃。它们生活在热带，皮肤和肌肉可以透光。睡在绿叶上时，它们的身体几乎看不见。这种伪装并不常见。大多数动物的红细胞颜色鲜明，如果皮肤透明，捕食者可能看到红细胞，发现这些动物。我们用一种特殊的扫描仪，看看玻璃蛙怎么解决这个难题。我们发现，它们睡着时比活动时更透明，因为睡着后，它们会把大部分红细胞藏进肝脏。捕食者因此更难发现它们。这个结果解释了玻璃蛙如何做到这种少见的伪装。这个发现也可能帮助医生研究怎样治疗人类的某些疾病。",
+          "notes": [
+            "这篇文章的实验对象是北方玻璃蛙（Hyalinobatrachium fleischmanni）。肚皮能透光，睡眠时这种效果更明显。",
+            "最后一句用 may 表示可能性。研究记录的是蛙体内的现象，人体治疗依然是未来的研究方向。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "paras": [
+        {
+          "en": "What would you do if you had an invisibility cloak? For humans, invisibility cloaks are just make-believe. But one group of frogs has mastered the art of disappearing in plain sight.",
+          "cn": "如果有一件隐身斗篷，你会用它做什么？对人类来说，隐身斗篷只存在于想象中。但有一类蛙就在眼前，也能让人很难发现。",
+          "notes": [
+            "disappearing in plain sight 形容明明就在眼前，却很难被看见。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Glassfrogs live in the rainforests of Central and South America. They spend their days sleeping on the undersides of leaves (Fig. 1). This leaves them vulnerable to predators. These small frogs are on the menu for snakes, birds, lizards, mammals, and even large spiders!",
+          "cn": "玻璃蛙生活在中美洲和南美洲的雨林里。它们白天在树叶背面睡觉（图 1），这时很容易受到捕食者的攻击。蛇、鸟、蜥蜴、哺乳动物，甚至大型蜘蛛，都可能把这些小蛙当成一顿饭。",
+          "notes": [
+            "原图旁的问题是 How many glassfrogs can you count? 看看叶子上能辨出几只。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "But glassfrogs can do a biological magic trick. They use an unusual form of camouflage to hide from predators. The skin on their backs is green to match the surrounding leaves. But the skin on their bellies is transparent. Viewed from above, the frogs are almost invisible!",
+          "cn": "不过玻璃蛙会一种生物界的魔术。它们用一种特别的伪装躲避捕食者。背部的皮肤是绿色的，和周围叶子的颜色相近。腹部的皮肤可以透光。从上方看，它们几乎看不见。",
+          "notes": [
+            "把背部和腹部分开想。绿色的背能融进叶色，腹部又能让光通过。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Very few vertebrates that live on land are transparent. That’s because their blood contains red blood cells that are – you guessed it – red. These cells are necessary to deliver oxygen around the body. But their color makes them highly visible under transparent skin.",
+          "cn": "陆地上的脊椎动物很少是透明的。原因在于血液里有红细胞，而红细胞的颜色，没错，就是红色。红细胞负责把氧气送到身体各处。但隔着透明的皮肤，红色就很显眼。",
+          "notes": [
+            "you guessed it 是作者跟读者开的一个小玩笑。红细胞的颜色和含有血红蛋白有关。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wondered how glassfrogs got around this challenge. Then we noticed that glassfrogs seemed more transparent when they were sleeping. When they were awake, it was easier to see their blood moving around their bodies. We wondered: where does the blood go when they sleep?",
+          "cn": "我们想知道玻璃蛙怎么解决这个难题。后来，我们注意到玻璃蛙睡着时似乎更透明。它们醒着时，更容易看到血液在体内流动。我们好奇，玻璃蛙睡着时，血液去了哪里？",
+          "notes": [
+            "seemed 表示初步观察。研究者接下来用拍照和扫描来检验这个线索。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "paras": [
+        {
+          "en": "We first wanted to be sure that glassfrogs really are more transparent when they sleep. We shone a light through their bodies and took color photographs. We did this while they were active, sleeping, and anesthetized (not awake but also not in control of their bodies).",
+          "cn": "我们先想确认玻璃蛙睡觉时是不是真的更透明。我们让光穿过它们的身体，并拍下彩色照片。玻璃蛙在活动、睡着和被麻醉时，我们都做了这项观察。麻醉时，蛙没有醒着，也无法自主控制身体。",
+          "notes": [
+            "研究把自然睡眠和麻醉分开比较。原论文用同样的方法反复测量 11 只玻璃蛙在不同状态下的透光表现。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Next, we needed a way to track where the red blood cells were in the frogs’ bodies over time. We used a type of scanner called photoacoustic microscopy. This technique involves shooting a safe laser beam of light into tissue. It is absorbed by cells and converted into ultrasonic sound waves. A sensor then picks up these sound waves to track their location.",
+          "cn": "接下来，我们要找一种方法，追踪蛙体内的红细胞如何随时间移动。我们用了一种叫光声显微镜的扫描仪。仪器用安全的激光照入组织。细胞吸收光能，其中一部分能量变成超声波。感应器接收这些声波，帮助确定发出声波的位置。",
+          "notes": [
+            "把过程读成三步。细胞吸收光，产生超声波，感应器再用声波来定位。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "For our experiments, we shone a green laser at glassfrogs as they slept upside down in a laboratory dish. This is similar to how they would sleep on a leaf. The red blood cells in the frog’s body absorbed the green light and emitted ultrasonic waves. We used these waves to track the locations of red blood cells in the frogs’ bodies. Both the green laser and the ultrasonic waves were silent, so that frogs would not wake up.",
+          "cn": "实验时，玻璃蛙在实验室的浅盘里倒挂着睡，我们用绿光激光照射它们。这个睡姿和它们在叶子上睡觉时相似。蛙体内的红细胞吸收绿光后发出超声波。我们根据声波追踪红细胞的位置。绿光照射和超声信号都很安静，玻璃蛙可以继续睡觉。",
+          "notes": [
+            "在叶背自然倒挂时，脚抓住上方的叶片，腹面贴近叶片。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We also used this technique to track red blood cells in non-transparent frog species for comparison (control group).",
+          "cn": "为了有可比较的对象，我们也用同样的技术追踪了不透明蛙类的红细胞。这些蛙作为对照组。",
+          "notes": [
+            "原研究选择了三种热带树栖蛙比较血管里的红细胞信号，肝脏体积则与其中一种蛙比较。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "paras": [
+        {
+          "en": "First, we found that glassfrogs are more transparent when they sleep (Fig. 2) – up to 61% more transparent than when they are active!",
+          "cn": "首先，我们发现玻璃蛙睡着时更透明（图 2），和它们活动时相比，透过身体的光最多可多出 61%！",
+          "notes": [
+            "原论文在几种状态下比较透光量。以各组平均值比较，睡眠时比其他状态多透过约 34% 至 61% 的光。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Next, we used our scanner to determine where the glassfrogs’ red blood cells go during sleep. Surprisingly, we saw that the frogs hide around 90% of their red blood cells in their livers when they sleep (Fig. 3). This resulted in their livers growing about 40% larger.",
+          "cn": "接着，我们用扫描仪查找玻璃蛙睡着时红细胞去了哪里。令人惊讶的是，它们把约 90% 的红细胞藏进了肝脏（图 3），肝脏体积随之增大约 40%。",
+          "notes": [
+            "大约 90% 对应红细胞在体内分布的变化，约 40% 则说的是肝脏体积。原论文用不同的成像和测量结果共同佐证。",
+            "原图旁的问题是 Where do glassfrogs' red blood cells go when they sleep? 玻璃蛙睡着时，红细胞去了哪里？"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The anesthetized frogs did not store their red blood cells in their livers.",
+          "cn": "被麻醉的玻璃蛙没有把红细胞存进肝脏。",
+          "notes": [
+            "图 3 右图的 Anesthetized 表示处在麻醉状态下，左图 Sleeping 表示正在自然睡眠。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Once the frogs woke up, the red blood cells quickly flowed out of the liver and circulated all around their bodies. Their livers returned to their normal size, and they became redder and less transparent.",
+          "cn": "玻璃蛙一醒来，红细胞很快就从肝脏流出，在全身循环。肝脏恢复到平时的大小，蛙的身体看上去更红，也更不透明了。",
+          "notes": [
+            "Once 在这里表示“一……就……”。把睡着和醒来放在一起看，红细胞的位置会变回去。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Finally, we looked at red blood cells in other non-transparent frog species. We found that the livers of other frogs stay the same size when they sleep. Also, most of their red blood cells continued to move around their bodies. These findings suggest that non-transparent frogs do not store red blood cells in their livers when they sleep.",
+          "cn": "最后，我们观察了其他几种不透明蛙类的红细胞。这些蛙睡觉时，肝脏大小基本没变，大部分红细胞也继续在体内循环。结果提示，这几种蛙睡觉时没有像玻璃蛙这样把红细胞存进肝脏。",
+          "notes": [
+            "suggest 表示“结果提示”。这句话说的是本研究用来比较的几种蛙。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "paras": [
+        {
+          "en": "We found that glassfrogs conceal their red blood cells in their livers when sleeping. But why isn’t the liver then clearly visible to predators? Glassfrog livers are surrounded by millions of nanocrystals that reflect light. This makes the liver act almost like a mirror. That hides the red blood cells within!",
+          "cn": "我们发现玻璃蛙睡觉时把红细胞藏在肝脏里。可为什么捕食者看不清肝脏？原来，玻璃蛙肝脏外面包着数百万个能反光的纳米晶体。这层晶体让肝脏像一面镜子，里面的红细胞就被遮住了。",
+          "notes": [
+            "reflect light 意思是“反射光”。透明肚皮能让光穿过，包裹肝脏的晶体层则反射光。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We are not sure exactly how glassfrogs store and release their red blood cells on demand like this. However, we think that understanding how they do this could have implications for human medicine.",
+          "cn": "我们还不清楚玻璃蛙怎么在需要时把红细胞收进肝脏，又怎么放出来。不过，我们认为，弄清这个过程也许对医学有启发。",
+          "notes": [
+            "on demand 指“在需要的时候”。文章把已经发现的现象和仍要研究的过程分开说。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "For most vertebrates, packing red blood cells together in one place results in dangerous blood clotting. But glassfrogs don’t appear to have any problems with their health from storing blood in their liver. Understanding how the frogs can pool their blood this way may give us clues to some human health conditions involving clotting. These include deep vein thrombosis and stroke. If we do more research on glassfrogs, it could lead to new medication that stops blood clotting.",
+          "cn": "对大多数脊椎动物来说，红细胞聚在一处，可能形成危险的血栓。不过，玻璃蛙把红细胞集中在肝脏里后，研究者没有看到明显的健康问题。弄明白这些蛙怎样集中红细胞，可能帮我们认识和血栓有关的一些病，比如深静脉血栓和中风。进一步研究玻璃蛙，或许能为预防异常凝血的新药研究提供线索。",
+          "notes": [
+            "clotting 是“凝血”。伤口的凝血能止血，这里讨论的是血管里形成可能阻碍血流的血栓。",
+            "这项实验观察了蛙怎样暂存红细胞。文中的 may 和 could 都指将来可能有的用途。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "paras": [
+        {
+          "en": "We hope that this discovery will help researchers develop new treatments. These could help people with clotting disorders. Deep vein thrombosis and stroke are much more common in adults than in children. Young people are more at risk if they have other medical conditions or if they have to spend a long time in hospital.",
+          "cn": "我们希望这一发现能帮助研究者开发新的治疗方法，为有凝血问题的人提供帮助。深静脉血栓和中风在成人中比儿童常见得多。如果年轻人患有其他疾病，或者需要长时间住院，风险可能会增加。",
+          "notes": [
+            "We hope 表示研究者的期待。儿童健康部分是原文给出的通用背景。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Everyone can make choices that reduce the risk of thrombosis and stroke. These include staying active, not sitting still for too long, not smoking, and eating healthy foods.",
+          "cn": "大家可以在日常生活中做些有助于降低血栓和中风风险的选择，包括保持活动、减少久坐、不吸烟，以及吃有益健康的食物。",
+          "notes": [
+            "These 指上一句提到的选择。后面用四个并列短语举例。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "title": "图 1 · 叶背上的伪装",
+      "file": "assets/figures/sleeping-glassfrogs-leaf.jpg",
+      "captionCn": "图 1：几只玻璃蛙一起睡在一片叶子的背面，展示了它们的伪装。",
+      "section": "introduction",
+      "credit": "Jesse Delia · Science Journal for Kids and Teens, Figure 1",
+      "sourceUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2023/05/glassfrogs_article.pdf#page=1",
+      "licenseUrl": "https://www.eurekalert.org/multimedia/969409",
+      "caption": "Figure 1: A few glassfrogs demonstrate their camouflage as they sleep together on the underside of a leaf."
+    },
+    {
+      "id": "fig2",
+      "title": "图 2 · 睡着与活动时的玻璃蛙",
+      "file": "assets/figures/glassfrog-sleeping-active-photographs.png",
+      "captionCn": "图 2：闪光摄影对比一只玻璃蛙睡着时与活动时红细胞的可见程度。它活动时，红细胞显眼得多。左图是睡着时，右图是活动时。",
+      "section": "results",
+      "credit": "Jesse Delia · Science Journal for Kids and Teens, Figure 2",
+      "sourceUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2023/05/glassfrogs_article.pdf#page=2",
+      "creditUrl": "https://www.wamc.org/2022-12-26/the-astonishing-vanishing-act-of-the-glassfrog-revealed",
+      "licenseUrl": "https://www.sciencejournalforkids.org/content-license.html",
+      "caption": "Figure 2: Flash photography of a glassfrog showing the change in red blood cells when sleeping and active. The glassfrogs’ red blood cells are much more visible when active."
+    },
+    {
+      "id": "fig3",
+      "title": "图 3 · 睡着与麻醉时的光声图像",
+      "file": "assets/figures/glassfrog-sleeping-anesthetized-scan.png",
+      "captionCn": "图 3：扫描图比较同一只蛙在睡着时（左）和麻醉时（右）的红细胞分布。亮线是血管里测到的信号。研究原图中的颜色表示血红蛋白与氧结合的程度。",
+      "section": "results",
+      "credit": "Junjie Yao, Duke University · Science Journal for Kids and Teens, Figure 3",
+      "sourceUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2023/05/glassfrogs_article.pdf#page=2",
+      "licenseUrl": "https://www.eurekalert.org/multimedia/969411",
+      "caption": "Figure 3: Results from the scanner showing the location of red blood cells of the same frog while asleep and under anesthesia."
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "透过蛙体打光，拍下不同状态的彩色照片",
+        "hint": "先用照片确认玻璃蛙睡着时是否更透明。"
+      },
+      {
+        "id": "m2",
+        "text": "选用光声显微镜追踪红细胞的位置",
+        "hint": "照片能显示外观变化，还要找出红细胞去了哪里。"
+      },
+      {
+        "id": "m3",
+        "text": "让玻璃蛙在浅盘里保持自然睡姿，用绿光照射",
+        "hint": "玻璃蛙睡着时倒挂着，就像在叶背上一样。"
+      },
+      {
+        "id": "m4",
+        "text": "记录红细胞发出的超声波，画出它们的位置",
+        "hint": "细胞吸收光，发出的声波由感应器接收。"
+      },
+      {
+        "id": "m5",
+        "text": "用同样的方法观察其他蛙，比较结果",
+        "hint": "几种不透明蛙是研究中的对照组。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig2",
+        "q": "比较图 2 的左右两张照片。腹部哪里最容易看出红细胞循环的变化？",
+        "options": [
+          "左图的脚趾出现红色血管",
+          "右图的腹部中央出现红色的细线",
+          "右图的眼睛比左图更大",
+          "两张图的腹部都布满同样的红线"
+        ],
+        "answer": 1,
+        "why": "右图 Active 表示活动状态，腹部有明显的红色血管。左图 Sleeping 是睡着时，红色没那么明显。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig3",
+        "q": "图 3 的两张图都是同一只玻璃蛙。哪一张能看到更多延伸到全身的血管信号？",
+        "options": [
+          "左图，正在睡觉",
+          "左右两图的亮线一样多",
+          "两张图都没有血管信号",
+          "右图，处在麻醉状态"
+        ],
+        "answer": 3,
+        "why": "右图的血管信号很密，从腹部伸到四肢。左图的自然睡眠状态下，身体大部分地方的信号弱得多。",
+        "evidence": "results-2"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The researchers treated natural sleep and anesthesia as different states.",
+        "cn": "研究者区分了自然睡眠和麻醉两种状态。",
+        "answer": true,
+        "why": "他们分别记录了活动、自然睡眠和麻醉时的照片，再比较蛙的透光情况。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "The liver of a glassfrog became smaller during sleep.",
+        "cn": "玻璃蛙睡着时，肝脏会变小。",
+        "answer": false,
+        "why": "睡着时，大量红细胞暂时存进肝脏，肝脏体积平均增大约 40%。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The other frogs tested kept most of their red blood cells moving around their bodies during sleep.",
+        "cn": "参加研究的其他几种蛙睡着时，大部分红细胞仍在体内循环。",
+        "answer": true,
+        "why": "研究团队在这几种对照蛙的血管里仍能测到大量红细胞。",
+        "evidence": "results-4"
+      },
+      {
+        "id": "tf4",
+        "statement": "The study proved that a new treatment prevents blood clots in people.",
+        "cn": "这项研究已证实一种新疗法能预防人体内的血栓。",
+        "answer": false,
+        "why": "研究者观察了蛙暂存红细胞的现象，并提出未来可以据此研究血栓。",
+        "evidence": "discussion-2"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "给同学讲讲，叶子下面的小蛙白天怎样靠颜色和透光来伪装。",
+        "en": "Tell a friend how a glassfrog uses color and light to blend in with a leaf.",
+        "tip": "先看背的颜色，再解释身体能透光为什么会让轮廓更难看清。",
+        "from": "Introduction · Camouflage on a leaf"
+      },
+      {
+        "cn": "试着用图 2 和图 3 各说一句。照片告诉我们什么？扫描图给了什么新线索？",
+        "en": "What do the photographs in Figure 2 show? What extra clue do the scans in Figure 3 give us?",
+        "tip": "一张图比较看得见的颜色，另一张图比较血管里的信号。看清各图下面对应的状态。",
+        "from": "Methods / Results · Two ways of looking"
+      },
+      {
+        "cn": "说一件研究者已经发现的事，再说一个他们想继续研究的问题。",
+        "en": "Name one finding about the frog's red blood cells and one question scientists still want to answer.",
+        "tip": "想想睡觉时红细胞去了哪里，再想想它们聚在一处时为什么没有形成危险血栓。",
+        "from": "Discussion · From frogs to new questions"
+      }
+    ]
+  }
+}

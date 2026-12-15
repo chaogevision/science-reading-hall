@@ -1,0 +1,56 @@
+.library-return {
+  display: inline-block;
+  margin-bottom: 12px;
+  border: 1px solid #b8c9b4;
+  border-radius: 4px;
+  padding: 5px 10px;
+  background: #e8f0df;
+  color: #254e3d;
+  font-size: .875rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.library-sources {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .45rem 1.1rem;
+  margin-bottom: .65rem;
+}
+
+.library-sources a { color: #254e3d; text-decoration: underline; text-underline-offset: .18em; }
+.library-return:hover { background: #dce9d1; }
+
+.scene-illustration { position: relative; line-height: 0; }
+.scene-bubbles { position: absolute; inset: 0; pointer-events: none; }
+.scene-bubbles .word-bubble { pointer-events: auto; }
+.scene-hotspot, .scene-number { display: none; }
+
+@media (max-width: 700px) {
+  .scene-bubbles { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; pointer-events: auto; }
+  .scene-bubbles .word-bubble {
+    position: relative; top: auto !important; left: auto !important; transform: none;
+    width: 100%; min-width: 0; max-width: none; min-height: 65px; padding: 8px 8px 8px 38px;
+    border-radius: 10px; line-height: 1.3; box-shadow: 0 3px 0 rgba(74,144,226,.25);
+  }
+  .scene-bubbles .word-bubble:hover { transform: none; }
+  .scene-bubbles .word-bubble .wb-word { overflow-wrap: anywhere; }
+  .scene-bubbles .word-bubble .wb-ipa { display: block; }
+  .scene-number, .scene-hotspot {
+    display: grid; place-items: center; width: 24px; height: 24px; border: 2px solid #fffdf8;
+    border-radius: 50%; background: #2865a9; color: white; font: 700 12px/1 sans-serif;
+  }
+  .scene-number { position: absolute; top: 8px; left: 7px; }
+  .scene-hotspot { position: absolute; z-index: 2; padding: 0; transform: translate(-50%, -50%); cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+  .scene-hotspot.mastered { background: #b77800; }
+  .scene-lines, .scene-wordlist { display: none; }
+}
+
+@media (max-width: 375px) {
+  .word-bubble { min-width: 65px; max-width: 84px; padding: 4px 5px; border-radius: 8px; }
+  .word-bubble .wb-word { overflow-wrap: anywhere; }
+  .word-bubble .wb-ipa { display: none; }
+  .word-bubble .wb-cn { font-size: 11px; }
+  .word-bubble .wb-star { font-size: 14px; top: -7px; right: -5px; }
+}

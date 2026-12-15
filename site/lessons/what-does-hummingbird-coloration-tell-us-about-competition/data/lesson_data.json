@@ -1,0 +1,639 @@
+{
+  "meta": {
+    "brandCn": "蜂鸟观察手账",
+    "brandEn": "Hummingbird Field Notes",
+    "eyebrow": "BIOMEDICAL SCIENCE JOURNAL FOR KIDS · SEPTEMBER 2023",
+    "title": "What does hummingbird coloration tell us about competition?",
+    "titleCn": "从蜂鸟的[[hl|羽色]]，<br>能看出怎样的竞争？",
+    "subtitleCn": "到巴拿马观察白颈蜂鸟，用羽色、举重数据和食蜜器记录寻找线索。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两个孩子在树林边用望远镜观鸟。一只蓝头白颈的蜂鸟在红色食蜜器前悬停，另一只绿褐色蜂鸟停在枝头。",
+    "heroSticker": "Hummingbird · 林间观察",
+    "heroPeekFigureId": "fig0",
+    "heroPeekLabel": "看白颈蜂鸟的两种羽色",
+    "paperSource": "Falk, Rubenstein, Rico-Guevara, and Webster (2022), Proceedings of the Royal Society B",
+    "source": "Biomedical Science Journal for Kids — September 2023, Lower Reading Level",
+    "footerSource": "Jay J. Falk, Dustin R. Rubenstein, Alejandro Rico-Guevara, and Michael S. Webster · 英文版编校 Miranda Wilson and Rachel Watson · What does hummingbird coloration tell us about competition? · Science Journal for Kids and Teens (2023-10)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "蜂鸟观察小研究员",
+    "certificateCourse": "《从蜂鸟的羽色，能看出怎样的竞争？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Jay J. Falk, Dustin R. Rubenstein, Alejandro Rico-Guevara, and Michael S. Webster",
+    "editors": "Miranda Wilson and Rachel Watson",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/what-does-hummingbird-coloration-tell-us-about-competition/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2023/10/hummingbird_article_lower_level.pdf",
+    "paperUrl": "https://doi.org/10.1098/rspb.2022.0332",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "蓝头蜂鸟，都是雄鸟吗？",
+      "en": "You spot a [[hummingbird|hummingbird]] hovering by a flower in Panama. It has a blue head, a white neck, and a white tail. When another one flies by, you see dull green and brown instead. Both belong to the same species, the white-necked jacobin. Males have the [[fancy|fancy]] colors, and many females have the [[drab|drab]] colors. But some females grow the same bright colors as the males. Think of two friends in matching coats. You might mix them up at first. A bird grows its own [[feather|feathers]], so the match raises a puzzle. Do females with bright colors also fly and feed like males? Or might the look itself make a difference?",
+      "cn": "在巴拿马，一只蜂鸟悬停在花旁。它有蓝色的头、白色的后颈和白色的尾巴。另一只飞过时，你只看到不显眼的绿褐色。它们是同一种鸟，叫白颈蜂鸟。雄鸟有艳丽的羽色，很多雌鸟的羽色比较素淡，也有一些雌鸟长出了跟雄鸟一样亮眼的颜色。想象两位朋友穿着一模一样的外套，你第一眼可能会认错。鸟的羽毛是自己长出来的，于是研究者好奇：那些艳色雌鸟也会像雄鸟一样飞翔、吃东西吗？还是单凭相似的外表，它们就能得到好处？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "量翅膀、测举重、记来访",
+      "en": "Matching colors can be tricky. To tell which birds were male or female, researchers used small blood samples. They compared three groups: males, drab females, and fancy females. First they measured each bird’s body and the shape of its [[wing|wings]]. Then they found out how much [[weight|weight]] the birds could lift during a short flight. They added each bird’s own mass to the mass that it lifted. Finally, they studied wild birds using electronic records at each [[feeder|feeder]]. The team could see which feeders a bird used and how often it came. Each kind of evidence helped answer a different part of the question.",
+      "cn": "只看羽色有时会认错。研究者用少量血样判断哪些是雄鸟，哪些是雌鸟。接着他们比较三组鸟：雄鸟、素色雌鸟和艳色雌鸟。先量每只鸟的体形和翅膀形状，再测它短距离往上飞时能带起多少重物。计算总质量时，还要加上鸟自身的质量。最后，研究者查看各个食蜜器的电子记录，看看野外的鸟去了哪些食蜜器，每处去得有多勤。这几类证据分别回答了问题的不同部分。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "外表像，比赛本领也像吗？",
+      "en": "In the graph, the two female bars are close in height. The males lift more on average. The feeding records give another clue. Both kinds of females used more feeders when they fed more often. Some males came back many times to only a few feeders. That pattern fits [[territorial|territorial]] behavior, like guarding a feeding spot. In an earlier study, birds reacted less aggressively to models of fancy females than to models of drab females. Taken together, the studies point to [[mimicry|mimicry]]. Looking like a male may help a fancy female get food with less [[competition|competition]] from other birds. Wing measurements alone could never tell that whole story.",
+      "cn": "读举重图时，你会发现两组雌鸟的柱子高度接近，雄鸟的平均值更高。取食记录又给了一条线索：两类雌鸟都是吃得越频繁，去的食蜜器越多。有些雄鸟却常常在少数几个食蜜器反复取食。这种模式符合领地行为，就像守着固定的取食地点。早先的研究把两类雌鸟的标本放在食蜜器旁，发现来访的鸟对艳色雌鸟标本的攻击更少。把两项研究连起来看，结果支持拟态的解释：长得像雄鸟，可能让艳色雌鸟在取食时少受其他鸟的干扰。只量翅膀，还讲不全这个故事。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "drab",
+      "word": "drab",
+      "ipa": "/dræb/",
+      "cn": "素淡的",
+      "gloss": "dull in color, with little that stands out",
+      "glossCn": "颜色比较素淡、不显眼。本文用它形容羽色偏绿褐的那组雌鸟。",
+      "analogy": "像把鲜亮的外套换成一件低调的棕绿色外套。",
+      "scene": "scene1",
+      "x": 26,
+      "y": 42,
+      "ax": 12.9,
+      "ay": 24.5,
+      "forms": []
+    },
+    {
+      "id": "fancy",
+      "word": "fancy",
+      "ipa": "/ˈfænsi/",
+      "cn": "艳丽的",
+      "gloss": "bright or decorated in a way that catches your eye",
+      "glossCn": "色彩或装饰很抢眼。本文用它形容有亮蓝色头、白色后颈和白尾巴的羽色。",
+      "analogy": "像彩笔盒里最亮的蓝色，一眼就会注意到。",
+      "scene": "scene1",
+      "x": 57,
+      "y": 16,
+      "ax": 47.2,
+      "ay": 11.8,
+      "forms": []
+    },
+    {
+      "id": "mimicry",
+      "word": "mimicry",
+      "ipa": "/ˈmɪmɪkri/",
+      "cn": "拟态",
+      "gloss": "when a living thing resembles another and may gain an advantage",
+      "glossCn": "生物的样子或行为与另一类个体相似，可能因此获得好处。拟态也可以发生在同一物种的个体之间。",
+      "analogy": "像看到两个人穿上一样的外套，第一眼很难看出谁是谁。",
+      "scene": "scene1",
+      "x": 80,
+      "y": 51,
+      "ax": 78.4,
+      "ay": 17.7,
+      "forms": [
+        "mimic",
+        "mimics",
+        "mimicked",
+        "mimicking"
+      ]
+    },
+    {
+      "id": "hummingbird",
+      "word": "hummingbird",
+      "ipa": "/ˈhʌmɪŋbɝːd/",
+      "cn": "蜂鸟",
+      "gloss": "a bird of the Americas that can hover and often feeds on nectar",
+      "glossCn": "生活在美洲的一类鸟，能快速振翅悬停，常吸食花蜜。",
+      "analogy": "像小小的直升机，能在花朵前停在半空。",
+      "scene": "scene1",
+      "x": 32,
+      "y": 88,
+      "ax": 17.9,
+      "ay": 71.2,
+      "forms": [
+        "hummingbirds"
+      ]
+    },
+    {
+      "id": "feather",
+      "word": "feather",
+      "ipa": "/ˈfeðɚ/",
+      "cn": "羽毛",
+      "gloss": "one of the light structures that cover a bird’s body",
+      "glossCn": "长在鸟身上的轻巧结构，许多羽毛一起形成鸟的体色。",
+      "analogy": "像一把带细柄的小扇子，细细的羽枝排列在两侧。",
+      "scene": "scene1",
+      "x": 60,
+      "y": 58,
+      "ax": 77.5,
+      "ay": 75.1,
+      "forms": [
+        "feathers",
+        "feathered"
+      ]
+    },
+    {
+      "id": "wing",
+      "word": "wing",
+      "ipa": "/wɪŋ/",
+      "cn": "翅膀",
+      "gloss": "a body part a bird uses to fly",
+      "glossCn": "鸟飞行时用的身体部位。这项研究量了翅膀的长度、宽度等特征。",
+      "analogy": "像两把能扇动空气的扇子。",
+      "scene": "scene2",
+      "x": 25,
+      "y": 43,
+      "ax": 24.7,
+      "ay": 24.1,
+      "forms": [
+        "wings"
+      ]
+    },
+    {
+      "id": "weight",
+      "word": "weight",
+      "ipa": "/weɪt/",
+      "cn": "重量，重物",
+      "gloss": "how heavy something is, or an object used to add weight",
+      "glossCn": "物体有多重，也可以指用于加重的物件。原图用克来表示鸟及它带起的重物的总质量。",
+      "analogy": "像秤盘上的小砝码，每多一颗，秤上读到的总质量就大一点。",
+      "scene": "scene2",
+      "x": 54,
+      "y": 11,
+      "ax": 63.4,
+      "ay": 36.4,
+      "forms": [
+        "weights",
+        "weighed",
+        "weigh",
+        "weighs"
+      ]
+    },
+    {
+      "id": "feeder",
+      "word": "feeder",
+      "ipa": "/ˈfiːdɚ/",
+      "cn": "食蜜器，喂食器",
+      "gloss": "a container that makes food available to animals",
+      "glossCn": "放食物供动物取食的装置。本研究使用供蜂鸟取食的食蜜器。",
+      "analogy": "像挂在树边的小餐台，蜂鸟可以从花形的小口吸取食物。",
+      "scene": "scene2",
+      "x": 87,
+      "y": 46,
+      "ax": 87.6,
+      "ay": 32.6,
+      "forms": [
+        "feeders"
+      ]
+    },
+    {
+      "id": "territorial",
+      "word": "territorial",
+      "ipa": "/ˌterəˈtɔːriəl/",
+      "cn": "有领地行为的",
+      "gloss": "describes an animal or behavior that helps defend a particular place",
+      "glossCn": "形容动物守住某一片地方，有时会赶走靠近的个体。",
+      "analogy": "像一只蜂鸟一直守着同一个取食地点，有别的鸟靠近时就飞过去驱赶。",
+      "scene": "scene2",
+      "x": 39,
+      "y": 88,
+      "ax": 28.5,
+      "ay": 84.6,
+      "forms": [
+        "territory",
+        "territories",
+        "territoriality"
+      ]
+    },
+    {
+      "id": "competition",
+      "word": "competition",
+      "ipa": "/ˌkɑːmpəˈtɪʃən/",
+      "cn": "竞争",
+      "gloss": "a situation in which more than one individual tries to get the same limited thing",
+      "glossCn": "多个个体同时想获得数量有限的东西，例如花蜜或一处合适的栖息地。",
+      "analogy": "像两只蜂鸟都想先喝同一朵花的花蜜。",
+      "scene": "scene2",
+      "x": 64,
+      "y": 89,
+      "ax": 75.8,
+      "ay": 72.7,
+      "forms": [
+        "compete",
+        "competing",
+        "competes",
+        "competitor",
+        "competitors"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "羽毛上的颜色线索",
+      "subtitle": "比较两种羽色，再找一找哪两只鸟看起来最像。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "drab",
+        "fancy",
+        "mimicry",
+        "hummingbird",
+        "feather"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "从翅膀看到取食地点",
+      "subtitle": "找出研究用的线索，再看看鸟在争什么。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "wing",
+        "weight",
+        "feeder",
+        "territorial",
+        "competition"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/white-necked-jacobin-plumage.png",
+      "title": "白颈蜂鸟的两种羽色",
+      "caption": "Female and male white-necked jacobin hummingbirds. Illustration: Jillian Ditner",
+      "captionCn": "雌性和雄性的白颈蜂鸟。插图由 Jillian Ditner 绘制。",
+      "section": "introduction",
+      "credit": "Illustration: Jillian Ditner",
+      "sourceUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2023/10/hummingbird_article_lower_level.pdf#page=1",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/hummingbird-lift-chart.png",
+      "title": "图 1 · 向上飞时举起的总质量",
+      "caption": "Figure 1: Weight lifted by hummingbirds with different color patterns. The amount of weight a bird can lift is related to its flying ability.",
+      "captionCn": "图 1：不同羽色的蜂鸟举起的重量。鸟能举多重与它的飞行能力有关。",
+      "section": "results",
+      "credit": "Science Journal for Kids and Teens, based on Falk et al. (2022)",
+      "sourceUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2023/10/hummingbird_article_lower_level.pdf#page=2",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "确定要研究巴拿马的白颈蜂鸟，并捕捉鸟做测量",
+        "hint": "先选定研究对象，然后才能比较。"
+      },
+      {
+        "id": "m2",
+        "text": "记录羽色、体重和翅形，并用血样判断雌雄",
+        "hint": "结合羽色和雌雄，可以把鸟分成三个比较组。"
+      },
+      {
+        "id": "m3",
+        "text": "测量蜂鸟往上飞时能举起的总质量",
+        "hint": "找到和短时间飞行力量有关的一条证据。"
+      },
+      {
+        "id": "m4",
+        "text": "记录野外的鸟去了哪些食蜜器、去了多少次",
+        "hint": "取食地点与访问频率是另一类数据。"
+      },
+      {
+        "id": "m5",
+        "text": "把三组蜂鸟的各项记录放在一起比较",
+        "hint": "看看艳色雌鸟在哪些方面更接近其他雌鸟。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig0",
+        "q": "按羽色图的说明，右边那种蓝头白尾的羽色出现在哪些鸟身上？",
+        "options": [
+          "只在雄鸟身上",
+          "在所有雄鸟和约五分之一的雌鸟身上",
+          "在所有雌鸟和雄鸟身上",
+          "只在约五分之一的雄鸟身上"
+        ],
+        "answer": 1,
+        "why": "右图写着 All Males 和 ~20% of Females。这表示所有雄鸟以及约 20% 的雌鸟，都可能是图中这种样子。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "按图 1 的纵轴读数，哪两组举起的平均总质量最接近？",
+        "options": [
+          "艳色雌鸟和雄鸟",
+          "素色雌鸟和雄鸟",
+          "素色雌鸟和艳色雌鸟",
+          "三组柱子的读数完全相同"
+        ],
+        "answer": 2,
+        "why": "两组雌鸟都在 18 至 20 克之间，雄鸟约 22 克。读数要对照纵轴刻度，图中的纵轴从 12 克起画。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The researchers used more than feather color to tell males from females.",
+        "cn": "研究者用羽色之外的信息来判断蜂鸟是雄鸟还是雌鸟。",
+        "answer": true,
+        "why": "研究者从血样获取了遗传信息。艳色雌鸟和雄鸟有相似的颜色，只看羽色容易认错。",
+        "evidence": "methods-2"
+      },
+      {
+        "id": "tf2",
+        "statement": "The fancy females lifted as much as the males on average.",
+        "cn": "平均来看，艳色雌鸟能举起和雄鸟一样重的总质量。",
+        "answer": false,
+        "why": "图 1 里的雄鸟柱子比两组雌鸟都高，两组雌鸟的读数最接近。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf3",
+        "statement": "Some males made many visits to only a few feeders.",
+        "cn": "有些雄鸟只去少数几个食蜜器，却去得很勤。",
+        "answer": true,
+        "why": "少数地点加多次来访，符合守着少数取食地点的领地模式。原文也记录了去多个食蜜器的雄鸟。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf4",
+        "statement": "The lifting graph by itself shows which birds were chased away less often.",
+        "cn": "只看举重图，就能知道哪组鸟更少被驱赶。",
+        "answer": false,
+        "why": "这张图只比较举起的总质量。作者结合了早先对驱赶和取食机会的研究，来解释外表相似可能带来的好处。",
+        "evidence": "discussion-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "给同学看羽色图。试着解释为什么看到蓝头白尾，还不能马上判断它是雄鸟。",
+        "en": "Show a friend the plumage picture. Explain why a blue head and a white tail are not enough to tell whether a bird is male.",
+        "tip": "看看右图两行说明，想想研究者还用了什么办法。",
+        "from": "Introduction / Methods · Plumage and sex"
+      },
+      {
+        "cn": "用举重图和食蜜器记录，各找一条线索，讲讲艳色雌鸟在表现上更接近谁。",
+        "en": "Use one clue from the lifting graph and one from the feeder records to explain which birds the fancy females acted more like.",
+        "tip": "先看两组雌鸟的柱子，再找哪一组有少数点位被高频访问的模式。",
+        "from": "Results · Comparing groups"
+      },
+      {
+        "cn": "用自己的话讲讲，为什么长得像雄鸟，可能让一些雌鸟多一点取食机会？哪项证据记录了其他鸟的反应？",
+        "en": "Explain why looking like a male might help some females get a chance to feed. Which evidence tells you how other birds reacted?",
+        "tip": "把早先观察到的驱赶情况和这次测到的力量、取食记录分开说。",
+        "from": "Discussion · Mimicry and feeding"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Have you ever wondered why animals look different from each other? Think of a rooster compared to a hen. Usually there’s a reason those differences have evolved.",
+          "cn": "你有没有想过，为什么不同的动物长得不一样？想想公鸡和母鸡的样子。这些差别会在演化中形成，通常是有原因的。",
+          "notes": [
+            "the differences have evolved 指差别经过许多世代逐渐形成。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We looked at hummingbirds to learn more about their colors. Some females have a fancy color pattern like the males do. The males are aggressive. Fancy females look like males, so they are left alone to eat. We wanted to know if fancy females just look fancy. Or are they actually better competitors?",
+          "cn": "我们观察蜂鸟，想进一步了解它们的颜色。有些雌鸟的羽色和雄鸟一样艳丽。雄鸟比较好斗。艳色雌鸟长得像雄鸟，可以少受打扰地取食。我们想知道，艳色雌鸟只是羽色艳丽，还是在竞争时也更厉害？",
+          "notes": [
+            "look fancy 说的是外表，better competitors 问的是在竞争中的表现。研究会用不同数据回答。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found that fancy females were more like other females. Fancy females are mimicking male color patterns. This is the first time we’ve seen females mimicking males to get the advantages of a dominant form.",
+          "cn": "我们发现，艳色雌鸟的表现更接近其他雌鸟。艳色雌鸟是在拟态雄鸟的羽色。这是我们首次看到雌性通过模仿雄性的外表，获得占优势型的好处。",
+          "notes": [
+            "dominant form 指在取食竞争中往往占优势的类型。后面会介绍支持拟态解释的证据。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "Animals look different. They can have different colors or shapes. This might even mean they behave differently. How an animal looks and behaves can help them survive in their environment. Lots of times individuals of the same species can look different too. Think about your friends. You might have different eye colors, or maybe you are different genders. But you are all humans. We call this polymorphism. Poly- means many and -morph means form.",
+          "cn": "动物的样子各不相同，颜色或形状都可能有差异。有时它们的行为也不一样。动物的样子和行为能帮助它们在环境中生存。很多时候，即使是同一个物种，个体的样子也会不同。想想你的朋友。你们的眼睛可能颜色不同，也可能有不同的性别，但你们都是人。我们把同一物种有多种形态的现象叫作多态现象。Poly- 表示“多”，-morph 表示“形态”。",
+          "notes": [
+            "polymorphism 指同一物种里存在两种或更多种形态。原图中的两种羽色都属于白颈蜂鸟。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "In the animal kingdom, we know a lot about species where males have many forms. It is common for males to try to use bright colors and flashy displays to attract females.",
+          "cn": "在动物界，我们对有多种雄性形态的物种了解不少。雄性常用亮丽的颜色和引人注目的展示来吸引雌性。",
+          "notes": [
+            "flashy displays 指显眼的展示动作或姿态。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Females can have many forms too, but we don’t know as much about why. You can think of it like a fancy party. Some of the females are wearing sparkly dresses (fancy). But the rest of the females show up to the party in jeans (drab).",
+          "cn": "雌性也可能有多种形态，不过我们不太清楚其中的原因。你可以把它想成一场盛装派对。一些雌性穿着亮闪闪的裙子来赴会，显得很华丽。其他雌性则穿着牛仔裤来，看起来比较朴素。",
+          "notes": [
+            "fancy 和 drab 在本文是用来区分两组羽色的词。作者用派对服装帮助读者想象明亮和素淡的差别。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Of course, people can change their clothes easily. They can choose whichever fancy clothes they like: a tuxedo, a sparkly dress, or parts of them together. Birds can't change their feathers, which is one reason why these hummingbirds are so interesting.",
+          "cn": "当然，人们很容易换衣服。大家可以选喜欢的礼服，比如燕尾服、闪亮的裙子，也可以挑不同的单品来搭配。鸟无法这样更换自己的羽毛，这也是这些蜂鸟让人感兴趣的一个原因。",
+          "notes": [
+            "这是原文的引言旁注。这里比的是能否像人换衣服那样自由搭配。鸟会换羽，这种蜂鸟有些雌鸟长大后羽色会变得更素淡。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Luckily, there are hummingbirds where females have many forms. In one species (white-necked jacobins), some of the females even look like the males. This means that fancy females are wearing tuxedos instead of sparkly dresses. They are mimicking the males. Mimicry is when one animal looks or behaves like another. It gives them some kind of advantage.",
+          "cn": "正好，有些蜂鸟的雌性就有多种形态。在白颈蜂鸟这一种里，有些雌鸟甚至长得像雄鸟。用派对那个比喻来说，艳色雌鸟穿的是燕尾服。它们在模仿雄鸟。当一种动物长得像另一种动物或表现得像它，并从中得到某种好处，这就叫拟态。",
+          "notes": [
+            "mimicry 是拟态，可以发生在同一物种的个体之间。这里说的是雌鸟长出了和雄鸟相似的羽色。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We know that fancy hummingbird females get more access to food when they look like males. Male hummingbirds are more aggressive. No one likes to fight, so they leave the fancy females alone to eat.",
+          "cn": "我们知道，艳色雌鸟长得像雄鸟时，更有机会吃到食物。雄性蜂鸟比较好斗。谁也不喜欢打架，因此别的鸟较少打扰艳色雌鸟取食。",
+          "notes": [
+            "取食机会和被打扰程度的线索来自早先的研究。研究者比较过食蜜器旁两种羽色的雌鸟标本受到的反应。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to know more. Do the fancy females behave like males? Are they better competitors than drab females? Or are they just faking it with their fancy colors?",
+          "cn": "我们想再多了解一点。艳色雌鸟的行为也像雄鸟吗？它们比素色雌鸟更擅长竞争吗？还是它们只是靠艳丽的颜色，在外表上像雄鸟？",
+          "notes": [
+            "这三个问句把两种解释摆在一起。研究者要比较身体能力和取食行为，看看艳色雌鸟究竟在哪些方面与雄鸟相似。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We looked at white-necked jacobin hummingbirds in Panama to answer our questions. About 80% of females are a drab dull greenish-brown. But about 20% are fancy and have a blue head with a white neck and tail. The fancy females look almost the same as the males.",
+          "cn": "为了回答这些问题，我们在巴拿马研究白颈蜂鸟。约 80% 的雌鸟羽色素淡，呈不显眼的绿褐色。约 20% 的雌鸟羽色艳丽，有亮蓝色的头、白色的后颈和白色的尾巴。艳色雌鸟看起来几乎和雄鸟一样。",
+          "notes": [
+            "约 80% 和约 20% 都以成年雌鸟为分母。这是课文用于说明巴拿马研究种群的近似比例。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We captured hummingbirds and compared males, fancy females, and drab females. We looked at three types of information:",
+          "cn": "我们捕捉了一些蜂鸟，比较雄鸟、艳色雌鸟和素色雌鸟。我们看了三类信息：",
+          "notes": [
+            "抓住三组比较对象。羽色和雌雄都进入比较，可以问相同羽色的鸟是否也有相近的力量。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. Morphology – We measured how much the hummingbirds weighed. We also measured the shape of their wings and their colors. We took blood to see if they were male or female.",
+          "cn": "1. 形态特征。我们称出了蜂鸟有多重，也量了翅形并记录羽色。我们采了血样，用来判断它们是雄鸟还是雌鸟。",
+          "notes": [
+            "Morphology 是身体的形态特征。两组鸟羽色相似时，研究者可以用血样中的遗传信息判断雌雄。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. Flying ability – We figured out how much weight the hummingbirds could lift when they fly. Strength helps hummingbirds turn and speed up in the air.",
+          "cn": "2. 飞行能力。我们测了蜂鸟飞起来时能举起多重的东西。力量能帮助它们在空中转向、加速。",
+          "notes": [
+            "原研究把鸟自身的质量和它带起的重物的质量加在一起，作为短时间向上飞所能举起的总质量。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3.   Feeding behavior  –  We recorded when the hummingbirds visited feeders. Then we figured out if their behavior was territorial or not.",
+          "cn": "3. 取食行为。我们记录蜂鸟何时来到食蜜器，然后判断它们是否表现出领地行为。",
+          "notes": [
+            "研究者从电子记录对照取食频率与地点。如果一只鸟来得很勤，活动却集中在少数食蜜器，这符合守领地的行为模式。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We couldn’t tell the difference between fancy and drab females. They had the same weight and wing shape. They could also lift the same amount of weight (Figure 1). We did see differences between males and females. Males had larger wings than females. They could also lift more weight.",
+          "cn": "我们用这些测量分不出艳色雌鸟和素色雌鸟。它们的体重和翅形相近，能举起的重量也相近（图 1）。雄鸟和雌鸟之间则有差别。雄鸟的翅膀较大，也能举起更重的重量。",
+          "notes": [
+            "图 1 显示各组的平均值。素色雌鸟约 19.1 克，艳色雌鸟约 18.4 克，雄鸟约 22.0 克，纵轴从 12 克起画。",
+            "原研究的统计比较中，两组雌鸟的举重能力未见显著差异。这里说的是这次测量的组间结果。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Females (fancy and drab) visited a lot of different feeders. Some males also visited lots of feeders. But some males visited a small number of feeders a lot of times. This is territorial behavior.",
+          "cn": "两种羽色的雌鸟都会去不少不同的食蜜器。有些雄鸟也去很多食蜜器。还有一些雄鸟，会反复访问少数几个食蜜器。这符合领地行为。",
+          "notes": [
+            "a small number 说的是食蜜器的数量，a lot of times 说的是访问次数。研究用这两项记录共同判断是否符合领地活动的模式。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Our results show that fancy females are just mimicking male colors. They don’t have the same wing shape, strength or behavior as males. They are more like drab females.",
+          "cn": "我们的结果表明，艳色雌鸟是在拟态雄鸟的颜色。它们的翅形、力量和行为与雄鸟不一样，在这些方面它们更像素色雌鸟。",
+          "notes": [
+            "比较的结论限于研究实际测到的形态、飞行力量和取食记录。这些证据支持羽色拟态的解释。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Some male hummingbirds were territorial. This means that some males are aggressive toward other birds. They chase other birds from feeders. Fancy females get chased away less because they look like males. This means they get to eat more food. Hummingbirds use up food more quickly than other animals. So it is really important for them to eat enough. Fancy females don’t have to have bigger muscles or be stronger to get more food. They just have to look like males!",
+          "cn": "一些雄性蜂鸟有领地行为，会对别的鸟表现出攻击性，把它们赶离食蜜器。艳色雌鸟长得像雄鸟，被驱赶得较少，因此能吃到更多食物。蜂鸟比其他许多动物消耗食物中的能量更快，所以吃得够很重要。艳色雌鸟能得到更多食物，无须有更大的肌肉或更强的力量。它们只要长得像雄鸟就行了！",
+          "notes": [
+            "早先的标本试验和取食研究提供了被攻击较少、取食机会较多的证据。这次研究比较的是翅形、能力和访问记录。",
+            "作者把两项工作合起来解释为什么颜色可能有帮助。守住少数食蜜器的模式出现在部分雄鸟身上。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "There may be differences between drab and fancy females that we can’t see or measure. In the future, we’d like to study the DNA of these hummingbirds. This could help us understand how these different forms of hummingbirds evolved.",
+          "cn": "素色雌鸟和艳色雌鸟可能还有我们看不到或量不到的差异。未来，我们想研究这些蜂鸟的 DNA。这也许能帮助我们弄清这些不同形态是怎样演化出来的。",
+          "notes": [
+            "could help 表示未来研究可能有帮助。血样中的遗传信息已经用于判断雌雄，作者这里想进一步研究与羽色演化有关的 DNA。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Hummingbirds are amazing birds. They can be found as far north as Alaska and as far south as Chile. If you live in the Americas, you can set out your own feeders to watch the hummingbirds in your neighborhood. If not, you can still set out bird feeders and keep track of any behaviors you notice.",
+          "cn": "蜂鸟是很奇妙的鸟。北到阿拉斯加，南到智利，都有蜂鸟。如果你住在美洲，可以摆个食蜜器，观察附近的蜂鸟。如果住在别处，也可以用喂食器观察身边的鸟，记下看到的各种行为。",
+          "notes": [
+            "as far north as… and as far south as… 表示分布向北、向南分别能到哪里。这里说的是蜂鸟这种鸟类的范围。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Do you see different species of bird visiting your feeders? Do you notice any aggressive behaviors? Are there any birds that seem to be territorial? Also, make sure to have fun and enjoy your bird watching!",
+          "cn": "你看到不同种的鸟来喂食器取食了吗？有没有发现什么攻击行为？有没有看起来有领地行为的鸟？记得玩得开心，享受观鸟的乐趣！",
+          "notes": [
+            "写观察记录时，先记你直接看到的动作，例如一只鸟赶走另一只，再想怎样解释这个动作。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

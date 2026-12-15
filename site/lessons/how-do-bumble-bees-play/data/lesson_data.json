@@ -1,0 +1,883 @@
+{
+  "meta": {
+    "brandCn": "熊蜂行为侦探手账",
+    "brandEn": "Bumble Bee Behavior Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · APRIL 2024",
+    "title": "How do bumble bees play?",
+    "titleCn": "熊蜂会<br>[[hl|怎么玩]]？",
+    "subtitleCn": "一只熊蜂把木球滚走了。跟着研究者看录像、找线索，判断这个动作算不算在玩。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "水彩画中的毛绒熊蜂靠近一颗彩色木球。",
+    "heroSticker": "Bumble Bee · 行为档案",
+    "heroPeekFigureId": "fig2",
+    "heroPeekLabel": "看滚木球的九格录像",
+    "paperSource": "Galpayage Dona et al. (2022), Animal Behaviour",
+    "source": "Science Journal for Kids and Teens — April 2024",
+    "footerSource": "Hiruni Samadi Galpayage Dona, Cwyn Solvi, Amelia Kowalewska, Kaarle Mäkelä, HaDi MaBouDi, Lars Chittka · How do bumble bees play? · Science Journal for Kids and Teens (2024-04)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "熊蜂行为小侦探",
+    "certificateCourse": "《熊蜂会怎么玩？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Hiruni Samadi Galpayage Dona, Cwyn Solvi, Amelia Kowalewska, Kaarle Mäkelä, HaDi MaBouDi, Lars Chittka",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-do-bumble-bees-play/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2024/04/bees-play_article.pdf",
+    "researchUrl": "https://doi.org/10.1016/j.anbehav.2022.08.013",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "photoSourceUrl": "https://unsplash.com/photos/bumblebee-perching-on-pink-flower-oxLHmTdk7k0"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "熊蜂滚木球，算在玩儿吗",
+      "en": "Have you ever watched a puppy chase a toy? Animals sometimes do things that look like play. Could a [[bumble-bee|bumble bee]] do something like that? Imagine a bee meeting a wooden ball. It reaches forward with its [[forelegs|forelegs]], grips the ball, and moves it across the floor. Scientists call this kind of activity [[object-play|object play]] when it fits several rules. They look for a behavior that the animal chooses and repeats in different ways without getting food or another immediate benefit. They also look for signs that the animal is calm. Would rolling a ball fit those rules? The researchers decided to watch what the bees did.",
+      "cn": "你看过小狗追着玩具跑吗？动物有时候会做出看上去像在玩耍的动作。熊蜂也可能这样吗？想象一只熊蜂遇上一颗木球。它伸出前足，抱住木球，把它滚过地面。如果这种动作符合几条标准，科学家就会把它认作物体玩耍。他们会看动物是不是自己选择这样做、是不是用不同方式反复做，以及做这个动作是否没有立刻换来食物或其他直接好处。他们还会观察动物表现得是否平静。熊蜂滚木球符合这些标准吗？研究者决定仔细看看它们究竟做了什么。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "留一条不碰木球也能走的路",
+      "en": "The researchers watched a [[colony|colony]] of forty-five bumble bees. They connected the nest to a space with wooden balls using a clear [[tunnel|tunnel]]. One set of balls was [[mobile|mobile]], so the bees could roll them. The other set was [[immobile|immobile]] and stayed fixed in place. A clear path led to the [[feeding-area|feeding area]] at the other end. The bees could walk to the food whether or not they stopped by the balls. The team filmed bees entering the ball area, touching balls with an [[antenna|antenna]] or a leg, and rolling balls. They also kept food available and limited handling to help the bees behave normally. Why did they leave the clear path?",
+      "cn": "研究者观察了同一蜂群的 45 只熊蜂。他们用透明管道把蜂巢连到有木球的场地。一组木球能移动，熊蜂可以把它们滚走。另一组固定在原处，不能滚动。两边之间留了一条直通取食区的路。熊蜂即使不在木球旁停下，也能走过去吃东西。团队录下了熊蜂走进球区、用触角或腿碰球，以及把球滚动的过程。他们还一直提供食物，尽量少碰熊蜂，让熊蜂照常活动。留出那条通路能帮助研究者判断什么？"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "吃完以后，它们还会回来滚球",
+      "en": "Over eighteen days, the bees rolled the balls 910 times. One bee rolled a ball 117 times. The bees visited the area with movable balls more often after they had rolled one. They also rolled after eating and did not put their [[proboscis|proboscises]], the mouthparts they use to sip food, on the balls. That gave the team evidence that rolling was a form of [[object-play|object play]]. The duration, distance, and path of a roll could change from one try to the next. These clues tell us what the bees chose to do and suggest that rolling itself was rewarding. Can you name two clues the researchers could see on video?",
+      "cn": "18 天里，熊蜂一共滚了 910 次木球。其中一只熊蜂就滚了 117 次。体验过滚动之后，熊蜂更常去有可移动木球的区域。它们吃过东西以后也会滚球，却没有把吸食时用的长口器伸到球上。这些表现是团队把滚球判为物体玩耍的线索。每一回滚了多久、滚了多远、走了什么路线，都可能不同。它们的选择提示研究者，滚球这个动作本身可能有吸引力。你能说出两条研究者可以从录像里看到的线索吗？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "colony",
+      "word": "colony",
+      "ipa": "/ˈkɑːləni/",
+      "cn": "蜂群",
+      "gloss": "a group of animals of the same species that live and interact together",
+      "glossCn": "一群同种动物一起生活、彼此有来往。本文指同住在蜂巢里的一群熊蜂。",
+      "analogy": "像住在同一个蜂巢里的邻居群，成员经常碰面。",
+      "scene": "scene1",
+      "x": 12,
+      "y": 12,
+      "ax": 13,
+      "ay": 55,
+      "forms": [
+        "colonies"
+      ]
+    },
+    {
+      "id": "tunnel",
+      "word": "tunnel",
+      "ipa": "/ˈtʌnəl/",
+      "cn": "通道",
+      "gloss": "a covered passage from one place to another",
+      "glossCn": "把两个地方连起来、有顶或封闭的通路。图中的透明管从蜂巢通往实验场地。",
+      "analogy": "像用一截透明管把两个盒子连成能穿过去的小通道。",
+      "scene": "scene1",
+      "x": 13,
+      "y": 89,
+      "ax": 33,
+      "ay": 51,
+      "forms": [
+        "tunnels"
+      ]
+    },
+    {
+      "id": "mobile",
+      "word": "mobile",
+      "ipa": "/ˈmoʊbəl/",
+      "cn": "可移动的",
+      "gloss": "able to move or be moved",
+      "glossCn": "能从原来的位置移动的。本文的可移动木球可以被熊蜂滚走。",
+      "analogy": "像摆在桌面上、轻轻一推就会改变位置的小球。",
+      "scene": "scene1",
+      "x": 50,
+      "y": 12,
+      "ax": 58,
+      "ay": 38,
+      "forms": []
+    },
+    {
+      "id": "immobile",
+      "word": "immobile",
+      "ipa": "/ɪˈmoʊbəl/",
+      "cn": "固定不动的",
+      "gloss": "staying in place and unable to move",
+      "glossCn": "固定在原地、不能移动的。实验中的这一组木球被固定住了。",
+      "analogy": "像固定在底座上的小球，碰一下也不会滚走。",
+      "scene": "scene1",
+      "x": 61,
+      "y": 89,
+      "ax": 56,
+      "ay": 60,
+      "forms": []
+    },
+    {
+      "id": "feeding-area",
+      "word": "feeding area",
+      "ipa": "/ˈfiːdɪŋ ˈeriə/",
+      "cn": "取食区",
+      "gloss": "a place where animals can get food",
+      "glossCn": "动物能取得食物的地方。图里的取食区有花粉和蔗糖溶液。",
+      "analogy": "像单独摆放食物的小食堂，从路上可以直接进去。",
+      "scene": "scene1",
+      "x": 88,
+      "y": 12,
+      "ax": 88,
+      "ay": 51,
+      "forms": [
+        "feeding areas"
+      ]
+    },
+    {
+      "id": "bumble-bee",
+      "word": "bumble bee",
+      "ipa": "/ˈbʌmbəl biː/",
+      "cn": "熊蜂",
+      "gloss": "a generally hairy bee that often visits flowers and carries pollen",
+      "glossCn": "通常体表有绒毛、常去花上取食并帮植物传粉的蜂。实验里的是地熊蜂。",
+      "analogy": "像身上穿了一件毛绒外套的小蜂。",
+      "scene": "scene2",
+      "x": 12,
+      "y": 12,
+      "ax": 18,
+      "ay": 25,
+      "forms": [
+        "bumble bees",
+        "bumblebee",
+        "bumblebees"
+      ]
+    },
+    {
+      "id": "antenna",
+      "word": "antenna",
+      "ipa": "/ænˈtenə/",
+      "cn": "触角",
+      "gloss": "one of the two feelers on an insect’s head",
+      "glossCn": "昆虫头上成对伸出的感受器。熊蜂可以用触角探索身边的物体。",
+      "analogy": "像伸在头前的小探测器，先碰一碰、探一探。",
+      "scene": "scene2",
+      "x": 49,
+      "y": 48,
+      "ax": 40,
+      "ay": 8,
+      "forms": [
+        "antennae",
+        "antennas"
+      ]
+    },
+    {
+      "id": "forelegs",
+      "word": "forelegs",
+      "ipa": "/ˈfɔːrleɡz/",
+      "cn": "前足",
+      "gloss": "the pair of legs closest to an animal’s head",
+      "glossCn": "最靠近动物头部的一对足。在图 2 的这一回滚球过程中，熊蜂先用前足碰到球。",
+      "analogy": "像一双离头最近的小脚，伸出去就能先碰到前面的东西。",
+      "scene": "scene2",
+      "x": 88,
+      "y": 12,
+      "ax": 74,
+      "ay": 29,
+      "forms": [
+        "foreleg"
+      ]
+    },
+    {
+      "id": "object-play",
+      "word": "object play",
+      "ipa": "/ˈɑːbdʒekt pleɪ/",
+      "cn": "物体玩耍",
+      "gloss": "playing by moving or handling an object",
+      "glossCn": "通过拨弄、推动或搬动物体表现出来的玩耍。研究者用几条观察标准判断熊蜂滚木球是否属于物体玩耍。",
+      "analogy": "像小狗自己拿玩具球耍一会儿，隔一阵又主动去玩。",
+      "scene": "scene2",
+      "x": 43,
+      "y": 89,
+      "ax": 26,
+      "ay": 77,
+      "forms": []
+    },
+    {
+      "id": "proboscis",
+      "word": "proboscis",
+      "ipa": "/prəˈbɑːsɪs/",
+      "cn": "长口器",
+      "gloss": "a long mouthpart some animals use to take in food",
+      "glossCn": "有些动物取食时用的长形口器。熊蜂能用它吸取花蜜等液体。",
+      "analogy": "像从嘴边伸出的一根很细的吸管。",
+      "scene": "scene2",
+      "x": 89,
+      "y": 89,
+      "ax": 76,
+      "ay": 76,
+      "forms": [
+        "proboscises"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "从蜂巢走到取食区",
+      "subtitle": "先看简化装置，再回到原版图数一数两组木球",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "colony",
+        "tunnel",
+        "mobile",
+        "immobile",
+        "feeding-area"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "看清熊蜂先用哪只脚",
+      "subtitle": "从触角、前足和长口器找到动作线索",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "bumble-bee",
+        "antenna",
+        "forelegs",
+        "object-play",
+        "proboscis"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/bumble-bee-on-flower.png",
+      "title": "一只停在花上的熊蜂",
+      "caption": "Fun fact! According to the World Wide Fund for Nature (WWF), 1 in 3 mouthfuls of food we eat depends on the work of pollinators such as bumblebees. Photo: Krzysztof Niewolny on Unsplash.",
+      "captionCn": "按照原版图注引用的世界自然基金会估计，我们所吃的食物每三口中约有一口离不开熊蜂等传粉动物。摄影为 Krzysztof Niewolny，原载于 Unsplash。",
+      "section": "Introduction",
+      "sourceUrl": "https://unsplash.com/photos/bumblebee-perching-on-pink-flower-oxLHmTdk7k0"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/experimental-arena.png",
+      "title": "图 1 · 熊蜂的两组木球和一条直路",
+      "caption": "Figure 1: A bumble bee nest box was connected via a plastic tunnel to the experimental area. The tunnel led to a clear path in the object area. There were colored balls on the sides of the path: nine mobile balls on the right and nine immobile balls on the left. The feeding area had sucrose and ground pollen. The sucrose and pollen were swapped every day to avoid the bees favoring one particular side.",
+      "captionCn": "蜂巢用塑料管与实验区相连。观察区中间留有一条通路，旁边分别有九颗可滚动的彩球和九颗固定的彩球。最远端是取食区，放着蔗糖和磨碎的花粉，两种食物的位置每天互换。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/ball-rolling-sequence.png",
+      "title": "图 2 · 约四秒内的一次滚动",
+      "caption": "Figure 2: The nine panels show the sequence of a ball-rolling action over approximately 4 seconds. (The time stamps are in red at the top left). The bee (a) approaches the wooden coloured ball, (b) touches the ball with her forelegs, (c) holds onto the ball using all of her legs, (d–h) rolls the ball past the yellow ball and (i) finishes rolling and leaves the ball.",
+      "captionCn": "从 (a) 到 (i) 读九个画面。熊蜂先靠近，再用前足碰木球，接着用六足抱住球，把它滚过黄色球旁边，最后放开。每格左上角的红色数字是录像时间。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Have you watched cute cat videos or funny dog compilations? Or primates “monkeying around”? Then you know that mammals love to play. Even the dancing cockatiel has gone viral! But have you ever considered whether insects play “for fun”?",
+          "cn": "你看过可爱的小猫短片或搞笑小狗集锦吗？或者看到过灵长动物嬉闹？那你就知道，哺乳动物很爱玩。连一只会跳舞的玄凤鹦鹉都曾红遍网络！你有没有想过，昆虫也会为了好玩而玩耍吗？",
+          "notes": [
+            "monkeying around 在这里指嬉闹。",
+            "for fun 指为了好玩。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We did an experiment to test whether bumble bees take part in object play. We wanted to see whether they would interact and play with wooden balls. We found that the bumble bees did play with a ball-rolling action. Their behavior fulfilled our expectations of play in animals. What's more, they also found it rewarding! We ruled out the possibility that the ball rolling was an attempt to look for food or to mate. This suggests that bumble bees may be more capable of feeling than we had thought!",
+          "cn": "我们做了一个实验，检验熊蜂会不会进行物体玩耍。我们想看它们会怎样接触木球，会不会玩这些球。我们发现，熊蜂确实会用滚球的动作玩耍，行为符合对动物玩耍的观察标准。更有意思的是，滚球这一活动对它们似乎有吸引力！我们排除了它们是在尝试寻找食物或交配的解释。这说明，熊蜂的感受能力也许比我们以为的更丰富。",
+          "notes": [
+            "found it rewarding 指这个活动本身可能吸引熊蜂再次尝试。",
+            "suggests 提示后面是根据行为证据作出的推断。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "Have you ever heard of a bumble bee (Bombus terrestris) rolling a ball? This may not be as crazy as it sounds! Object play is a simple type of play behavior where animals play with objects. For example, dogs love to fetch a stick or chase a ball. As young mammals grow, playing helps to develop their cognitive and motor skills. This is important for their future as adults. But what about the rest of the animal kingdom? Do insects play?",
+          "cn": "你听说过地熊蜂（Bombus terrestris）滚小球吗？这件事可能不像听起来那样不可思议。物体玩耍是动物玩弄物体的一种简单玩法。例如，小狗喜欢把扔出的树枝叼回来，或者追着球跑。幼年的哺乳动物在成长过程中，会通过玩耍发展认知技能和运动技能。这对它们长大后很重要。那么，动物界其他成员又怎样？昆虫会玩吗？",
+          "notes": [
+            "as young mammals grow 表示幼年哺乳动物逐渐成长时。",
+            "cognitive skills 关乎思考和处理信息，motor skills 关乎怎样控制身体动作。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "To answer these questions, we need to understand what counts as play behavior.",
+          "cn": "要回答这些问题，我们需要知道什么样的行为可以算作玩耍。",
+          "notes": [
+            "count as 意为“算作”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The 5 Rules of Play:",
+          "cn": "判断玩耍的五条标准",
+          "notes": [
+            "接下来的五条标准用来把玩耍和其他看上去相似的动作区分开。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1.   No functional outcome. Play does not result in the animal obtaining food or other direct benefits.",
+          "cn": "1. 行为没有直接的实用结果。动物玩耍时，不会由此得到食物或其他直接好处。",
+          "notes": [
+            "functional outcome 指找到了食物等直接用途。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2.   Initiated freely and naturally. Play is a spur-of-the-moment (unplanned) choice. The animal wants to do it!",
+          "cn": "2. 自由而自然地开始。玩耍是临时作出的选择，动物自己想这样做。",
+          "notes": [
+            "spur-of-the-moment 表示临时起意。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3.   Different movements from functional behavior. Physical movements of play are different from those of functional needs. For example, looking for food or mating.",
+          "cn": "3. 动作和有实际用途的行为不同。玩耍时的身体动作，与找食物或交配时的动作不同。",
+          "notes": [
+            "different ... from ... 比较两种动作有什么不同。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "4.   Repeated, varied, and creative.",
+          "cn": "4. 会重复，但有变化，也有新做法。",
+          "notes": [
+            "repeated 和 varied 放在一起，说明可以反复做，同时每次的做法有变化。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Play must not be confused with a behavioral stereotypy. This is a repetitive movement or habitual action caused by stress, such as pacing.",
+          "cn": "玩耍要和刻板行为区分开。刻板行为是可能因为压力而反复出现的动作或习惯，比如来回踱步。",
+          "notes": [
+            "behavioral stereotypy 指重复而缺少变化的刻板行为。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "5.  Free from stress. Play occurs when animals are in positive states.",
+          "cn": "5. 没有明显压力。动物在状态良好的时候会玩耍。",
+          "notes": [
+            "free from stress 表示处于没有压力的状态。实验中用能观察到的迹象来判断。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We decided to find out whether bumble bees engage in object play. And do they find it enjoyable and rewarding?",
+          "cn": "我们决定去看看，熊蜂是否会进行物体玩耍。如果会，熊蜂会不会觉得这个活动有吸引力，愿意再次参与？",
+          "notes": [
+            "whether 引出要探究的问题，意思是“是否”。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We used a colony of forty-five bumble bees for the experiment. We placed the bees in a box separated into different areas (Fig.1). We video-recorded them when they entered the experimental arena. They could walk freely through the object area to the feeding area. They had the option to stay in the areas with mobile and immobile small wooden balls. We also used different colored balls to see if the bees had a favorite color!",
+          "cn": "我们用同一蜂群的 45 只熊蜂做实验，把它们放进一个分成不同区域的箱子（图 1）。它们进入实验场地时，我们用录像记录。熊蜂可以自由穿过木球区，去另一端的取食区，也可以选择留在有小木球的区域。这里既有能滚动的木球，也有固定住的木球。我们用了不同颜色的球，想看看熊蜂有没有特别喜欢的颜色。",
+          "notes": [
+            "had the option to 表示可以自己选择。",
+            "mobile 和 immobile 区分木球能不能滚动。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The video recorded:",
+          "cn": "录像记录以下动作。",
+          "notes": [
+            "继续往下读，研究者依次记录进入球区、碰球和滚球。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1.  Bees entering the ball area.",
+          "cn": "1. 熊蜂走进木球区。",
+          "notes": [
+            "entering 表示正在进入。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2.  Bees touching a ball with their antennae or legs.",
+          "cn": "2. 熊蜂用触角或腿碰球。",
+          "notes": [
+            "antennae 是 antenna 的复数，指触角。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3.  Bees rolling a ball. (To make sure it was intentional, the bee had to be in line with the ball and pull it for at least 0.4 seconds.)",
+          "cn": "3. 熊蜂滚动木球。为了把主动滚球与偶然碰动区别开，熊蜂的身体需要与球对齐，并至少拉动它 0.4 秒。",
+          "notes": [
+            "at least 意为“至少”。这句给出了记录一次主动滚球的操作标准。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "It was very important to limit stress within the experimental area. This was so that the bees could act naturally and carry out their normal behaviors. We made sure that:",
+          "cn": "尽量减少实验场地里的压力很重要。这样，熊蜂能自然活动，表现出平时的行为。研究者做了下面这些安排。",
+          "notes": [
+            "carry out their normal behaviors 表示表现出日常行为。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ethical care guidelines were followed.",
+          "cn": "遵循动物照护的伦理规范。",
+          "notes": [
+            "were followed 是被动语态，表示规范被遵守。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "A natural day/night cycle was maintained.",
+          "cn": "保持自然的昼夜节律。",
+          "notes": [
+            "day/night cycle 是白天和夜晚交替。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "The nest box imitated their natural environment.",
+          "cn": "巢箱模仿熊蜂的自然环境。",
+          "notes": [
+            "imitated 表示模仿。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Pollen and sucrose food was always available.",
+          "cn": "一直提供花粉和蔗糖食物。",
+          "notes": [
+            "always available 表示一直都能获得。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "The bees were not handled unless absolutely necessary.",
+          "cn": "只有确实需要时才接触或拿取熊蜂。",
+          "notes": [
+            "unless absolutely necessary 表示“除非确实有必要”。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "Q: Did the bees play with the wooden balls?",
+          "cn": "研究者问熊蜂会玩这些木球吗？",
+          "notes": [
+            "Q 表示 question，引出研究团队要回答的问题。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "A: Yes! Across the 18-day experiment, the bees rolled the balls 910 times. One bee rolled a ball 117 times.",
+          "cn": "会！这项实验持续 18 天，熊蜂总共滚了 910 次木球。有一只熊蜂滚了 117 次。",
+          "notes": [
+            "910 times 是所有观察对象的总次数，117 times 是其中一只的次数。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Q: Did the bees really choose to roll the balls?",
+          "cn": "研究者还问，熊蜂真的自己选择滚木球吗？",
+          "notes": [
+            "choose to roll 强调是熊蜂自己作出的选择。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "A: The bees developed a preference for the mobile ball object area after they had rolled a ball. This suggests the bees returned because they wanted to roll the balls again.",
+          "cn": "熊蜂在滚过一次球之后，更常回到有可移动木球的区域。这提示研究者，它们回来可能是想再滚一次。",
+          "notes": [
+            "a preference for 指更倾向于选择或进入某个地方。",
+            "This suggests 把观察到的返回行为与作者推测的动机连接起来。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Other interesting results:",
+          "cn": "还有几项有趣的结果。",
+          "notes": [
+            "接下来会比较滚动的时间、距离、年龄和球的颜色。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ball rolls lasted 0.4–31 seconds (Fig. 2).",
+          "cn": "每次滚动持续 0.4 秒到 31 秒（图 2）。",
+          "notes": [
+            "lasted 表示持续了多久。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "The bees rolled the balls 2–601mm.",
+          "cn": "熊蜂滚动木球的距离为 2 至 601 毫米。",
+          "notes": [
+            "mm 是毫米，601 毫米约等于 60 厘米。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Ball rolling was most common in younger bees, particularly aged 3–7 days.",
+          "cn": "较年轻的熊蜂更常滚球，尤其是羽化后 3 到 7 天的熊蜂。",
+          "notes": [
+            "particularly 表示“尤其”。研究用羽化后的日龄记录成蜂年龄。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Bees had no ball color preference.",
+          "cn": "熊蜂对木球的颜色没有表现出偏好。",
+          "notes": [
+            "no ball color preference 表示录像里的选择没有更偏向某种球色。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Our experiment showed that bees engage in object play behavior. This is because their ball rolling met the 5 rules of play.",
+          "cn": "实验结果表明，熊蜂会进行物体玩耍，因为它们滚木球的行为符合玩耍的五条标准。",
+          "notes": [
+            "met the 5 rules 表示“符合五条标准”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ball rolling had no functional outcome.",
+          "cn": "滚动木球没有直接的实用结果。",
+          "notes": [
+            "下一段用取食、行为路径和交配动作来解释判断依据。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The bees rolled the balls after eating. They did not extend proboscises onto them. Nor did they stop interacting with the balls after learning they were not edible. The bees rolled the balls in all directions with no particular destination. The male bees made no attempt to mate with the balls.",
+          "cn": "熊蜂在吃完东西之后还是会滚球。它们没有把长口器伸到球上，发现球不能吃之后也继续和球互动。它们朝不同方向滚木球，路线并不通向一个固定地点。公蜂也没有试图与木球交配。",
+          "notes": [
+            "Nor did they ... 接着前一句补充了另一件未发生的事。",
+            "with no particular destination 指没有特定终点。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The bees rolled the balls freely and naturally.",
+          "cn": "熊蜂自由、自然地滚动木球。",
+          "notes": [
+            "freely and naturally 描述熊蜂怎样开始这个动作。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The bees had the option to avoid the balls. Instead, they chose to roll them. They engaged with the balls and developed a preference for the mobile object areas.",
+          "cn": "熊蜂可以绕开木球，却自己选择去滚。它们与球互动，还更常走到有可滚动木球的地方。",
+          "notes": [
+            "the option to avoid the balls 可以联系图 1 的直通路线。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ball rolling movements differed from functional behaviors.",
+          "cn": "滚木球的动作和有实际用途的行为不同。",
+          "notes": [
+            "differed from 意为“与……不同”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ball rolling includes object rotation. This is different from flower handling. The bees did not extend their proboscises or genitalia onto balls. They also did not bite, buzz, or sting them. Also, the ball rolling speed did not increase with experience. This is different from functional behaviors which improve over time.",
+          "cn": "滚球时，熊蜂会让物体转动。这和它们接触花朵时的做法不同。熊蜂没有把长口器或生殖器官伸到球上，也没有咬球、对着球嗡嗡叫或蜇球。滚球的速度也没有随着经验增长而加快。这与那些会因练习而提高的实用行为不同。",
+          "notes": [
+            "did not increase with experience 指滚动速度没有随滚球经验增加而提高。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ball rolling was repetitive, varied, and creative.",
+          "cn": "滚球会反复发生，动作有变化，也有新做法。",
+          "notes": [
+            "repetitive 在这里说行为重复发生。varied 说每次做法可以有变化。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ball roll duration, distance, and tracks varied among and within individuals. So, ball rolling differs from stereotypy.",
+          "cn": "滚球时间、距离和路线在不同熊蜂之间会变，同一只熊蜂每次也可能不同。因此，滚球与刻板行为不同。",
+          "notes": [
+            "among 指不同个体之间，within 指同一个体的多次行为之间。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Bees were free from stress.",
+          "cn": "熊蜂没有表现出明显的压力。",
+          "notes": [
+            "接下来的一句列出用来判断压力的可见迹象。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The bees did not show any stress indicators, like defensive buzzing or sleepiness.",
+          "cn": "研究者没有观察到熊蜂出现防御性的嗡鸣、困倦之类的压力迹象。",
+          "notes": [
+            "indicators 是“迹象”。研究者用能从实验中观察到的表现来判断。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We now know that bumble bees engage in object play, like our pets at home! Knowing this could change the way we view insects. If they can enjoy playing, maybe we need to think more carefully about how we treat them. It is important to keep learning about all creatures throughout the animal kingdom. Do you have a bug house or wildlife park nearby? Why not go and discover more about the variety of insects that live in your area? See if you notice anything unusual about their behavior!",
+          "cn": "我们现在知道，熊蜂也会像家里的宠物一样进行物体玩耍！这可能改变我们看昆虫的方式。如果昆虫也可能享受玩耍，或许我们应该更仔细地考虑怎样对待它们。继续了解动物界的每一种生物都很重要。你附近有昆虫馆或野生动物园吗？为什么不去看看，了解当地有哪些昆虫？你也可以观察它们有没有什么特别的举动。",
+          "notes": [
+            "could change 和 maybe 表示对今后可能改变的看法。",
+            "you notice anything unusual 指你可以留意有没有不寻常的动作。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "name": "Glossary of Key Terms",
+      "nameCn": "原版术语表",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Behavioral stereotypy - behavior that is repeated, unvaried and without function. It can often be caused by stress. For example, pacing or tapping your fingers.",
+          "cn": "刻板行为是反复出现、缺少变化且没有直接用途的行为，有时与压力有关。原文举了踱步或用手指敲动的例子。",
+          "notes": [
+            "unvaried 指缺少变化。动物是否处于压力之中，需要结合其他迹象判断。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Cognitive skills - skills related to the brain and the ability to process thoughts. These skills are learnt and improved during development.",
+          "cn": "认知技能与大脑及处理信息的能力有关。这些能力在成长过程中学习并逐步提高。",
+          "notes": [
+            "process thoughts 是整理和处理脑中的信息。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Colony - a group of one species that live and interact closely with each other.",
+          "cn": "蜂群是由同一种动物组成、一起生活并密切互动的一群。",
+          "notes": [
+            "one species 指同一个物种。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Functional - a specific behavior that serves a purpose. This means that there is a reason to do it.",
+          "cn": "有实际用途的，指某种行为有明确的作用。动物做这个动作有具体的用途。",
+          "notes": [
+            "serves a purpose 表示具有某种用处。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Genitalia - the organs of the reproductive system.",
+          "cn": "生殖器官，是生殖系统中的器官。",
+          "notes": [
+            "organs 指身体里有特定功能的组织结构。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Mobile - able to move or be moved freely or easily.",
+          "cn": "可移动的，指可以自由或轻易地移动，也可以被移动。",
+          "notes": [
+            "move 与 be moved 分别说自己移动和被其他物体或动物移动。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Motor skills - skills related to the body and the use of muscles for movement. These skills are learnt and improved during development.",
+          "cn": "运动技能与身体和肌肉如何完成动作有关。这些能力在成长过程中学习并逐步提高。",
+          "notes": [
+            "the use of muscles 指使用肌肉控制动作。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Proboscises - plural of proboscis. A long mouthpart used for feeding and sucking in invertebrates.",
+          "cn": "长口器的复数形式。它是无脊椎动物用来进食和吸取液体的一种长形口器。",
+          "notes": [
+            "proboscis 是单数，proboscises 是复数。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "把蜂巢接到实验区，留出可以直达取食处的路",
+        "hint": "先把场地准备好，让熊蜂有完整的通路。"
+      },
+      {
+        "id": "m2",
+        "text": "在通路两侧分别放置能滚动和固定住的木球",
+        "hint": "两组木球的区别是能不能滚动。"
+      },
+      {
+        "id": "m3",
+        "text": "打开录像，记录熊蜂是否进入木球区",
+        "hint": "录像要记录熊蜂走进木球区。"
+      },
+      {
+        "id": "m4",
+        "text": "辨认熊蜂是否用触角或腿触碰木球",
+        "hint": "碰球是比把球滚走更早的动作。"
+      },
+      {
+        "id": "m5",
+        "text": "记录熊蜂与球对齐并持续拉动至少 0.4 秒的滚球动作",
+        "hint": "到了这一步才按实验标准记作一次主动滚球。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "看图 1。熊蜂从巢箱出来后，怎样走可以到达取食区？",
+        "options": [
+          "可以穿过中间的通路，直接到取食区",
+          "一定要先滚走可移动的彩球",
+          "一定得穿过放固定球的区域",
+          "需要在木球上吸到糖水，才能继续向前"
+        ],
+        "answer": 0,
+        "why": "沿着 Tunnel 来到 Clear path，再往前就是 Feeding area。图里的中间通路没有木球，熊蜂可以自行决定要不要拐向两边。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "在图 2 记录的这一次滚动里，熊蜂刚开始接触木球（画面 b）时，用的是哪一部分？",
+        "options": [
+          "长口器",
+          "翅膀",
+          "前足",
+          "后足"
+        ],
+        "answer": 2,
+        "why": "看画面 b，熊蜂用靠近头部的一对前足先碰到浅色木球。随后画面 c 中，它才用六只脚抱住球。",
+        "evidence": "methods-3"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "A bee had to roll a ball before it could reach the food.",
+        "cn": "熊蜂必须先滚木球，才能走到食物那里。",
+        "answer": false,
+        "why": "两组木球之间有一条通路。食物放在单独的取食区，熊蜂可以沿通路直接过去。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "For a movement to count as intentional ball rolling, a bee had to pull the ball for at least 0.4 seconds.",
+        "cn": "要记作主动滚球，熊蜂需要至少拉动木球 0.4 秒。",
+        "answer": true,
+        "why": "研究者要求熊蜂的身体与球对齐，并持续拉动球至少 0.4 秒。这让他们能够区分滚球与偶然碰球。",
+        "evidence": "methods-4"
+      },
+      {
+        "id": "tf3",
+        "statement": "The bees sometimes rolled the balls after they had eaten.",
+        "cn": "熊蜂有时吃过东西后仍会去滚球。",
+        "answer": true,
+        "why": "录像记下了进食后滚球的动作。熊蜂也没有伸出用来吸食的长口器碰球，这都是判断滚球用途的线索。",
+        "evidence": "discussion-2"
+      },
+      {
+        "id": "tf4",
+        "statement": "The bees showed a clear favorite color of ball.",
+        "cn": "熊蜂明显更喜欢某种颜色的木球。",
+        "answer": false,
+        "why": "原文说没有观察到球色偏好。它们更常返回的是木球能移动的区域。",
+        "evidence": "results-8"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "画出蜂巢、通路、两组木球和取食处，说说装置怎样让熊蜂自己决定要不要滚球。",
+        "en": "Draw the nest, clear path, two ball areas, and feeding area. Explain how the setup let the bees choose whether to roll balls.",
+        "tip": "顺着熊蜂可以走的路线解释，比较哪些地方可以自由绕开。",
+        "from": "图 1 · Methods"
+      },
+      {
+        "cn": "挑两条玩耍标准，用两条能从研究中看到的线索，说明滚球为什么可能算是在玩。",
+        "en": "Choose two play criteria and explain how the researchers found evidence for each one.",
+        "tip": "可以从熊蜂能自己选择、进食后还滚、以及每次滚动路线有变化三件事里挑两件。",
+        "from": "原文课后题 3 · Discussion"
+      },
+      {
+        "cn": "举出两项让实验中的熊蜂更平静的安排，并解释为什么研究者想在这种状态下观察。",
+        "en": "Describe two ways the researchers reduced stress and explain why that mattered for observing play.",
+        "tip": "看看昼夜节律、食物、巢箱和接触次数的安排，再想想压力也会改变动作。",
+        "from": "原文课后题 2 · Methods"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}

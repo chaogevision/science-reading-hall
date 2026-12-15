@@ -1,0 +1,659 @@
+{
+  "meta": {
+    "brandCn": "航空能源侦探手账",
+    "brandEn": "Jet Fuel Science Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · FEBRUARY 2025",
+    "title": "What sustainable options are there for jet fuel?",
+    "titleCn": "飞机燃料有哪些<br>[[hl|可持续选择]]？",
+    "subtitleCn": "从生物质、氢能到电力，读懂不同航空能源的来源、进展与取舍。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两名孩子用放大镜观察天空中的客机、田野、树枝和机场旁的储能装置。",
+    "heroSticker": "Jet Fuel · 能源侦探",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "打开原版图 1 · 看燃料进展",
+    "paperSource": "Ausilio Bauen, Niccolò Bitossi, Lizzie German, Anisha Harris, and Khangzhen Leow (2020), “Sustainable aviation fuels: status, challenges and prospects of drop-in liquid fuels, hydrogen and electrification in aviation,” Johnson Matthey Technology Review, 64(3), 263–278.",
+    "source": "Science Journal for Kids and Teens — February 2025",
+    "footerSource": "Ausilio Bauen, Niccolò Bitossi, Lizzie German, Anisha Harris, Khangzhen Leow · What sustainable options are there for jet fuel? · Science Journal for Kids and Teens (2025-02)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "航空能源小侦探",
+    "certificateCourse": "《飞机燃料有哪些可持续选择？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Ausilio Bauen, Niccolò Bitossi, Lizzie German, Anisha Harris, Khangzhen Leow",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/what-sustainable-options-are-there-for-jet-fuel/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2025/02/e4tech_article.pdf",
+    "paperUrl": "https://technology.matthey.com/content/journals/10.1595/205651320X15816756012040",
+    "licenseUrl": "https://www.sciencejournalforkids.org/content-license.html",
+    "figureAttribution": "Figure 1 from Science Journal for Kids and Teens, “What sustainable options are there for jet fuel?” (February 2025); underlying research review by Bauen et al. (2020). Reused under the SJK Creative Commons Attribution (CC BY) content policy."
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "飞机燃料也会影响气候",
+      "en": "Imagine looking out of a plane window on a long trip. Before the plane can fly, it needs fuel with high [[energy-density|energy density]]: lots of energy in a small amount of fuel. Ordinary jet fuel comes from fossil fuels. When it burns, it releases carbon dioxide, a greenhouse gas that holds heat in Earth’s atmosphere. Researchers are looking for sustainable aviation fuels made from other sources. But “sustainable” does not mean every choice is already ready or has no emissions. Some fuels are already used, while others are still being studied. As you read, ask: what can power a plane, and what changes would each choice need?",
+      "cn": "想象你正在一次长途飞行中，从舷窗向外看。飞机要飞起来，需要一种能在少量燃料中储存很多能量的燃料，这叫能量密度高。普通喷气燃料来自化石燃料。燃烧时会释放二氧化碳；二氧化碳是一种会把热量留在地球大气中的温室气体。研究者正在寻找由其他来源制成的可持续航空燃料。但“可持续”不等于每种方案都已准备好，也不等于完全没有排放。有些燃料已经用在飞机上，另一些还在研究或开发中。阅读时想一想：飞机可以用什么能源？每种选择需要改变什么？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "研究者怎样整理替代方案",
+      "en": "This article is a research review, not a flight test. The authors read information about airplane fuel sources that do not come from fossil fuels. They then summarized what they found and sorted the options into three groups: [[biomass|biomass]], [[hydrogen|hydrogen]], and [[electricity|electricity]]. Each group contains different ideas. Biomass can come from crops, oils, animal fats, or other organic leftovers. Hydrogen can be stored in tanks or combined with carbon dioxide to make a fuel like kerosene. Electric planes use batteries to store energy, and a [[fuel-cell|fuel cell]] can help turn hydrogen into electricity. As you follow the method, notice what information the authors reviewed and how they organized it. The article compares proposed options; it does not report a new airplane experiment by these authors.",
+      "cn": "这篇文章是一项研究综述，不是一次试飞实验。作者阅读了关于飞机燃料来源的资料，这些来源不是由化石燃料制成的。随后，他们总结查到的内容，把方案分成三类：生物质、氢和电力。每一类都有不同的想法。生物质可以来自农作物、油脂或其他有机剩余物。氢可以储存在罐中，也可以与二氧化碳结合，制成类似煤油的燃料。电动飞机用电池储存能量，燃料电池可以帮助把氢转化为电力。读方法部分时，留意作者查阅了什么资料，又怎样整理资料。文章比较了不同方案；这些作者没有报告一次新的飞机实验。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "每种路线都有进展和取舍",
+      "en": "The review describes several paths. The article lists [[waste-oil|waste oils and fats]] among the biomass sources. One [[biofuel|biofuel]] option made from vegetable oils and animal fats is already used by airlines after scientists add hydrogen to change the oils’ structure. Other biomass processes, including [[fermentation|fermentation]] and [[hydrothermal-liquefaction|hydrothermal liquefaction]], are still being explored. The authors also describe [[e-fuel|e-fuels]]: hydrogen is combined with carbon dioxide taken from the air, creating a fuel similar to today’s jet fuel. Biomass fuels and e-fuels can have similar energy density to kerosene, so they may fit existing planes more easily. Hydrogen and electric aircraft may reduce emissions, but they need large design changes. The review estimates possible reductions; results depend on how electricity is made, and these alternatives cost more today.",
+      "cn": "综述介绍了几条路线。文章还把废弃油脂列为生物质来源之一。一种由植物油和动物脂肪制成的生物燃料，科学家加入氢后会改变油脂的结构；这是文中所说目前已被航空公司使用的替代生物燃料。其他生物质处理方法，包括发酵和水热液化，仍在探索中。作者也介绍电制燃料：把氢与从空气中提取的二氧化碳结合，制成类似今天喷气燃料的燃料。生物质燃料和电制燃料的能量密度可以接近煤油，因此可能更容易用于现有飞机。氢能飞机和电动飞机或许能减少排放，但机体设计需要大幅改变。综述估算了可能的减排量；效果取决于电力如何生产，而且这些替代方案目前更贵。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "biomass",
+      "word": "biomass",
+      "ipa": "/ˈbaɪoʊˌmæs/",
+      "cn": "生物质",
+      "gloss": "organic matter, such as crops or plant leftovers, that can be used for fuel",
+      "glossCn": "可以用作燃料的有机物，包括农作物、森林剩余物、废弃油脂、污水、粪肥和垃圾。",
+      "analogy": "像厨房里的一篮子植物材料和用过的油脂，都是来自生物的有机物。",
+      "scene": "scene1",
+      "x": 11,
+      "y": 18,
+      "ax": 11,
+      "ay": 65,
+      "forms": [
+        "biomass"
+      ]
+    },
+    {
+      "id": "waste-oil",
+      "word": "waste oil",
+      "ipa": "/ˌweɪst ˈɔɪl/",
+      "cn": "废弃油脂",
+      "gloss": "used oil or fat that can be collected and processed as a fuel source",
+      "glossCn": "使用过的油和脂肪；原文把废弃油脂列为一种生物质来源。",
+      "analogy": "像用过的食用油，收集起来后可以作为加工燃料的原料。",
+      "scene": "scene1",
+      "x": 31,
+      "y": 28,
+      "ax": 27,
+      "ay": 66,
+      "forms": [
+        "waste oils",
+        "waste oils and fats",
+        "oils and fats"
+      ]
+    },
+    {
+      "id": "fermentation",
+      "word": "fermentation",
+      "ipa": "/ˌfɜːrmənˈteɪʃən/",
+      "cn": "发酵",
+      "gloss": "a process in which yeast or bacteria change sugars and starches into new substances such as alcohol",
+      "glossCn": "酵母或细菌把糖和淀粉转变为新物质的过程，例如把糖和淀粉变成酒精。",
+      "analogy": "像面团发起来那样，微小生物帮助原料发生变化；原文用它说明植物糖如何变成酒精。",
+      "scene": "scene1",
+      "x": 51,
+      "y": 17,
+      "ax": 49,
+      "ay": 66,
+      "forms": [
+        "fermentation"
+      ]
+    },
+    {
+      "id": "hydrothermal-liquefaction",
+      "word": "hydrothermal liquefaction",
+      "ipa": "/ˌhaɪdroʊˈθɜːrməl ˌlɪkwəˈfækʃən/",
+      "cn": "水热液化",
+      "gloss": "a process that uses hot, pressurized water to turn biomass into bio-crude oil",
+      "glossCn": "让水和生物质在高温高压下反应，使生物质变成生物原油的过程。",
+      "analogy": "像一台密闭的高压锅，用热和压力把植物材料变成液体原料。",
+      "scene": "scene1",
+      "x": 70,
+      "y": 34,
+      "ax": 67,
+      "ay": 65,
+      "forms": [
+        "hydrothermal liquefaction"
+      ]
+    },
+    {
+      "id": "biofuel",
+      "word": "biofuel",
+      "ipa": "/ˈbaɪoʊˌfjuːəl/",
+      "cn": "生物燃料",
+      "gloss": "a fuel made from biomass, such as plants, oils, or other organic matter",
+      "glossCn": "由生物质制成的燃料，来源可以是植物、油脂或其他有机物。",
+      "analogy": "像把植物或废弃油脂加工后装进燃料箱的燃料。",
+      "scene": "scene1",
+      "x": 89,
+      "y": 14,
+      "ax": 86,
+      "ay": 73,
+      "forms": [
+        "biofuels"
+      ]
+    },
+    {
+      "id": "hydrogen",
+      "word": "hydrogen",
+      "ipa": "/ˈhaɪdrədʒən/",
+      "cn": "氢",
+      "gloss": "a chemical element that can be used as a fuel when stored and used in a suitable system",
+      "glossCn": "一种化学元素；原文介绍了把氢气冷却成液体、储存在罐中供飞机系统使用的方案。",
+      "analogy": "像储存在专用大罐里的能源原料，使用前要先安全地存好。",
+      "scene": "scene2",
+      "x": 11,
+      "y": 18,
+      "ax": 12,
+      "ay": 73,
+      "forms": [
+        "hydrogen"
+      ]
+    },
+    {
+      "id": "fuel-cell",
+      "word": "fuel cell",
+      "ipa": "/ˈfjuːəl ˌsel/",
+      "cn": "燃料电池",
+      "gloss": "a device that produces electricity from a chemical reaction; a hydrogen fuel cell uses hydrogen and oxygen to make electricity and water",
+      "glossCn": "通过化学反应产生电力的装置；氢燃料电池利用氢和氧发电，并生成水。",
+      "analogy": "像一个小型发电盒，把储存的氢变成飞机可以使用的电。",
+      "scene": "scene2",
+      "x": 31,
+      "y": 15,
+      "ax": 29,
+      "ay": 74,
+      "forms": [
+        "fuel cell",
+        "fuel cells"
+      ]
+    },
+    {
+      "id": "energy-density",
+      "word": "energy density",
+      "ipa": "/ˈenərdʒi ˈdensəti/",
+      "cn": "能量密度",
+      "gloss": "the amount of energy stored in a given amount of fuel",
+      "glossCn": "一定数量的燃料中储存了多少能量；可以按燃料体积或重量来衡量。",
+      "analogy": "像同样大小的背包，能装下越多的能量，能量密度就越高。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 27,
+      "ax": 49,
+      "ay": 74,
+      "forms": [
+        "energy density"
+      ]
+    },
+    {
+      "id": "electricity",
+      "word": "electricity",
+      "ipa": "/ɪˌlekˈtrɪsəti/",
+      "cn": "电力；电",
+      "gloss": "energy that moves through wires or is stored in batteries to power a machine",
+      "glossCn": "可以通过电线传送，也可以储存在电池里、为设备提供能量的电。",
+      "analogy": "像沿着电线流动、再让电机和电池工作的能量。",
+      "scene": "scene2",
+      "x": 70,
+      "y": 15,
+      "ax": 68,
+      "ay": 72,
+      "forms": [
+        "electric"
+      ]
+    },
+    {
+      "id": "e-fuel",
+      "word": "e-fuel",
+      "ipa": "/ˈiː ˌfjuːəl/",
+      "cn": "电制燃料",
+      "gloss": "a hydrocarbon fuel made by combining hydrogen with carbon dioxide captured from the atmosphere",
+      "glossCn": "把氢与从大气中提取的二氧化碳结合，制成类似现有喷气燃料的碳氢燃料。",
+      "analogy": "像用氢和收集来的二氧化碳重新拼出的一滴液体燃料。",
+      "scene": "scene2",
+      "x": 89,
+      "y": 27,
+      "ax": 79,
+      "ay": 76,
+      "forms": [
+        "e-fuels"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "生物质怎样变成燃料",
+      "subtitle": "从作物和废弃物，到发酵、加工与燃料",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "biomass",
+        "waste-oil",
+        "fermentation",
+        "hydrothermal-liquefaction",
+        "biofuel"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "氢能与电力怎样驱动飞机",
+      "subtitle": "看见储氢罐、燃料电池、电力和燃料密度",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "hydrogen",
+        "fuel-cell",
+        "energy-density",
+        "electricity",
+        "e-fuel"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/fig1.png",
+      "title": "图 1 · 不同可持续航空燃料来源的进展",
+      "caption": "The status of different sustainable aviation fuel sources.",
+      "captionCn": "图 1：不同可持续航空燃料来源所处的阶段。原图截取自 Science Journal for Kids and Teens（SJK）原文 PDF 的 Figure 1，保留原图用于教学；依据该站点 CC BY 4.0 许可使用。来源与授权链接见课程页脚。图中列出的六种来源分别标为商业使用、研究与开发或开发中。",
+      "section": "Results",
+      "credit": "Science Journal for Kids and Teens, Figure 1; research source: Bauen et al. (2020).",
+      "license": "Creative Commons Attribution (CC BY), as stated by the SJK content-license policy."
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "If you could travel anywhere in the world, where would it be? Is it a tropical paradise or the snow-capped mountains? Wherever it is, you might need to take an airplane to get there. Airplanes use kerosene jet fuel to take you to your travel destination. Kerosene jet fuel comes from fossil fuels. When burned, fossil fuels produce carbon dioxide. Carbon dioxide is a greenhouse gas that contributes to global warming.",
+          "cn": "如果你能去世界上的任何地方旅行，你会选择哪里？是热带天堂，还是白雪覆盖的山脉？无论目的地在哪里，你都可能需要坐飞机。飞机使用煤油喷气燃料，把你送到旅行目的地。煤油喷气燃料来自化石燃料。化石燃料燃烧时会产生二氧化碳。二氧化碳是一种会促成全球变暖的温室气体。",
+          "notes": [
+            "首句用两个问题引出旅行情境；最后两句说明燃烧化石燃料与温室气体的关系。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "To reduce global warming, carbon emissions from airplanes must decrease. That means airplanes will need new fuel sources. We wanted to identify possible sustainable aviation fuels. We also wanted to know if they are already in use or if they are in the research and development stage. So, we did a research review of alternative jet fuels. We found that there are three main alternative fuel types. These include biofuels, hydrogen (and hydrogen-derived) fuels, and electricity. One of the biofuels is already used in airplanes. The other alternatives are still in the research and development phase.",
+          "cn": "为了减少全球变暖，飞机产生的碳排放必须下降。这意味着飞机需要新的燃料来源。我们想找出可能的可持续航空燃料，也想了解它们已经投入使用，还是仍处在研究与开发阶段。因此，我们对替代喷气燃料做了一次文献综述。我们发现主要有三类替代燃料：生物燃料、氢能（以及由氢衍生的燃料）和电力。其中一种生物燃料已经用于飞机，其他替代方案仍处在研究与开发阶段。",
+          "notes": [
+            "“already”与“still”形成对照：一种生物燃料已投入使用，其他方案还在研究开发。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "paras": [
+        {
+          "en": "Burning fossil fuels is one of the main causes of global warming. This is because fossil fuels produce carbon dioxide when burned. Carbon dioxide is a greenhouse gas. It traps outgoing energy from the Earth’s surface. Extra carbon dioxide in the atmosphere causes the Earth to warm. A main contributor to carbon emissions is airplane travel. That’s because airplanes use jet fuel that comes from oil. This jet fuel has a high energy density – a large amount of energy stored in a small amount of fuel. Airplanes need to keep the weight of their fuel down so that they can travel long distances and carry more people and luggage. Air travel currently produces 2% of all greenhouse gas emissions. This will increase as more people travel by airplane.",
+          "cn": "燃烧化石燃料是全球变暖的主要原因之一，因为化石燃料燃烧时会产生二氧化碳。二氧化碳是一种温室气体，会阻挡地球表面向外散出的能量。大气中的二氧化碳增加，会使地球变暖。飞机旅行是碳排放的一个重要来源，因为飞机使用来自石油的喷气燃料。这种燃料的能量密度很高——也就是说，少量燃料中储存着大量能量。飞机需要控制燃料重量，才能飞得远，还能载更多乘客和行李。目前，航空旅行产生的温室气体排放占全部排放的 2%。随着越来越多人乘飞机旅行，这一比例还会增加。",
+          "notes": [
+            "“This is because”引出原因；破折号后解释 energy density。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "So, how can the aviation industry lower their carbon emissions? Airplanes will need to use alternative fuels known as sustainable aviation fuels. We wanted to know more about the availability and use of alternative fuels for airplanes. That is why we reviewed and summarized information about alternative jet fuels.",
+          "cn": "那么，航空业怎样才能减少碳排放？飞机需要使用被称为可持续航空燃料的替代燃料。我们想进一步了解飞机替代燃料是否可用，以及它们的使用情况。这就是我们综述并整理替代喷气燃料信息的原因。",
+          "notes": [
+            "“That is why”回指前文提出的研究问题，并说明开展综述的原因。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "paras": [
+        {
+          "en": "We reviewed information about different sources of fuel for airplanes. These sources are not made from fossil fuels. Then we summarized our findings. We organized what we learned into three categories:",
+          "cn": "我们查阅了关于飞机不同燃料来源的信息。这些燃料来源不是由化石燃料制成的。随后，我们总结了发现，并把学到的内容分成三类：",
+          "notes": [
+            "这是资料综述，不是试飞或新燃料实验；冒号后接三个分类。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Biomass",
+          "cn": "生物质",
+          "notes": [
+            "这是第一类来源，不是按时间先后发生的实验步骤。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Hydrogen",
+          "cn": "氢",
+          "notes": [
+            "这是第二类来源。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Electricity",
+          "cn": "电力",
+          "notes": [
+            "这是第三类来源。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "paras": [
+        {
+          "en": "There are many alternative fuels for airplanes (Fig.1).",
+          "cn": "飞机有许多替代燃料（图 1）。",
+          "notes": [
+            "括号中的 Fig.1 指向下方的燃料来源与进展图。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Biomass Alternatives",
+          "cn": "生物质替代燃料",
+          "notes": [
+            "这是结果部分的小标题。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Biomass is organic matter that can be used for fuel. Biomass includes:",
+          "cn": "生物质是可以用作燃料的有机物。生物质包括：",
+          "notes": [
+            "先给出 biomass 的定义，再列举不同来源。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "agricultural crops",
+          "cn": "农作物",
+          "notes": [
+            "这是原文列举的生物质来源之一。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "forest residues such as leaves, branches, or bark",
+          "cn": "森林剩余物，例如树叶、树枝或树皮",
+          "notes": [
+            "such as 后面给出 forest residues 的例子。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "waste oils and fats",
+          "cn": "废弃油脂",
+          "notes": [
+            "这里的油脂包括用过的油和脂肪。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "sewage",
+          "cn": "污水",
+          "notes": [
+            "污水也被列为可用于生物质燃料的来源。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "manure",
+          "cn": "粪肥",
+          "notes": [
+            "manure 指可用于土地施肥的动物粪便。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "garbage",
+          "cn": "垃圾",
+          "notes": [
+            "这是列表中的最后一项。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Making fuel from biomass requires different processes. That’s because the structure of each type of biomass is different. Examples of biomass conversion processes are:",
+          "cn": "从生物质制取燃料需要不同的加工方法，因为每种生物质的结构都不同。生物质转化方法的例子包括：",
+          "notes": [
+            "“That’s because”说明为什么要用不同加工方法；后面列出三个例子。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Hydrogenation: Scientists add the element hydrogen to vegetable oils and animal fats. This process changes their structure, making them usable as fuel. This is the only commercial biofuel alternative used currently by airlines.",
+          "cn": "加氢处理：科学家把氢元素加入植物油和动物脂肪。这个过程会改变它们的结构，使它们可以用作燃料。这是目前航空公司使用的唯一一种商业化生物燃料替代方案。",
+          "notes": [
+            "第一句说明操作，后两句说明结构变化和目前的使用状态。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Fermentation: Plant sugars and starch change to alcohol, such as ethanol. After the sugar transforms to alcohol, scientists change it into jet fuel.",
+          "cn": "发酵：植物糖和淀粉会转变成酒精，例如乙醇。糖转化成酒精后，科学家再把它转化为喷气燃料。",
+          "notes": [
+            "“After”表示先产生酒精，再把它加工成喷气燃料。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Hydrothermal liquefaction: Water and biomass experience high temperatures and pressure. The heat and pressure cause the biomass to change into bio-crude oil. This crude oil is then refined into jet fuel. Scientists are still researching this process.",
+          "cn": "水热液化：水和生物质在高温高压下处理。热量和压力使生物质变成生物原油。随后，生物原油会被精炼成喷气燃料。科学家仍在研究这一过程。",
+          "notes": [
+            "流程顺序是生物质与水经高温高压处理，得到生物原油，再精炼成燃料。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Hydrogen",
+          "cn": "氢",
+          "notes": [
+            "这是下一部分的小标题。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Scientists make hydrogen by splitting water (H2O) into hydrogen gas (H2) and oxygen gas (O2) using electricity. To make the hydrogen more usable, scientists cool it down into a liquid. It is then stored in tanks. Using hydrogen requires a redesign of airplanes. They will need space to hold the hydrogen tanks. These tanks can be heavy, so the airplane design will need to include this extra weight. New airplanes also need to include a way to transform the hydrogen into electricity, such as a hydrogen turbine or fuel cell. There are several companies working on hydrogen airplane designs. We can also combine hydrogen with carbon dioxide extracted from the atmosphere. This produces a hydrocarbon fuel similar to current jet fuel that we can use in existing planes. We call these e-fuels.",
+          "cn": "科学家用电力把水（H2O）分解成氢气（H2）和氧气（O2），从而制取氢。为了让氢更容易使用，科学家会把它冷却成液体，再储存在储罐中。使用氢需要重新设计飞机：飞机必须留出空间装氢罐。氢罐可能很重，因此飞机设计还要考虑这部分额外重量。新飞机还需要有办法把氢转化为电力，例如使用氢涡轮机或燃料电池。已有几家公司在研究氢动力飞机设计。我们也可以把氢与从大气中提取的二氧化碳结合。这会产生一种与当前喷气燃料相似的碳氢燃料，可以用于现有飞机。这种燃料叫作电制燃料（e-fuels）。",
+          "notes": [
+            "注意先后关系：分解水制氢、液化储存、再考虑机体如何利用氢；最后介绍另一条 e-fuel 路径。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Electricity",
+          "cn": "电力",
+          "notes": [
+            "这是下一部分的小标题。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Electric airplanes use batteries to store energy. Then the airplane’s systems use this stored energy during flight. Currently there are many hybrid designs. These airplanes use jet fuel during the high energy parts of the flight, such as takeoff. They then switch to the batteries when the airplane is cruising. Many companies are also working on fully electric airplanes. Scientists need to design new battery systems that can store enough energy for long flights. They will also need to redesign the airplane to run only on electricity.",
+          "cn": "电动飞机用电池储存能量，飞机系统会在飞行时使用这些储存的能量。目前有许多混合动力设计。这类飞机在起飞等耗能较高的阶段使用喷气燃料，巡航时再切换到电池。许多公司也在研究全电动飞机。科学家需要设计能够为长途飞行储存足够能量的新电池系统，还需要重新设计飞机，使它完全依靠电力运行。",
+          "notes": [
+            "“Then”标出混合动力飞机先用喷气燃料、巡航时再切换电池；全电动飞机另需新设计。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "Our review showed that there are many alternatives to conventional jet fuel. But we are still exploring many of these options. They are also more expensive. These fuels can be two to five times more expensive than regular kerosene jet fuel. But they do reduce emissions! We estimate that fuels developed using sustainable biomass can reduce emissions by 65% or more. Hydrogen and electricity emissions could decrease by 95%.",
+          "cn": "综述显示，传统喷气燃料有许多替代方案。不过，其中许多仍在探索中，而且价格更高。这些燃料的成本可能是普通煤油喷气燃料的两到五倍，但它们确实可以减少排放！我们估计，使用可持续生物质开发的燃料可减少 65% 或更多的排放。氢能和电力的排放则可能减少 95%。",
+          "notes": [
+            "“estimate / could”说明这些是估算和可能性，不是对每次飞行的保证。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found that biomass fuels and e-fuels are a good alternative fuel. That's because they can provide the same fuel energy density as regular kerosene jet fuel. Their use also requires the least amount of airplane redesign. Hydrogen and electricity are also good options. But these options need large changes in airplane design. We need to do more research and development to make them usable for long flights.",
+          "cn": "我们发现，生物质燃料和电制燃料是不错的替代选择，因为它们能够提供与普通煤油喷气燃料相同的燃料能量密度。使用它们所需的飞机改造也最少。氢能和电力同样是不错的选择，但需要大幅改变飞机设计。我们还需要继续进行研究与开发，才能让它们适用于长途飞行。",
+          "notes": [
+            "“That’s because”解释作者为何认为生物质燃料和 e-fuels 是不错的替代方案。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Some alternative fuels need electricity for their production or use. So, can we still reduce carbon emissions? Yes, if the source of the electricity used to make these fuels is renewable. If the electricity comes from a fossil fuel power plant, the reduction of carbon emissions is much less, or even worse.",
+          "cn": "一些替代燃料在生产或使用时需要电力。那么，我们还能减少碳排放吗？可以，但前提是制造这些燃料所用的电力来自可再生能源。如果电力来自化石燃料发电厂，碳排放的降幅就会小得多，甚至可能更糟。",
+          "notes": [
+            "条件句 if 说明电力来源会改变减排效果。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "You can help reduce the carbon emissions produced by airplanes. Try to take as few airplane trips as possible. Instead, travel closer to home and use public transportation whenever possible. You can also plan a staycation! Take time to enjoy relaxing activities at home or explore interesting sights in your area. And if you do travel by airplane, try to choose companies that are using sustainable aviation fuels.",
+          "cn": "你可以帮助减少飞机产生的碳排放。尽量少坐飞机，改为去较近的地方旅行，并尽可能乘坐公共交通。你也可以安排一次“宅度假”！在家享受轻松的活动，或探索附近有趣的景点。如果你确实要乘飞机，可以尽量选择正在使用可持续航空燃料的航空公司。",
+          "notes": [
+            "Try to 和 can 提出建议；最后一句是有条件的出行建议。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "先提出问题：飞机使用的传统燃料为什么需要替代方案？",
+        "hint": "引言把喷气燃料、化石燃料和碳排放联系起来。"
+      },
+      {
+        "id": "m2",
+        "text": "查阅不同的飞机燃料来源，并排除由化石燃料制成的来源。",
+        "hint": "这是原文 Methods 明确说明的资料范围。"
+      },
+      {
+        "id": "m3",
+        "text": "总结查到的替代燃料信息。",
+        "hint": "作者写的是 review（综述），不是他们亲自试飞各种燃料。"
+      },
+      {
+        "id": "m4",
+        "text": "把发现整理成生物质、氢和电力三类。",
+        "hint": "这是原文 Methods 给出的分类顺序；三类是并列类别，不是先后使用的步骤。"
+      },
+      {
+        "id": "m5",
+        "text": "接着看图 1 比较各来源的进展，再读讨论中的成本、排放和飞机设计取舍。",
+        "hint": "这一步是沿着文章继续读 Results 和 Discussion，不是原文另做的一项实验。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "What percentage of sustainable aviation fuel sources are in the research and development stage?\n图 1 列出的六种燃料来源中，有多少比例处于“研究与开发”阶段？",
+        "options": [
+          "约 25%",
+          "约 33%",
+          "约 50%",
+          "约 67%"
+        ],
+        "answer": 2,
+        "why": "图中列出六种来源，其中垃圾、人和动物排泄物、作物与森林剩余物三类标为 Research & Development。三类占六类的一半。这个比例只针对图中列出的六项。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "图 1 中哪一类生物质来源标为“Commercial use”？",
+        "options": [
+          "作物和森林剩余物",
+          "油和脂肪",
+          "垃圾",
+          "氢"
+        ],
+        "answer": 1,
+        "why": "图 1 把 Oils and fats 标为 Commercial use；图例说明这表示已经被飞机使用。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The authors tested the different fuels in new airplane flights.",
+        "cn": "作者让飞机使用不同燃料进行了新试飞。",
+        "answer": false,
+        "why": "这篇文章综述并总结了已有燃料资料；Methods 没有报告作者开展试飞。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "Hydrogenation of vegetable oils and animal fats is described as the only biofuel alternative currently used commercially by airlines.",
+        "cn": "文中说，把植物油和动物脂肪加氢处理，是目前航空公司使用的唯一一种商业化生物燃料替代方案。",
+        "answer": true,
+        "why": "原文 Hydrogenation 段明确这样描述当前的商业使用状态。",
+        "evidence": "results-10"
+      },
+      {
+        "id": "tf3",
+        "statement": "Hydrogen-powered airplanes can use their hydrogen tanks without changing airplane design.",
+        "cn": "氢动力飞机可以直接使用氢罐，不需要改变飞机设计。",
+        "answer": false,
+        "why": "原文指出飞机需要留出空间承载氢罐，并考虑额外重量，还要设计把氢转化为电力的系统。",
+        "evidence": "results-14"
+      },
+      {
+        "id": "tf4",
+        "statement": "The emissions benefit can be much smaller if the electricity used comes from a fossil-fuel power plant.",
+        "cn": "如果所用电力来自化石燃料发电厂，减排效果可能会小得多。",
+        "answer": true,
+        "why": "Discussion 明确说明电力来源会影响减排：可再生电力有助于减排，化石燃料电厂供电会让降幅小得多，甚至更糟。",
+        "evidence": "discussion-2"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "用自己的话讲讲这篇文章采用了什么研究方法。它是一次飞机实验，还是一次资料综述？作者怎样整理替代燃料？",
+        "en": "Explain the study method in your own words. Was it a new airplane experiment or a review of information, and how did the authors organize the options?",
+        "tip": "说出作者查阅资料、总结发现，再分成三类这几个动作。",
+        "from": "Methods"
+      },
+      {
+        "cn": "比较生物质燃料和氢能飞机：它们各自需要哪些原料或飞机设计变化？",
+        "en": "Compare biomass fuels with hydrogen-powered airplanes. What inputs or aircraft-design changes does each option need?",
+        "tip": "可以从植物或废弃物、氢罐重量、飞机储存空间和供能系统来讲。",
+        "from": "Results · Discussion"
+      },
+      {
+        "cn": "为什么制造替代燃料所用的电力来源，会影响它能否减少碳排放？",
+        "en": "Why can the source of electricity used to make an alternative fuel change its emissions benefit?",
+        "tip": "比较可再生电力与化石燃料电厂供电，再说明文章的条件判断。",
+        "from": "Discussion"
+      }
+    ]
+  }
+}

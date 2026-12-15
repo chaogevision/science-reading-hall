@@ -1,0 +1,641 @@
+{
+  "meta": {
+    "brandCn": "冰川观测手账",
+    "brandEn": "Glacier Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR TEENS · SEPTEMBER 2025",
+    "title": "What are good ways to track melting glaciers?",
+    "titleCn": "怎样追踪[[hl|冰川消融]]？",
+    "subtitleCn": "跟着科学家从冰面测杆看到太空中的卫星，找出冰川少了多少冰，以及不同测量方法能告诉我们什么。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "一条蓝白色冰川沿山谷延伸，融水沿裸露岩床流出，两位观察者在左侧岩石上看向冰川。",
+    "heroSticker": "Glacier Watch · 冰川观测",
+    "heroPeekFigureId": "fig2",
+    "heroPeekLabel": "看原版冰川变化地图",
+    "paperSource": "The GlaMBIE Team (2025), Nature",
+    "source": "Science Journal for Kids and Teens — September 2025",
+    "footerSource": "Michael Zemp, Jacqueline Bannwart, and the GlaMBIE Team · What are good ways to track melting glaciers? · Science Journal for Kids and Teens (2025-09)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "冰川观测小侦探",
+    "certificateCourse": "《怎样追踪冰川消融？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Michael Zemp, Jacqueline Bannwart, and the GlaMBIE Team",
+    "associateEditors": "Miranda Wilson and Rachel Watson",
+    "researchAuthors": "The GlaMBIE Team",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/what-are-good-ways-to-track-melting-glaciers/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2025/09/glaciers_article.pdf",
+    "paperUrl": "https://www.nature.com/articles/s41586-024-08545-z",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "冰川少了多少冰？",
+      "en": "On a warm afternoon, a piece of ice leaves a puddle on your plate. Now picture a [[glacier|glacier]] in a mountain valley. This huge body of ice moves slowly downhill. Some water from melting ice becomes [[runoff|runoff]] and flows into streams. People may depend on that [[freshwater|freshwater]] for drinking and farming. Melting ice can also add water to the ocean, contributing to [[sea-level-rise|sea level rise]]. A map can show [[glacier-coverage|glacier coverage]], or how much of a place is covered by glaciers. But an outline may look almost the same even if the ice has become thinner. What could scientists measure to find out how much ice a glacier has lost?",
+      "cn": "天气暖和的时候，盘子里的冰块一会儿就化成一小摊水。现在想象山谷里有一条冰川，这大片冰会沿山谷缓缓向下移动。一部分融水变成径流，汇进小溪。人们可能要靠这些淡水来喝水、种地。融水也会流进海洋，让海平面升高。地图可以告诉我们，有多大的地方被冰川覆盖。可是冰已经变薄，冰川的轮廓仍可能看起来差不多。科学家可以测量什么，才能知道冰川少了多少冰？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "一根测杆和几颗卫星",
+      "en": "Imagine joining a team that wants to measure ice from the ground and from space. For [[direct-observations|direct observations]], scientists visit a glacier and check the ice height at particular spots. Satellites can help build an [[elevation-model|elevation model]] showing the shape of a whole glacier. Two models made at different times show how the surface changed. With [[altimetry|altimetry]], satellites measure height along a line or narrow strip. [[gravimetry|Gravimetry]] tracks tiny shifts in the distance between two satellites as gravity pulls on them. That helps estimate changes in ice mass. The researchers gathered 233 [[dataset|datasets]], grouped them by region and method, and combined the data to estimate changes in glacier mass from 2000 to 2023.",
+      "cn": "想象你加入一支从地面和太空测量冰川的队伍。科学家走到冰川上，在几个地点测量冰面的高度，这叫直接观测。卫星可以帮助制作显示整条冰川形状的高程模型。对比不同时期的两个模型，就能知道表面怎样变了。用测高法时，卫星沿一条线或狭长的带状区域测高度。重力测量法观察两颗卫星在重力作用下距离的细微变化，借此估算冰川质量的变化。研究人员收集了 233 套数据，按地区和测量方法分组，再把数据合起来，估算从 2000 年到 2023 年的冰川质量变化。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "小百分比也可能是很多冰",
+      "en": "The team found that [[glacier|glaciers]] lost ice in all nineteen regions they studied. Around the world, glaciers lost about five percent of their mass from 2000 to 2023. Some places lost a much larger share of their ice than others. The map shows about thirty-nine percent in Central Europe and about nine percent in Alaska. A percentage describes the share of the starting ice that was lost. A region can lose a smaller share and still lose a large amount of ice. Across the world, ice loss was greater in the second half of the study than in the first. Combining measurements can give scientists a better record for future predictions.",
+      "cn": "研究团队发现，调查涵盖的 19 个地区都出现了冰川质量减少。2000 到 2023 年，全球冰川大约失去了原有质量的 5%。有的地方失去的比例比别处高得多。地图上，中欧大约失去了 39%，阿拉斯加大约失去了 9%。这个百分比说的是失去的冰占原有的冰多少。如果原来的冰很多，哪怕少掉的比例较小，少掉的冰也可能很多。从全球来看，研究时段后半段的冰损失高于前半段。把不同的测量结果结合起来，可以为预测未来提供更好的记录。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "glacier",
+      "word": "glacier",
+      "ipa": "/ˈɡleɪʃər/",
+      "cn": "冰川",
+      "gloss": "a large body of ice on land that moves slowly downhill",
+      "glossCn": "厚厚的积雪经过很长时间压紧、变成冰，形成会缓慢流动的冰体。",
+      "analogy": "像一条由冰组成、移动得特别慢的河。",
+      "scene": "scene1",
+      "x": 18,
+      "y": 14,
+      "ax": 24,
+      "ay": 42,
+      "forms": [
+        "glaciers"
+      ]
+    },
+    {
+      "id": "runoff",
+      "word": "runoff",
+      "ipa": "/ˈrʌnˌɔf/",
+      "cn": "径流",
+      "gloss": "water that flows over the ground into streams or other bodies of water",
+      "glossCn": "这里指冰川融化后沿地面流走、汇入小溪或河流的水。",
+      "analogy": "像雨过后沿着路边往低处流的小水沟。",
+      "scene": "scene1",
+      "x": 18,
+      "y": 87,
+      "ax": 37,
+      "ay": 71,
+      "forms": []
+    },
+    {
+      "id": "freshwater",
+      "word": "freshwater",
+      "ipa": "/ˈfrɛʃˌwɔtər/",
+      "cn": "淡水",
+      "gloss": "water with very little dissolved salt",
+      "glossCn": "河湖里和冰川里都可以有淡水。冰川融水会影响下游的供水。",
+      "analogy": "想象山溪里的水与海里咸咸的水，它们的含盐量差很多。",
+      "scene": "scene1",
+      "x": 55,
+      "y": 54,
+      "ax": 60,
+      "ay": 75,
+      "forms": [
+        "fresh water"
+      ]
+    },
+    {
+      "id": "sea-level-rise",
+      "word": "sea level rise",
+      "ipa": "/ˈsiː ˌlɛvəl raɪz/",
+      "cn": "海平面上升",
+      "gloss": "an increase in the average height of the ocean surface",
+      "glossCn": "指海洋的平均水面升高。陆地上的冰川融化，融水流入海洋，会让海平面升高。",
+      "analogy": "像往一只碗里加水，碗边的水线随之往上移。",
+      "scene": "scene1",
+      "x": 88,
+      "y": 84,
+      "ax": 87,
+      "ay": 57,
+      "forms": [
+        "sea-level rise"
+      ]
+    },
+    {
+      "id": "glacier-coverage",
+      "word": "glacier coverage",
+      "ipa": "/ˈɡleɪʃər ˈkʌvərɪdʒ/",
+      "cn": "冰川覆盖范围",
+      "gloss": "how much of an area is covered by glacier ice",
+      "glossCn": "从上方看，冰川在一片地区占了多大面积。要估算一块冰的质量，还需要知道它的厚度和密度。",
+      "analogy": "像从上方画出地面上的一张白毯，看看毯子铺开占了多大地方。",
+      "scene": "scene1",
+      "x": 57,
+      "y": 12,
+      "ax": 82,
+      "ay": 14,
+      "forms": []
+    },
+    {
+      "id": "direct-observations",
+      "word": "direct observations",
+      "ipa": "/dəˈrɛkt ˌɑbzərˈveɪʃənz/",
+      "cn": "直接观测",
+      "gloss": "measurements made on the glacier itself",
+      "glossCn": "研究人员到冰面上测指定地点的高度变化，也会测积雪有多紧实。",
+      "analogy": "像在门框上贴尺，隔一段时间回到同一处量一次。",
+      "scene": "scene2",
+      "x": 13,
+      "y": 8,
+      "ax": 22,
+      "ay": 44,
+      "forms": [
+        "direct observation"
+      ]
+    },
+    {
+      "id": "elevation-model",
+      "word": "elevation model",
+      "ipa": "/ˌɛləˈveɪʃən ˈmɑdəl/",
+      "cn": "高程模型",
+      "gloss": "a map or model that gives the heights of points across a surface",
+      "glossCn": "数字高程模型把冰川表面不同地点的高度记录下来。对比不同时间的两张模型，可以估算整条冰川表面高度怎样变了。",
+      "analogy": "像给同一块沙堆做两张立体图，叠起来就能看出哪里变矮了。",
+      "scene": "scene2",
+      "x": 47,
+      "y": 50,
+      "ax": 43,
+      "ay": 24,
+      "forms": [
+        "elevation models",
+        "digital elevation model differencing"
+      ]
+    },
+    {
+      "id": "altimetry",
+      "word": "altimetry",
+      "ipa": "/ælˈtɪmətri/",
+      "cn": "测高法",
+      "gloss": "measuring height, here from a satellite along a line or band",
+      "glossCn": "卫星沿一条路线或一条窄带测冰面高度。比较不同时期的观测可了解高度变化。",
+      "analogy": "像拿一条长尺从冰川的一侧扫到另一侧，留下沿线的一串高度。",
+      "scene": "scene2",
+      "x": 89,
+      "y": 51,
+      "ax": 66,
+      "ay": 70,
+      "forms": []
+    },
+    {
+      "id": "gravimetry",
+      "word": "gravimetry",
+      "ipa": "/ɡrəˈvɪmətri/",
+      "cn": "重力测量法",
+      "gloss": "measuring small changes in gravity to estimate changes in mass",
+      "glossCn": "冰川质量改变，附近的重力也会有细微变化。测两颗卫星之间的距离怎样改变，可以帮科学家估算冰川质量的变化。",
+      "analogy": "像观察两辆小车之间的距离怎样变化，用这个线索了解是什么在拉它们。",
+      "scene": "scene2",
+      "x": 65,
+      "y": 10,
+      "ax": 86,
+      "ay": 17,
+      "forms": []
+    },
+    {
+      "id": "dataset",
+      "word": "dataset",
+      "ipa": "/ˈdeɪtəˌsɛt/",
+      "cn": "数据集",
+      "gloss": "a collection of related readings or records",
+      "glossCn": "把同一研究问题有关的多条记录整理成一套。冰川的数据可按地区或测量方法归组。",
+      "analogy": "像把一年里每天测的身高写进同一张表，再用图看出变化。",
+      "scene": "scene2",
+      "x": 71,
+      "y": 90,
+      "ax": 45,
+      "ay": 81,
+      "forms": [
+        "datasets"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "冰川融水去哪儿？",
+      "subtitle": "沿山谷找冰舌、融水溪和淡水湖，再看看海岸木桩上的水位线与右上角的小地图。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "glacier",
+        "runoff",
+        "freshwater",
+        "sea-level-rise",
+        "glacier-coverage"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "四种测量怎样合在一起？",
+      "subtitle": "找测杆、高程模型、卫星和数据记录，看看每种方法能测到哪里。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "direct-observations",
+        "elevation-model",
+        "altimetry",
+        "gravimetry",
+        "dataset"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/glacier-measurement-methods.png",
+      "title": "图 1 · 地面与卫星怎样测冰川",
+      "caption": "Figure 1: Three of the four main ways scientists measure how glaciers change.",
+      "captionCn": "从左到右是直接观测、数字高程模型差分和测高法。红色标记分别表示点、较广的冰川表面和狭长的观测带。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/regional-glacier-loss-map.png",
+      "title": "图 2 · 代表性地区的冰川损失比例",
+      "caption": "Figure 2: The percent of glacier mass lost between 2000 and 2023 for several representative regions.",
+      "captionCn": "地图显示部分地区在 2000 到 2023 年损失的冰川质量占原有质量的比例。圆饼图给出全球估计值 5.4%。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "Have you ever watched an ice cube melt on a hot day? Well, that’s happening to glaciers all over the world. Glaciers have important impacts on water resources, runoff, and sea level rise. Keeping track of how glaciers change is important to predict and plan for these downstream impacts.",
+          "cn": "你看过冰块在热天融化吗？世界各地的冰川也在消融。冰川会影响水资源、径流和海平面上升。持续记录冰川怎样变化，可以帮助我们预测这些后续影响，并提前做好准备。",
+          "notes": [
+            "Keeping track of 的意思是持续记录或追踪。downstream impacts 在这里指冰川变化带来的后续影响。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to create a more recent record of how glaciers have changed from 2000 to 2023. So we compared and combined data about glaciers collected using different methods. We found that glaciers worldwide lost about 5% of their mass in this period. In different regions glaciers lost between 2% and 39% of their mass. We saw slight differences between data collection methods that could add up over time. We expect glacier loss to continue, which will lead to some regions losing their glaciers by 2100. It’s important to use the most accurate and up-to-date information to make predictions about glacier loss in the future.",
+          "cn": "我们想为 2000 到 2023 年的冰川变化整理一份较新的记录，于是比较并合并了用不同方法收集的冰川数据。我们发现，在这段时间内，全球冰川损失了约 5% 的质量。不同地区的损失比例在 2% 到 39% 之间。测量方法之间有些细微差异，时间一长，这些差异可能积累起来。我们预计冰川还会继续消融，到 2100 年，一些地区可能会失去它们的冰川。要预测未来的冰川损失，使用尽可能准确、及时的信息很重要。",
+          "notes": [
+            "could add up 指小差别逐渐累积。up-to-date 是“最新的”。",
+            "到 2100 年的描述是对未来的估计，观测数据到 2023 年为止。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "paras": [
+        {
+          "en": "Only 2.5% of water on Earth is freshwater. And about 69% of that freshwater is stored in glaciers and the two continental ice sheets in Greenland and Antarctica. Climate change is melting glaciers around the world. It can mess up people’s access to freshwater resources for drinking and watering crops. Plus, melting glaciers have been responsible for about 20% of sea level rise in the last 20 years. This can cause flooding.",
+          "cn": "地球上的水只有 2.5% 是淡水。这些淡水约有 69% 储存在冰川以及格陵兰和南极洲的两大冰盖中。气候变化正在使世界各地的冰川消融。这可能影响人们获取饮用和灌溉需要的淡水。近 20 年来，冰川消融还造成了约 20% 的海平面上升。海平面上升可能引发洪涝。",
+          "notes": [
+            "69% 的分母是淡水总量。后面的 20% 指冰川消融对原文所述时段海平面升高的贡献比例。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "It is important to measure changes in glaciers accurately and precisely. That way we can predict and manage the impacts of glaciers melting.",
+          "cn": "准确又精确地测量冰川的变化很重要。这样，我们才能预测冰川消融会造成什么影响，并设法应对。",
+          "notes": [
+            "That way 指前一句说的做法，也就是先把冰川变化量测准。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "There are four main ways scientists measure changes in glaciers (see Figure 1 on p.2).",
+          "cn": "科学家主要用四种方法测量冰川的变化（见第 2 页图 1）。",
+          "notes": [
+            "图 1 画出了其中三种。下面的第 4 项介绍重力测量法。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. Direct observations happen when scientists visit glaciers to measure changes in the height of ice at specific points. They also measure how packed the snow is on glaciers. This can help scientists estimate changes in glacier mass.",
+          "cn": "1. 直接观测是指科学家亲自到冰川上，测量特定地点的冰面高度怎样变化，也测量冰川上的雪压得有多紧实。这能帮助科学家估算冰川质量的变化。",
+          "notes": [
+            "at specific points 指在选定的地点。高度变化和冰雪有多紧实，都是估算冰量时要考虑的线索。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. Scientists can map the elevation of entire glaciers using satellites. Then they can compare multiple measurements from different times to identify how the glacier elevation changed over time. This is called digital elevation model differencing.",
+          "cn": "2. 科学家可以用卫星绘出整条冰川各处的高度。他们把不同时期的多次测量放在一起比较，就能看出冰川的高度怎样变化。这叫数字高程模型差分。",
+          "notes": [
+            "from different times 说明图来自不同时期。“差分”可以理解为用后一次的高度减去前一次的高度。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. Altimetry is similar to digital elevation model differencing. But satellites measure elevation along a line or band.",
+          "cn": "3. 测高法与数字高程模型差分类似，不过卫星会沿一条线或一个带状区域测量高度。",
+          "notes": [
+            "along a line or band 说的是观测覆盖的形状。看看图 1 右侧红色区域的宽度。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "4. Gravimetry uses distance measurements between pairs of satellites to figure out slight changes in gravity. As the mass of a glacier changes, it impacts the gravitational field.",
+          "cn": "4. 重力测量法测出两颗卫星之间的距离，借此推算重力的微小变化。冰川质量改变时，会影响附近的重力场。",
+          "notes": [
+            "As 表示“随着”。原研究还会把冰川变化的信号和其他水源等因素的影响区分开。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "These four methods differ in how often measurements can be made. They also differ in how much of the glacier they can measure. These things make it hard to compare the results from the different methods.",
+          "cn": "这四种方法的测量频率不同，能测到的冰川范围也不同。这些区别让不同方法的结果很难直接比较。",
+          "notes": [
+            "how often 问多久测一次，how much of the glacier 问能测到冰川多大的范围。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to compare the different methods for measuring glaciers. We also wanted to figure out a way to combine data from the different methods. This could help us better compare glaciers and their changes. It would also allow us to look at changes in glaciers at regional and global scales.",
+          "cn": "我们想比较测量冰川的不同方法，也想找出把不同方法的数据合在一起的办法。这可以帮助我们更好地比较冰川及其变化，还能让我们从地区和全球两种尺度观察冰川变化。",
+          "notes": [
+            "figure out a way 是“找到一种办法”。regional 和 global 表示两个不同的研究范围。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig1"
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "paras": [
+        {
+          "en": "We collected 233 quality datasets about changes in glacier mass. The datasets are from all the regions with glaciers around the world. They have data about glacier mass changes between 2000 and 2023. We divided the datasets into groups by region. We also divided them by measurement method. And we combined them into a best estimate.",
+          "cn": "我们收集了 233 套关于冰川质量变化的优质数据，来自全球有冰川的各个地区，记录的是 2000 到 2023 年间的质量变化。我们按地区给数据分组，也按测量方法归组，再把这些数据合在一起，得到综合估计值。",
+          "notes": [
+            "233 数的是数据集。一个数据集可以包含同一个地区或同一种方法的多条记录。",
+            "best estimate 指用目前掌握的数据得到的综合估计。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Then we used the data in three ways:",
+          "cn": "然后，我们用这些数据做了三件事。",
+          "notes": [
+            "in three ways 指下面列出的三种数据用法。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "• We compared changes in glacier mass between measurement methods.",
+          "cn": "• 我们比较不同测量方法得出的冰川质量变化。",
+          "notes": [
+            "between measurement methods 指比较采用不同方法时得到的结果。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• We also compared changes in glacier mass among regions.",
+          "cn": "• 我们还比较了不同地区的冰川质量变化。",
+          "notes": [
+            "among regions 指在多个地区之间比较。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• We estimated global changes in glacier mass.",
+          "cn": "• 我们估算出全球冰川质量的变化。",
+          "notes": [
+            "global 把比较范围扩大到全球。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "paras": [
+        {
+          "en": "We found that the four ways to measure glaciers were similar. But each method gave us slightly different results that could add up over time.",
+          "cn": "我们发现，四种测量冰川的方法得出的结果总体相近。不过每种方法都会给出略有不同的结果，这些差别可能随时间积累。",
+          "notes": [
+            "similar 是“相近”。slightly 表示程度较小，add up 表示逐渐累积。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found that glaciers in all 19 regions lost ice from 2000 to 2023 (Figure 2). We saw that glaciers from individual regions lost between 2% and 39% of their ice. Regions with less glacier coverage lost a larger percentage of their ice. For example, Central Europe and New Zealand lost 39% and 29% of their ice. In contrast, regions with larger glacier coverage, such as Alaska, lost a smaller percentage of their ice.",
+          "cn": "我们发现，从 2000 到 2023 年，研究涉及的 19 个地区都出现了冰川失冰（图 2）。各地区冰川的损失比例在 2% 到 39% 之间。冰川覆盖面积较小的地区，失去的冰占原有冰量的比例更高。例如，中欧约失去 39%，新西兰约失去 29%。阿拉斯加等冰川覆盖面积较大的地区，损失比例较小。",
+          "notes": [
+            "比例要用损失量除以原有冰量。百分比小的地区，实际失去的冰量也可能很大。",
+            "正文把图中的 38.7% 和 29.3% 四舍五入为 39% 和 29%。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Glaciers across the world lost about 5% of their total ice between 2000 and 2023. This represents 18 mm of sea level rise. That is 273 gigatonnes (billion tons) of ice and 0.75 mm of sea level rise each year. That’s three Olympic-sized swimming pools of melt water every second! We also saw that ice loss was 36% greater between 2012 and 2023 than it was between 2000 and 2011.",
+          "cn": "2000 到 2023 年，全球冰川损失了约 5% 的冰，相当于让海平面升高了 18 毫米。平均每年少了 2730 亿吨冰，使海平面升高约 0.75 毫米。想象一下，每秒的融水就能装满大约三个奥运会标准泳池！我们还发现，比起 2000 到 2011 年，2012 到 2023 年的冰损失多了 36%。",
+          "notes": [
+            "一 gigatonne 是十亿公吨，所以 273 gigatonnes 就是 2730 亿公吨。18 毫米是研究时段内这些冰川消融的累计贡献。",
+            "36% 比较的是各有 12 年的前后两段，表示后半段比前半段多损失了多少。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig2"
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "We were not surprised to find that glaciers around the world are melting. Our results agree with earlier global estimates. But we found that the way scientists measure glaciers makes a difference. This is especially true at a regional scale. Scientists need to know the strengths and limits of their measurements. For example, digital elevation model differencing is good at showing long-term trends for glaciers all over the world. It is not great at showing the differences between years. In contrast, direct observations can provide detailed data, but only from individual glaciers.",
+          "cn": "发现世界各地的冰川正在消融，我们并不意外。我们的结果和先前的全球估计一致。不过，科学家怎样测量冰川会影响结果，在地区尺度上尤其明显。科学家需要知道每种测量方法的长处和局限。例如，数字高程模型差分擅长显示全球冰川的长期变化趋势，较难看出某一年和另一年的区别。直接观测能提供细致的数据，范围限于实地观测的个别冰川。",
+          "notes": [
+            "is good at showing 的意思是“擅长显示”。最后用两种方法举例，说明观测范围和细节各有侧重。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We created a more recent and accurate record to compare changes in glaciers. It includes data using all four measurement methods. And includes changes through 2023. Our new record also includes information from around the world.",
+          "cn": "我们整理了一份更新、更准确的记录，用来比较冰川变化。记录合并了四种测量方法的数据，收录了到 2023 年为止的变化，也纳入了世界各地的信息。",
+          "notes": [
+            "through 2023 表示一直收录到 2023 年，包含这一年。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our data could be helpful for improving public reports, for example by the IPCC (Intergovernmental Panel on Climate Change). It will help us make plans to protect freshwater resources. It will also help us combat sea level rise and flooding in the future.",
+          "cn": "我们的数据可以帮助改进公开报告，例如政府间气候变化专门委员会（IPCC）的报告。它能帮助我们规划怎样保护淡水资源，也能帮助我们应对未来的海平面上升和洪涝。",
+          "notes": [
+            "IPCC 汇总和评估气候变化研究。could be helpful 指研究数据有潜在用途。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "Knowing about how climate change impacts glaciers is important. Measuring glaciers is one way to get more information. But how we measure things matters.",
+          "cn": "了解气候变化怎样影响冰川很重要。测量冰川是取得更多信息的一种办法。选用什么方式测量也很重要。",
+          "notes": [
+            "how we measure things 整体作主语，指我们采用的测量方式。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Imagine you are trying to tell a friend how big your new paperback book is. You could say it’s as big as two hands placed side by side and one finger thick or that it’s big enough to cover your teacher’s face. You could say it has 300 pages. You could say it weighs 225 grams (8 oz). You could say it’s 203 by 130 by 16 mm (5.1 x 8 x 0.6 in). Each of these measurement methods could help your friend understand, but they are very different. And if you want to compare book sizes with your friend, you’ll need to both use the same method!",
+          "cn": "想象你要告诉朋友，你的新平装书有多大。你可以说，它有两只手并排那么大、一根手指那么厚，或者它大得能把老师的脸遮住。你可以说它有 300 页，或者重 225 克（约 8 盎司）。你还可以说它是 203 × 130 × 16 毫米（约 5.1 × 8 × 0.6 英寸）。每种说法都能让朋友了解一些情况，提供的信息却很不一样。想和朋友比较两本书有多大，你们俩需要用同一种方法。",
+          "notes": [
+            "长宽厚、页数和重量回答的是不同的问题。比较两本书时，先商量比哪一种量。",
+            "203 毫米约合 8 英寸，130 毫米约合 5.1 英寸。原文括号里的前两项换了顺序。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "It is important to know the strengths and limitations of your measurement methods. That way you can pick the best one for the question you are asking. So, the next time you need to measure something, make sure you think about all your options.",
+          "cn": "了解你所用测量方法的长处和局限很重要。这样，你就能选出最适合回答当前问题的方法。下次要测量什么时，想一想你有哪些选择吧。",
+          "notes": [
+            "the best one for the question 指最适合回答这个问题的方法。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "收集涵盖 2000 到 2023 年的冰川质量变化数据",
+        "hint": "研究团队一共选用 233 套数据。"
+      },
+      {
+        "id": "m2",
+        "text": "按地区把数据分组",
+        "hint": "先看看每套数据是从世界哪个冰川地区来的。"
+      },
+      {
+        "id": "m3",
+        "text": "按测量方法整理各套数据",
+        "hint": "冰面直接观测和三种卫星方法的覆盖范围不同。"
+      },
+      {
+        "id": "m4",
+        "text": "将不同来源的数据合成综合估计",
+        "hint": "对齐要比较的记录，才能形成一份综合结果。"
+      },
+      {
+        "id": "m5",
+        "text": "比较方法和地区之间的变化，估算全球冰川损失",
+        "hint": "最后用整理好的数据回答研究问题。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "图 1 中，哪一格的红色测量区域是一道狭长的带？",
+        "options": [
+          "左边，直接观测",
+          "中间，数字高程模型差分",
+          "右边，测高法",
+          "三格都是一条狭长带"
+        ],
+        "answer": 2,
+        "why": "右格的红色区域沿冰面横过一条窄带。左格是测量点，中格的红线覆盖较广的表面。",
+        "evidence": "introduction-5"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "图 2 标出的地区中，哪一组按顺序给出了冰川质量损失比例最大、最小的地区？",
+        "options": [
+          "新西兰、俄罗斯北极地区",
+          "中欧、加拿大北极地区北部",
+          "阿拉斯加、中亚",
+          "安第斯山脉南部、中欧"
+        ],
+        "answer": 1,
+        "why": "标出的地区里，中欧的 38.7% 最大，加拿大北极地区北部的 3.0% 最小。圆饼图的 5.4% 是全球估计。",
+        "evidence": "results-1"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The four measurement methods always gave exactly the same results.",
+        "cn": "四种测量方法每一次都给出了完全相同的结果。",
+        "answer": false,
+        "why": "四种方法得出的结果总体相近，但细微差别可能随时间累积。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "The researchers gathered 233 datasets about glacier mass change and grouped them by region and by measurement method.",
+        "cn": "研究人员收集了 233 套冰川质量变化数据，按地区和测量方法分组。",
+        "answer": true,
+        "why": "方法段说明了数据的数量和两种分组依据。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf3",
+        "statement": "All nineteen glacier regions included in the study lost ice from 2000 to 2023.",
+        "cn": "从 2000 到 2023 年，研究中的 19 个冰川地区全部出现了失冰。",
+        "answer": true,
+        "why": "结果段报告了 19 个地区失冰，单个地区的损失比例在 2% 到 39% 之间。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf4",
+        "statement": "The year 2023 was the only year in which the study found a loss of glacier ice.",
+        "cn": "研究只在 2023 年发现了冰川失冰。",
+        "answer": false,
+        "why": "两段时期都出现了冰川损失。后半段（2012 至 2023 年）的损失比前半段（2000 至 2011 年）多了 36%。",
+        "evidence": "results-2"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "如果你想知道一条冰川上某个测量点一年里变了多少，和想知道全球冰川几十年的变化，你会分别选什么方法？",
+        "en": "Which methods would you choose to study one spot on a glacier during a year and to study worldwide changes over decades?",
+        "tip": "想想直接观测能提供的细节，以及数字高程模型差分能覆盖的范围。",
+        "from": "Introduction · Discussion · 原文课后题 2"
+      },
+      {
+        "cn": "图 2 中，阿拉斯加失去的冰占原有冰量的比例低于中欧。要比较两个地区实际少了多少冰，你还需要什么信息？",
+        "en": "Alaska lost a smaller share of its ice than Central Europe. What else would you need to compare the actual masses of ice lost?",
+        "tip": "把两个地区各自的起始冰量和损失比例合起来想。",
+        "from": "图 2 · Results"
+      },
+      {
+        "cn": "假如你要给河流下游的居民讲这项研究，你会用什么发现解释为什么要继续追踪冰川？",
+        "en": "How would you explain to someone who lives downstream why scientists should keep tracking glaciers?",
+        "tip": "可以举一个和淡水供应、洪涝或海平面有关的例子，再说明测量有什么用。",
+        "from": "Abstract · Discussion · 原文课后题 1"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "-10%",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

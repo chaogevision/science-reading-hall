@@ -1,0 +1,612 @@
+{
+  "meta": {
+    "brandCn": "鲸鲨育幼场观察手账",
+    "brandEn": "Whale Shark Nursery Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · MAY 2026",
+    "title": "Where do whale sharks have their babies?",
+    "titleCn": "鲸鲨会在哪里[[hl|生宝宝]]？",
+    "subtitleCn": "从全球新生幼鲨记录和海洋环境数据里找线索，看看哪些地方可能成为鲸鲨的育幼场。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "一条有白色斑点的鲸鲨和几条幼鲨在海中游动，两位儿童潜水观察员在近处探索。",
+    "heroSticker": "Whale Shark · 海洋谜案",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "看原文全球记录地图",
+    "paperSource": "Womersley et al. (2025), Ecology and Evolution 15(2), e70930",
+    "source": "Science Journal for Kids — May 2026",
+    "footerSource": "Freya Womersley, Matt Waller, and David Sims · Where do whale sharks have their babies? · Science Journal for Kids and Teens (2026-05)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "鲸鲨科学小侦探",
+    "certificateCourse": "《鲸鲨会在哪里生宝宝？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Freya Womersley, Matt Waller, and David Sims",
+    "associateEditors": "Elitsa Panayotova and Alexandra Appleton",
+    "researchAuthors": "Freya C. Womersley, Matt J. Waller, and David W. Sims",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/where-do-whale-sharks-have-their-babies/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/05/baby-sharks_article.pdf",
+    "paperUrl": "https://doi.org/10.1002/ece3.70930",
+    "licenseUrl": "https://www.sciencejournalforkids.org/content-license.html"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "鲸鲨宝宝藏在哪里？",
+      "en": "Imagine a giant fish longer than a school bus gliding through warm seas. It is a [[whale-shark|whale shark]], but its babies are much harder to spot. A [[newborn|newborn]] whale shark is still small beside its enormous parent. People have recorded only a few [[sighting|sightings]] of these tiny sharks, so scientists do not yet know where they spend their first years. Safe places where young animals grow are called a [[nursery|nursery]]. Finding such a place could matter because whale sharks are [[endangered|endangered]] and face dangers in the ocean. If you were a sea detective, what clues would you look for: a map, warm water, food, or a quiet place to hide? The mystery begins with the baby sightings.",
+      "cn": "想象一条比校车还长的大鱼，正游过温暖的海洋。它是鲸鲨，但人们很难找到它的宝宝。刚出生的鲸鲨在巨大的妈妈身边仍显得很小。人们只记录到少数几次幼鲨目击，因此科学家还不知道它们最初几年在哪里度过。幼年动物出生和成长的安全地点叫作育幼场。找到这样的地方很重要，因为鲸鲨濒临灭绝，在海洋中面临危险。假如你是一名海洋侦探，会寻找哪些线索：地图、温暖的海水、食物，还是安静的藏身处？谜题就从这些幼鲨记录开始。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "研究者怎样搜集线索？",
+      "en": "The researchers did not search the ocean from boats. They gathered reports of young whale sharks seen around the world, then mapped the locations. Next, they compared ocean conditions at those places with conditions at random points. They checked water temperature, food clues, and [[dissolved-oxygen|dissolved oxygen]]. Near the surface, scientists use [[chlorophyll-a|chlorophyll-a]] as a clue to tiny plants in the water. Those plants help feed small animals that larger sea life can eat. The team also studied the [[water-column|water column]], from the surface down into the deep ocean. In some places, a current called [[upwelling|upwelling]] moves nutrients upward. Comparing many clues helped the team ask whether [[oxygen-minimum-zone|oxygen minimum zones]] were connected to newborn shark sightings.",
+      "cn": "研究者没有乘船出海寻找鲸鲨宝宝。他们收集了世界各地幼年鲸鲨的报告，再把地点标在地图上。接着，他们比较这些地点与海洋随机位置的环境条件。他们查看水温、食物线索和溶解氧。靠近海面时，科学家可以用叶绿素 a 作为水中微型植物的线索。这些植物能养活小动物，而小动物又可能被更大的海洋生物吃掉。团队还研究了从海面延伸到深海的水体。某些地方有一种叫上升流的海流，会把营养物质带向上方。把许多线索放在一起比较，能帮助团队判断氧气最小带是否与新生幼鲨的目击记录有关。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "地图和海水一起揭开线索",
+      "en": "Many newborn whale shark sightings were near oxygen minimum zones. These zones have little oxygen deep below the surface, but surface water can hold food and stay warm. [[chlorophyll-a|Chlorophyll-a]] levels gave researchers a clue that tiny plants were present near the surface, while [[upwelling|upwelling]] helps explain how nutrients rise from deeper water. The computer model suggested that other oxygen minimum zones might also be good nurseries. Still, the pattern does not prove mothers always choose those places. Perhaps mothers give birth elsewhere, but low oxygen keeps babies near the surface where people can see them more easily. Researchers need to track pregnant sharks and newborns to find out which explanation fits. A clue can suggest a possibility without solving the whole mystery.",
+      "cn": "许多新生鲸鲨的目击记录都在氧气最小带附近。这些区域的海面以下深处氧气很少，但表层海水可能有食物，温度也比较温暖。叶绿素 a 水平给研究者提供了线索，说明海面附近有微型植物；上升流则帮助解释营养物质怎样从深水上升。计算机模型提示，其他氧气最小带也可能是很好的育幼场。不过，这个规律并不能证明鲸鲨妈妈总会选择这些地方。也许母鲨会在别处生产，只是低氧让幼鲨停留在靠近海面的地方，人们更容易看见它们。研究者需要追踪怀孕的鲸鲨和新生幼鲨，才能弄清哪种解释更符合实际。一条线索可以指出一种可能，却不一定能解开整个谜题。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "whale-shark",
+      "word": "whale shark",
+      "ipa": "/ˈweɪl ˌʃɑrk/",
+      "cn": "鲸鲨",
+      "gloss": "the world’s largest fish, which lives in warm oceans and feeds by filtering small animals from water",
+      "glossCn": "鲸鲨是世界上体型最大的鱼，生活在温暖海域，会把细小动物从水中过滤出来吃。",
+      "analogy": "像一辆带着白点的大校车，在海里缓缓滑行。",
+      "scene": "scene1",
+      "x": 10,
+      "y": 31,
+      "ax": 31,
+      "ay": 45,
+      "forms": [
+        "whale sharks"
+      ]
+    },
+    {
+      "id": "newborn",
+      "word": "newborn",
+      "ipa": "/ˈnuːˌbɔrn/",
+      "cn": "新生的；刚出生的幼崽",
+      "gloss": "recently born; a newborn whale shark is very small beside an adult",
+      "glossCn": "刚出生的。鲸鲨刚出生时，比成年鲸鲨小得多。",
+      "analogy": "像一只刚走出家门的小旅行者，身边的大人显得特别巨大。",
+      "scene": "scene1",
+      "x": 90,
+      "y": 55,
+      "ax": 70,
+      "ay": 55,
+      "forms": [
+        "newborns"
+      ]
+    },
+    {
+      "id": "nursery",
+      "word": "nursery",
+      "ipa": "/ˈnɝsəri/",
+      "cn": "育幼场",
+      "gloss": "a place where young animals are born and grow during their early life",
+      "glossCn": "幼年动物出生和度过生命早期的地方。",
+      "analogy": "像小动物的“成长社区”，能在长大前提供合适的环境。",
+      "scene": "scene1",
+      "x": 40,
+      "y": 86,
+      "ax": 82,
+      "ay": 76,
+      "forms": [
+        "nurseries"
+      ]
+    },
+    {
+      "id": "sighting",
+      "word": "sighting",
+      "ipa": "/ˈsaɪtɪŋ/",
+      "cn": "目击记录",
+      "gloss": "a report that someone saw an animal at a particular place and time",
+      "glossCn": "有人在某个时间、某个地点看见动物并留下的记录。",
+      "analogy": "像在地图上插下一枚图钉，标出“我在这里见过它”。",
+      "scene": "scene1",
+      "x": 55,
+      "y": 11,
+      "ax": 21,
+      "ay": 10,
+      "forms": [
+        "sightings"
+      ]
+    },
+    {
+      "id": "endangered",
+      "word": "endangered",
+      "ipa": "/ɪnˈdeɪndʒərd/",
+      "cn": "濒危的",
+      "gloss": "at risk of disappearing forever if too many dangers continue",
+      "glossCn": "如果威胁持续、数量继续减少，就有灭绝风险。",
+      "analogy": "像需要大家一起守护的珍贵动物，不能让它从海洋中消失。",
+      "scene": "scene1",
+      "x": 59,
+      "y": 74,
+      "ax": 58,
+      "ay": 60,
+      "forms": []
+    },
+    {
+      "id": "chlorophyll-a",
+      "word": "chlorophyll-a",
+      "ipa": "/ˌklɔrəˈfɪl ˈeɪ/",
+      "cn": "叶绿素 a",
+      "gloss": "a green substance in tiny ocean plants; its level can show how much food is in the water",
+      "glossCn": "微型海洋植物中的绿色物质；它的水平可以提示水里的食物有多少。",
+      "analogy": "像植物用来接收阳光的绿色小天线。",
+      "scene": "scene2",
+      "x": 16,
+      "y": 36,
+      "ax": 48,
+      "ay": 15,
+      "forms": [
+        "chlorophyll"
+      ]
+    },
+    {
+      "id": "dissolved-oxygen",
+      "word": "dissolved oxygen",
+      "ipa": "/dɪˈzɑlvd ˈɑksɪdʒən/",
+      "cn": "溶解氧",
+      "gloss": "oxygen mixed into water that sea animals need to breathe",
+      "glossCn": "混在水里的氧气，海洋动物需要它来呼吸。",
+      "analogy": "像看不见的呼吸小气泡，分散在海水里。",
+      "scene": "scene2",
+      "x": 85,
+      "y": 36,
+      "ax": 92,
+      "ay": 15,
+      "forms": []
+    },
+    {
+      "id": "oxygen-minimum-zone",
+      "word": "oxygen minimum zone",
+      "ipa": "/ˈɑksɪdʒən ˈmɪnəməm zoʊn/",
+      "cn": "氧气最小带",
+      "gloss": "a deep part of the ocean with very low oxygen; fewer predators can live there, and food is often available near the surface",
+      "glossCn": "海洋深处氧气很少的区域；较少捕食者能在那里生活，而表层附近常有食物。",
+      "analogy": "像海洋里氧气很少的一层，和上方有食物的水域连在一起。",
+      "scene": "scene2",
+      "x": 18,
+      "y": 66,
+      "ax": 69,
+      "ay": 72,
+      "forms": [
+        "oxygen minimum zones"
+      ]
+    },
+    {
+      "id": "upwelling",
+      "word": "upwelling",
+      "ipa": "/ˌʌpˈwelɪŋ/",
+      "cn": "上升流",
+      "gloss": "the process in which currents bring cold, nutrient-rich water to the surface of the ocean",
+      "glossCn": "海流把寒冷、富含营养物质的海水带到海面附近的过程。",
+      "analogy": "像海水里的电梯，把深处的营养物质送到上层。",
+      "scene": "scene2",
+      "x": 82,
+      "y": 65,
+      "ax": 39,
+      "ay": 58,
+      "forms": []
+    },
+    {
+      "id": "water-column",
+      "word": "water column",
+      "ipa": "/ˈwɔtər ˈkɑləm/",
+      "cn": "水体；水柱",
+      "gloss": "the vertical space between the ocean’s surface and floor",
+      "glossCn": "从海面到海底之间的垂直水域。",
+      "analogy": "像一根从海面直通海底的巨大水柱。",
+      "scene": "scene2",
+      "x": 65,
+      "y": 81,
+      "ax": 65,
+      "ay": 48,
+      "forms": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "鲸鲨宝宝会在哪里长大？",
+      "subtitle": "观察鲸鲨、幼鲨、珊瑚栖息地和记录鲸鲨目击的研究者。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "whale-shark",
+        "newborn",
+        "nursery",
+        "sighting",
+        "endangered"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "深海氧气与表层食物",
+      "subtitle": "从海面到深海，找到叶绿素、溶解氧、上升流和氧气最小带。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "chlorophyll-a",
+        "dissolved-oxygen",
+        "oxygen-minimum-zone",
+        "upwelling",
+        "water-column"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/figure_1.png",
+      "title": "图 1 · 全球有记录的新生鲸鲨地点",
+      "caption": "Figure 1: We marked the places where scientists have recorded newborn whale sharks around the world.",
+      "captionCn": "图 1：我们标出了科学家在世界各地记录到新生鲸鲨的地点。图片截自 Science Journal for Kids 原文 PDF 的 Figure 1，保留原图；CC BY 4.0。",
+      "section": "Methods",
+      "credit": "Science Journal for Kids, “Where do whale sharks have their babies?” (May 2026), CC BY 4.0; original caption retained.",
+      "licenseUrl": "https://www.sciencejournalforkids.org/content-license.html"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "Where do the world’s biggest fish have their babies? This question remains one of the ocean’s greatest mysteries. Adult whale sharks are easy to find. But newborns are not!",
+          "cn": "世界上最大的鱼会在哪里生宝宝？这个问题仍是海洋中最大的谜团之一。成年鲸鲨很容易找到，但新生幼鲨却不容易！",
+          "notes": [
+            "world’s biggest fish 指体型最大的鱼；But 引出成年鲸鲨与新生幼鲨的对比。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We looked back over 50 years of sightings to connect the dots of this puzzle. Our team mapped the locations of 33 baby sharks that were discovered by chance. We also looked at the water temperature, food levels, and oxygen in those areas.",
+          "cn": "我们回顾了 50 多年的目击记录，试着把谜题线索连起来。团队在地图上标出 33 条偶然发现的幼鲨记录地点。我们也查看了这些地区的水温、食物水平和氧气情况。",
+          "notes": [
+            "looked back over 表示回顾过去的记录；研究团队分析的是已有目击资料。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found that baby whale sharks do not appear in random areas of the ocean. In fact, most babies appeared near places called oxygen minimum zones. These areas have very little oxygen (which sharks and other fish need to breathe) deep in the water. They can also lead to more food bunched near the surface. These zones may play an important role in where baby whale sharks are found. Learning more about these hidden nurseries could help protect this endangered ocean giant.",
+          "cn": "我们发现，鲸鲨宝宝似乎不会随机出现在海洋各处。事实上，大多数幼鲨出现在被称为“氧气最小带”的区域附近。这些海域深处的氧气很少（鲨鱼和其他鱼类呼吸都需要氧气），同时可能让更多食物聚集在海面附近。这些区域可能会影响人们在哪里发现鲸鲨宝宝。进一步了解这些隐蔽的育幼场，或许有助于保护这种濒危海洋巨兽。",
+          "notes": [
+            "may 表示“可能”，研究结果提示有关联，但没有证明母鲨一定主动选择这些地方。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "paras": [
+        {
+          "en": "Imagine an animal as long as a school bus. It lives in warm oceans around the world. Yet no one has ever seen one give birth in the wild! That animal is the whale shark. And sadly, it is endangered and needs our protection.",
+          "cn": "想象一种和校车一样长的动物。它生活在世界各地温暖的海洋里，却从未有人在野外亲眼见过它分娩！这种动物就是鲸鲨。可惜，它已濒临灭绝，需要我们的保护。",
+          "notes": [
+            "Yet 把温暖海域中的巨型动物与“没人见过它在野外分娩”形成转折。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Even though they are giants, whale sharks eat tiny animals by filtering them from the water. People often see teenage whale sharks feeding in places like Australia, Mexico, and the Maldives. But we do not know where baby whale sharks grow up. The babies are very small, so they need to stay safe until they grow bigger. These safe, early-life areas are called nurseries. Because of this, we rarely see newborn whale sharks. Since 1970, people have reported only 33 babies worldwide. Although more and more are being sighted, this small number makes research difficult.",
+          "cn": "虽然体型巨大，鲸鲨却会把细小动物从水中过滤出来吃。人们常在澳大利亚、墨西哥和马尔代夫等地看到青少年期的鲸鲨觅食。但我们不知道鲸鲨宝宝在哪里长大。幼鲨很小，需要先待在安全的地方，直到长大一些。这些安全度过生命早期的地方叫作育幼场。因此，我们很少见到刚出生的鲸鲨。自 1970 年以来，全球人们只报告过 33 条幼鲨。虽然目击记录越来越多，这个数量依然很少，让研究变得困难。",
+          "notes": [
+            "Because of this 指向幼鲨需要安全长大的原因；33 指被报告的幼鲨记录，不是全部鲸鲨数量。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to see if there was a pattern in the sightings of baby whale sharks. We also wanted to explore what conditions make for good whale shark nurseries. We set out to find the answers.",
+          "cn": "我们想看看人们发现鲸鲨宝宝的地点有没有规律，也想探索什么样的环境适合鲸鲨育幼场。于是我们开始寻找答案。",
+          "notes": [
+            "wanted to see / wanted to explore 点明研究问题；后文方法和结果都围绕这两个问题展开。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "paras": [
+        {
+          "en": "We did not go out on boats to search for baby whale sharks. They are far too rare for that. Instead, we became data detectives! We collected every known (scientific) report of newborn whale sharks from around the world. We only included whale sharks shorter than 1.5 meters. We marked each sighting on a map (Fig. 1).",
+          "cn": "我们没有乘船出海寻找鲸鲨宝宝，因为它们实在太少见了。相反，我们成了数据侦探！我们收集了世界各地所有已知的（科学）新生鲸鲨记录。只纳入体长短于 1.5 米的鲸鲨，再把每次目击地点标在地图上（图 1）。",
+          "notes": [
+            "Instead 表示研究者改用已有科学记录；短于 1.5 米是这项研究的纳入标准。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Next, we gathered ocean data for those same locations. We focused on:",
+          "cn": "接下来，我们收集了这些相同地点的海洋数据。我们重点看：",
+          "notes": [
+            "those same locations 指前段标出的新生鲸鲨记录地点；冒号提示下面是变量清单。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "• surface chlorophyll-a (plants in the water which are fed on by whale shark food),",
+          "cn": "• 表层叶绿素 a（这是水中植物的指标；鲸鲨食物链中的小动物会吃这些植物），",
+          "notes": [
+            "surface 指海面附近；括号解释叶绿素与鲸鲨食物之间的间接关系。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• dissolved oxygen (oxygen that marine animals like fish need to breathe), and",
+          "cn": "• 溶解氧（鱼等海洋动物呼吸所需的氧气），以及",
+          "notes": [
+            "溶解氧是混在水中的氧气，不是空气里的氧气。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• water temperature and other features.",
+          "cn": "• 水温和其他特征。",
+          "notes": [
+            "这条清单与前两条并列，列出研究团队查看的海洋环境变量。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We also looked at random points across the ocean. We compared these areas to the real whale shark sightings. This helped us see if baby whale sharks prefer certain environments. We then built a computer model to predict where newborn whale sharks might live.",
+          "cn": "我们还查看海洋中的随机地点，并把这些区域与实际鲸鲨目击点作比较。这样能帮助我们判断鲸鲨宝宝是否偏好某些环境。随后，我们建立了一个计算机模型，预测新生鲸鲨可能生活在哪里。",
+          "notes": [
+            "随机地点是比较基准；模型给出预测，不等于直接发现或证明了幼鲨在那里。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig1"
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "paras": [
+        {
+          "en": "When we looked at where people had seen baby whale sharks, we found fairly strong patterns. Most newborn sharks appeared near parts of the ocean with very low oxygen deep below the surface. These places are called oxygen minimum zones. Near the surface, oxygen minimum zones have many tiny plants linked to a process called upwelling. These plants support food chains and provide food for many ocean dwellers. These sightings happened more often than we would expect by chance.",
+          "cn": "查看人们发现鲸鲨宝宝的地点时，我们发现有相当明显的规律。多数新生幼鲨出现在海洋深处氧气很少的区域附近。这些地方叫作氧气最小带。氧气最小带的海面附近有许多细小植物，它们与一个叫“上升流”的过程有关。这些植物支撑着食物链，为许多海洋生物提供食物。这些目击记录出现的频率高于随机情况的预期。",
+          "notes": [
+            "more often than we would expect by chance 表示记录与随机地点相比更集中；它本身不能说明原因。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "These areas had low oxygen deep in the water column.",
+          "cn": "这些区域的水体深层氧气很少。",
+          "notes": [
+            "These areas 指上一段提到的氧气最小带；本句说的是水体深处。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "They also had moderate chlorophyll levels near the surface. This means food was available for the baby whale sharks. Oxygen minimum zones have warm surface water. This matches the temperatures whale sharks usually prefer.",
+          "cn": "它们的表层叶绿素水平也适中。这表示鲸鲨宝宝有食物可吃。氧气最小带的表层海水较温暖。这种温度符合鲸鲨通常偏好的范围。",
+          "notes": [
+            "This means 将叶绿素水平解释为表层有食物；温度描述同样是环境线索。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our model predicted that we might expect to find newborn whale sharks in other oxygen minimum zones. This suggested that these zones may be good nurseries for baby whale sharks. These results also suggest that whale shark nurseries will not be found in random places in the ocean.",
+          "cn": "我们的模型预测，其他氧气最小带也可能有新生鲸鲨。这提示这些区域可能是鲸鲨宝宝的好育幼场。结果也说明，鲸鲨育幼场可能不会随机散布在海洋各处。",
+          "notes": [
+            "predicted、suggested 和 may 都保留不确定性；模型指出可能地点，不代表已经在那里找到幼鲨。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "So, do whale sharks choose low-oxygen areas to have their babies? And if so, why? Our results suggest two possible answers.",
+          "cn": "那么，鲸鲨会选择低氧区域生宝宝吗？如果会，为什么？我们的结果提出了两种可能的解释。",
+          "notes": [
+            "作者在这里提出两个竞争性解释；问句不表示研究已经知道答案。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "First, mothers may choose oxygen minimum zones on purpose. Many large predators need more oxygen to survive. So, low oxygen levels may help keep babies safer if they move into these areas where predators cannot follow. The surface waters here also have more food, shown by chlorophyll levels. This gives baby whale sharks easy access to meals. The water was warmer as well, which may help baby whale sharks stay active and grow.",
+          "cn": "首先，鲸鲨妈妈可能有意选择氧气最小带。许多大型捕食者的生存需要较多氧气。因此，如果幼鲨进入低氧区，捕食者可能跟不进去，幼鲨就会更安全。这里的表层海水也有更多食物，叶绿素水平显示了这一点。鲸鲨宝宝很容易在这里找到食物。水也比较温暖，或许能让鲸鲨宝宝保持活跃并生长。",
+          "notes": [
+            "First 引出第一种假说；may 表示“可能”，这里的安全和生长解释仍需进一步验证。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Alternatively, mothers may give birth in many places. But low oxygen may keep the babies closer to the surface. As a result, we can spot them more easily. If babies in other areas stay deep underwater (where there is plenty of oxygen and more predators), we cannot see them.",
+          "cn": "另一种可能是，鲸鲨妈妈会在许多地方产下幼鲨。不过，低氧可能让宝宝待在离海面更近的地方，所以我们更容易发现它们。如果其他区域的幼鲨待在深水中（那里氧气充足，捕食者也更多），我们就看不到它们。",
+          "notes": [
+            "Alternatively 引出另一种解释：幼鲨更容易被看见，不一定是母鲨只在低氧区生产。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Now we need to track pregnant whale sharks and newborns to find out more! Better tools could show where mothers travel and where babies grow up. Once they become teenagers, they are frequently spotted in the ocean.",
+          "cn": "接下来，我们需要追踪怀孕的鲸鲨和新生幼鲨，了解更多情况！更好的工具能显示鲸鲨妈妈去哪里，也能找出宝宝在哪里长大。鲸鲨进入青少年期后，经常会在海洋中被发现。",
+          "notes": [
+            "Now we need 表示后续研究方向；追踪母鲨和幼鲨能帮助区分前面两种解释。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Whale sharks face many threats. Fishing, ship collisions, and climate change all reduce their numbers. If oxygen minimum zones help baby sharks survive, protecting these areas could help the species recover.",
+          "cn": "鲸鲨面临许多威胁。捕鱼、船只碰撞和气候变化都会让它们的数量减少。如果氧气最小带有助于幼鲨生存，保护这些区域或许能帮助鲸鲨种群恢复。",
+          "notes": [
+            "If 引出有条件的保护建议；前提仍是氧气最小带确实有助幼鲨生存。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "Baby whale sharks remain one of the ocean’s greatest mysteries, but ocean conditions may shape where they are born or survive early life. This knowledge matters. It helps protect whale sharks when and where they are most vulnerable.",
+          "cn": "鲸鲨宝宝仍是海洋中最大的谜团之一，但海洋环境可能影响它们在哪里出生，或在哪里度过生命早期。这些知识很重要。它能帮助人们在鲸鲨最脆弱的时候、在它们最需要保护的地方采取行动。",
+          "notes": [
+            "may shape 保留“可能影响”的语气；保护重点是鲸鲨最脆弱的生命阶段和地点。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "You can help too! Keep the ocean clean by recycling, using reusable bottles, and never littering. Plastic can reach the sea and harm whale sharks. Ask your family to choose seafood caught in safe ways or avoid products shipped long distances. Small choices help keep whale sharks safe and healthy.",
+          "cn": "你也能帮忙！回收物品、使用可重复使用的水瓶、绝不乱丢垃圾，让海洋保持清洁。塑料可能流入大海，伤害鲸鲨。请家人选择以安全方式捕捞的海鲜，或尽量避开运输距离很远的产品。这些小选择能让鲸鲨更安全、更健康。",
+          "notes": [
+            "Keep、using、never 等动词给出行动建议；最后一句说明这些小行动的目的。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "搜集世界各地已有的新生鲸鲨科学记录",
+        "hint": "研究者没有乘船出海搜索，因为鲸鲨宝宝太少见。"
+      },
+      {
+        "id": "m2",
+        "text": "只保留体长短于 1.5 米的记录，并把地点标在地图上",
+        "hint": "图 1 展示的就是这些有记录的地点。"
+      },
+      {
+        "id": "m3",
+        "text": "为相同地点收集叶绿素、溶解氧、水温等环境数据",
+        "hint": "团队记录了表层食物线索和海洋环境条件。"
+      },
+      {
+        "id": "m4",
+        "text": "把真实目击地点与海洋随机地点作比较",
+        "hint": "随机地点帮助研究者判断观察到的分布是否不同于偶然情况。"
+      },
+      {
+        "id": "m5",
+        "text": "建立模型，预测其他可能出现新生鲸鲨的地点",
+        "hint": "模型作出预测；研究者还需要更多追踪和观察来检验。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "图 1 上的橙色标记表示什么？",
+        "options": [
+          "科学家记录到新生鲸鲨的地点",
+          "鲸鲨妈妈已确认分娩的地点",
+          "研究船行驶过的所有路线",
+          "氧气最小带的边界线"
+        ],
+        "answer": 0,
+        "why": "图注说明这些位置是科学家记录到新生鲸鲨的地点。地图没有标出实际分娩行为或氧气最小带边界。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "从图 1 的分布可以读出哪一项？",
+        "options": [
+          "有记录的地点分布在世界多个海域",
+          "每个大洋的每一处都有新生幼鲨",
+          "所有记录都来自同一个海岸",
+          "每个橙点都代表一处已确认的育幼场"
+        ],
+        "answer": 0,
+        "why": "图上的记录点散布在多个海域；它展示目击位置，并不能证明每个地方都是育幼场。",
+        "evidence": "methods-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The researchers searched for newborn whale sharks from boats.",
+        "cn": "研究人员乘船出海寻找新生鲸鲨。",
+        "answer": false,
+        "why": "鲸鲨宝宝太少见，团队改为搜集世界各地已经发表或报告的科学记录。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "The team compared real sighting locations with random points across the ocean.",
+        "cn": "团队把真实目击地点与海洋中的随机地点作了比较。",
+        "answer": true,
+        "why": "随机地点是比较基准，可以帮助判断幼鲨记录是否集中在特定环境。",
+        "evidence": "methods-5"
+      },
+      {
+        "id": "tf3",
+        "statement": "The sightings prove that whale shark mothers always choose oxygen minimum zones to give birth.",
+        "cn": "这些目击记录证明鲸鲨妈妈总会选择氧气最小带生产。",
+        "answer": false,
+        "why": "讨论段提出了另一种解释：幼鲨可能在别处出生，只是低氧让它们停留在表层而更容易被发现。",
+        "evidence": "discussion-2"
+      },
+      {
+        "id": "tf4",
+        "statement": "The model predicted that other oxygen minimum zones might also have newborn whale sharks.",
+        "cn": "模型预测，其他氧气最小带也可能出现新生鲸鲨。",
+        "answer": true,
+        "why": "这是模型给出的可能性预测，研究者还要继续追踪和寻找来验证。",
+        "evidence": "results-3"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "研究团队为什么把真实目击地点和随机海洋地点作比较？",
+        "en": "Why did the researchers compare real sightings with random places in the ocean?",
+        "tip": "想想随机地点怎样帮助判断鲸鲨宝宝是否更常出现在某些环境。",
+        "from": "Methods"
+      },
+      {
+        "cn": "为什么“幼鲨在氧气最小带附近被发现”还不能证明鲸鲨妈妈一定在那里生产？",
+        "en": "Why does finding babies near oxygen minimum zones not prove that mothers choose those places to give birth?",
+        "tip": "说出讨论段提出的两种解释，并指出还需要什么追踪证据。",
+        "from": "Discussion"
+      },
+      {
+        "cn": "氧气最小带可能怎样同时提供安全和食物线索？",
+        "en": "How might oxygen minimum zones offer both a safety clue and a food clue for baby whale sharks?",
+        "tip": "分别想一想深水处的氧气和捕食者、表层附近的叶绿素与食物。记得这些仍是可能的解释。",
+        "from": "Results · Discussion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

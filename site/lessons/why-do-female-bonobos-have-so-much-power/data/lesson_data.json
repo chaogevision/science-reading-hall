@@ -1,0 +1,806 @@
+{
+  "meta": {
+    "brandCn": "倭黑猩猩协作侦探手账",
+    "brandEn": "Bonobo Cooperation Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · NOVEMBER 2026",
+    "title": "Why do female bonobos have so much power?",
+    "titleCn": "雌性倭黑猩猩为什么<br>[[hl|拥有更高的社会地位]]？",
+    "subtitleCn": "走进刚果民主共和国的雨林，看看研究者怎样用 30 年观察比较三种解释，发现倭黑猩猩的社会支持与结盟很重要。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "水彩绘本中，三只倭黑猩猩在雨林里互相依靠，两位孩子观察者从远处观看。",
+    "heroSticker": "Bonobo · 雨林社会档案",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "查看原文图 1",
+    "paperSource": "Martin Surbeck, Leveda Cheng, Melodie Kreyer, Gerrit Gort, Roger Mundry, Gottfried Hohmann, and Barbara Fruth (2025), Drivers of female power in bonobos, Communications Biology 8, 550. https://doi.org/10.1038/s42003-025-07900-8",
+    "source": "Science Journal for Kids and Teens — November 2026",
+    "footerSource": "Martin Surbeck, Leveda Cheng, Melodie Kreyer, Gerrit Gort, Roger Mundry, Gottfried Hohmann, Barbara Fruth · Why do female bonobos have so much power? · Science Journal for Kids and Teens (2026-11)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "倭黑猩猩科学小侦探",
+    "certificateCourse": "《雌性倭黑猩猩为什么拥有更高的社会地位？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Martin Surbeck, Leveda Cheng, Melodie Kreyer, Gerrit Gort, Roger Mundry, Gottfried Hohmann, Barbara Fruth",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/why-do-female-bonobos-have-so-much-power/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/11/bonobo-power_article.pdf",
+    "researchUrl": "https://www.nature.com/articles/s42003-025-07900-8",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "contentLicenseUrl": "https://www.sciencejournalforkids.org/content-license.html"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "倭黑猩猩群体里谁更有影响力",
+      "en": "Imagine walking through a rain forest in the Democratic Republic of the Congo. A [[community|community]] of [[bonobo|bonobos]] moves through the trees. Some animals are bigger and stronger, so you might guess they always win. But in these groups, females often have high [[social-status|social status]] and can influence decisions. Researchers wanted to understand this puzzle. They asked how [[power|power]] works when one animal has size on its side and others may have friends beside them. They also watched who backed down during a conflict. Could an animal’s place, or [[rank|rank]], depend on how the group responds? The scientists compared three possible explanations. One idea was that females gain influence when they join a [[coalition|coalition]] and support each other. What clues would help you decide which idea fits?",
+      "cn": "想象你走进刚果民主共和国的雨林，一群倭黑猩猩在树间活动。有些个体体型更大、力量更强，你也许会猜它们总能获胜。可是，在倭黑猩猩群体里，雌性常有较高的社会地位，也能影响群体决定。研究者想弄清这个现象。他们提出的问题是：当一个个体体型占优、其他个体身边有同伴时，群体中的权力会怎样变化？研究者也观察冲突中谁先退让。个体在群体中的等级，会不会受到群体回应的影响？科学家比较了三种可能的解释。其中一种认为，雌性结成联盟、彼此支持，就能增加影响力。你会寻找哪些线索，来判断哪种解释更符合观察？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "研究者怎样收集线索",
+      "en": "Bonobos are difficult to see in thick forest, so trained observers followed groups carefully and tried not to disturb them. The study brought together records from six wild communities in three research areas in the Congo. The records covered 30 years. The team counted male-female conflicts, including chasing, hitting, threatening, and pushing. For each event, they noted which animal backed down or moved away. They also recorded fertility signals and counted how often several females acted together against the same [[target|target]]. These were measured [[observation|observations]], not guesses about feelings. Then the scientists compared the patterns with three [[hypothesis|hypotheses]]. If you were an observer, what would you write down so another researcher could check your work?",
+      "cn": "倭黑猩猩生活在茂密的森林里，不容易看清，因此受过训练的观察者会仔细跟随群体，同时尽量不打扰它们。这项研究汇集了刚果民主共和国三个研究区域、六个野生倭黑猩猩群体的记录，时间跨度达 30 年。研究团队统计雌雄之间的冲突，包括追逐、击打、威胁和推搡。每次冲突中，他们都记下哪只倭黑猩猩退让或离开。他们还记录雌性的生育信号，并统计有几次多只雌性一起针对同一个对象。这些是观察到并记录的数据，不是对动物感受的猜测。随后，科学家把这些模式与三种假设进行比较。如果你是观察者，会记下什么，才能让另一位研究者检查你的记录？"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "哪种解释最符合证据",
+      "en": "The records showed that females won 61% of conflicts with males on average and outranked about 70% of males in their communities. But the pattern changed across places and years. More males in a community did not mean females had more power, and several females showing fertility signals at once did not explain the pattern. The strongest [[evidence|evidence]] favored coalitions: females had more power where they teamed up more often. In 85% of those coalitions, they [[target|targeted]] males. The chart’s dashed line shows an overall upward pattern, not a promise that every conflict ends the same way. The study supports the coalition idea, while leaving new questions about how females decide to help.",
+      "cn": "记录显示，雌性平均赢得了 61% 的雌雄冲突，并且在群体中排在大约 70% 的雄性之前。不过，这种模式会随地点和年份而变化。一个群体里雄性更多，并不代表雌性的权力更大；也没有证据表明，多只雌性同时出现生育信号能解释这种模式。结盟是最符合证据的解释：雌性更常一起行动的群体里，雌性拥有更大的影响力。在这些联盟中，85% 的目标是雄性。图里的虚线显示整体向上的趋势，却不代表每一次冲突都会以相同方式结束。这项研究支持结盟假设，同时留下新问题：雌性如何决定何时加入同伴？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "bonobo",
+      "word": "bonobo",
+      "ipa": "/bəˈnoʊboʊ/",
+      "cn": "倭黑猩猩",
+      "gloss": "a great ape that lives in forests in the Democratic Republic of the Congo",
+      "glossCn": "生活在刚果民主共和国森林中的一种大型类人猿，与黑猩猩和人类亲缘关系很近。",
+      "analogy": "像在雨林里生活、拥有自己群体生活方式的一种大型类人猿。",
+      "scene": "scene1",
+      "x": 12,
+      "y": 12,
+      "ax": 15,
+      "ay": 29,
+      "forms": [
+        "bonobos"
+      ]
+    },
+    {
+      "id": "coalition",
+      "word": "coalition",
+      "ipa": "/ˌkoʊəˈlɪʃən/",
+      "cn": "联盟；结盟",
+      "gloss": "a group of two or more individuals that work together during a conflict",
+      "glossCn": "两个或更多个体在冲突中一起行动。本文中，多只雌性倭黑猩猩会共同对付一个雄性。",
+      "analogy": "像几个人并肩站在一起，互相帮忙解决同一个难题。",
+      "scene": "scene1",
+      "x": 50,
+      "y": 12,
+      "ax": 35,
+      "ay": 45,
+      "forms": [
+        "coalitions"
+      ]
+    },
+    {
+      "id": "community",
+      "word": "community",
+      "ipa": "/kəˈmjuːnəti/",
+      "cn": "群体；群落",
+      "gloss": "a group of animals that live together in one area",
+      "glossCn": "一起生活在同一片区域中的一群动物。本文的数据来自六个野生倭黑猩猩群体。",
+      "analogy": "像生活在同一片雨林、会彼此遇见的一群动物。",
+      "scene": "scene1",
+      "x": 88,
+      "y": 89,
+      "ax": 55,
+      "ay": 46,
+      "forms": [
+        "communities"
+      ]
+    },
+    {
+      "id": "rank",
+      "word": "rank",
+      "ipa": "/ræŋk/",
+      "cn": "等级；位次",
+      "gloss": "an animal’s position in a structured social group",
+      "glossCn": "动物在有一定社会结构的群体中所处的位置；可以把它想成从影响力较大到较小的一种排序。",
+      "analogy": "像一份队伍名单，列出群体成员各自所处的位置。",
+      "scene": "scene1",
+      "x": 20,
+      "y": 89,
+      "ax": 81,
+      "ay": 21,
+      "forms": [
+        "ranks"
+      ]
+    },
+    {
+      "id": "social-status",
+      "word": "social status",
+      "ipa": "/ˈsoʊʃəl ˈsteɪtəs/",
+      "cn": "社会地位",
+      "gloss": "an animal’s level of importance or power in a group",
+      "glossCn": "动物在群体中的重要程度或影响力；社会地位较高的个体常能影响冲突和群体行为。",
+      "analogy": "像在一群同伴中，大家会留意并回应某个成员的想法。",
+      "scene": "scene1",
+      "x": 50,
+      "y": 89,
+      "ax": 81,
+      "ay": 55,
+      "forms": []
+    },
+    {
+      "id": "hypothesis",
+      "word": "hypothesis",
+      "ipa": "/haɪˈpɑːθəsɪs/",
+      "cn": "假设",
+      "gloss": "a scientific idea that researchers can test with evidence",
+      "glossCn": "研究者提出、可以用证据检验的科学想法。本文比较了三种关于雌性权力来源的解释。",
+      "analogy": "像先提出一个可能的答案，再去找线索检查它对不对。",
+      "scene": "scene2",
+      "x": 12,
+      "y": 89,
+      "ax": 18,
+      "ay": 54,
+      "forms": [
+        "hypotheses"
+      ]
+    },
+    {
+      "id": "observation",
+      "word": "observation",
+      "ipa": "/ˌɑːbzərˈveɪʃən/",
+      "cn": "观察；观察记录",
+      "gloss": "carefully watching and recording what happens",
+      "glossCn": "仔细留意发生了什么，并把看到的情况记录下来。研究团队的数据覆盖了 30 年。",
+      "analogy": "像耐心看一段录像，再把真正看见的动作记下来。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 12,
+      "ax": 17,
+      "ay": 26,
+      "forms": [
+        "observations"
+      ]
+    },
+    {
+      "id": "evidence",
+      "word": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "cn": "证据",
+      "gloss": "information that helps researchers decide whether an idea fits",
+      "glossCn": "帮助研究者判断某种解释是否符合事实的信息。本文中的记录和图表都是讨论假设时用到的证据。",
+      "analogy": "像拼图里已经找到、能帮助你判断整幅图样子的线索。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 89,
+      "ax": 35,
+      "ay": 71,
+      "forms": []
+    },
+    {
+      "id": "target",
+      "word": "target",
+      "ipa": "/ˈtɑːrɡɪt/",
+      "cn": "目标；针对对象",
+      "gloss": "the individual that an action is directed toward",
+      "glossCn": "某个行动所指向的对象。文中雌性联盟在大多数情况下针对雄性。",
+      "analogy": "像一群人一起解决问题时，大家正在关注的那个问题或对象。",
+      "scene": "scene2",
+      "x": 88,
+      "y": 12,
+      "ax": 80,
+      "ay": 40,
+      "forms": [
+        "targets",
+        "targeted"
+      ]
+    },
+    {
+      "id": "power",
+      "word": "power",
+      "ipa": "/ˈpaʊər/",
+      "cn": "权力；影响力",
+      "gloss": "how much control or influence an individual has over others in a group",
+      "glossCn": "个体在群体中对其他成员有多大的控制力或影响力。这里说的是倭黑猩猩群体里的社会影响力。",
+      "analogy": "像你的意见能影响接下来大家一起做什么。",
+      "scene": "scene2",
+      "x": 88,
+      "y": 89,
+      "ax": 54,
+      "ay": 34,
+      "forms": [
+        "powerful"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "雨林中的倭黑猩猩群体",
+      "subtitle": "观察同伴怎样结盟、回应冲突",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "bonobo",
+        "coalition",
+        "community",
+        "rank",
+        "social-status"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "研究者观察倭黑猩猩",
+      "subtitle": "看看观察者如何记录线索并检验想法",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "hypothesis",
+        "observation",
+        "evidence",
+        "target",
+        "power"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/fig1.png",
+      "title": "Figure 1 · female coalition frequency and power",
+      "caption": "Figure 1: The relationship between female coalition frequency and female power over males. We measured female power as the percentage of conflicts in which males backed down to females. The dashed line shows the overall pattern in the data.",
+      "captionCn": "图 1：雌性结盟频率与雌性对雄性的权力之间的关系。我们把雌性权力测为雄性向雌性退让的冲突所占百分比。虚线显示数据中的整体趋势。图源与署名：Science Journal for Kids and Teens《Why do female bonobos have so much power?》原文 PDF Figure 1（裁自原 PDF，图表数据未改动；原文未为该图单列作者）。许可：CC BY 4.0。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "In many animal groups, power often belongs to the biggest and strongest individuals. Bonobos are different. Male bonobos are usually larger than females. But females often have higher social status. We wanted to know why.",
+          "cn": "在许多动物群体里，权力往往属于体型最大、力量最强的个体。倭黑猩猩却不太一样。雄性倭黑猩猩通常比雌性大，但雌性往往有更高的社会地位。我们想知道这是为什么。",
+          "notes": [
+            "But 引出与前面一般情况相反的发现。",
+            "We wanted to know why 为研究问题作铺垫。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We studied six wild bonobo communities in the Democratic Republic of the Congo. We used 30 years of observations.",
+          "cn": "我们研究了刚果民主共和国六个野生倭黑猩猩群体，使用了 30 年的观察记录。",
+          "notes": [
+            "six communities 和 30 years 交代了样本范围和观察时间。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We looked at conflicts between males and females. We also looked at female coalitions, when two or more females worked together to attack another individual.",
+          "cn": "我们观察了雄性和雌性之间的冲突，也观察雌性联盟：两只或更多雌性一起行动、攻击另一个个体。",
+          "notes": [
+            "when 引出 female coalitions 的解释。",
+            "looked at 表示研究者观察、分析了这些现象。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We tested three hypotheses. We found the strongest support for the idea that females had more power when they formed coalitions. Most female coalitions targeted males.",
+          "cn": "我们检验了三种假设。最有力的支持证据指向这样一种解释：雌性结成联盟时会拥有更多权力。大多数雌性联盟都针对雄性。",
+          "notes": [
+            "strongest support 表示证据最支持哪种解释。",
+            "that 从句说明 idea 的具体内容。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our study shows that power does not only come from size or strength. In bonobo society, social support matters, too.",
+          "cn": "我们的研究表明，权力并不只来自体型或力量。在倭黑猩猩社会里，社会支持也很重要。",
+          "notes": [
+            "not only ... too 强调权力来源不止一种。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Who has power in an animal group? You might think the biggest and strongest individuals are the most powerful. In many mammals, including many monkeys and some apes, animals live in social groups with ranks. Larger or stronger individuals often have a high rank. As male monkeys are often larger than females, they win most conflicts against them. But bonobos do not always follow this pattern.",
+          "cn": "动物群体里谁拥有权力？你可能会认为，体型最大、力量最强的个体最有权力。在许多哺乳动物中，包括不少猴类和一些类人猿，动物生活在有等级的群体中。体型更大或更强壮的个体往往等级更高。由于雄性猴子通常比雌性大，它们在多数冲突中会战胜雌性。但倭黑猩猩并不总是遵循这种模式。",
+          "notes": [
+            "including many monkeys and some apes 是补充说明哪些哺乳动物有等级群体。",
+            "But 标出倭黑猩猩与常见模式的对照。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Bonobos are great apes who are among humans’ closest living relatives.",
+          "cn": "倭黑猩猩是大型类人猿，也是与人类亲缘关系最近的现生动物之一。",
+          "notes": [
+            "who 引导定语从句，补充说明 great apes。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Did you know that bonobos and chimpanzees are equally closely related to humans? Scientists believe that our common ancestor lived between 7 and 13 million years ago!",
+          "cn": "你知道吗，倭黑猩猩和黑猩猩与人类的亲缘关系一样近？科学家认为，我们共同的祖先生活在 700 万至 1,300 万年前！",
+          "notes": [
+            "equally ... related 表示亲缘关系程度相同。",
+            "between 7 and 13 million years ago 是估计的时间范围。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Bonobos live in groups of several males and females in rainforests in the Democratic Republic of the Congo. Male bonobos are usually bigger than females. Still, females often have high social status. They can win conflicts with males and guide group decisions. We wanted to know why this happens. We tested three hypotheses.",
+          "cn": "倭黑猩猩生活在刚果民主共和国的雨林里，群体由几只雄性和雌性组成。雄性通常比雌性大。尽管如此，雌性往往有较高的社会地位。它们能在冲突中战胜雄性，也能引导群体决定。我们想知道这种情况为什么会发生，于是检验了三种假设。",
+          "notes": [
+            "Still 表示“尽管如此”，承接体型差异和地位差异。",
+            "why this happens 指雌性常有高社会地位这一现象。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. Self-organization. A bonobo’s rank can change when they win or lose conflicts. So, when an individual male loses, they drop in rank. If a group has more males, they may fight each other more often. Then the females would rank above more males. This hypothesis would be supported if females had more power in groups with a large number of males.",
+          "cn": "1. 自我组织。倭黑猩猩赢得或输掉冲突时，等级可能发生变化。因此，一只雄性输了冲突后，等级就会下降。如果一个群体中的雄性更多，它们彼此打斗的次数可能也更多。这样，雌性就会排在更多雄性之前。如果雌性在雄性很多的群体里更有权力，这种假设就会得到支持。",
+          "notes": [
+            "when 引出等级变化发生的条件。",
+            "would be supported if 描述这项假设预期看到的证据。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. Reproductive control. Males may have less power if they cannot easily control mating. Evidence of several females showing fertility signals at the same time would support this hypothesis.",
+          "cn": "2. 生殖控制。如果雄性无法轻易控制交配，它们的权力可能会较小。如果有几只雌性同时表现出生育信号，就会支持这一假设。",
+          "notes": [
+            "if 引出研究者提出的条件。",
+            "would support 表示预期中的证据，而非已证实的结果。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. Coalition. A coalition happens when two or more individuals work together. Female bonobos may gain power when they support each other during conflicts against males. If this hypothesis were correct, we would expect to see more powerful females in groups with more female coalitions.",
+          "cn": "3. 联盟。当两个或更多个体一起行动时，就形成了联盟。雌性倭黑猩猩在与雄性发生冲突时互相支持，可能因此获得更多权力。如果这个假设正确，我们预计在雌性联盟较多的群体里会看到更有权力的雌性。",
+          "notes": [
+            "when 引出 coalition 的定义。",
+            "If this hypothesis were correct 是对假设作条件推演。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Wild bonobos live in dense forests, where thick leaves can make them hard to see. Our team and trained observers followed bonobo groups carefully. We tried not to disturb them while we recorded their behavior. We used data from six wild bonobo communities. The bonobos lived in three research areas in the Democratic Republic of the Congo. Together, the data covered 30 years!",
+          "cn": "野生倭黑猩猩生活在茂密的森林里，厚厚的树叶会让它们很难被看见。我们的团队和受过训练的观察者仔细跟随倭黑猩猩群体，记录行为时尽量不打扰它们。我们使用了刚果民主共和国三个研究区域中六个野生群体的数据。这些数据合起来覆盖了 30 年！",
+          "notes": [
+            "where 补充说明密林的环境。",
+            "while 表示观察记录与尽量不打扰它们同时进行。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We recorded data on conflicts between males and females. This included behaviors like chasing, hitting, threatening, and pushing. For each conflict, we asked: who won? A bonobo won when the other bonobo backed down, moved away, or showed submissive behavior.",
+          "cn": "我们记录了雌雄之间冲突的数据，包括追逐、击打、威胁和推搡等行为。对每次冲突，我们都会问：谁赢了？当另一只倭黑猩猩退让、走开或表现出顺从行为时，就把这只倭黑猩猩记为赢家。",
+          "notes": [
+            "For each conflict 引出研究者对每一次冲突都采用的记录方式。",
+            "backed down、moved away、showed submissive behavior 是判定冲突结果的线索。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We also recorded when females showed fertility signals.",
+          "cn": "我们还记录了雌性何时表现出生育信号。",
+          "notes": [
+            "when females showed ... 表示记录生育信号出现的时间。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Lastly, we looked for evidence of female coalitions. For example, several females might chase or threaten the same male. We counted how often these coalitions happened. We also recorded who the females targeted.",
+          "cn": "最后，我们寻找雌性结盟的证据。例如，几只雌性可能会追逐或威胁同一只雄性。我们统计这些联盟出现的频率，也记录雌性针对的是谁。",
+          "notes": [
+            "For example 后面给出 coalition 的一种可观察情形。",
+            "who the females targeted 是记录的另一个变量。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Then we compared the data with our three hypotheses.",
+          "cn": "然后，我们把这些数据与三种假设进行比较。",
+          "notes": [
+            "Then 表示方法流程的下一步。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We confirmed that female bonobos often had high social status. On average, females won 61% of conflicts with males. Females also outranked about 70% of males in their communities. But female power changed between groups. It also varied from year to year. Which of our three hypotheses was the best explanation for the data?",
+          "cn": "我们确认，雌性倭黑猩猩往往拥有较高的社会地位。平均来说，雌性赢得了 61% 的雌雄冲突。雌性的等级也高于群体中大约 70% 的雄性。不过，雌性的权力在不同群体间有所变化，也会随年份变化。三种假设中，哪一种最能解释数据？",
+          "notes": [
+            "On average 提醒读者 61% 是平均比例。",
+            "But 引出不同群体、不同年份之间的变化。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. Our data did not support the self-organization hypothesis. Females did not have more power in communities with more males. So, male-male competition did not explain female power.",
+          "cn": "1. 数据不支持自我组织假设。雄性较多的群体里，雌性并没有更大的权力。因此，雄性之间的竞争不能解释雌性的权力。",
+          "notes": [
+            "did not support 明确说明研究结果不支持这个假设。",
+            "So 引出研究者据此作出的解释。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. We also did not find support for the reproductive control hypothesis. Female power did not increase when several females showed fertility signals at once.",
+          "cn": "2. 我们也没有找到支持生殖控制假设的证据。几只雌性同时表现出生育信号时，雌性的权力并不会增加。",
+          "notes": [
+            "did not find support 说明没有找到预期证据。",
+            "when 引出同时出现生育信号的情形。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. The coalition hypothesis fits our data best. Females had more power when they formed coalitions more often (Figure 1). In 85% of female coalitions, females targeted males. They supported each other to win the conflicts.",
+          "cn": "3. 联盟假设最符合我们的数据。雌性结盟越频繁，权力越大（图 1）。在 85% 的雌性联盟中，雌性针对的是雄性。它们互相支持，赢得了冲突。",
+          "notes": [
+            "fits our data best 比较三种解释与数据的符合程度。",
+            "85% 指联盟的目标为雄性的比例，不是雌性获胜率。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "What happened when female bonobos formed coalitions more often?",
+          "cn": "雌性倭黑猩猩更频繁地结成联盟时，发生了什么？",
+          "notes": [
+            "结合图 1 的横轴、纵轴和虚线，概括整体关系。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "The strongest explanation for our results is that female bonobos use coalitions to gain power. This matters because males are usually larger than females. If size alone decided power, males would almost always rank higher. But bonobo society does not work that way. Female bonobos can change conflicts when they support each other. Several females may chase, threaten, or attack the same male. This teamwork can help females win even against larger males.",
+          "cn": "最能解释这些结果的原因是，雌性倭黑猩猩通过结盟获得权力。这一点很重要，因为雄性通常比雌性大。如果体型单独决定权力，雄性几乎总会排名更高。但倭黑猩猩社会并非如此。雌性互相支持时，能改变冲突的结果。几只雌性可能会一起追逐、威胁或攻击同一只雄性。即使面对体型更大的雄性，这种团队合作也能帮助雌性获胜。",
+          "notes": [
+            "If size alone decided power 是假设推演，下一句用 But 转折。",
+            "when they support each other 表明团队支持是改变冲突的条件。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "This finding shows that power does not always belong to the biggest animal. Social support can shape animal societies, too. It also raises new questions. Many female bonobos in one community did not grow up together. So, why do they help each other? Future studies could explore how females decide when to join a coalition.",
+          "cn": "这一发现说明，权力不总属于体型最大的动物。社会支持也会塑造动物群体。它还带来了新的问题：同一群体里的许多雌性倭黑猩猩并不是一起长大的，那它们为什么会互相帮助？未来的研究可以继续探讨，雌性如何决定何时加入联盟。",
+          "notes": [
+            "does not always 是“并非总是”，不要理解为“从不”。",
+            "could explore 表示未来研究可能进一步探讨的问题。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Female bonobos show that strength does not always decide who has power. Their story also shows why social relationships matter. When female bonobos support each other, they can change what happens in their group. You can think about this in your own life, too. One person may feel small when facing a problem alone. A group can make that person feel safer and stronger. You can help by listening, including others, and standing up for classmates who need support. Small acts of teamwork can change a group, whether in a forest or your classroom!",
+          "cn": "雌性倭黑猩猩说明，力量并不总能决定谁拥有权力。它们的故事也告诉我们，社会关系很重要。雌性互相支持时，就能改变群体里的事情。你也可以把这个发现联系到自己的生活中。一个人独自面对问题时，可能会觉得自己很弱小；一群人可以让他感到更安全、更有力量。你可以通过倾听、接纳他人、支持需要帮助的同学来帮忙。无论在森林里还是教室中，小小的团队行动都可能改变一个群体！",
+          "notes": [
+            "When 引出相互支持后可能发生的变化。",
+            "whether ... or ... 表示森林和教室两种场景都适用。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "name": "Glossary of Key Terms",
+      "nameCn": "关键词表",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Bonobo - a great ape that lives in forests in the Democratic Republic of the Congo. Bonobos are closely related to chimpanzees and humans.",
+          "cn": "倭黑猩猩——生活在刚果民主共和国森林中的一种大型类人猿，与黑猩猩和人类亲缘关系很近。",
+          "notes": [
+            "closely related 表示亲缘关系很近。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Coalition - a group of two or more individuals that work together during a conflict. In this study, female coalitions often involved several females acting against a male.",
+          "cn": "联盟——两个或更多个体在冲突中一起行动的群体。在本研究中，雌性联盟通常是几只雌性一起对付一只雄性。",
+          "notes": [
+            "two or more 指至少两个。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Conflict - a disagreement or fight between animals. In bonobos, conflicts can include chasing, hitting, threatening, pushing, or forcing another individual to move away.",
+          "cn": "冲突——动物之间的争执或打斗。倭黑猩猩的冲突可以包括追逐、击打、威胁、推搡，或迫使另一只个体离开。",
+          "notes": [
+            "can include 表示列举可能出现的行为。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Fertility signals - signs in the body that show when a female may be able to reproduce.",
+          "cn": "生育信号——身体上的迹象，可以显示雌性何时可能具备繁殖能力。",
+          "notes": [
+            "may be able to 表示可能具备某种能力。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Hypothesis (plural: hypotheses) - a scientific idea that researchers can test with evidence. In this study, we tested three hypotheses about female power in bonobos.",
+          "cn": "假设（复数：hypotheses）——研究者可以用证据检验的科学想法。本研究检验了三种关于倭黑猩猩雌性权力的假设。",
+          "notes": [
+            "括号中标出 hypothesis 的复数形式 hypotheses。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Power - in primates, this means how much control or influence an individual has over others in the group.",
+          "cn": "权力——在灵长类动物中，指一个个体对群体中其他成员有多少控制力或影响力。",
+          "notes": [
+            "how much 修饰 control or influence 的程度。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Rank - an animal’s position in a structured social group. You can think about it like a list in order from the animal with the most social power to the animal with the least social power in the group.",
+          "cn": "等级——动物在有一定社会结构的群体里所处的位置。可以把它想成一份排序名单，从社会影响力最大的动物排到最小的动物。",
+          "notes": [
+            "from ... to ... 表示排序的起点和终点。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Social status - an animal’s level of importance or power in a group. Animals with high social status can often influence conflicts and group behavior.",
+          "cn": "社会地位——动物在群体中的重要程度或权力大小。社会地位高的动物通常能影响冲突和群体行为。",
+          "notes": [
+            "with high social status 补充说明这类动物的特征。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "check-understanding",
+      "name": "Check your understanding",
+      "nameCn": "检查理解",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Why is it surprising that female bonobos often have high social status?",
+          "cn": "为什么雌性倭黑猩猩常有较高社会地位这件事令人意外？",
+          "notes": [
+            "思考它们的体型与常见灵长类群体模式。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We had three hypotheses. Which did the data support best? What evidence supported it?",
+          "cn": "研究者提出了三种假设。数据最支持哪一种？哪些证据支持它？",
+          "notes": [
+            "回答时先说假设，再引用结果数据或图表。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Why did we conclude that the self-organization hypothesis did not explain female power?",
+          "cn": "为什么研究者得出结论：自我组织假设无法解释雌性的权力？",
+          "notes": [
+            "回看雄性数量和雌性权力之间有没有预期关系。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Why was it important to study bonobos from several communities and across many years?",
+          "cn": "为什么研究多个群体、跨越许多年观察倭黑猩猩很重要？",
+          "notes": [
+            "考虑群体之间和年份之间的差异。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Think about your own life. Describe a situation when support from other people could have helped someone with less power feel stronger or safer. With what you learned from this study, what could you do in a similar situation?",
+          "cn": "想一想自己的生活。描述一种情形：别人提供支持，能让一个权力较小的人感到更有力量或更安全。结合这项研究，你遇到类似情况时可以怎么做？",
+          "notes": [
+            "这是一道联系生活的开放题，可以用研究中的结盟和支持作类比。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "name": "References",
+      "nameCn": "参考资料",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Martin Surbeck, Leveda Cheng, Melodie Kreyer, Gerrit Gort, Roger Mundry, Gottfried Hohmann, and Barbara Fruth (2025) Drivers of Female Power in Bonobos. Communications Biology. https://www.nature.com/articles/s42003-025-07900-8",
+          "cn": "Martin Surbeck、Leveda Cheng、Melodie Kreyer、Gerrit Gort、Roger Mundry、Gottfried Hohmann 与 Barbara Fruth（2025）：《倭黑猩猩雌性权力的驱动因素》，发表于 Communications Biology。",
+          "notes": [
+            "研究论文题名、期刊、作者和 DOI 已依据 Nature 论文页面核对。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Max Planck Society (2025) Female Bonobos Keep Males in Check with Solidarity https://www.mpg.de/24481870/female-bonobos-keep-males-in-check-with-solidarity",
+          "cn": "马克斯·普朗克学会（2025）：《雌性倭黑猩猩通过团结制衡雄性》。",
+          "notes": [
+            "这是 PDF 列出的研究机构新闻介绍。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "San Diego Zoo Animals & Plants: Bonobo",
+          "cn": "圣迭戈动物园动植物资料：倭黑猩猩。",
+          "notes": [
+            "这是 PDF 列出的倭黑猩猩物种介绍。"
+          ],
+          "isList": true
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "受训观察者在密林中仔细跟随野生倭黑猩猩群体，并尽量不打扰它们",
+        "hint": "先想想研究者如何观察动物，同时减少对它们行为的影响。"
+      },
+      {
+        "id": "m2",
+        "text": "汇集刚果民主共和国三个研究区域、六个群体、跨越 30 年的记录",
+        "hint": "这一步说明研究覆盖哪些群体、地点和年份。"
+      },
+      {
+        "id": "m3",
+        "text": "记录雌雄冲突中的追逐、击打、威胁、推搡等行为",
+        "hint": "先列出研究者记录了哪些冲突行为。"
+      },
+      {
+        "id": "m4",
+        "text": "判断冲突中哪只退让或离开，同时记录生育信号",
+        "hint": "“谁赢”由对方是否退让、离开或表现顺从来判断。"
+      },
+      {
+        "id": "m5",
+        "text": "统计雌性联盟出现的频率与目标，再将数据和三种假设比较",
+        "hint": "最后比较记录和假设是否相符。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "图 1 的纵轴表示什么？",
+        "options": [
+          "雌性倭黑猩猩的体重",
+          "雄性向雌性退让的冲突所占百分比",
+          "群体里雌性联盟的数量",
+          "研究观察的年份"
+        ],
+        "answer": 1,
+        "why": "图注说明，纵轴测量的是雄性在冲突中向雌性退让的比例。",
+        "evidence": "results-3"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "从“rarely（很少）”到“often（经常）”，虚线显示什么整体趋势？",
+        "options": [
+          "联盟越常见，雌性赢得的雌雄冲突比例整体越高",
+          "联盟越常见，雌性赢得的比例一定降到零",
+          "虚线表示每个冲突都有相同的结果",
+          "图表没有显示联盟频率和雌性权力之间的关系"
+        ],
+        "answer": 0,
+        "why": "虚线总体向上，表示联盟较频繁的群体里，雄性向雌性退让的比例整体较高；散点也显示群体之间存在差异。",
+        "evidence": "results-3"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The study used observations from six wild bonobo communities across 30 years.",
+        "cn": "这项研究使用了六个野生倭黑猩猩群体、跨越 30 年的观察记录。",
+        "answer": true,
+        "why": "方法部分明确说明使用了六个群体的数据，观察跨度共 30 年。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "Female bonobos won every conflict with males.",
+        "cn": "雌性倭黑猩猩赢得了每一次与雄性的冲突。",
+        "answer": false,
+        "why": "雌性平均赢得 61% 的雌雄冲突，并非每一次都获胜。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf3",
+        "statement": "The data supported the idea that females had more power in communities with more males.",
+        "cn": "数据支持“雄性更多的群体里，雌性权力更大”这一想法。",
+        "answer": false,
+        "why": "研究没有发现雄性更多时雌性权力更大的关系，因此不支持自我组织假设。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf4",
+        "statement": "All female coalitions targeted males.",
+        "cn": "所有雌性联盟都针对雄性。",
+        "answer": false,
+        "why": "雄性是 85% 雌性联盟的目标，而不是 100%。",
+        "evidence": "results-3"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "向同学解释，为什么研究者认为结盟是最符合数据的假设。请引用 85% 或图 1 的趋势作证据。",
+        "en": "Explain why the researchers thought coalition was the hypothesis that best fit the data. Use the 85% result or the trend in Figure 1 as evidence.",
+        "tip": "先说雌性一起行动的情况，再解释数据怎样支持这个想法。",
+        "from": "Results · Figure 1"
+      },
+      {
+        "cn": "用自己的话比较自我组织假设和生殖控制假设，并说明研究者为什么没有找到支持它们的证据。",
+        "en": "Compare the self-organization and reproductive control hypotheses. Why did the researchers find no support for them?",
+        "tip": "分别回忆雄性数量和多只雌性同时出现生育信号这两种预测。",
+        "from": "Introduction · Results"
+      },
+      {
+        "cn": "把倭黑猩猩结盟的发现讲给一个没读过文章的人听，再举一个同伴支持能让人更安心的例子。",
+        "en": "Tell someone who has not read the article how bonobo coalitions can change a conflict. Then give an example of support that could help a person feel safer.",
+        "tip": "区分研究观察到的事实和你联系生活想到的例子。",
+        "from": "Discussion · Conclusion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}

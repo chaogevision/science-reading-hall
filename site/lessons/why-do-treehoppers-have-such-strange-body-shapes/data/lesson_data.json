@@ -1,0 +1,625 @@
+{
+  "meta": {
+    "brandCn": "昆虫电侦探手账",
+    "brandEn": "Insect Science Detective",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · APRIL 2026",
+    "title": "Why do treehoppers have such strange body shapes?",
+    "titleCn": "角蝉背上的“头盔”，<br>藏着什么[[hl|隐藏感官]]？",
+    "subtitleCn": "跟随科学侦探观察小小的角蝉，看看它如何感知空气中看不见的电场。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两位小小科学家在树叶间用放大镜观察一只角蝉",
+    "heroSticker": "Treehoppers · 电场档案",
+    "heroPeekFigureId": "fig0",
+    "heroPeekLabel": "🔎 原文配图",
+    "authors": "Sam England, Ryan Palmer, Liam O’Reilly, and others",
+    "editors": "Elitsa Panayotova and Alexandra Appleton",
+    "source": "Science Journal for Kids — April 2026",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/why-do-treehoppers-have-such-strange-body-shapes/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/04/treehoppers_article.pdf",
+    "paperSource": "Sam J. England, Ryan A. Palmer, Liam J. O’Reilly, Isaac V. Chenchiah, and Daniel Robert (2025), “Electroreception in treehoppers: How extreme morphologies can increase electrical sensitivity,” Proceedings of the National Academy of Sciences, doi: 10.1073/pnas.2505253122.",
+    "license": "CC BY 4.0",
+    "footerSource": "Sam England, Ryan Palmer, Liam O’Reilly, and others · 英文版编校 Elitsa Panayotova and Alexandra Appleton · Why do treehoppers have such strange body shapes? · Science Journal for Kids and Teens (2026-04)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "科学小侦探",
+    "certificateCourse": "《角蝉背上的头盔，藏着什么隐藏感官？》",
+    "target": "初中至高中低年级",
+    "audioVoice": "en-US-AriaNeural"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "科学家想解什么谜",
+      "en": "Imagine sensing a tiny hello before you see another insect. [[treehopper|Treehoppers]] are small plant-dwelling insects, and many wear a large, unusual back shield called a [[pronotum|pronotum]]. Some shields look like thorns, leaves, antlers, or blobs. Scientists once thought these shapes mostly hid treehoppers or scared [[predator|predators]]. But insects such as bees and wasps carry electric charge, which creates an invisible [[electric-field|electric field]] around them. Could a treehopper feel those fields through the air? This ability is called [[electroreception|electroreception]]. The researchers asked whether treehoppers sense nearby insects electrically, and whether a helmet shape strengthens that signal. Their question connects a curious body shape with a hidden sense—and may help explain how a tiny insect notices what is nearby.",
+      "cn": "想象一下：还没看见另一只昆虫，你就先感觉到它靠近了。角蝉是生活在植物上的小昆虫，许多种类背上有一块形状奇特的大盾片，叫前胸背板。有的像刺、叶子、鹿角或小团块。科学家过去认为这些形状主要用来躲藏或吓退捕食者。但蜜蜂和黄蜂等昆虫带有电荷，会在周围形成看不见的电场。角蝉能隔着空气感到这些电场吗？这种能力叫电感受。研究人员想知道角蝉能否用电信号感知附近的昆虫，以及头盔形状会不会让信号更强。这个问题把奇特体形和隐藏的感官联系起来。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "他们怎么查的",
+      "en": "The team studied treehoppers from Costa Rica with different body shapes. First, they measured the [[electric-charge|electric charge]] on treehoppers, bees, and wasps; charge creates an [[electric-field|electric field]] in the air. Next, they placed treehoppers near a small field, switched it on and off, and watched whether the insects moved. Then they used a [[computer-model|computer model]] to compare fields around differently shaped helmets. Finally, they examined two kinds of [[tiny-hair|tiny hairs]] on the helmets. The researchers combined behavior tests, measurements, computer models, and hair observations. Each method answered a different part of the puzzle: do treehoppers make and sense electric signals, can their shapes change those signals, and might the hairs detect them?",
+      "cn": "研究团队研究了来自哥斯达黎加、体形各不相同的角蝉。首先，他们测量角蝉、蜜蜂和黄蜂身上的电荷；电荷会在空气中形成电场。接着，他们把角蝉放在微弱电场附近，打开和关闭电场，观察昆虫是否移动。然后用计算机模型比较不同头盔形状周围的电场。最后，他们检查头盔上的两种细毛。团队把行为实验、测量、计算机模型和毛发观察结合起来，每一种方法回答谜题的一部分：角蝉会不会产生并感知电信号？体形能不能改变信号？细毛有没有可能探测信号？"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "发现了什么",
+      "en": "The tests showed that treehoppers, bees, and wasps all carry charge, and wasps usually had stronger fields than bees. Treehoppers moved away more often when a small electric field was on than when it was off, evidence that they can sense fields. In computer models, elongated helmets with sharp points made stronger fields nearby. The team also found two kinds of helmet hairs that moved when electric forces acted on them. Together, these results suggest that the unusual [[pronotum|pronotum]] may amplify [[electric-cue|electric cues]] and that the hairs may help detect them. A nearby [[wasp|wasp]] could create a strong warning signal, while cues from helpful insects could mean something different. The study suggests a possible sense; it did not test how treehoppers behave around predators in the wild.",
+      "cn": "实验显示，角蝉、蜜蜂和黄蜂都带有电荷，黄蜂的电场通常比蜜蜂更强。微弱电场打开时，离开的角蝉比关闭时多，这说明它们能够感知电场。计算机模型显示，细长并带尖角的头盔会让附近电场更强。研究团队还发现头盔上有两种细毛，会在电力作用下移动。综合来看，奇特的前胸背板可能放大电线索，细毛可能帮助探测它们。附近的黄蜂可能发出较强的危险信号，而友好昆虫产生的线索或许不同。这项研究提出一种可能的感官，但没有检验角蝉在野外遇到捕食者时的行为。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "treehopper",
+      "word": "treehopper",
+      "forms": [
+        "treehoppers"
+      ],
+      "ipa": "/ˈtriːˌhɑːpər/",
+      "cn": "角蝉",
+      "gloss": "A small insect with unusual body shapes that lives on plants.",
+      "glossCn": "生活在植物上的小昆虫，体形常常很特别。",
+      "analogy": "像会跳的小小树枝侦探。",
+      "scene": "scene1",
+      "x": 53,
+      "y": 15,
+      "ax": 49,
+      "ay": 69
+    },
+    {
+      "id": "pronotum",
+      "word": "pronotum",
+      "forms": [
+        "pronota"
+      ],
+      "ipa": "/prəˈnoʊtəm/",
+      "cn": "前胸背板",
+      "gloss": "The large body part on a treehopper’s back that can take many shapes.",
+      "glossCn": "角蝉背上形状多变的大块身体结构。",
+      "analogy": "像昆虫背着的一顶奇形小头盔。",
+      "scene": "scene1",
+      "x": 16,
+      "y": 15,
+      "ax": 43,
+      "ay": 50
+    },
+    {
+      "id": "electroreception",
+      "word": "electroreception",
+      "ipa": "/ɪˌlɛktroʊrɪˈsɛpʃən/",
+      "cn": "电感受",
+      "gloss": "The ability to sense electric signals in the environment.",
+      "glossCn": "感知周围电信号的能力。",
+      "analogy": "像看不见的电流触角。",
+      "scene": "scene1",
+      "x": 70,
+      "y": 15,
+      "ax": 60,
+      "ay": 34
+    },
+    {
+      "id": "electric-field",
+      "word": "electric field",
+      "forms": [
+        "electric fields"
+      ],
+      "ipa": "/ɪˈlɛktrɪk fiːld/",
+      "cn": "电场",
+      "gloss": "An invisible area around an object where electric forces act.",
+      "glossCn": "物体周围电力作用的看不见区域。",
+      "analogy": "像物体身边看不见的力气圈。",
+      "scene": "scene1",
+      "x": 91,
+      "y": 15,
+      "ax": 68,
+      "ay": 62
+    },
+    {
+      "id": "electric-cue",
+      "word": "electric cue",
+      "forms": [
+        "electric cues"
+      ],
+      "ipa": "/ɪˈlɛktrɪk kjuː/",
+      "cn": "电线索",
+      "gloss": "A change or signal that carries information, such as an electric field.",
+      "glossCn": "携带信息的变化或信号，例如电场。",
+      "analogy": "像空气递来的无声小纸条。",
+      "scene": "scene2",
+      "x": 92,
+      "y": 92,
+      "ax": 74,
+      "ay": 33
+    },
+    {
+      "id": "electric-charge",
+      "word": "electric charge",
+      "forms": [
+        "electric charges"
+      ],
+      "ipa": "/ɪˈlɛktrɪk tʃɑːrdʒ/",
+      "cn": "电荷",
+      "gloss": "A property of a material that creates electric forces around an object.",
+      "glossCn": "物质的一种属性，会在物体周围产生电力。",
+      "analogy": "像物体随身携带的电力标签。",
+      "scene": "scene2",
+      "x": 48,
+      "y": 92,
+      "ax": 54,
+      "ay": 78
+    },
+    {
+      "id": "tiny-hair",
+      "word": "tiny hair",
+      "forms": [
+        "tiny hairs"
+      ],
+      "ipa": "/ˈtaɪni hɛr/",
+      "cn": "细毛",
+      "gloss": "A fine hairlike structure on a treehopper’s helmet that can move when electric forces act on it.",
+      "glossCn": "角蝉头盔上的细小毛状结构，会被电力推动。",
+      "analogy": "像一根灵敏到能被微风推动的小天线。",
+      "scene": "scene2",
+      "x": 22,
+      "y": 13,
+      "ax": 50,
+      "ay": 35
+    },
+    {
+      "id": "wasp",
+      "word": "wasp",
+      "forms": [
+        "wasps"
+      ],
+      "ipa": "/wɑːsp/",
+      "cn": "黄蜂",
+      "gloss": "An insect that often hunts other insects; in this article, wasps tended to carry stronger electric fields than bees.",
+      "glossCn": "常捕食其他昆虫的昆虫；本文测得的黄蜂电场通常比蜜蜂强。",
+      "analogy": "像带着危险提示灯的空中访客。",
+      "scene": "scene2",
+      "x": 70,
+      "y": 92,
+      "ax": 77,
+      "ay": 78
+    },
+    {
+      "id": "predator",
+      "word": "predator",
+      "forms": [
+        "predators"
+      ],
+      "ipa": "/ˈprɛdətər/",
+      "cn": "捕食者",
+      "gloss": "An animal that hunts and eats other animals.",
+      "glossCn": "会捕猎并吃掉其他动物的动物。",
+      "analogy": "像自然界里的追踪猎手。",
+      "scene": "scene1",
+      "x": 33,
+      "y": 15,
+      "ax": 82,
+      "ay": 46
+    },
+    {
+      "id": "computer-model",
+      "word": "computer model",
+      "forms": [
+        "computer models"
+      ],
+      "ipa": "/kəmˈpjuːtər ˈmɑːdəl/",
+      "cn": "计算机模型",
+      "gloss": "A computer-based representation used to study how something may behave.",
+      "glossCn": "用计算机表示和研究某种现象的方法。",
+      "analogy": "像在屏幕里做的科学沙盘。",
+      "scene": "scene2",
+      "x": 85,
+      "y": 13,
+      "ax": 93,
+      "ay": 48
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "img": "assets/scenes/scene_1.png",
+      "title": "电场里的角蝉",
+      "subtitle": "观察角蝉头盔、电场与附近的捕食者",
+      "words": [
+        "treehopper",
+        "pronotum",
+        "electroreception",
+        "electric-field",
+        "predator"
+      ]
+    },
+    {
+      "id": "scene2",
+      "img": "assets/scenes/scene_2.png",
+      "title": "实验室里的隐藏线索",
+      "subtitle": "从观察细毛到计算机模型里的电场",
+      "words": [
+        "electric-charge",
+        "tiny-hair",
+        "wasp",
+        "computer-model",
+        "electric-cue"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/treehopper-varied-shape.png",
+      "title": "形状各异的角蝉",
+      "caption": "Treehoppers have a range of bizarre body shapes. Approximately 3,200 species have been described, but many more are being discovered.",
+      "captionCn": "角蝉的身体形状多种多样。人们已经描述了约 3,200 个物种，仍有更多物种正在被发现。",
+      "section": "introduction"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/treehopper-on-plant.png",
+      "title": "植物上的角蝉",
+      "caption": "Treehoppers have a range of bizarre body shapes. Approximately 3,200 species have been described, but many more are being discovered.",
+      "captionCn": "角蝉的身体形状多种多样。人们已经描述了约 3,200 个物种，仍有更多物种正在被发现。",
+      "section": "introduction"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/electric-field-response-figure.png",
+      "title": "电场开启和关闭时离开的角蝉数量",
+      "caption": "Figure 1: The number of treehoppers that moved away when an electric field was turned off compared to when the electric field was turned on.",
+      "captionCn": "图 1：电场关闭时与开启时，离开原地的角蝉数量对比。",
+      "section": "results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "title": "Abstract",
+      "titleCn": "摘要",
+      "paras": [
+        {
+          "en": "Some animals can sense tiny electric fields around them. We call this electroreception. Sharks use it underwater. Using it in the air is harder, but some insects can do it. Treehoppers have strange body shapes with a part that can look like a helmet or crazy hat on their backs. We wanted to find out if this helps them use electroreception.",
+          "cn": "有些动物能感知周围微弱的电场，这叫电感受。鲨鱼会在水下使用这种能力。在空气中做到更难，但有些昆虫也能。角蝉的身体形状很奇特，背上的结构看起来像头盔或奇怪的帽子。研究人员想知道，这种结构是否能帮助它们电感受。",
+          "notes": [
+            "We call it 用来给前句的能力命名；it 指感知电场。",
+            "helps them use 表示“帮助它们使用”；这里研究的是可能性。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We measured how much static electricity is on treehoppers, bees, and wasps. We then watched how treehoppers reacted to small electric fields – like the ones we measured on the insects. We also used computer models to test if their body shape made electric cues stronger around them.",
+          "cn": "研究人员测量角蝉、蜜蜂和黄蜂身上有多少静电，然后观察角蝉对微弱电场的反应；这些电场与他们测到的昆虫电场相似。他们还用计算机模型检验体形是否会增强周围的电线索。",
+          "notes": [
+            "then 和 also 帮助读者按顺序跟踪三种方法。",
+            "test if 引出待验证的问题，不代表结果已确定。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found out that treehoppers, bees and wasps all produce electric fields. Wasps usually produce stronger electric fields than bees. Moreover, treehoppers can sense other insects’ electric fields. These fields can provide information about what is nearby. Strong electric fields – like the ones wasps produce – might warn them about danger. Tiny hairs on their backs help them sense those fields. We also found out that their helmet shape made the fields stronger. So, this rare sense and their unique body shape work together to help them stay safe from danger.",
+          "cn": "研究发现，角蝉、蜜蜂和黄蜂都会产生电场，黄蜂的电场通常比蜜蜂强。角蝉能感知其他昆虫的电场，这些电场可以提供附近有什么的信息。像黄蜂产生的强电场可能会提醒角蝉有危险。背上的细毛帮助它们感知电场，头盔形状也会增强电场。因此，这种少见的感官和独特体形可能共同帮助角蝉避开危险。",
+          "notes": [
+            "usually 和 might 表示不一定每次如此，或仍有推测。",
+            "So 总结研究者提出的解释；“帮助避险”是结论性解释。"
+          ],
+          "isList": false
+        }
+      ],
+      "name": "Abstract",
+      "nameCn": "摘要"
+    },
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "titleCn": "引言",
+      "paras": [
+        {
+          "en": "Imagine feeling someone walk toward you without seeing or hearing them. Instead, you sense tiny electric cues from their body. Some animals can do this! We call this ability electroreception. Sharks use this sense underwater to find food hiding in the sand. Water carries electric cues well, but air does not. This makes electroreception much harder in the air. Yet some insects have found a way to do it.",
+          "cn": "想象一下：你没有看见或听见有人走近，却感觉到了他。你感受到的是对方身体发出的微弱电线索。有些动物能做到这一点，这种能力叫电感受。鲨鱼在水下用它寻找藏在沙里的食物。水很容易传递电线索，空气却不行，因此在空气中电感受难得多。不过，有些昆虫找到了办法。",
+          "notes": [
+            "Instead 表示换一种方式：不是看见或听见，而是感知电线索。",
+            "Yet 引出反差：空气里更难，但某些昆虫仍能做到。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "When an animal has a special skill, its body shape often helps it. But some animals have shapes that seem strange and hard to explain. Treehoppers are tiny insects with very unusual bodies. Many have large “helmets” on their backs called pronota. These helmets come in many shapes. Some look like thorns. Others look like antlers, leaves, or blobs. For years, scientists thought these shapes helped treehoppers hide from predators or scare them away. But we wondered if the shapes also helped with electroreception. We thought the helmets might work like tiny lightning rods and receive electric cues from other insects nearby.",
+          "cn": "动物有特殊本领时，身体形状常常能帮上忙。但有些动物的体形古怪，难以解释。角蝉是身体很特别的小昆虫。许多角蝉背上有个大“头盔”，叫前胸背板。这种头盔形状很多：有的像刺，有的像鹿角、叶片或团块。多年来，科学家认为这些形状能帮助角蝉躲避或吓退捕食者。但研究者想知道，它们是否也有助于电感受。他们猜想，头盔也许像微型避雷针，能接收附近其他昆虫发出的电线索。",
+          "notes": [
+            "called pronota 补充说明这些“头盔”的名称。",
+            "might work 表示设想或可能，不是已证实的机制。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "So we asked two main questions. Do treehoppers make and sense electric fields? And do their strange body shapes make this sense stronger?",
+          "cn": "因此，研究人员提出两个主要问题：角蝉会产生并感知电场吗？它们奇特的身体形状会让这种感知更强吗？",
+          "notes": [
+            "两个问句概括论文要检验的研究问题。",
+            "this sense 指电感受。"
+          ],
+          "isList": false
+        }
+      ],
+      "name": "Introduction",
+      "nameCn": "引言"
+    },
+    {
+      "id": "methods",
+      "title": "Methods",
+      "titleCn": "研究方法",
+      "paras": [
+        {
+          "en": "We studied several kinds of treehoppers from Costa Rica with different body shapes.",
+          "cn": "研究人员研究了来自哥斯达黎加、体形各不相同的几种角蝉。",
+          "notes": [
+            "with different body shapes 补充说明所研究的角蝉。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. First, we measured the electric charge on their bodies. We also measured the charge on bees (“friends”) and wasps (“enemies”). Charge is what an insect carries, and it creates an electric field around the insect.",
+          "cn": "1. 首先，研究人员测量角蝉身体上的电荷，也测量蜜蜂（“朋友”）和黄蜂（“敌人”）的电荷。电荷是昆虫携带的一种属性，会在昆虫周围形成电场。",
+          "notes": [
+            "括号里的 friends 和 enemies 是本文对蜜蜂和黄蜂的简化称呼。",
+            "it 指 charge；后半句说明电荷与电场的关系。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. We tested whether treehoppers can sense electric fields. We placed each treehopper near a small electric field and watched what it did when the field was on and when it was off.",
+          "cn": "2. 研究人员检验角蝉能否感知电场。他们把每只角蝉放在微弱电场附近，观察电场开启和关闭时它们的反应。",
+          "notes": [
+            "whether 引出“是否”的间接疑问。",
+            "when...and when... 对照电场开启与关闭两种情况。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. We used computer models to study their body shape. We looked at how electric fields changed around differently shaped treehopper helmets.",
+          "cn": "3. 研究人员使用计算机模型研究角蝉体形，并查看电场在不同形状头盔周围如何变化。",
+          "notes": [
+            "how 引导模型要研究的变化。",
+            "differently shaped 修饰 helmets，意为形状不同的头盔。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "4. We then examined the tiny hairs on treehoppers’ helmets. We wanted to know if the hairs could help treehoppers sense electric fields.",
+          "cn": "4. 随后，研究人员检查角蝉头盔上的细毛，想知道这些细毛能不能帮助角蝉感知电场。",
+          "notes": [
+            "then 表示研究步骤的先后。",
+            "could 表达研究者想检验的可能性。"
+          ],
+          "isList": true
+        }
+      ],
+      "name": "Methods",
+      "nameCn": "研究方法"
+    },
+    {
+      "id": "results",
+      "title": "Results",
+      "titleCn": "研究结果",
+      "paras": [
+        {
+          "en": "1. We found that treehoppers, bees, and wasps all carry electric charge. This means they can create electric fields in the air. Wasps tended to have stronger electric fields than bees.",
+          "cn": "1. 研究发现，角蝉、蜜蜂和黄蜂都带有电荷，这意味着它们会在空气中产生电场。黄蜂的电场往往比蜜蜂强。",
+          "notes": [
+            "This means 回指前句结果，解释电荷的意义。",
+            "tended to 表示总体趋势，不代表每只黄蜂都更强。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. When we placed treehoppers near a small electric field, they changed their behavior. Many moved away when the field was on. When the field was off, they did not react as much (Fig. 1). This showed that treehoppers can feel electric fields.",
+          "cn": "2. 当研究人员把角蝉放在微弱电场附近时，它们改变了行为。电场开启时，许多角蝉会离开；关闭时，它们反应没那么明显（图 1）。这显示角蝉能够感知电场。",
+          "notes": [
+            "图 1 对比 field on 与 field off 时离开数量的差异。",
+            "feel 在这里是感知，不是触摸。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. The computer models showed how electric fields change around different shapes. Treehoppers with elongated helmets and sharp points had stronger electric fields around them.",
+          "cn": "3. 计算机模型显示，不同形状周围的电场会如何变化。头盔细长并带尖角的角蝉周围，电场更强。",
+          "notes": [
+            "with elongated helmets and sharp points 描述模型中的体形特征。",
+            "这是模型结果，不是直接观察到的野外感知效果。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "4. Finally, we found two kinds of hairs on their helmets. When electric forces acted on these hairs, the hairs moved.",
+          "cn": "4. 最后，研究人员在角蝉头盔上发现两种细毛。电力作用在这些细毛上时，细毛会移动。",
+          "notes": [
+            "When 引导发生移动的条件。",
+            "these hairs 和 the hairs 都指头盔上的细毛。"
+          ],
+          "isList": true
+        }
+      ],
+      "name": "Results",
+      "nameCn": "研究结果"
+    },
+    {
+      "id": "discussion",
+      "title": "Discussion",
+      "titleCn": "讨论",
+      "paras": [
+        {
+          "en": "Our study shows that electric cues are common among insects. This means treehoppers live in a world filled with invisible electric fields. Treehoppers can sense these fields and react to electricity in the air.",
+          "cn": "研究显示，电线索在昆虫中并不少见。这意味着角蝉生活在充满无形电场的世界里。它们能够感知这些电场，并对空气中的电作出反应。",
+          "notes": [
+            "filled with 是过去分词短语，说明这个世界充满了什么。",
+            "作者从研究结果概括昆虫周围的电场环境。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Their strange body shapes seem to make this sense stronger. Elongated helmets and sharp points made electric fields stronger in our models. This may help treehoppers notice changes in electric fields more easily. The tiny hairs on their helmets likely help with this sense. Electric forces pull on the hairs and make them move. This movement then sends messages inside the insect’s body. This can help treehoppers decide when to hide or stay still.",
+          "cn": "角蝉奇特的体形似乎会增强这种感知。在计算机模型中，细长的头盔和尖角让电场更强。这也许能帮助角蝉更容易察觉电场变化。头盔上的细毛可能参与这种感知：电力拉动细毛，使它们移动；这种移动随后把信号传入昆虫体内，从而帮助角蝉决定何时躲藏或保持不动。",
+          "notes": [
+            "seem、may、likely 标出作者的推断程度。",
+            "this movement 指细毛移动；文中将其解释为传递身体内部信号的过程。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our results suggest that treehoppers use electric fields to learn what is nearby. Strong cues can warn them about nearby predators. But different cues might come from friendly insects. Treehoppers that can sense electric fields better are more likely to survive. This could explain why their strange shapes have slowly become more common over the years.",
+          "cn": "研究结果提示，角蝉可能利用电场了解附近有什么。强烈的线索可以提醒它们注意附近的捕食者；但不同线索也可能来自友好的昆虫。更善于感知电场的角蝉可能更容易存活，这或许能解释为什么奇特体形会逐渐变得常见。",
+          "notes": [
+            "suggest、can、might、could 都体现作者的解释与可能性。",
+            "研究没有直接证明角蝉在野外遇到捕食者时会这样行动。"
+          ],
+          "isList": false
+        }
+      ],
+      "name": "Discussion",
+      "nameCn": "讨论"
+    },
+    {
+      "id": "conclusion",
+      "title": "Conclusion",
+      "titleCn": "结语",
+      "paras": [
+        {
+          "en": "What different kinds of insects can you spot in your community? Next time you see a bug crawling on a plant, think about how it senses the world. It may be feeling tiny electric cues in the air that guide its actions. Treehoppers show us that Nature can be full of surprising abilities.",
+          "cn": "你在身边能发现哪些不同种类的昆虫？下次看到小虫在植物上爬行时，可以想想它如何感知世界。它可能正在感受空气中的微弱电线索，并据此行动。角蝉让我们看到，大自然中有许多令人惊讶的本领。",
+          "notes": [
+            "Next time 引出给读者的观察建议。",
+            "may 表示可能，不是说每只昆虫都已被证明会感知电线索。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "By learning about insects and protecting their habitats, we can help these creatures survive. Whether they fly, crawl, or climb, healthy insect populations are important. They help keep Nature in balance. You can do your bit by encouraging your family to avoid pesticides. If you have space, why not plant a wildflower garden patch that will attract lots of great insects?",
+          "cn": "了解昆虫并保护它们的栖息地，有助于这些生物生存。无论它们会飞、爬行还是攀爬，健康的昆虫种群都很重要，因为它们帮助自然保持平衡。你可以鼓励家人少用杀虫剂；如果有空间，也可以种一小片野花，吸引更多昆虫。",
+          "notes": [
+            "By learning... 说明通过什么方式帮助昆虫。",
+            "Whether...or... 表示无论昆虫采用哪种移动方式。"
+          ],
+          "isList": false
+        }
+      ],
+      "name": "Conclusion",
+      "nameCn": "结语"
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "研究者挑选不同体形的哥斯达黎加角蝉作为研究对象。",
+        "hint": "这是研究的起点：先确定要比较哪些昆虫。"
+      },
+      {
+        "id": "m2",
+        "text": "测量角蝉、蜜蜂和黄蜂身上的电荷。",
+        "hint": "电荷会在昆虫周围形成电场。"
+      },
+      {
+        "id": "m3",
+        "text": "打开或关闭微弱电场，观察角蝉会不会移动。",
+        "hint": "把两种条件放在一起比较。"
+      },
+      {
+        "id": "m4",
+        "text": "用计算机模型比较不同头盔形状周围的电场。",
+        "hint": "模型帮助研究体形和电场强弱的联系。"
+      },
+      {
+        "id": "m5",
+        "text": "检查头盔上的细毛，看它们是否会在电力作用下移动。",
+        "hint": "最后观察可能参与感知的身体结构。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig2",
+        "q": "电场开启时，离开的角蝉数量有什么变化？",
+        "options": [
+          "比关闭时多",
+          "比关闭时少",
+          "两种情况完全一样",
+          "电场开启时没有角蝉"
+        ],
+        "answer": 0,
+        "why": "图 1 显示电场开启时，离开的角蝉数量更多。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "图表中哪一项最接近电场开启时的离开数量？",
+        "options": [
+          "约 2 只",
+          "约 5 只",
+          "约 9 只",
+          "约 10 只"
+        ],
+        "answer": 2,
+        "why": "图中开启电场时约有 9 只离开；关闭时只有约 2 只。",
+        "evidence": "results-1"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "Wasps tended to have stronger electric fields than bees.",
+        "cn": "黄蜂的电场往往比蜜蜂更强。",
+        "answer": true,
+        "why": "研究测到的总体趋势是黄蜂电场较强。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "Treehoppers moved away more when the electric field was off.",
+        "cn": "电场关闭时，离开的角蝉更多。",
+        "answer": false,
+        "why": "图 1 和结果文字都显示开启时离开的更多。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "The computer models showed stronger fields around elongated helmets with sharp points.",
+        "cn": "计算机模型显示，细长且有尖角的头盔周围电场更强。",
+        "answer": true,
+        "why": "这是模型结果，不能把它误说成野外行为实验。",
+        "evidence": "results-2"
+      },
+      {
+        "id": "tf4",
+        "statement": "The study directly proved how treehoppers react to predators in the wild.",
+        "cn": "这项研究直接证明了角蝉在野外遇到捕食者时如何反应。",
+        "answer": false,
+        "why": "文章提出捕食者警示的解释，但没有报告野外捕食者实验。",
+        "evidence": "discussion-2"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "用自己的话说说，角蝉可能怎样感知附近昆虫。",
+        "en": "Explain how a treehopper might sense insects nearby.",
+        "tip": "提到电场、电线索和头盔细毛。",
+        "from": "abstract-2"
+      },
+      {
+        "cn": "为什么研究者要把电场开启和关闭两种情况进行比较？",
+        "en": "Why did the researchers compare the electric field on and off?",
+        "tip": "想想这样怎样帮助判断角蝉是否感知电场。",
+        "from": "results-1"
+      },
+      {
+        "cn": "计算机模型发现了什么？还有什么事情尚未被直接证明？",
+        "en": "What did the computer models show, and what has not been directly proven?",
+        "tip": "分清模型里的电场强弱与野外遇到捕食者时的真实行为。",
+        "from": "discussion-2"
+      }
+    ]
+  }
+}

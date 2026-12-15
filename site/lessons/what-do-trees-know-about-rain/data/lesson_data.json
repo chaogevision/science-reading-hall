@@ -1,0 +1,604 @@
+{
+  "meta": {
+    "brandCn": "年轮雨量侦探手账",
+    "brandEn": "Tree Ring Rain Detectives",
+    "eyebrow": "EARTH SCIENCE JOURNAL FOR KIDS · 22 AUGUST 2015",
+    "title": "What do trees know about rain?",
+    "titleCn": "树木怎么知道<br>[[hl|下了多少雨]]？",
+    "subtitleCn": "跟着研究者走进澳大利亚西北部，从一圈圈年轮里找回雨量计出现之前的降雨线索。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "澳大利亚西北部的柏松旁，两个孩子用放大镜和手账观察年轮。",
+    "heroSticker": "Australia · 年轮里的雨",
+    "heroPeekFigureId": "fig0",
+    "heroPeekLabel": "打开原版研究地点图",
+    "paperSource": "O’Donnell et al. (2015), PLOS ONE",
+    "source": "Earth Science Journal for Kids — August 2015",
+    "footerSource": "Alison O’Donnell, Gerald Page, Pauline Grierson, Edward Cook, Jonathan Palmer, Chris Turney · 英文版改编 Tanya Dimitrova · What do trees know about rain? · Science Journal for Kids and Teens (2015-08-22)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "年轮雨量小侦探",
+    "certificateCourse": "《树木怎么知道下了多少雨？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Alison O’Donnell, Gerald Page, Pauline Grierson, Edward Cook, Jonathan Palmer, Chris Turney",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/what-do-trees-know-about-rain/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2019/08/tree-rings-article.pdf",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0128533",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "两百年前下了多少雨？",
+      "en": "Imagine you find a [[rain-gauge|rain gauge]] beside a tree in northwest Australia. Its marks can tell you how much rain fell after someone set it out. Now imagine asking how much rain fell there in 1824. There was no gauge record for that year. What could keep a record for that long? A [[cypress-pine|cypress pine]] grows a new layer of wood each year. On the flat end of a branch, you can see each [[tree-ring|tree ring]] as a thin band. These trees have [[shallow-roots|shallow roots]], so rain matters for their growth. The researchers asked if these bands could help them look back at years of [[precipitation|precipitation]].",
+      "cn": "想象你在澳大利亚西北部的一棵树旁找到一个雨量计。雨量计架起来之后下了多少雨，看看刻度就知道了。可是，1824 年下了多少雨呢？那个年份没有雨量计记录。有什么能保存这么久的线索？柏松每年都会长出一层新的木材。看看树枝平整的横断面，每圈年轮就像一道细细的条纹。这里的树根扎得浅，雨水对它们的生长很重要。研究者想知道，这些细纹能不能帮他们了解过去多年的降雨情况。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "把年轮对到年份上",
+      "en": "How can we read the wood and leave the tree standing? Scientists used a narrow tool called a [[corer|corer]]. It pulled out a thin piece of wood called a [[core|core]]. The rings look like stripes along that piece. The team lined up the stripes from different trees and worked out which ring belonged to each year. This gave them a [[chronology|chronology]], or a timeline. For some years the team could also find numbers from [[rain-gauge|rain gauges]]. They compared those numbers with ring widths from the same years. If wide rings often formed in wetter years, the width could be a [[proxy|proxy]], a clue to rainfall that the team could use for years with no gauge record.",
+      "cn": "怎样读出木头里的信息，又能让树继续站在那里？科学家用了一种细长的工具，叫取芯器。它能取出一根细细的木条，叫木芯。木芯上横着一道道纹路，每道都来自一圈年轮。团队把不同树的纹路排在一起对照，弄清每道纹路对应哪一年，就得到了一张年表。有些年份也能查到雨量计记录。科学家把同一年的降雨量和年轮宽度放在一起比较。如果雨水较多的年份通常长出较宽的年轮，年轮宽度就能成为一个间接线索，帮助估算缺少雨量计记录的那些年份。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "看懂图上的两条线",
+      "en": "Once scientists had a way to link ring width and rain, they could [[reconstruct|reconstruct]] a rainfall record that went back to 1802. In their record, the years from 1995 to 2012 were unusually wet for this part of Australia. In the original graph, the black line follows the clues from tree rings. After 1910 a gray line shows rain measured with a gauge. Compare the lines where both are visible. Would you expect them to agree every year? The researchers thought that winds and air pressure over the Southern Ocean might help explain the wet spell. What else would you want to check before saying what caused it?",
+      "cn": "把年轮宽度和降雨联系起来后，科学家就能估算出一份远至 1802 年的雨量记录。从这份记录看，澳大利亚这一带在 1995 至 2012 年间雨水异常多。原图里的黑线来自年轮提供的线索。1910 年以后还出现了一条灰线，表示雨量计测到的雨量。找找两条线同时出现的那段时间。你觉得它们每年都会对得上吗？研究者认为，南大洋上空的风和气压变化可能与这段多雨时期有关。要判断原因，你还想查哪些资料？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "precipitation",
+      "word": "precipitation",
+      "ipa": "/prɪˌsɪpəˈteɪʃən/",
+      "cn": "降水",
+      "gloss": "water that falls from clouds as rain, snow, or other forms",
+      "glossCn": "从云里落下来的水，包括雨、雪等。这项研究关心的是降雨。",
+      "analogy": "像天空落向地面的水滴和雪花。",
+      "scene": "scene1",
+      "x": 18,
+      "y": 18,
+      "ax": 15,
+      "ay": 38,
+      "forms": []
+    },
+    {
+      "id": "cypress-pine",
+      "word": "cypress pine",
+      "ipa": "/ˈsaɪprəs paɪn/",
+      "cn": "柏松",
+      "gloss": "a kind of Australian tree used in the study",
+      "glossCn": "研究用的是澳大利亚原生的柏松。图中长着常绿树冠的树就是样本树。",
+      "analogy": "像野外研究者找到的一本活着的雨量日记。",
+      "scene": "scene1",
+      "x": 57,
+      "y": 18,
+      "ax": 40,
+      "ay": 43,
+      "forms": [
+        "cypress pines"
+      ]
+    },
+    {
+      "id": "shallow-roots",
+      "word": "shallow roots",
+      "ipa": "/ˈʃæloʊ ruːts/",
+      "cn": "浅根",
+      "gloss": "roots that grow close to the surface of the ground",
+      "glossCn": "贴近地表生长的根。原文中的柏松靠近地表的根够不到地下水。",
+      "analogy": "像一把贴着浅土摊开的手，能接到渗进土里的雨水。",
+      "scene": "scene1",
+      "x": 17.5,
+      "y": 65,
+      "ax": 19,
+      "ay": 88,
+      "forms": [
+        "shallow root"
+      ]
+    },
+    {
+      "id": "corer",
+      "word": "corer",
+      "ipa": "/ˈkɔrər/",
+      "cn": "取芯器",
+      "gloss": "a narrow tool that takes a sample from inside a tree",
+      "glossCn": "伸进树干取出一根木芯的细工具。注意看图里正在使用的金属取芯器。",
+      "analogy": "形状像一根能取出细木条的金属吸管。",
+      "scene": "scene1",
+      "x": 51.6,
+      "y": 82,
+      "ax": 45,
+      "ay": 61,
+      "forms": [
+        "corers"
+      ]
+    },
+    {
+      "id": "core",
+      "word": "core",
+      "ipa": "/kɔr/",
+      "cn": "木芯",
+      "gloss": "a narrow sample of wood taken from a tree",
+      "glossCn": "从树干里取出的一条细木样。用它可以观察从外到内的年轮。",
+      "analogy": "像从树的生长日记里抽出来的一条窄纸带。",
+      "scene": "scene1",
+      "x": 84,
+      "y": 84,
+      "ax": 85,
+      "ay": 64,
+      "forms": [
+        "cores"
+      ]
+    },
+    {
+      "id": "tree-ring",
+      "word": "tree ring",
+      "ipa": "/triː rɪŋ/",
+      "cn": "年轮",
+      "gloss": "a band of wood that shows growth in one year",
+      "glossCn": "树在一年里长出的一圈木材。在树干横切面上，一道道圈纹由内向外排列。",
+      "analogy": "像每长一年，就往旧圆圈外添一圈。",
+      "scene": "scene2",
+      "x": 17,
+      "y": 18,
+      "ax": 26,
+      "ay": 38,
+      "forms": [
+        "tree rings"
+      ]
+    },
+    {
+      "id": "chronology",
+      "word": "chronology",
+      "ipa": "/krəˈnɑlədʒi/",
+      "cn": "年表",
+      "gloss": "a sequence ordered by year",
+      "glossCn": "把连续木纹与对应的年份对齐，排出一条能查到每一年的时间顺序。",
+      "analogy": "像把散开的日历页按年份重新排好。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 18,
+      "ax": 54,
+      "ay": 39,
+      "forms": [
+        "chronologies"
+      ]
+    },
+    {
+      "id": "rain-gauge",
+      "word": "rain gauge",
+      "ipa": "/reɪn ɡeɪdʒ/",
+      "cn": "雨量计",
+      "gloss": "a tool that measures the amount of rain that falls",
+      "glossCn": "收集落下的雨，读出降雨量。图中右上角的透明圆筒用来直接测雨量。",
+      "analogy": "像带刻度的小量杯，专门接住天空落下来的雨。",
+      "scene": "scene2",
+      "x": 83,
+      "y": 18,
+      "ax": 83,
+      "ay": 42,
+      "forms": [
+        "rain gauges"
+      ]
+    },
+    {
+      "id": "proxy",
+      "word": "proxy",
+      "ipa": "/ˈprɑksi/",
+      "cn": "间接指标",
+      "gloss": "an indirect clue used to estimate something",
+      "glossCn": "用来间接推算的线索。这项研究测量年轮宽度，用它推估过去的降雨量。",
+      "analogy": "像看见门口的湿伞，就猜有人在外面遇到了雨。",
+      "scene": "scene2",
+      "x": 19,
+      "y": 63,
+      "ax": 27,
+      "ay": 85,
+      "forms": [
+        "proxies"
+      ]
+    },
+    {
+      "id": "reconstruct",
+      "word": "reconstruct",
+      "ipa": "/ˌriːkənˈstrʌkt/",
+      "cn": "重建",
+      "gloss": "to estimate a past record using the evidence available now",
+      "glossCn": "利用现在能取得的证据，估算过去的记录。图中把两种曲线对在同一张图上，就能沿着年轮线索回推。",
+      "analogy": "像用留下的线索，补出一本日历缺掉的旧页。",
+      "scene": "scene2",
+      "x": 65,
+      "y": 58,
+      "ax": 89,
+      "ay": 70,
+      "forms": [
+        "reconstructs",
+        "reconstructed",
+        "reconstruction",
+        "data reconstruction"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "西北澳大利亚取样现场",
+      "subtitle": "在雨滴、树根和研究者手中找到五个词。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "precipitation",
+        "cypress-pine",
+        "shallow-roots",
+        "corer",
+        "core"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "年轮和雨量的实验台",
+      "subtitle": "找一找，哪些物件能把年轮宽度和雨量联系起来？",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "tree-ring",
+        "chronology",
+        "rain-gauge",
+        "proxy",
+        "reconstruct"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/australia-study-site.png",
+      "title": "澳大利亚西北部的研究地点",
+      "caption": "Study site",
+      "captionCn": "红色标记指出澳大利亚西北部的取样研究区。",
+      "section": "Abstract"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/tree-ring-cross-section.png",
+      "title": "沿着箭头读树干横切面",
+      "caption": "Bark · Scar from forest fire · First year growth · Rainy season · Dry season",
+      "captionCn": "图中标出树皮、林火留下的疤痕、第一年的生长部分，以及雨季和旱季留下的生长痕迹。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/northwest-australia-rainfall.png",
+      "title": "两种办法得到的降水记录",
+      "caption": "Rainfall over northwest Australia in the past two centuries. The black line indicates precipitation reconstructed from tree rings. The gray line after 1910 indicates precipitation measured directly with a rain gauge.",
+      "captionCn": "澳大利亚西北部过去约两百年的降雨。黑线表示用年轮重建的降水量，1910 年之后的灰线表示雨量计直接测到的降水量。纵轴单位是英寸。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "Did you know that Australia was the driest inhabited experiencing quiet a lot of rain? In fact, in some places it rained more than at any time in the past 200 hundred years! But how do we know how much it rained in the early 1800s? At that time the Brits had barely just started colonizing the continent! They definitely didn’t bother setting up rain gauges!",
+          "cn": "你知道吗？澳大利亚这个最干旱的有人居住的大陆，近来却下了不少雨。有些地方的降雨甚至超过了过去两百年间的任何时候！但我们怎么知道十九世纪初下了多少雨呢？那时候，英国人才刚开始在这片大陆殖民，也没顾上架起雨量计！",
+          "notes": [
+            "开头几处英文按 PDF 保留。结合上下文，作者在问原本很干旱的地方为什么下了这么多雨。比较时段约为两百年。",
+            "how much it rained 是 know 的宾语，问的是具体的降雨量。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The answers come from the trees! By taking a core from old native trees and carefully studying the annual tree rings, scientists can work out how much it rained in 1802! What’s more important, though, is that in some parts of Australia the last two decades turn out to be unusually wet compared to the previous two centuries. In the one hundred and ninety years from 1800 to 1990 there were only two years when it rained more than 20 inches. By contrast, in four out of the past 20 years alone, it rained that much (and more). What is causing this?",
+          "cn": "答案就在树里！科学家从古老的原生树上取出一根木芯，仔细观察每年的年轮，就能估算 1802 年下了多少雨。更值得注意的是，澳大利亚有些地方最近两个十年的降雨比此前两百年多得反常。1800 年到 1990 年这 190 年间，只有两年的降雨超过 20 英寸。相比之下，仅过去 20 年里就有四年达到或超过这个数。是什么造成的呢？",
+          "notes": [
+            "work out 在这里指根据资料推算。",
+            "两个十年是原文写作时回看的时间，Results 将研究时段写明为 1995 至 2012 年。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "Australia is not tiny and consequently local climate varies from one place to the next. In this study, the scientists collected data from the northwestern region. It’s an arid area away from the sea. The typical local climate consists of prolonged drought periods interrupted by a couple of very wet years. When variability is the norm, though, how can we tell if a few wet years back to back are an exception or part of a natural cycle?",
+          "cn": "澳大利亚幅员辽阔，当地气候因地而异。这项研究在澳大利亚西北部收集数据，研究区远离大海，气候干旱。当地通常会长时间干旱，其间偶尔有几个雨水很多的年份。既然降雨起伏是常态，我们要怎么判断连续几年的湿润是例外，还是自然周期的一部分呢？",
+          "notes": [
+            "from one place to the next 表示由一个地方到另一个地方，强调气候随地点变化。",
+            "back to back 指接连发生。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The only way to answer this question is to compare recent rainfall data to long-term trends. But we only have instrumental rainfall data (i.e. collected with rain gauges) for the last 100 years. This is not enough. Instead of relying on direct measurements, scientists use a work-around. We know that trees add a tree ring to their stems every year. The width of this ring, however, varies from year to year depending on how much water was available for tree growth. If it rains a lot in a year, the tree grows relatively fast and ends up with a fat tree ring. If there isn’t much precipitation in a given year, the tree doesn’t from much and adds only a skinny annual tree ring. Scientists often use indirect information such as the width of tree rings to infer data about annual rainfall. We call such data sources a “proxy”.",
+          "cn": "要回答这个问题，得把近期雨量和长期变化趋势放在一起看。可是，研究当时只有大约过去 100 年用雨量计收集的降雨数据。这段记录太短了。科学家于是想了一种迂回的办法。我们知道，树干每年都会长出一道年轮。年轮每年的宽度各有不同，取决于有多少水可供树木生长。如果某年雨下得多，树就会长得比较快，形成较宽的年轮。某年雨水少，树就长得少，只留下细细的一圈。科学家常用年轮宽度之类的间接信息来推算每年的雨量。这类数据来源叫作“代理指标”。",
+          "notes": [
+            "取一年的年轮宽度，可以为估算当年下了多少雨提供间接线索。",
+            "PDF 印作 the tree doesn’t from much。结合前后两句，意思是降雨较少时，树长得慢，年轮较窄。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Sample collection & chronology",
+          "cn": "样本采集和年轮年表",
+          "notes": [
+            "这部分从选树讲到为年轮确定年份。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The perfect trees for this study turned out to be cypress pines (Callitris columellaris) – common and native to Australia. These pines have shallow roots and no access to groundwater so their growth completely depends on rainfall.",
+          "cn": "结果发现，最适合这项研究的是柏松（Callitris columellaris）。它在澳大利亚常见，也是当地的原生树种。这些柏松的根扎得浅，够不到地下水，所以它们的生长完全依赖降雨。",
+          "notes": [
+            "turned out to be 表示调查之后发现和确认了什么。",
+            "原文把浅根和无法取到地下水联系起来，解释了为什么研究者选择这些柏松。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Fortunately, scientists don’t have to cut them down in order to “see” the annual tree rings. Instead, they use a corer – a metal drill with a diameter of a straw. They sink it through the tree bark of a standing living tree all the way to its center and extract a sample of the tree tissue, which shows all the tree rings. For this study, they used 40 such cores from 27 different trees. No trees were killed for this study.",
+          "cn": "好在，科学家可以让树继续生长，同时看到各年的年轮。他们用取芯器，也就是直径和吸管差不多的金属钻，从活树的树皮钻到树干中心，取出一条树木组织样本。样本上能看到所有年轮。这项研究从 27 棵不同的树取了 40 根木芯，树都存活了下来。",
+          "notes": [
+            "a corer 是取样的工具，a core 是取出的细长木样。",
+            "40 是木芯的数量，27 是样本树的数量。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The next step is to develop a chronology – a time sequence of all the years for which we want to calculate rainfall data. The oldest trees in the sample were more than 200 years old, so scientists could start the chronology at the beginning of the 19th century. From the width of all the tree rings, we infer how much more it rained in, say, 1824 relative to 1823. But how do we know how many inches of rain this equates to?",
+          "cn": "接下来要建立年表，也就是按时间顺序排列所有要计算降雨量的年份。样本中最老的树已经超过 200 岁，所以年表可以从十九世纪初开始。根据所有年轮的宽度，我们可以推测，比如 1824 年比 1823 年多下了多少雨。可怎样知道这相当于多少英寸呢？",
+          "notes": [
+            "relative to 1823 表示以 1823 年作为比较的基准。",
+            "段末从比较年轮宽度转到计算具体的降雨量，为右栏的方法做铺垫。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Precipitation data & reconstruction",
+          "cn": "降水数据和历史雨量重建",
+          "notes": [
+            "这部分把雨量计的实测数据和年轮宽度连起来。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We do have some rainfall data from rain gauges we’ve set out since 1910. (You can download the data yourself from Climate Explorer: http://climexp.knmi.nl/) We can take these precipitation data and overlay them with the tree ring widths since 1910.",
+          "cn": "我们确实有从 1910 年起设置的雨量计收集到的一些数据。（原文给出了 Climate Explorer 的网址，可以从那里下载数据。）我们可以把这些降水数据和 1910 年以来的年轮宽度叠放起来对照。",
+          "notes": [
+            "overlay 表示把两组数据放进同一张图，按相同年份对齐。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "If the rain gauge measurement for, say, 1940 was 10 inches and the tree ring for that year was ¼ of an inch fat, than we can infer that 1/8 of an inch tree ring in 1880 means there were 5 inches of rain that year (even if no rain gauge was available at that time). Using this principle, scientists are able to reconstruct precipitation data since 1802.",
+          "cn": "比如，1940 年的雨量计测出 10 英寸降雨，那一年的年轮宽 ¼ 英寸。用这组数作对照，就可以推算，1880 年宽 1/8 英寸的年轮对应当年大约 5 英寸的降雨。即使当时没有雨量计，也能这样估算。科学家利用这个原理，重建了从 1802 年开始的降水记录。",
+          "notes": [
+            "原文印作 than we can infer。接在 If 后面读，可以理解为“那么我们就可以推算”。",
+            "这里用年轮宽度减半、估计雨量也减半的例子说明推算原理。实际重建还要用两类数据共同出现的年份来比较。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "The last two decades (1995-2012) have been unusually wet. The average wet season precipitation was 12.2 inches compared to an average of 9 inches for the previous two centuries. In fact, five of the ten wettest years in the past century occurred in the last two decades (1995, 1997, 1999, 2000 and 2006).",
+          "cn": "研究所说的最近两个十年，也就是 1995 至 2012 年，雨水异常多。雨季的平均降雨量是 12.2 英寸，此前约两百年的平均值是 9 英寸。过去一百年里，按降雨量排名前十的年份有五个落在这段时期，分别是 1995、1997、1999、2000 和 2006 年。",
+          "notes": [
+            "five of the ten wettest years 指雨量最高的十个年份里占了五个。",
+            "这里的降雨量比较针对澳大利亚西北部的研究区。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The tree ring data demonstrated a long-term rainfall pattern of droughts lasting 10-30 years followed by 5-10 wet years. Twenty consecutive wet years is indeed an unprecedented event.",
+          "cn": "年轮数据呈现出一种长期降雨规律。干旱会持续 10 到 30 年，随后雨水较多的状态会持续 5 到 10 年。连续二十年雨水偏多，在这份记录中确实前所未见。",
+          "notes": [
+            "lasting 和 followed by 一起说明两个时期的先后顺序和持续时间。",
+            "unprecedented 指在研究回看的记录中此前没有出现过。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Scientists have been trying to figure out why it has been raining so much lately. They looked for causes such as air pollution coming from Asia (pollution particles can seed rain clouds), El Niño Southern Oscillation and the Antarctic Ozone Hole. None of these events could fully explain the rainfall pattern.",
+          "cn": "科学家一直想搞清楚，为什么最近雨下得那么多。他们考虑了来自亚洲的空气污染，因为污染颗粒可能有助于雨云形成，还考虑了厄尔尼诺—南方涛动和南极臭氧空洞。这些因素都无法完整解释研究区的降雨模式。",
+          "notes": [
+            "such as 带出科学家考虑过的几个可能影响因素。",
+            "fully explain 的意思是完整解释观察到的降雨模式。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The best explanation for the abnormally high rains is a recent anomaly in sea level pressure and wind patterns in the Southern Ocean – one example of climate change. As we continue to burn fossil fuels and increase the concentration of greenhouse gases in the atmosphere, this anomaly will most likely continue. As a result, the scientists expect that the rainfall in northwest Australia will also continue to increase.",
+          "cn": "文中认为，近期南大洋海平面气压和风场的异常最能解释雨量反常偏多。作者把这种异常看作气候变化的一例。随着人类继续燃烧化石燃料、大气中温室气体浓度升高，作者认为异常很可能持续。因此，研究人员预计澳大利亚西北部的降雨也会继续增加。",
+          "notes": [
+            "most likely 表示研究者对这一解释和预测的判断。",
+            "年轮为降雨变化提供线索。研究者还可以用气压和风的独立观测检验多雨期的成因。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Climate change causes weather extremes such as floods, droughts and wildfires. People have always had to face such events and adapt to them. The problems begin when he change is too sudden for us to adapt.",
+          "cn": "气候变化会带来极端天气和相关灾害，比如洪涝、干旱和野火。人们一直都要面对这些事件，并努力适应。变化来得太突然、让人来不及适应时，问题就会出现。",
+          "notes": [
+            "too sudden for us to adapt 表示变化突然到我们来不及适应。",
+            "PDF 印的是 when he change，阅读时可按 when the change 理解。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Farmers, for example, completely depend on predictable weather. How otherwise would they know when to sow, water and harvest their crops? Extreme weather makes activities such as timber cutting, mining and building difficult or even impossible. Insurance companies have to charge homeowners higher house insurance to make up for the higher risk of fire or flood. Droughts and floods threaten our water supply and the cleanliness of the available water. Climate change potentially touches all people’s lives, not just those of Aussies in Western Australia.",
+          "cn": "比如，农民安排劳作得靠能够预判的天气。否则，他们怎么知道什么时候播种、浇水和收获呢？极端天气会让伐木、采矿和建筑等工作难以进行，甚至无法开展。为了补偿火灾或洪水风险的上升，保险公司会收取更高的房屋保险费。干旱和洪水也会威胁供水和现有水源的水质。气候变化可能影响所有人的生活，西澳大利亚州的居民也是其中一例。",
+          "notes": [
+            "to make up for 表示弥补。这里说的是用更高的保险费应对更大的风险。",
+            "Aussies 是 Australians 的口语说法。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "在研究区选择根扎得浅的柏松作为样本树",
+        "hint": "先找到生长和当地雨水关系密切的树。"
+      },
+      {
+        "id": "m2",
+        "text": "用取芯器取出细长的木芯，观察其中的年轮",
+        "hint": "取芯器是工具，木芯是能带回去观察的样本。"
+      },
+      {
+        "id": "m3",
+        "text": "给木芯上的年轮确定年份，排成年轮年表",
+        "hint": "样本中最老的树超过 200 岁，可以把年表往很早的年份排。"
+      },
+      {
+        "id": "m4",
+        "text": "把 1910 年以来的雨量计数据与同年份的年轮宽度对照",
+        "hint": "在同一年，需要同时找到雨量和年轮宽度。"
+      },
+      {
+        "id": "m5",
+        "text": "利用年轮宽度和雨量的关系，估算较早年份的降雨量",
+        "hint": "到了只有年轮线索的年份，可以用前一步得到的关系来推算。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "要找到树第一年长出来的木材，在横切面图里应该跟着哪个标注的箭头？",
+        "options": [
+          "Bark（树皮）",
+          "Dry season（旱季）",
+          "First year growth（第一年的生长）",
+          "Scar from forest fire（林火疤痕）"
+        ],
+        "answer": 2,
+        "why": "First year growth 的箭头指向靠近中心的木材。新的年轮每年从旧年轮外围长出一圈。",
+        "evidence": "introduction-1"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "1910 年之后，图里的黑线和灰线分别来自哪里？",
+        "options": [
+          "黑线来自年轮估算，灰线来自雨量计实测",
+          "黑线来自雨量计实测，灰线来自年轮估算",
+          "两条线都来自年轮估算",
+          "两条线都来自雨量计实测"
+        ],
+        "answer": 0,
+        "why": "图注说黑线是由年轮重建的降水量。1910 年之后出现的细灰线来自雨量计，在两条线并列的年份就可以对照估算和实测。",
+        "evidence": "methods-5"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "Scientists collected 40 cores from 27 trees.",
+        "cn": "科学家从 27 棵树采集了 40 根木芯。",
+        "answer": true,
+        "why": "Methods 写明，40 是取出的木芯数，27 是这些样本来自的树的数量。",
+        "evidence": "methods-2"
+      },
+      {
+        "id": "tf2",
+        "statement": "The team used rain gauges to measure the rainfall in 1880.",
+        "cn": "团队用雨量计测到了 1880 年的降雨量。",
+        "answer": false,
+        "why": "研究用到的雨量计记录从 1910 年开始。作者举 1880 年的例子，是用那一圈年轮的宽度来估算降雨量。",
+        "evidence": "methods-6"
+      },
+      {
+        "id": "tf3",
+        "statement": "The study reports an average of 12.2 inches of wet-season rain for 1995 to 2012 in the study area.",
+        "cn": "研究报告说，研究区在 1995 至 2012 年间的雨季平均降雨量为 12.2 英寸。",
+        "answer": true,
+        "why": "Results 给出了这段多雨时期的 12.2 英寸，也写出此前约两百年雨季的平均值 9 英寸。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf4",
+        "statement": "The tree rings alone prove exactly what caused the recent wet years.",
+        "cn": "仅凭年轮就能证明这些年雨水偏多的确切原因。",
+        "answer": false,
+        "why": "年轮给出降雨量的线索。作者提出风场和气压异常可能解释多雨期，这个解释还可以用风、气压和海洋的观测来检验。",
+        "evidence": "discussion-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "给同桌讲讲，研究者怎样用柏松估算 1910 年以前的雨量？说清他们实际测到的是什么。",
+        "en": "Tell a friend how tree rings helped scientists estimate rainfall before 1910. What could the team measure directly?",
+        "tip": "顺着木芯上的年轮宽度、同年雨量计记录、更早年份的雨量估算三个环节讲。",
+        "from": "Methods · Precipitation data & reconstruction"
+      },
+      {
+        "cn": "如果图中同一年的黑线和灰线不一样高，它们各用了什么办法得到？你会怎样向同学解释这种差别？",
+        "en": "Suppose the black and gray lines differ in one year. How was each value obtained? Explain why an estimate might differ from a gauge reading.",
+        "tip": "雨量计收集的是落下的雨。树木的生长会反映水分状况，年轮宽度提供间接线索。",
+        "from": "原版降水图 · 图注"
+      },
+      {
+        "cn": "用两句话向家人讲清研究发现和作者的解释。再说说，要检验多雨的原因，你还想找哪一种测量记录。",
+        "en": "Tell your family what the researchers found and what might explain it. Name one more kind of record you would check.",
+        "tip": "第一句说研究区多雨的记录。第二句说作者提出的风场和气压变化。最后选一种能检验这个解释的独立记录。",
+        "from": "Results · Discussion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}

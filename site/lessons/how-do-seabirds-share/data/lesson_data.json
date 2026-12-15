@@ -1,0 +1,695 @@
+{
+  "meta": {
+    "brandCn": "海鸟觅食手账",
+    "brandEn": "Seabird Foraging Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · MARCH 2021",
+    "title": "How do seabirds share?",
+    "titleCn": "海鸟怎样[[hl|共享一片海]]？",
+    "subtitleCn": "四种海鸟住在相邻的海岛，找鱼的方法各有不同。看看追踪图和观察记录怎样解释这些差异。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "北极海鹦、刀嘴海雀和三趾鸥出现在岩石海岸，远处悬崖上还有一群海鸟，水下能看见鱼群。",
+    "heroSticker": "Seabirds · 同一片海",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "辨认原版四种海鸟",
+    "paperSource": "Petalas et al. (2021), Scientific Reports",
+    "source": "Science Journal for Kids and Teens — March 2021",
+    "footerSource": "Christina Petalas, Thomas Lazarus, Raphael A. Lavoie, Kyle H. Elliott and Mélanie F. Guigueno · How do seabirds share? · Science Journal for Kids and Teens (2021-03)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "海鸟觅食小侦探",
+    "certificateCourse": "《海鸟怎样共享一片海？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Christina Petalas, Thomas Lazarus, Raphael A. Lavoie, Kyle H. Elliott and Mélanie F. Guigueno",
+    "associateEditors": "Liesa Ziegler and Lindsay Martin",
+    "researchAuthors": "Christina Petalas, Thomas Lazarus, Raphael A. Lavoie, Kyle H. Elliott and Mélanie F. Guigueno",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-do-seabirds-share/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2021/03/niche_article.pdf",
+    "paperUrl": "https://doi.org/10.1038/s41598-021-81583-z",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "同一片海怎么养活这么多鸟？",
+      "en": "Have you ever shared a box of colored pencils? On a rocky Canadian coast, fish are the shared [[resources|resources]]. Four kinds of seabirds raise chicks near one another in a [[bird-colony|bird colony]]. An [[atlantic-puffin|Atlantic puffin]] has a bright, thick bill. A [[razorbill|razorbill]] also has a thick bill, but its bill is mostly black. A [[common-murre|common murre]] has a longer, pointed bill. A [[black-legged-kittiwake|black-legged kittiwake]] is a gull with gray wings and dark legs. These birds can use different nesting spots even within the same colony. They also look for food in different ways. How can birds living so close together make use of the same sea without spending all day competing for fish?",
+      "cn": "你和别人一起用过一盒彩色铅笔吗？在加拿大的岩石海岸，鱼也是海鸟共同需要的资源。四种海鸟会在同一个繁殖群里相邻育雏。北极海鹦有一张颜色鲜亮的厚喙。刀嘴海雀的喙也厚，大部分是黑色。崖海鸦的喙较长，前端尖。三趾鸥是长着灰翅和深色腿的鸥。即使生活在同一片海岸，它们也可以在不同的地方筑巢，用不同的方式找食物。住得这么近，它们怎样从同一片海里找鱼，减少彼此的争抢呢？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "研究者怎样知道它们去了哪里？",
+      "en": "Researchers worked on two Canadian islands. They used a small [[gps-tracker|GPS tracker]] to record where a tagged bird went. The comparison of tracks used data from Betchouanes Island. The researchers could not use the puffin tracks because their trackers had problems. With cameras and binoculars, the team also watched which prey adults carried back to chicks. A kittiwake swallows its catch and can [[regurgitate|regurgitate]] it to feed a chick, so the team could not see its catch in its bill. Some seabirds [[dive|dive]] below the surface for fish, while kittiwakes feed close to the surface. What could the researchers learn from a flight track? What could they learn by watching a bird come home with food?",
+      "cn": "研究者在加拿大的两座岛上做调查。他们用小型 GPS 追踪器记录佩戴设备的鸟去了哪里。用于比较的飞行轨迹来自 Betchouanes 岛。北极海鹦的追踪器出了问题，所以那部分轨迹没能用上。团队还用相机和望远镜观察成鸟给雏鸟带回了什么猎物。三趾鸥会先把食物吞下，再反吐出来喂雏鸟，观察员无法从它的喙里辨认猎物。有些海鸟潜入水下捕鱼，三趾鸥则主要在靠近水面的地方找鱼。从飞行轨迹能知道些什么？看成鸟带着食物回巢，又能知道些什么？"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "它们会在不同水域、不同深度找鱼",
+      "en": "Look at Figure 3. The team compared averages for three tracked species. Razorbills searched close to their colony. Kittiwakes went farthest from their nests, and murres spent the longest time looking for food. Some birds still used the same places. The team also compared prey they could see adults carrying to chicks. The original study recorded larger and more varied prey for murres on Betchouanes Island. Differences in distance, depth, or food can give birds different ways to use shared [[resources|resources]]. Ecologists call this [[niche-differentiation|niche differentiation]]. These differences can help explain how many seabirds live side by side. Which chart would you use to compare distance? Which would you use to compare time?",
+      "cn": "看看图 3。图里比较了三种海鸟的平均数据。刀嘴海雀在离繁殖地较近的地方找鱼；三趾鸥飞得最远；崖海鸦的平均觅食时间最长。有些觅食地点依然会被几种鸟共同使用。团队也比较了他们看到的、成鸟带回去喂雏鸟的猎物。原始研究记录显示，在 Betchouanes 岛，崖海鸦带回的猎物体型较大，种类也更多。不同的距离、水深和食物可以让海鸟以不同方式利用共同的资源。这叫生态位分化。这些差异能帮我们理解多种海鸟怎样共同生活。要比较距离，你会看哪张图？比较时间呢？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "atlantic-puffin",
+      "word": "Atlantic puffin",
+      "ipa": "/ətˈlæntɪk ˈpʌfɪn/",
+      "cn": "北极海鹦",
+      "gloss": "an Atlantic seabird with a large, often brightly colored bill",
+      "glossCn": "一种黑白相间的北大西洋海鸟，繁殖期的喙尤其鲜艳。文中写到它们喜欢在地洞里筑巢。",
+      "analogy": "像在鸟脸前戴了一顶鲜亮的小三角帽，那其实是它醒目的厚喙。",
+      "scene": "scene1",
+      "x": 15,
+      "y": 11,
+      "ax": 24,
+      "ay": 24,
+      "forms": [
+        "Atlantic puffins",
+        "puffins"
+      ]
+    },
+    {
+      "id": "razorbill",
+      "word": "razorbill",
+      "ipa": "/ˈreɪzərbɪl/",
+      "cn": "刀嘴海雀",
+      "gloss": "a black-and-white diving seabird with a deep, flat-sided bill",
+      "glossCn": "一种黑白相间、能潜水的海鸟。它的黑喙两侧扁平，常有一条浅色细纹。",
+      "analogy": "从旁边看，它扁扁的厚喙有点像一截刀片的轮廓。",
+      "scene": "scene1",
+      "x": 53,
+      "y": 55,
+      "ax": 55,
+      "ay": 15,
+      "forms": [
+        "razorbills"
+      ]
+    },
+    {
+      "id": "common-murre",
+      "word": "common murre",
+      "ipa": "/ˈkɑmən mɝ/",
+      "cn": "崖海鸦",
+      "gloss": "a diving seabird with a narrow, pointed bill",
+      "glossCn": "也叫普通海鸦。它的喙细而尖，能潜到水下较深处捕猎。",
+      "analogy": "像一个往深处游的潜水员，它能到水下更深的地方找鱼。",
+      "scene": "scene1",
+      "x": 90,
+      "y": 27,
+      "ax": 85,
+      "ay": 10,
+      "forms": [
+        "common murres",
+        "murres"
+      ]
+    },
+    {
+      "id": "black-legged-kittiwake",
+      "word": "black-legged kittiwake",
+      "ipa": "/ˈblækˌlɛɡɪd ˈkɪtiˌweɪk/",
+      "cn": "三趾鸥",
+      "gloss": "a pale gull with black legs and dark wing tips",
+      "glossCn": "一种灰白色的海鸥，有深色腿和黑色翼尖，通常在水面附近捕食。",
+      "analogy": "像一只穿黑袜子、张开浅灰翅膀的海边飞行员。",
+      "scene": "scene1",
+      "x": 16,
+      "y": 62,
+      "ax": 33,
+      "ay": 66,
+      "forms": [
+        "black-legged kittiwakes",
+        "kittiwakes"
+      ]
+    },
+    {
+      "id": "bird-colony",
+      "word": "bird colony",
+      "ipa": "/bɝd ˈkɑləni/",
+      "cn": "鸟类繁殖群",
+      "gloss": "a group of birds that live and nest in the same area",
+      "glossCn": "许多鸟在同一片地方筑巢和繁殖。有的繁殖群来自同一种鸟，有的由不同鸟类组成。",
+      "analogy": "像一片靠得很近的鸟巢小区，许多家庭都在这里育雏。",
+      "scene": "scene1",
+      "x": 61,
+      "y": 90,
+      "ax": 78,
+      "ay": 74,
+      "forms": [
+        "bird colonies",
+        "colonies"
+      ]
+    },
+    {
+      "id": "gps-tracker",
+      "word": "GPS tracker",
+      "ipa": "/ˌdʒiː piː ˈɛs ˈtrækər/",
+      "cn": "GPS 追踪器",
+      "gloss": "a device that records location using satellite signals",
+      "glossCn": "利用卫星信号记录位置的设备。研究者把一连串位置点连起来，可以看到海鸟去过哪里。",
+      "analogy": "像把许多小标记依次放到地图上，连起来就是走过的路线。",
+      "scene": "scene2",
+      "x": 14,
+      "y": 9,
+      "ax": 16,
+      "ay": 24,
+      "forms": [
+        "GPS trackers"
+      ]
+    },
+    {
+      "id": "regurgitate",
+      "word": "regurgitate",
+      "ipa": "/rɪˈɡɝdʒəteɪt/",
+      "cn": "反吐食物",
+      "gloss": "to bring swallowed food back up, for example to feed young",
+      "glossCn": "三趾鸥成鸟会先吞下食物，回到巢边后再把食物吐出来喂给雏鸟。",
+      "analogy": "像把午餐先带回家，到家以后才分给等待的小鸟。",
+      "scene": "scene2",
+      "x": 15,
+      "y": 75,
+      "ax": 22,
+      "ay": 48,
+      "forms": [
+        "regurgitates",
+        "regurgitated"
+      ]
+    },
+    {
+      "id": "dive",
+      "word": "dive",
+      "ipa": "/daɪv/",
+      "cn": "潜水",
+      "gloss": "to move down below the surface of the water",
+      "glossCn": "从水面向水下游去。研究里的海鸟在水下和水面附近寻找不同的猎物。",
+      "analogy": "像游泳时把身体往水面下沉，再从水下游过去。",
+      "scene": "scene2",
+      "x": 48,
+      "y": 56,
+      "ax": 53,
+      "ay": 75,
+      "forms": [
+        "dives",
+        "diving",
+        "dove"
+      ]
+    },
+    {
+      "id": "resources",
+      "word": "resources",
+      "ipa": "/ˈriːsɔrsɪz/",
+      "cn": "资源",
+      "gloss": "things that living things need and can use",
+      "glossCn": "生物可以利用来满足生存需要的东西。这里的鱼就是海鸟要找的食物资源。",
+      "analogy": "像大家一起用的一盒彩铅，每种颜色都有一定的数量。",
+      "scene": "scene2",
+      "x": 87,
+      "y": 60,
+      "ax": 84,
+      "ay": 75,
+      "forms": []
+    },
+    {
+      "id": "niche-differentiation",
+      "word": "niche differentiation",
+      "ipa": "/niːʃ ˌdɪfəˌrɛnʃiˈeɪʃən/",
+      "cn": "生态位分化",
+      "gloss": "different species using shared resources in different ways",
+      "glossCn": "生活在同一地区的物种，利用资源的方式有所不同。海鸟可以到不同水域、在不同深度或寻找不同类型的猎物。图中能看到海面附近和水下都有鸟在找食物。",
+      "analogy": "像几个人在同一间美术室做作品，有人先画蓝色，有人先画绿色，用到的材料有所不同。",
+      "scene": "scene2",
+      "x": 63,
+      "y": 15,
+      "ax": 68,
+      "ay": 52,
+      "forms": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "一片海岸上的四种海鸟",
+      "subtitle": "观察四种鸟的喙、翅膀和身上的颜色，还能找到它们一起育雏的地方。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "atlantic-puffin",
+        "razorbill",
+        "common-murre",
+        "black-legged-kittiwake",
+        "bird-colony"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "海鸟在哪里找鱼？",
+      "subtitle": "找出追踪器、鱼群和喂雏鸟的动作，再从海面往下看。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "gps-tracker",
+        "regurgitate",
+        "dive",
+        "resources",
+        "niche-differentiation"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/four-seabird-species.png",
+      "title": "图 1 · 一起生活的四种海鸟",
+      "caption": "Figure 1: Sympatric species are different species that evolved (developed) from one common ancestor but stay in the same geographic region and live together. Photos by Christina Petalas",
+      "captionCn": "这张图介绍研究地点的四种同域海鸟。“同域”在生态学上指不同物种的地理分布有重叠，在部分区域共同出现。照片由 Christina Petalas 拍摄。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/research-islands-map.png",
+      "title": "图 2 · 调查的两座加拿大岛屿",
+      "caption": "Figure 2: We studied the birds on two different islands in Canada: Betchouanes and Île de la Maison. Image: Google Maps",
+      "captionCn": "研究地点是加拿大的 Betchouanes 和 Île de la Maison 两座岛。右上角放大了两座岛的位置。地图来自 Google Maps。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig3",
+      "file": "assets/figures/foraging-time-and-distance.png",
+      "title": "图 3 · 海鸟找鱼的时间和距离",
+      "caption": "Figure 3: While murres searched for food the longest, kittiwakes searched the farthest away from the colony.",
+      "captionCn": "上图比较平均觅食用时，单位是小时。下图比较觅食地点距巢的距离，单位是千米。崖海鸦觅食用时最长，三趾鸥去得最远。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "Imagine you and your friends are working together on a project for art class. But there’s a problem. You only have one pencil for each color needed to complete it. Uh-oh! Each of you wants to start with yellow, so what do you do? Argue over the yellow pencil? Or divide the pencils so one person starts with yellow, while someone else uses green, and another person starts with red?",
+          "cn": "想象你和朋友一起完成美术课的作品。不过有个问题，每种颜色的铅笔都只有一支。大家都想先用黄色，该怎么办？要为那支黄铅笔争吵吗？或者可以把铅笔分开，让一个人先用黄色，一个人用绿色，另一个人用红色。",
+          "notes": [
+            "while 把几个人同时使用不同颜色的情形接在一起。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "You guessed right! Arguing is not as smart as finding a way to split up the pencils. Did you know seabirds know the importance of sharing too? They live in large groups with hundreds of birds and many types of seabirds. They also have limited resources – not pencils, but their food. We wanted to know how seabirds split up their limited resources to survive together!",
+          "cn": "你猜对了！想办法分着用铅笔，比吵起来更明智。你知道海鸟也懂得利用共同的资源吗？许多不同种类的海鸟会组成几百只鸟的大群。它们需要的资源也有限，这里的资源是食物。我们想了解，它们怎样利用有限的食物资源，在同一片地方生存。",
+          "notes": [
+            "limited resources 指数量有限、又有很多个体需要用到的东西。铅笔的例子帮助我们理解海鸟的食物。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "Most seabirds live in large colonies (groups), with many different kinds of birds. This is safer than living alone, since it protects the birds from predators that can hurt them. The hard part about large groups is that all the birds like to eat fish. You can probably imagine this leads to problems. For example, there is only a limited number of fish swimming near each colony. If the seabirds want to live together without fighting, they have to divide their limited food.",
+          "cn": "大多数海鸟成大群生活，群里有许多不同的鸟。和独自生活相比，群居更安全，因为这样有助于它们抵御捕食者。可大群生活也有困难，大家都喜欢吃鱼。比如，每个繁殖群附近能找到的鱼是有限的。一起生活的海鸟需要以不同方式取用有限的食物，才能减少争抢。",
+          "notes": [
+            "since 介绍群居较安全的一个原因。后面的 hard part 提出了共享海域时遇到的困难。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We studied a seabird group with:",
+          "cn": "我们研究的这一群海鸟包括以下几种。",
+          "notes": [
+            "接下来的编号列出研究中的四种海鸟。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. Atlantic puffins",
+          "cn": "1. 北极海鹦",
+          "notes": [
+            "图 1 左上方是北极海鹦，注意它的彩色厚喙。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. Razorbills",
+          "cn": "2. 刀嘴海雀",
+          "notes": [
+            "图 1 左下方的刀嘴海雀有两侧扁平的深色喙。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. Common murres",
+          "cn": "3. 崖海鸦",
+          "notes": [
+            "图 1 右上方是崖海鸦，也叫普通海鸦。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "4. Black-legged kittiwakes",
+          "cn": "4. 三趾鸥",
+          "notes": [
+            "图 1 下方张着长翅膀的灰白色鸟是三趾鸥。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "These four types of birds (Figure 1) have some things in common, but of course they are also different in some ways. Puffins, razorbills, and murres can dive. Kittiwakes can’t, so they only catch fish swimming near the surface. This limits the number of fish that kittiwakes can eat.",
+          "cn": "这四种鸟（图 1）有一些共同点，也有不同的地方。北极海鹦、刀嘴海雀和崖海鸦会潜入水下。三趾鸥不像它们那样游到水下深处，主要捕捉在水面附近游动的鱼，因此能捕到的鱼也受到限制。",
+          "notes": [
+            "原研究也描述三趾鸥在水面附近做浅潜。读这一段时，留意它与下潜较深的海雀类在觅食深度上的差异。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Most of the birds like to build their nests in specific places.",
+          "cn": "这些鸟大多喜欢在特定地点筑巢。",
+          "notes": [
+            "specific places 指特定的筑巢位置，下一组编号分别介绍这些位置。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. Puffins like to live in holes they dig into the ground.",
+          "cn": "1. 北极海鹦喜欢住在自己在地里挖出来的洞里。",
+          "notes": [
+            "they dig into the ground 描述这种洞是怎么来的。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. Razorbills and murres live in openings they find in large rocks.",
+          "cn": "2. 刀嘴海雀和崖海鸦利用岩石之间的空隙。",
+          "notes": [
+            "openings 指可以容身的岩隙或空处。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. Kittiwakes like nests on the edge of cliffs.",
+          "cn": "3. 三趾鸥喜欢在悬崖边筑巢。",
+          "notes": [
+            "on the edge of cliffs 指悬崖边上的筑巢位置。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We also know that each type of bird can fly different distances before getting tired, so they each hunt for food in different places.",
+          "cn": "我们也知道，不同种类的鸟在感到疲倦前能飞的距离不同，所以它们会去不同地方找食物。",
+          "notes": [
+            "before getting tired 表示在感到疲倦以前。作者用飞行距离引出不同的觅食地点。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to know how seabirds use their differences to live together peacefully.",
+          "cn": "我们想知道，海鸟怎样靠这些差异一起生活，减少争抢。",
+          "notes": [
+            "these differences 可以回到前文找例子，例如筑巢位置、下潜和飞行距离。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "figure": "fig2",
+      "paras": [
+        {
+          "en": "To answer this question, we caught (mostly by hand) all four bird species and attached wireless GPS trackers to their bodies. We were very careful not to hurt any birds. We did this on the Canadian islands of Betchouanes and Île de la Maison (Figure 2). Then we looked at the data (information) wirelessly from the GPS every time the birds came back to their nests. Since the GPS is wireless, we did not bother the birds to see where they flew to find food.",
+          "cn": "为了回答这个问题，我们捕捉了这四种鸟，主要是用手捕捉，并给它们佩戴无线 GPS 追踪器。我们全程很小心，避免伤到鸟。调查地是加拿大的 Betchouanes 和 Île de la Maison 两座岛（图 2）。鸟每次回巢，我们就用无线方式读取 GPS 记录。这样可以知道海鸟飞到了哪里找食物，尽量减少对它们的打扰。",
+          "notes": [
+            "every time 引出研究人员读取数据的时机。图 2 的局部地图能帮助定位两座岛。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We only looked at GPS information from the island of Betchouanes. Sadly, we could not look at the GPS information for puffins because there were problems with the trackers.",
+          "cn": "我们只分析了来自 Betchouanes 岛的 GPS 记录。可惜的是，追踪器出了问题，所以北极海鹦的轨迹数据没能用上。",
+          "notes": [
+            "这段说明了轨迹比较的范围。图 3 只列出了有可用轨迹的三种海鸟。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We also watched the birds with binoculars and cameras to see what type of food they brought home to the nests to feed their chicks. This way we could see if they all ate the same types of fish, or if they each liked certain species. We could not do this for kittiwakes because they do not carry food in their bill. Instead, they regurgitate it. That means they swallow the fish and then throw it up into their baby chick’s throats.",
+          "cn": "我们还用双筒望远镜和相机观察，看看成鸟带什么食物回巢喂雏鸟。这让我们能比较它们带回的是同一种鱼，还是各自偏好不同的鱼。三趾鸥不把猎物衔在喙里，于是没法用同一种观察方式辨认它的食物。它会先吞下鱼，回巢后再反吐出来，喂到雏鸟嘴里。",
+          "notes": [
+            "这里看到的是成鸟带回去喂雏鸟的猎物。regurgitate 指把已吞下的食物反吐出来。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Sounds gross, right? But it makes good sense! It's easier for parent kittiwakes to carry food inside their stomachs and it's easier for chicks to eat fish that's already in tiny pieces.",
+          "cn": "听上去有点怪，对吧？不过这有实际用途。成年的三趾鸥把食物吞下去带回巢，雏鸟也更容易吃下已经变成小块的鱼肉。",
+          "notes": [
+            "这是 PDF 方法页的侧栏，解释了这种喂食动作为什么方便。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": "fig3",
+      "paras": [
+        {
+          "en": "We found different seabirds shared some of the same hunting spots. But they all had differences in their favorite types of fish or how far away from the nest they flew. For example, razorbills hunted close to their colonies, while kittiwakes flew farther away to find food (Figure 3). Murres could find bigger fish and many different kinds. This is probably because they can dive deeper than the other seabirds – and there they can find bigger and different kinds of fish.",
+          "cn": "我们发现，不同海鸟会共用一些觅食地点。它们偏好的鱼类，或者从巢边飞出去的距离，也有所差异。比如刀嘴海雀常在繁殖地附近找食物，三趾鸥则飞得更远（图 3）。崖海鸦能够找到更大的鱼和多种不同的猎物。这可能因为它们能比其他海鸟潜得更深，在较深的水层找到更大的鱼和不同种类的猎物。",
+          "notes": [
+            "图 3 的上图比较时间，下图比较距离。probably 提示潜得更深是作者给出的可能解释。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "These differences allow them to live together without fighting for food resources (fish).",
+          "cn": "这些差异有助于海鸟共同生活，减少对食物资源，也就是鱼的争抢。",
+          "notes": [
+            "这项研究记录了觅食轨迹以及带回巢的猎物。减少争抢是作者对这些差异的生态解释。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Which type of seabird stays closest to the colony? Why do you think this species can hunt for such a short period of time?",
+          "cn": "哪一种海鸟离繁殖群最近？你认为这种鸟为什么能在较短的时间内觅食？",
+          "notes": [
+            "这是原文结果图旁的观察问题。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "We found out why different seabird species could live together peacefully. The reason is because they split their limited resources. At first we thought they all ate the same fish – which can lead to many battles over food. But we showed they use small differences in their lifestyles so they can share the tasty fish. Some of those differences are:",
+          "cn": "我们找到了解释不同海鸟为何可以共同生活的一个线索。它们利用有限资源的方式有所不同。起初，我们以为它们都吃同一种鱼，因此可能会为食物发生不少争抢。研究发现，海鸟的生活方式有一些小差异，让它们可以利用同一片海里的食物。这些差异包括下面几方面。",
+          "notes": [
+            "At first 引出研究前的猜想。后面几条把作者观察到或讨论过的差异分开列出。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1. They hunt fish at different distances from their colonies.",
+          "cn": "1. 它们到离繁殖群不同距离的水域捕鱼。",
+          "notes": [
+            "at different distances 对应图 3 下图的距离比较。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. They can dive into different parts of the water to find more fish.",
+          "cn": "2. 它们能到水下不同深度寻找更多鱼。",
+          "notes": [
+            "原研究把觅食深度作为进一步解释，图 3 本身记录的是时间和距离。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "3. Some of them like to eat smaller fish, while others like bigger ones.",
+          "cn": "3. 有的海鸟喜欢较小的鱼，有的喜欢较大的鱼。",
+          "notes": [
+            "smaller 与 bigger 指猎物的大小。原研究用带回巢的猎物样本开展比较。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "4. Puffins and razorbills ate many kinds of fish, while murres only ate one species of fish.",
+          "cn": "4. 科普文这一条写道，北极海鹦和刀嘴海雀吃了多种鱼，而崖海鸦只吃了一种鱼。",
+          "notes": [
+            "这一条与前面的 Results 及原研究表 2 有出入。原研究在 Betchouanes 岛给崖海鸦记录了多类猎物。这一项应以原论文数据为准。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "To get the protection of living in a big group, seabirds have learned how to adapt to each other. They learn new ways to hunt over time so they can live happily and help one another. Sharing their limited fish resources is called niche differentiation. This is a very important process in nature when many animals are battling for resources.",
+          "cn": "为了获得群居带来的保护，海鸟逐渐形成了相互适应的方式。长期共同生活中，它们使用不同方法觅食，因而能住在一起并利用有限的鱼类资源。这种现象叫生态位分化。许多动物都需要同样的资源时，这是自然界里很重要的过程。",
+          "notes": [
+            "niche differentiation 说的是物种使用资源的方式有差异。本研究用距离和可见猎物等线索说明这个概念。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "We can learn something very important from seabirds: It’s best for everybody to divide resources instead of fighting over them.",
+          "cn": "我们可以向海鸟学到重要的一点。把大家需要的资源分开利用，往往能减少争抢。",
+          "notes": [
+            "这里借海鸟的故事说明人们也可以想办法安排共同需要的资源。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Remember the example of the art project with your friends? This works in many other situations, too! For example, time is a limited resource. It might take you two hours to understand your science homework. But maybe you have a friend who is really good at science. Why not ask your friend to explain it? That will be faster than learning it on your own. This way you can both get good grades while spending more time doing non-school activities.",
+          "cn": "还记得和朋友一起做美术作业的例子吗？生活里还有很多类似的事。例如，时间也是有限的资源。你也许得花两小时才弄懂科学作业。要是有位朋友擅长科学，可以请他给你讲讲，比自己摸索更省时间。这样，你们都能争取取得好成绩，还能留出更多时间做课外的事。",
+          "notes": [
+            "for example 引出时间这种资源。作者把科学作业作为生活里可以调整资源使用方式的例子。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "在两座岛上为四种海鸟佩戴 GPS 追踪器",
+        "hint": "方法一开始介绍了调查地点和记录位置的工具。"
+      },
+      {
+        "id": "m2",
+        "text": "等海鸟回巢，用无线方式读取记录",
+        "hint": "每次归巢后可以读取海鸟飞到哪里。"
+      },
+      {
+        "id": "m3",
+        "text": "整理 Betchouanes 岛的可用轨迹，记录北极海鹦的数据缺失",
+        "hint": "只有一座岛的 GPS 记录用来比较，北极海鹦的追踪器出了问题。"
+      },
+      {
+        "id": "m4",
+        "text": "用望远镜和相机观察成鸟带回了哪些猎物",
+        "hint": "这一步提供的是带回巢喂雏鸟的猎物线索。"
+      },
+      {
+        "id": "m5",
+        "text": "比较海鸟觅食的时间、距离与观察到的猎物",
+        "hint": "轨迹和回巢观察分别提供不同的证据，可用来比较海鸟的觅食方式。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig2",
+        "q": "看图 2 右上角的放大地图。哪两个名字标出了研究的两座岛？",
+        "options": [
+          "Betchouanes 和 Île de la Maison",
+          "Betchouanes 和加拿大",
+          "纽约和波士顿",
+          "圣劳伦斯湾和北大西洋"
+        ],
+        "answer": 0,
+        "why": "地图的放大窗同时标出了 Betchouanes 和 Île de la Maison。两座岛都是调查地点。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig3",
+        "q": "按图 3，哪种鸟觅食用时最长，哪种鸟找鱼时离巢最远？",
+        "options": [
+          "刀嘴海雀最长，崖海鸦最远",
+          "三趾鸥最长，刀嘴海雀最远",
+          "崖海鸦最长，三趾鸥最远",
+          "三趾鸥最长，也飞得最远"
+        ],
+        "answer": 2,
+        "why": "上图的纵轴是小时，崖海鸦的橙柱最高。下图的横轴是千米，三趾鸥的绿条最长。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The GPS comparison used tracking information from Betchouanes Island.",
+        "cn": "比较 GPS 轨迹时使用了 Betchouanes 岛的数据。",
+        "answer": true,
+        "why": "方法第二段说明，这次 GPS 比较的分析范围是 Betchouanes 岛。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "tf2",
+        "statement": "The team could identify the kittiwakes’ prey by looking at the fish they carried in their bills.",
+        "cn": "团队能根据三趾鸥喙里衔着的鱼辨认它的猎物。",
+        "answer": false,
+        "why": "三趾鸥的成鸟会先吞下食物，回巢后反吐给雏鸟，所以这种目视的方法没法用在它们身上。",
+        "evidence": "methods-2"
+      },
+      {
+        "id": "tf3",
+        "statement": "Different seabird species used some of the same hunting spots.",
+        "cn": "不同种类的海鸟会在一些相同的地方找鱼。",
+        "answer": true,
+        "why": "结果开头写到觅食地点存在重叠，海鸟还可能在觅食距离和捕食对象等方面表现不同。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf4",
+        "statement": "Atlantic puffin tracking data were included in the flight comparison.",
+        "cn": "飞行轨迹比较中包含北极海鹦的追踪数据。",
+        "answer": false,
+        "why": "北极海鹦的追踪器出了问题。图 3 中能看到刀嘴海雀、崖海鸦和三趾鸥的比较。",
+        "evidence": "methods-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "两个人看图 3，一个想知道飞得最远的是谁，一个想知道用时最长的是谁。你会让他们分别看哪幅图？",
+        "en": "Which part of Figure 3 would you use to find the bird that went farthest, and which part would tell you which spent the longest?",
+        "tip": "先读坐标轴的单位。千米回答距离，小时回答用时。",
+        "from": "图 3 · Results"
+      },
+      {
+        "cn": "海鸟在同一片海找鱼，为什么仍然可能用到不同的食物资源？请用课里提到的两种差异解释。",
+        "en": "How might seabirds in the same area use different parts of the shared food resources? Explain with two differences from the lesson.",
+        "tip": "可以从离巢距离、下潜深度和猎物体型中选两项，再说说觅食地点为什么仍会重合。",
+        "from": "Discussion · 原文课后题 1–2"
+      },
+      {
+        "cn": "如果你手里只有海鸟飞过的路线，你已经知道什么？再加上一张清楚拍到成鸟衔着鱼的照片，你又能回答什么？",
+        "en": "What can you learn from a bird’s route? What could a clear photo of the bird bringing a fish back add?",
+        "tip": "比较位置证据与食物证据。可以顺便解释为什么三趾鸥的情况较难用这种照片判断。",
+        "from": "Methods"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

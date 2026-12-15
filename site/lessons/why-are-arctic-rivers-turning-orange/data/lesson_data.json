@@ -1,0 +1,560 @@
+{
+  "meta": {
+    "brandCn": "北极河流观察手账",
+    "brandEn": "Arctic River Field Notes",
+    "eyebrow": "ENVIRONMENTAL SCIENCE JOURNAL FOR TEENS · JUNE 2026",
+    "title": "Why are Arctic rivers turning orange?",
+    "titleCn": "为什么北极的河流变成[[hl|橙色]]？",
+    "subtitleCn": "沿着阿拉斯加的鲑鱼河，追查冻土解冻、矿物风化和河水变色之间的线索。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "阿拉斯加的雪山下，橙色小溪汇进较清亮的主河。三名穿救生衣的研究人员在岸边取水并记录。",
+    "heroSticker": "Salmon River · 河水变色档案",
+    "heroPeekFigureId": "fig2",
+    "heroPeekLabel": "查看硫酸盐原版图表",
+    "paperSource": "Sullivan et al. (2025), Proceedings of the National Academy of Sciences",
+    "paperUrl": "https://doi.org/10.1073/pnas.2425644122",
+    "researchAuthors": "Patrick F. Sullivan, Roman J. Dial, David J. Cooper, Charles Diamond, Christopher J. Tino, Daniel D. Gregory, Russell E. Wong, and Timothy W. Lyons",
+    "authors": "Patrick Sullivan, Roman Dial, Timothy Lyons, David Cooper, and others",
+    "editors": "Daniel Watkins and Fiona Firth",
+    "associateEditors": "Daniel Watkins and Fiona Firth",
+    "source": "Science Journal for Kids and Teens — June 2026",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/why-are-arctic-rivers-turning-orange/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2026/06/river-degradation_article.pdf",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "footerSource": "Patrick Sullivan, Roman Dial, Timothy Lyons, David Cooper, and others · 英文版编校 Daniel Watkins and Fiona Firth · Why are Arctic rivers turning orange? · Science Journal for Kids and Teens (2026-06)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "河流观察小侦探",
+    "certificateCourse": "《为什么北极的河流变成橙色？》",
+    "target": "初中 / 高中低年级",
+    "audioVoice": "en-US-AriaNeural"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "titleEn": "The Question",
+      "titleCn": "橙色从地底下来吗？",
+      "icon": "question",
+      "en": "Some creeks in northern Alaska used to run clear. Then parts of a river system turned the color of rust. To look for the reason, scientists thought about the ground beneath the water. [[permafrost|Permafrost]] is ground that stays frozen for years. When parts of it [[thaw|thaw]], water can reach new places below the surface. The solid rock below the soil is called [[bedrock|bedrock]]. It can contain a shiny mineral called [[pyrite|pyrite]], made of iron and sulfur. Water and oxygen can react with pyrite. This kind of [[weathering|weathering]] changes the mineral and can release iron. Iron particles can give streams a rusty color. Could this be part of what happened in Alaska?",
+      "cn": "美国阿拉斯加北部有些小溪本来很清，后来一部分河段变成了铁锈的颜色。为了找原因，科学家想到了河流周围的地下。多年冻土是会连续冻结多年的地层。一些冻土解冻后，水能到达原先到不了的地方。土层下面连成一体的岩石叫基岩。基岩里可能含有黄铁矿，那是一种由铁和硫组成、会闪出金属光泽的矿物。水和氧气能与黄铁矿发生反应。这种风化会改变矿物，并可能让铁进入水中。含铁颗粒能让溪流呈现铁锈色。阿拉斯加有些河段的变化，也和这个过程有关吗？"
+    },
+    {
+      "id": "w2",
+      "titleEn": "The Method",
+      "titleCn": "顺着河流去找证据",
+      "icon": "flask",
+      "en": "The team went to the [[headwaters|headwaters]], where the Salmon River begins. They paddled downstream and stopped wherever a smaller stream joined the river. A stream that flows into a larger river is a [[tributary|tributary]]. The scientists took a [[water-sample|water sample]] at each place they studied. In the lab they measured metals and other substances. One was [[sulfate|sulfate]], which can form when pyrite weathers. They compared it with calcium because some kinds of rock release both into water. They also checked an older record from near the river’s mouth. Testing the water gave them a way to compare places and dates, even when the streams looked the same.",
+      "cn": "研究团队到达鲑鱼河的源头，坐着充气筏顺流而下，在小溪汇入大河的地方停留。流进大河的小溪叫支流。科学家在考察点取了水样，在实验室测量金属和其他物质。其中有一种硫酸盐，可能在黄铁矿风化时生成。研究人员把它的浓度和钙一起比较，因为有些岩石会同时把硫酸盐和钙释放到水中。他们还查了接近河口的一次旧记录。即使溪流看起来没什么差别，水样也可以用来比较不同地点和日期。"
+    },
+    {
+      "id": "w3",
+      "titleEn": "The Discovery",
+      "titleCn": "清水和橙水都要看数据",
+      "icon": "bulb",
+      "en": "The team found more sulfate in much of the river than in the older sample at the mouth. The pattern fit the idea that more pyrite was weathering. On at least one sampling date, nine of ten main tributaries were above a level of concern for at least one metal. Some of those streams did not look orange. Water quality matters for [[salmon|salmon]], which leave the ocean and swim upriver to lay eggs. High metal levels can harm fish. Poor water may help explain why fewer salmon returned to the region, but other causes could matter too. The team’s water tests give one clue about what has changed.",
+      "cn": "团队发现，很多河段测得的硫酸盐浓度比以前在河口测得的高。这种变化和黄铁矿风化增多的解释相符。十条主要支流中，有九条至少在一次采样中，有一种或更多金属超过水生生物保护的浓度阈值。其中有些溪流看着并不橙。水质对鲑鱼很重要。鲑鱼离开海洋后，会逆着河水游到上游产卵。金属浓度过高可能伤害鱼类。水质下降也许能解释，为什么回到这一带的鲑鱼变少，同时其他原因也可能起作用。测水样帮助团队找到了其中一条线索。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "permafrost",
+      "word": "permafrost",
+      "ipa": "/ˈpɝməˌfrɔst/",
+      "cn": "多年冻土",
+      "gloss": "soil or rock that stays frozen for at least two years",
+      "glossCn": "连续至少两年温度不高于冰点的地层，可以是土，也可以是岩石。它上方的地表可能随季节解冻。",
+      "analogy": "像一直放在冷冻室里的泥土和石子。",
+      "forms": [],
+      "scene": "scene1",
+      "x": 18,
+      "y": 54,
+      "ax": 20.1,
+      "ay": 33.2
+    },
+    {
+      "id": "thaw",
+      "word": "thaw",
+      "ipa": "/θɔ/",
+      "cn": "解冻",
+      "gloss": "to become unfrozen as it warms",
+      "glossCn": "土里的冰开始融化时，原先冻结的土层会解冻，水便可能往深处走。",
+      "analogy": "冻硬的泥土慢慢回暖，冰化成水，土又变湿。",
+      "forms": [
+        "thaws",
+        "thawing",
+        "thawed"
+      ],
+      "scene": "scene1",
+      "x": 53,
+      "y": 54,
+      "ax": 49.6,
+      "ay": 33.8
+    },
+    {
+      "id": "bedrock",
+      "word": "bedrock",
+      "ipa": "/ˈbɛdˌrɑk/",
+      "cn": "基岩",
+      "gloss": "the solid layer of rock beneath loose soil and sediment",
+      "glossCn": "土壤、沙和碎石下面的坚实岩层。",
+      "analogy": "像铺在细沙和碎石下面的一整块石板。",
+      "forms": [],
+      "scene": "scene1",
+      "x": 85,
+      "y": 54,
+      "ax": 84.6,
+      "ay": 28.8
+    },
+    {
+      "id": "pyrite",
+      "word": "pyrite",
+      "ipa": "/ˈpaɪˌraɪt/",
+      "cn": "黄铁矿",
+      "gloss": "a shiny yellow mineral made of iron and sulfur",
+      "glossCn": "由铁和硫组成的矿物，常泛金色金属光泽，因此俗称“愚人金”。",
+      "analogy": "像石头上一颗颗发亮的方形小积木。",
+      "forms": [
+        "fool’s gold"
+      ],
+      "scene": "scene1",
+      "x": 47.5,
+      "y": 84,
+      "ax": 28.1,
+      "ay": 67.4
+    },
+    {
+      "id": "weathering",
+      "word": "weathering",
+      "ipa": "/ˈwɛðərɪŋ/",
+      "cn": "风化",
+      "gloss": "the breakdown or chemical change of rocks and minerals near Earth’s surface",
+      "glossCn": "水、空气等会让岩石或矿物渐渐破碎或成分变化。本课关注矿物发生的化学变化。",
+      "analogy": "像同一块石头长期在户外，表面渐渐粗糙、变色。",
+      "forms": [
+        "weathered",
+        "weathers"
+      ],
+      "scene": "scene1",
+      "x": 88,
+      "y": 90,
+      "ax": 76.9,
+      "ay": 73
+    },
+    {
+      "id": "headwaters",
+      "word": "headwaters",
+      "ipa": "/ˈhɛdˌwɔtərz/",
+      "cn": "河流源头",
+      "gloss": "the streams and water near the beginning of a river",
+      "glossCn": "河流开始的地方。山里的小溪汇到一起，可以形成一条大河的源头。",
+      "analogy": "像几根很细的线刚开始拧到一起，顺着山谷变成一股更大的水流。",
+      "forms": [],
+      "scene": "scene2",
+      "x": 12.5,
+      "y": 50.5,
+      "ax": 10.95,
+      "ay": 19
+    },
+    {
+      "id": "tributary",
+      "word": "tributary",
+      "ipa": "/ˈtrɪbjəˌtɛri/",
+      "cn": "支流",
+      "gloss": "a stream that flows into a larger stream or river",
+      "glossCn": "流入另一条更大河流的小河或小溪。源于不同山谷的支流能在主河道汇合。",
+      "analogy": "像一条小路接到大路上，水也从小溪汇进大河。",
+      "forms": [
+        "tributaries"
+      ],
+      "scene": "scene2",
+      "x": 44.8,
+      "y": 50.7,
+      "ax": 43.8,
+      "ay": 28.9
+    },
+    {
+      "id": "water-sample",
+      "word": "water sample",
+      "ipa": "/ˈwɔtər ˌsæmpəl/",
+      "cn": "水样",
+      "gloss": "a small amount of water taken so it can be studied",
+      "glossCn": "从一个地点取下的一小份水，用来分析当时那里水中的物质。",
+      "analogy": "像从一锅汤里取一勺，了解这一勺里有什么。",
+      "forms": [
+        "water samples"
+      ],
+      "scene": "scene2",
+      "x": 85.5,
+      "y": 50.6,
+      "ax": 85.8,
+      "ay": 27.6
+    },
+    {
+      "id": "sulfate",
+      "word": "sulfate",
+      "ipa": "/ˈsʌlˌfeɪt/",
+      "cn": "硫酸盐",
+      "gloss": "a substance containing a group of sulfur and oxygen atoms, often found dissolved in water",
+      "glossCn": "这里测的是水中的硫酸根离子，它含有一个硫原子和四个氧原子。平面的球棍图只表示原子怎样相连。实际的四个氧围着硫，在空间里呈四面体分布。黄铁矿风化或有些岩石溶解时，都会向水中释放硫酸根。",
+      "analogy": "像调查中测到的一项指纹，要和钙等线索一起看。",
+      "forms": [
+        "sulfates",
+        "sulphate"
+      ],
+      "scene": "scene2",
+      "x": 39.1,
+      "y": 89.5,
+      "ax": 22.5,
+      "ay": 72.8
+    },
+    {
+      "id": "salmon",
+      "word": "salmon",
+      "ipa": "/ˈsæmən/",
+      "cn": "鲑鱼",
+      "gloss": "a kind of fish that often grows in the ocean and returns to rivers to lay eggs",
+      "glossCn": "课文提到的是往返海洋和河流的鲑鱼。原研究重点讨论大马哈鱼等生活在这一带的鱼。",
+      "analogy": "像远行以后再回到出生地的旅客。",
+      "forms": [],
+      "scene": "scene2",
+      "x": 85.5,
+      "y": 90,
+      "ax": 71.8,
+      "ay": 71
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "冻土解冻后，水能去哪儿？",
+      "subtitle": "土层剖面和矿物细节是教学示意。找一找冻土、解冻处、基岩、黄铁矿和岩石变化的痕迹。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "permafrost",
+        "thaw",
+        "bedrock",
+        "pyrite",
+        "weathering"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "顺流取水，找出看不见的线索",
+      "subtitle": "右下为大马哈鱼插画，左下球棍用来说明硫酸根的原子连接。采样路线见原 PDF 图 1，测量趋势见图 2。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "headwaters",
+        "tributary",
+        "water-sample",
+        "sulfate",
+        "salmon"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig2",
+      "file": "assets/figures/salmon-river-sulfate-sjk.png",
+      "title": "图 2 · 沿鲑鱼河的硫酸盐浓度",
+      "section": "Results",
+      "caption": "Figure 2: Measurements of sulfate levels in the Salmon River.",
+      "captionCn": "SJK 教材改绘。横轴是沿河道的距离，纵轴是硫酸盐浓度。橙三角为 2023 年 7 月和 8 月的测量，蓝点为 2013 年 8 月的近河口记录。虚线把这个对照值延伸到整幅图。教材图的蓝点约读为 70 ppm，同次近河口采样的原始论文图 2C 列值为 27.7 ppm。本课用这张图读变化方向，精确读数请对照原研究。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "The Salmon River in Alaska’s Kobuk Valley National Park is wild and scenic. Recently, scientists were surprised to find many of the streams in the park turning a bright, rusty shade of orange. What could cause such a change? One possibility is thawing permafrost. Permafrost is ground that normally stays frozen all year long. When it thaws, water can reach rocks that were inaccessible in the frozen ground for thousands of years. The water reacts with minerals in the rocks, making acid. The acidic groundwater carries certain metals, like iron, to streams. We traveled to the headwaters of the Salmon River and rafted down the river. We took measurements along the way. Our data showed that the water quality has become worse since the streams turned orange. We found toxic levels of iron, aluminum, and cadmium in the water. This may be to blame for the lower numbers of salmon returning to the area in recent years.",
+          "cn": "阿拉斯加科布克谷国家公园的鲑鱼河野趣十足，风景优美。近来，科学家惊讶地发现，公园里的许多溪流变成了鲜亮的铁锈橙色。是什么引起了这种变化？一个可能的原因是多年冻土解冻。多年冻土是通常终年冻结的地层。冻土化开后，水就能流到深处，接触被冻土隔开几千年的岩石。水接触岩石中的某些矿物后，会发生生成酸的反应。酸性地下水能把铁等金属带入溪流。我们到了鲑鱼河的源头，坐筏子顺流而下，沿路测量。数据表明，溪水变橙之后水质下降，有些水样里的铁、铝和镉达到了可能危害水生生物的水平。水质下降也许是近几年游回这一带的鲑鱼变少的原因之一。",
+          "notes": [
+            "One possibility 和 may 都在提出可能的解释。这项研究测量了水质，并讨论了鲑鱼可能受到的影响。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "paras": [
+        {
+          "en": "Alaska is a beautiful place, full of mountains, glaciers, vast forests, and crystal-clear streams. At least, the streams used to be clear. In 2019, scientists were surprised to see that many streams in Kobuk Valley National Park in northern Alaska were suddenly turning bright orange. What could be happening to the water? Where is the color coming from? And is the color a sign that the water is becoming less healthy for fish?",
+          "cn": "阿拉斯加风景优美，有群山、冰川、广阔的森林和清亮的溪流。至少以前的溪流很清。2019 年，科学家惊讶地发现，阿拉斯加北部科布克谷国家公园的很多溪流突然变成了亮橙色。水发生了什么变化？颜色从哪里来？这种颜色会不会说明河水变得不太适合鱼类生活了？",
+          "notes": [
+            "used to be 指“过去曾经是”。原 PDF 第 1 页的照片由 Ray Koleser 拍摄，记录了 2020 年的鲑鱼河。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Streams are not the only thing that is changing in Alaska. As the Earth is getting warmer, Alaskan glaciers are getting smaller and winter snow is arriving later. Plus, importantly, the permafrost is starting to thaw.",
+          "cn": "在阿拉斯加，发生变化的还有别的事物。随着地球变暖，阿拉斯加的冰川正在缩小，冬雪也下得更晚。更重要的是，多年冻土开始解冻。",
+          "notes": [
+            "As the Earth is getting warmer 的意思是“随着地球变暖”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Permafrost is soil that is frozen solid all year round. Could changing permafrost be to blame for orange streams? Permafrost keeps the water at the surface from going deep underground. When it thaws, water can go deeper than before, carrying oxygen from the atmosphere. The bedrock in Alaska has many minerals that can react with these waters. For example, pyrite (also known as fool’s gold) is made of iron and sulfur. When pyrite is exposed to water and oxygen, it releases iron and sulfuric acid. This is a type of weathering.",
+          "cn": "多年冻土通常一年到头都冻着。冻土状况的变化是否可能导致溪流变橙呢？冻土会阻碍地表水往地下深处流。等它解冻，带着大气里氧气的水就可能比以前流得更深。阿拉斯加的基岩中有很多能与这类水发生反应的矿物。比如黄铁矿，俗称“愚人金”，由铁和硫组成。当它遇到水和氧气时，会释放铁并产生硫酸。这是一种风化。",
+          "notes": [
+            "be to blame for 表示“可能是……的原因”。多年冻土可包含土和岩石，定义要求连续至少两年不高于冰点，顶部的地表层仍可能随季节融冻。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to know why the color of the rivers changed. And we wanted to know whether the changes in water quality were harmful to fish and other aquatic life. We decided to venture into the park to find out!",
+          "cn": "我们想知道河流为什么变了颜色，也想弄清水质变化是否会伤害鱼类和其他水生生物。于是，我们决定深入公园，寻找答案。",
+          "notes": [
+            "whether 引出一个待检验的问题。aquatic life 指生活在水里的生物。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "paras": [
+        {
+          "en": "The Salmon River watershed is extremely remote! You can’t just drive there. There are no good places to land a plane. We hiked to the headwaters twice, first in August 2022 and then in July 2023. On our third trip, in August 2023, we caught a ride with a helicopter crew that was working in the area. We carried small inflatable rafts and paddled them from the headwaters to the river’s mouth (Fig. 1). We collected water samples from the tributaries and headwater streams. We tested for 22 different elements in the water. We compared our samples to National Park Service measurements from 2013, before the streams changed color.",
+          "cn": "鲑鱼河流域非常偏远，开车到不了，也很难找到适合飞机降落的地方。我们两次徒步去河流源头，第一次是 2022 年 8 月，第二次是 2023 年 7 月。2023 年 8 月的第三次考察，我们搭了当地作业团队的直升机。我们带着小型充气筏，从源头划到河口（图 1）。我们在支流和源头附近的小溪取水样，检测了水中的 22 种元素。我们把测量值和 2013 年公园管理局在溪流变色之前的记录作了对照。",
+          "notes": [
+            "from the headwaters to the river’s mouth 是“从河源到河口”。原 PDF 第 2 页的图 1 画出采样路线，原版流域图为 PNAS 图 1B。",
+            "原研究还报告了干流沿途的样本。2013 年对照值来自近河口的一次采样。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We used exposure thresholds published by the US Environmental Protection Agency (EPA) to see if the water was unhealthy for fish. Exposure thresholds are the highest amount of a material that can be in the water before it harms living things.",
+          "cn": "为了判断水质是否可能伤害鱼，我们参照美国环境保护署公布的暴露阈值。阈值是针对特定物质在水中达到什么浓度会对水生生物产生风险的参考值。",
+          "notes": [
+            "Exposure thresholds 是“暴露阈值”。研究采用阿拉斯加水生生物连续 4 天暴露的参考值，比较水样里的金属浓度。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We also needed to test if pyrite weathering was causing the changes in water quality. So, we compared the amount of sulfate to the amount of calcium in the water. Sulfate can result from pyrite reacting with oxygen from the atmosphere. A greater increase in sulfate than in calcium would suggest that the sulfate is coming from pyrite in the bedrock.",
+          "cn": "我们还要检验，水质变化是否与黄铁矿风化有关。于是，我们对照水中的硫酸盐和钙。黄铁矿与大气中的氧发生反应，可以生成硫酸盐。若硫酸盐增加得比钙多，可能说明其中的硫酸盐来自基岩中的黄铁矿。",
+          "notes": [
+            "suggest 表示“提示”某个解释。石膏溶解时，往往同时释放硫酸根和钙。把两者放在一起看，可以区分一些可能的来源。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "paras": [
+        {
+          "en": "There is a lot more sulfate in the Salmon River and most of its tributaries now than there was in 2013 (Fig. 2).",
+          "cn": "和 2013 年的记录相比，较新的测量显示，鲑鱼河和它的大多数受测支流的硫酸盐要多得多（图 2）。",
+          "notes": [
+            "than there was in 2013 表示“比 2013 年多”。图 2 的蓝线延伸到图左侧，是为了对照同一个近河口的参考值。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Nine out of ten tributaries that we sampled had toxic concentrations of at least one metal.",
+          "cn": "十条受测支流里有九条，至少有一种金属的浓度超过水生生物的风险阈值。",
+          "notes": [
+            "nine out of ten 是“十条里有九条”。原研究指至少一次采样出现超标的情况。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Eight out of ten tributaries had high sulfate and sulfate to calcium ratios. This tells us that the changes we measured likely came from weathering pyrite. This leads to the release of toxic metals along with the sulfate.",
+          "cn": "十条受测支流中有八条，硫酸盐浓度和它与钙的比值都比较高。这让我们认为，测到的变化很可能与黄铁矿风化有关。在这个过程中，硫酸盐和可能伤害水生生物的金属会一起进入水中。",
+          "notes": [
+            "likely 指“很可能”。硫酸盐与钙的比值为风化解释提供证据。图 2 画的是硫酸盐浓度。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Even streams that didn’t turn orange had dangerously high levels of metals.",
+          "cn": "有些溪流虽然没变成橙色，水里的金属浓度也高到可能伤害水生生物。",
+          "notes": [
+            "Even 在句首有“连……也”的意思。原研究举了外观看着清澈的 Kitlik 支流为例。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Pyrite weathering produces sulfate. Do the measurements of water quality show signs of pyrite weathering?",
+          "cn": "黄铁矿风化会产生硫酸盐。水质测量里，有没有找到黄铁矿风化的迹象？",
+          "notes": [
+            "show signs of 是“显示……的迹象”。这是原版图 2 旁边给读者的小问题，结合比值和浓度一起看。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig2"
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "Our measurements show that water quality in the Salmon River watershed has gotten a lot worse. It’s very likely that the changes to the water quality are from pyrite weathering. The orange color is from iron. The sulfur released from pyrite weathering turns into sulfuric acid. Sulfuric acid is corrosive. It dissolves other rocks in the bedrock. These rocks can have toxic metals in them, like aluminum and cadmium.",
+          "cn": "测量显示，鲑鱼河流域的水质已明显变差。变化很可能和黄铁矿风化有关。水的橙色来自含铁物质。黄铁矿风化时释放出的硫可以形成硫酸。硫酸具有腐蚀性，能溶解基岩里的一些其他矿物。那些矿物里可能含有铝、镉等会伤害水生生物的金属。",
+          "notes": [
+            "corrosive 描述会侵蚀物质的性质。原研究认为，橙色和含铁颗粒有关。地下可能出现酸性水，干流水样的酸碱度还取决于沿途岩石和水的作用。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We expect to see more and more permafrost thawing in Alaska and other northern regions. What caught us by surprise is the consequence of thawing permafrost. How will the change in water quality affect salmon? People living in the area depend on salmon for food and income. Salmon are travelers. They spend much of their lives in the ocean, but they travel hundreds of miles up rivers into the mountains to spawn. That’s why the health of mountain streams is so important for salmon. Recently, fishing crews have not been able to catch as many salmon. It’s hard to say for sure whether the low harvest is because of the water quality in the Salmon River. We know that exposure to iron, aluminum, and cadmium in water can harm fish, especially their gills. Although there may be other causes, we think it’s likely that salmon are being harmed by the poor water quality linked to thawing permafrost.",
+          "cn": "我们预计，阿拉斯加和其他北方地区还会有更多多年冻土解冻。出乎我们意料的是冻土解冻所带来的后果。水质变化会怎样影响鲑鱼？这里的居民依靠鲑鱼获取食物和收入。鲑鱼会长途迁徙。它们在海里度过一生中很长一段时间，再逆着河流游上数百英里，到山区产卵。因此，山区溪流的健康对它们很重要。近来，捕鱼队捕到的鲑鱼少了。现在还很难确认捕获量变少是不是因为鲑鱼河的水质。我们知道，水中的铁、铝和镉可能伤害鱼，尤其是鱼鳃。虽然可能还有别的原因，我们认为与冻土解冻有关的水质下降有可能正在伤害鲑鱼。",
+          "notes": [
+            "spawn 指“产卵繁殖”。虽然区域渔获量下降，研究者没有在鲑鱼河直接统计回游的鱼，单靠水质数据无法分出每种因素的影响。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "Scientists have known for a long time that Alaska is warming up. But we didn’t expect that permafrost thaw would turn rivers orange and make them less safe for fish! Other streams in Alaska have not seen these effects yet. It’s really important to visit these other sites and make measurements so we can tell when and where changes happen. Climate change is impacting the world around us in lots of ways. What signs can you see where you live? Measuring and tracking these visible changes could be very valuable data!",
+          "cn": "科学家早就知道阿拉斯加正在变暖，却没想到多年冻土解冻会让河流变橙，也可能让鱼难以生存。阿拉斯加还有些溪流没有出现这些变化。到不同的地点持续测量很重要，这样我们才知道变化出现在什么时候、什么地方。气候变化正从许多方面影响周围的世界。你住的地方能看到哪些迹象？记录和追踪看得见的变化，也可能为科学家提供宝贵的数据。",
+          "notes": [
+            "when and where changes happen 表示“变化何时、何地发生”。这项调查的具体检测结果来自阿拉斯加的鲑鱼河流域。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "先到达鲑鱼河的源头",
+        "hint": "前两次徒步到达，第三次搭乘直升机。"
+      },
+      {
+        "id": "m2",
+        "text": "顺流而下，在各个地点采集水样",
+        "hint": "沿途记录干流和主要支流的样本。"
+      },
+      {
+        "id": "m3",
+        "text": "测量样本中的金属和其他物质",
+        "hint": "团队关注铁、铝、镉，也检查硫酸盐和钙。"
+      },
+      {
+        "id": "m4",
+        "text": "把实测数据与 2013 年的记录和金属阈值对照",
+        "hint": "旧样本用于看变化，水生生物的阈值用于评估风险。"
+      },
+      {
+        "id": "m5",
+        "text": "结合硫酸盐与钙的结果，判断黄铁矿风化是否可能增加",
+        "hint": "两种物质的比值帮助分辨水中硫酸盐可能来自哪里。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig2",
+        "q": "图 2 下面从 0 到 120 的数字表示什么？",
+        "options": [
+          "采样的年份",
+          "鲑鱼的数量",
+          "从上游起沿鲑鱼河的距离，单位为千米",
+          "水中的铁含量"
+        ],
+        "answer": 2,
+        "why": "横轴写着 Distance along the Salmon River (km)，从源头方向一路读向河口。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig2",
+        "q": "看图 2 靠近河口的最右侧，橙色三角和蓝点相比怎样？",
+        "options": [
+          "橙色三角在蓝点上方",
+          "橙色三角在蓝点下方",
+          "全部标记高度一样",
+          "最右侧只有蓝点"
+        ],
+        "answer": 0,
+        "why": "同一区域的橙色测量点比 2013 年的蓝点高。蓝色横虚线只是把这一个早期参考值延伸，方便比较。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The researchers compared new samples with a record from 2013.",
+        "cn": "研究者把新样本和 2013 年的记录作了对照。",
+        "answer": true,
+        "why": "公园管理局的旧记录来自河水变色前，提供了比较的参考值。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "All ten main tributaries had a metal above a threshold.",
+        "cn": "受测的十条主要支流全部有某种金属超过阈值。",
+        "answer": false,
+        "why": "调查中符合这个描述的是九条。它们至少在一次采样中有某一种金属超过阈值。",
+        "evidence": "results-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "Some clear-looking streams had high metal levels.",
+        "cn": "一些看着清亮的溪流也测出了较高的金属浓度。",
+        "answer": true,
+        "why": "颜色只是一种迹象。原研究在外观清澈的 Kitlik 支流发现有受测金属超过阈值。",
+        "evidence": "results-3"
+      },
+      {
+        "id": "tf4",
+        "statement": "The water tests proved that poor water quality was the only reason for lower salmon catches.",
+        "cn": "水质检测证明，鲑鱼渔获量下降只由水质变差引起。",
+        "answer": false,
+        "why": "水样提供金属可能伤害鲑鱼的证据。研究提到，还要考虑其他可能影响回游和捕获的因素。",
+        "evidence": "discussion-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "给同学讲讲，冻土解冻后，水经过地下的哪些变化可能让溪流变橙？",
+        "en": "How might thawing ground lead to rusty orange water in a stream?",
+        "tip": "从冻土化开、水接触过去隔开的矿物说起，再讲含铁颗粒如何进入河流。",
+        "from": "Introduction · Discussion · 原文课后题 2"
+      },
+      {
+        "cn": "有同学问，研究者已经检测硫酸盐了，为什么还要测钙？",
+        "en": "Why did the team measure calcium as well as sulfate?",
+        "tip": "想想哪一种过程会同时释放钙和硫酸盐。说说比值能为哪一种解释提供线索。",
+        "from": "Methods · Results · 原文课后题 3"
+      },
+      {
+        "cn": "有人看见清澈的小溪就认定鱼在那里一定很安全，你会怎样用这项研究的证据回应？",
+        "en": "What would you tell someone who thinks clear water always means fish are safe?",
+        "tip": "用看着清澈但金属超出风险阈值的支流作例子，再讲观测和测量各能告诉你什么。",
+        "from": "Results · 原文课后题 4"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "-10%",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "meta": {
+    "brandCn": "鼻腔防线观察手账",
+    "brandEn": "Nose Defense Detectives",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · FEBRUARY 2023",
+    "title": "Why are people more likely to get sick when it is cold?",
+    "titleCn": "天冷时，人为什么更容易[[hl|感冒]]？",
+    "subtitleCn": "看看鼻腔细胞发出的小囊泡怎样参与防御，再追踪志愿者的鼻温记录和实验室里的比较。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "覆雪的公园里，三名围围巾的人仰头看雪，冷空气里可见淡淡的呼气白雾。",
+    "heroSticker": "Nose Defense · 冷暖对照",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "查看原版冷暖对照图",
+    "paperSource": "Huang et al. (2023), Journal of Allergy and Clinical Immunology",
+    "source": "Science Journal for Kids and Teens — February 2023, lower reading level",
+    "footerSource": "Di Huang, Maie Taha, Benjamin Bleier, Mansoor Amiji, and others · 英文版编校 Allison Gamzon and Alexandra Appleton · Why are people more likely to get sick when it is cold? · Science Journal for Kids and Teens (2023-02)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "鼻腔防线小侦探",
+    "certificateCourse": "《天冷时，人为什么更容易感冒？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Di Huang, Maie Taha, Benjamin Bleier, Mansoor Amiji, and others",
+    "editors": "Allison Gamzon and Alexandra Appleton",
+    "associateEditors": "Allison Gamzon and Alexandra Appleton",
+    "researchAuthors": "Di Huang, Maie S. Taha, Angela L. Nocera, Alan D. Workman, Mansoor M. Amiji and Benjamin S. Bleier",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/why-are-people-more-likely-to-get-sick-when-it-is-cold/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2023/03/cold_nose_article_lower_level.pdf",
+    "paperUrl": "https://doi.org/10.1016/j.jaci.2022.09.037",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "鼻腔里有什么在帮忙？",
+      "en": "Imagine you step outside on a cold day. Air passes through your nose, where a layer of [[nasal-cell|nasal cells]] helps protect the body. If a [[virus|virus]] arrives, those cells can release tiny packages called [[vesicle|vesicles]]. A vesicle can have a binding spot on the outside called a [[receptor|receptor]]. Some virus particles can stick to spots on vesicles. Vesicles can also carry short pieces of [[micro-rna|microRNA]] that help limit infection. This is part of the nose’s defense. Scientists wondered if this defense worked in the same way when the nose was warmer and when it was cooler. They looked for clues they could measure.",
+      "cn": "想象你在冷天走出门。空气经过鼻子，鼻腔内壁的一层细胞会帮忙保护身体。如果有病毒进入鼻腔，鼻细胞可以放出叫作囊泡的小包。囊泡外面有一些可以和别的东西结合的位置，叫受体。有些病毒颗粒会黏在囊泡表面。囊泡还会带着短小的微 RNA，帮助抑制感染。这是鼻腔防御的一部分。鼻子比较暖和与比较冷的时候，这种防御会有变化吗？研究人员想找一些能测出来的线索。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "把人和样本的观察分开",
+      "en": "Researchers asked healthy [[volunteer|volunteers]] to take part in a study. They measured the [[temperature|temperature]] inside the volunteers’ noses in different room conditions. They also studied nasal cells and small [[tissue-sample|tissue samples]] outside the body in a lab. Using the nose readings as a guide, they made a [[comparison|comparison]] between warmer and cooler samples. They counted vesicles, looked at what the vesicles carried, and studied how the vesicles interacted with viruses. This helped them explore an [[immune-response|immune response]] in the nose. The volunteer part answered a question about nose temperature. The lab samples helped answer a question about how nasal defenses could change.",
+      "cn": "研究人员请健康志愿者参加研究，在两种室温条件下测量他们的鼻腔温度。他们另外在实验室观察了人体外的鼻细胞和少量组织样本。参照鼻温记录，他们比较较暖和较冷的样本，观察细胞产生的囊泡数量、囊泡携带的成分，以及它们和病毒之间的相互作用。这样就能研究鼻腔的一种免疫反应。志愿者的观察用来回答鼻温怎么变，实验室样本则用来回答鼻腔防御可能怎么变。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "冷暖对照给了什么线索？",
+      "en": "In a cooler room, the volunteers’ noses became cooler inside. In the lab comparison, cooler samples released fewer [[vesicle|vesicles]]. The researchers also found less [[micro-rna|microRNA]] and changes in the spots where some viruses can stick. Think of a picture with many little packages in one panel and fewer in the other. This local [[immune-response|immune response]] might help explain a winter pattern. A cold still starts with exposure to a virus that can infect you. The researchers measured temperatures and used lab samples to study defenses. To find out how often people catch colds in everyday life, scientists would need records of illnesses and possible exposures as well.",
+      "cn": "在较冷的房间里，志愿者鼻腔内的温度会下降。在实验室的对照里，较冷的样本释放的小囊泡更少，囊泡里的一些微 RNA 更少，能和部分病毒结合的表面位置也有变化。可以想象一幅对照图，左边有许多这样的小包，右边少了一些。这种发生在鼻腔里的免疫反应，为解释冬天容易感冒提供了一个线索。感冒仍要从接触能造成感染的病毒开始。研究人员测了鼻温，并用实验室样本研究防御。如果想知道人们在生活中多常感冒，还需要记录实际发病情况和可能的病毒接触。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "nasal-cell",
+      "word": "nasal cell",
+      "ipa": "/ˈneɪzəl sɛl/",
+      "cn": "鼻细胞",
+      "gloss": "a cell in the nose",
+      "glossCn": "这里指鼻腔内壁的一种细胞。它能对外来的信号产生防御反应。",
+      "analogy": "像一长排保护鼻腔内壁的小砖块，每一块都还活着。",
+      "scene": "scene1",
+      "x": 15,
+      "y": 10,
+      "ax": 19.2,
+      "ay": 38.5,
+      "forms": [
+        "nasal cells",
+        "cells in the nose"
+      ]
+    },
+    {
+      "id": "virus",
+      "word": "virus",
+      "ipa": "/ˈvaɪrəs/",
+      "cn": "病毒",
+      "gloss": "a tiny infectious particle that can make copies of itself inside cells",
+      "glossCn": "病毒需要进入合适的细胞，借助细胞里的东西来制造自己的副本。有些病毒会引起感冒。",
+      "analogy": "像一小份只有进入细胞才可能被复制的说明。",
+      "scene": "scene1",
+      "x": 50,
+      "y": 10,
+      "ax": 48.5,
+      "ay": 26.5,
+      "forms": [
+        "viruses",
+        "virus particles",
+        "respiratory viruses"
+      ]
+    },
+    {
+      "id": "vesicle",
+      "word": "vesicle",
+      "ipa": "/ˈvɛsɪkəl/",
+      "cn": "囊泡",
+      "gloss": "a tiny package surrounded by a thin membrane",
+      "glossCn": "本课的细胞外囊泡是鼻细胞释放到周围的小包裹，里面可以带成分，外面可以带受体。",
+      "analogy": "像一只小小的透明袋，外面有标记，里面也能放东西。",
+      "scene": "scene1",
+      "x": 83,
+      "y": 10,
+      "ax": 75,
+      "ay": 29,
+      "forms": [
+        "vesicles",
+        "extracellular vesicles",
+        "extracellular vesicle"
+      ]
+    },
+    {
+      "id": "receptor",
+      "word": "receptor",
+      "ipa": "/rɪˈsɛptər/",
+      "cn": "受体",
+      "gloss": "a structure that can bind to particular molecules",
+      "glossCn": "囊泡表面的某些受体能和病毒表面的部分结合，让一些病毒更难到达鼻细胞。",
+      "analogy": "像在囊泡表面加的小挂钩，可以挂住合适的东西。",
+      "scene": "scene1",
+      "x": 45,
+      "y": 55,
+      "ax": 30.8,
+      "ay": 57.5,
+      "forms": [
+        "receptors",
+        "surface receptor",
+        "surface receptors"
+      ]
+    },
+    {
+      "id": "micro-rna",
+      "word": "microRNA",
+      "ipa": "/ˌmaɪkroʊ ɑr ɛn ˈeɪ/",
+      "cn": "微 RNA",
+      "gloss": "a tiny RNA molecule that can help control how other RNA is used",
+      "glossCn": "微 RNA 能调节细胞怎样使用某些 RNA。原研究观察到囊泡携带的一些微 RNA 有助于抑制所研究的病毒感染。",
+      "analogy": "像给细胞读说明的过程加上一小条提示。",
+      "scene": "scene1",
+      "x": 61,
+      "y": 80,
+      "ax": 77,
+      "ay": 73,
+      "forms": []
+    },
+    {
+      "id": "volunteer",
+      "word": "volunteer",
+      "ipa": "/ˌvɑlənˈtɪr/",
+      "cn": "志愿者",
+      "gloss": "a person who freely chooses to take part in something",
+      "glossCn": "在了解研究之后自愿参加的人。课文里的志愿者接受了鼻腔温度测量。",
+      "analogy": "像有人邀请大家参加活动时，自愿举手的人。",
+      "scene": "scene2",
+      "x": 21,
+      "y": 10,
+      "ax": 11,
+      "ay": 27,
+      "forms": [
+        "volunteers",
+        "volunteers’"
+      ]
+    },
+    {
+      "id": "temperature",
+      "word": "temperature",
+      "ipa": "/ˈtɛmpərətʃər/",
+      "cn": "温度",
+      "gloss": "a measure of how warm or cool something is",
+      "glossCn": "用温度表示冷暖。研究分别记录了室内空气的温度和志愿者鼻腔内的温度。",
+      "analogy": "像温度计上表示水有多凉或多暖的读数。",
+      "scene": "scene2",
+      "x": 53,
+      "y": 10,
+      "ax": 60.5,
+      "ay": 34,
+      "forms": [
+        "temperatures"
+      ]
+    },
+    {
+      "id": "tissue-sample",
+      "word": "tissue sample",
+      "ipa": "/ˈtɪʃuː ˈsæmpəl/",
+      "cn": "组织样本",
+      "gloss": "a small amount of tissue examined in a study",
+      "glossCn": "从身体某种组织取得的一小份材料。它可以帮助研究人员在体外观察这种组织的反应。",
+      "analogy": "像从一叠纸里选出几页来研究它们的材料。",
+      "scene": "scene2",
+      "x": 83,
+      "y": 9,
+      "ax": 84.7,
+      "ay": 27.2,
+      "forms": [
+        "tissue samples",
+        "nasal tissue samples"
+      ]
+    },
+    {
+      "id": "immune-response",
+      "word": "immune response",
+      "ipa": "/ɪˈmjuːn rɪˈspɑns/",
+      "cn": "免疫反应",
+      "gloss": "a response by the body that helps protect it from a possible threat",
+      "glossCn": "身体面对外来威胁时启动的防御。课文观察了鼻细胞释放囊泡这一部分。",
+      "analogy": "像发现事情不对时，身体里的一些细胞开始做出回应。",
+      "scene": "scene2",
+      "x": 44,
+      "y": 50,
+      "ax": 34.9,
+      "ay": 66.1,
+      "forms": [
+        "immune responses"
+      ]
+    },
+    {
+      "id": "comparison",
+      "word": "comparison",
+      "ipa": "/kəmˈpɛrɪsən/",
+      "cn": "比较",
+      "gloss": "looking at two or more things to see how they are alike or different",
+      "glossCn": "把不同条件下的同类观察放在一起，看看哪些结果发生了变化。",
+      "analogy": "像把两排相同大小的积木放在一起，看看哪一排更多。",
+      "scene": "scene2",
+      "x": 83,
+      "y": 52,
+      "ax": 85,
+      "ay": 75,
+      "forms": [
+        "compare",
+        "compared"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "鼻腔里的第一道防线",
+      "subtitle": "在鼻腔内壁找到鼻细胞，再从两个放大囊泡分辨外侧受体和内部微 RNA。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "nasal-cell",
+        "virus",
+        "vesicle",
+        "receptor",
+        "micro-rna"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "怎样比较冷暖条件？",
+      "subtitle": "志愿者提供鼻温记录。下方的免疫反应和柱形是教学示意，本课的原版结果见图 1。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "volunteer",
+        "temperature",
+        "tissue-sample",
+        "immune-response",
+        "comparison"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/extracellular-vesicle-overview.png",
+      "title": "原版示意 · 囊泡里面和外面",
+      "caption": "An extracellular vesicle with surface receptors and microRNA.",
+      "captionCn": "图中的小弯线表示囊泡里的微 RNA，外面伸出的小结构表示表面受体。形状和大小为教学示意。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/vesicles-in-warmer-and-cooler-conditions.png",
+      "title": "图 1 · 冷暖两种条件下的囊泡",
+      "caption": "Figure 1: Extracellular vesicles produced in the nose at 37°C and 32°C.",
+      "captionCn": "原图用两幅示意比较较暖与较冷条件下的鼻细胞和囊泡。较冷条件下囊泡更少。图中的符号数量用来示意现象。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "Did you know that your nose protects you from germs? The nose makes small sacs (like tiny pouches of liquid) called extracellular vesicles. Our research looked into how the nose uses these sacs to fight viruses. We also wanted to know if cold weather affects how well the nose fights viruses. We found that cells in the nose make extracellular vesicles when they detect a virus. We learned that the extracellular vesicles contain particles that can kill viruses. But there are fewer extracellular vesicles when it's colder. They also do not contain as many particles that can kill the virus. That means that we are more likely to get sick when it is chilly outside!",
+          "cn": "你知道吗？鼻子会帮身体防御病原体。鼻腔细胞会释放叫作细胞外囊泡的小囊，像一个个装着液体的小袋子。我们研究鼻子怎样用它们抵御病毒，也想知道寒冷会不会影响这样的防御。我们发现，鼻细胞察觉到病毒后会产生细胞外囊泡。囊泡携带的成分能帮助抑制病毒感染。在较冷的实验条件下，细胞外囊泡比较少，囊泡中有些帮助防御病毒的成分也更少。这为理解人为什么在冷天更容易感冒提供了一条线索。",
+          "notes": [
+            "when they detect a virus 表示“当细胞察觉到病毒时”。they 指鼻腔细胞。",
+            "志愿者提供了鼻温记录。囊泡和防御作用的比较来自体外鼻细胞和组织样本。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "paras": [
+        {
+          "en": "Germs can enter the body through the nose. But the nose fights back! In an earlier study, we learned that cells in the front of the nose detect bacteria. They then release billions of tiny sacs called extracellular vesicles. The extracellular vesicles contain fluid and special substances to fight the bacteria. They then surround and attack the bacteria before it can infect the cells.",
+          "cn": "病原体可以从鼻子进入身体，鼻腔也会做出反应！在较早的一项研究里，我们发现，鼻腔前部的细胞会察觉到细菌。随后，它们会释放大量称作细胞外囊泡的小囊。这些囊泡里有液体和帮助抵御细菌的成分。它们能围住细菌，帮忙在细菌感染细胞之前进行防御。",
+          "notes": [
+            "In an earlier study 指先前的一项研究。这里谈的是细菌，接下来才转到本文研究的病毒。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "In this study, we wanted to figure out if the nose also fights viruses. A virus causes an infection by entering cells. Once inside, it uses parts of the cell to make many copies of itself. When there are too many copies, it can damage or kill the cells.",
+          "cn": "这项研究想弄清楚，鼻子是否也能抵御病毒。病毒进入细胞后，可以借助细胞里的成分复制自己。复制出来的病毒越来越多时，可能损伤细胞，甚至使细胞死亡。",
+          "notes": [
+            "Once inside 的意思是“一旦进入细胞”。make many copies 指复制出许多新病毒颗粒。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We hypothesized that nasal cells release extracellular vesicles when there is a virus. We thought that they carry a special particle, called microRNA. MicroRNA can destroy the virus. We know that the extracellular vesicles have special spots on the outside. We call these spots surface receptors. These spots attach to the virus particles. That stops them from entering cells. We also hypothesized that this response to viruses does not work as well when the weather is cold.",
+          "cn": "我们猜想，出现病毒时，鼻细胞会释放细胞外囊泡。我们还猜想，囊泡会带着称为微 RNA 的成分，帮助抑制病毒感染。囊泡表面有一些可以结合其他东西的位置，叫表面受体。这些位置能够和病毒颗粒结合，限制一些病毒进入细胞。我们还想检验，冷的时候，这种防御是不是没有那么有效。",
+          "notes": [
+            "hypothesized 是“提出一个有待检验的解释”。下方示意图标出了囊泡内的微 RNA 和外侧的受体。",
+            "原文用 destroy 概括微 RNA 的作用。研究测的是对病毒感染与复制的抑制。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig0"
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "paras": [
+        {
+          "en": "Viral Response",
+          "cn": "对病毒的反应",
+          "notes": [
+            "这是原文的方法小标题，指鼻腔细胞和囊泡怎样对有病毒的情形作出反应。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We took nasal tissue samples from healthy volunteers. We used this tissue to grow nasal cells in the laboratory. We exposed the samples to three different common respiratory viruses. These included the cold virus. We also used a particle that acts like a virus. Then we analyzed how the cells responded to each virus. We looked at the number of extracellular vesicles they produced. We also looked at their surface receptors and the particles they carried.",
+          "cn": "我们从健康参与者处获得了鼻组织材料，并在实验室研究鼻细胞。我们比较实验室样本受到三种常见呼吸道病毒影响时的变化，其中包括能引起普通感冒的病毒。也用了模拟病毒信号的材料。然后，我们分析了鼻细胞的反应，观察囊泡数量、囊泡携带的成分和表面受体。",
+          "notes": [
+            "tissue 指组织。原论文采用了人鼻上皮细胞以及在体外观察的鼻黏膜组织。",
+            "这段里的 samples 指实验室材料。志愿者本人的观察是下一段的鼻温测量。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Effects of Temperature",
+          "cn": "温度的影响",
+          "notes": [
+            "这是原文的方法小标题，下面先写人的鼻温，再写样本比较。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We placed the volunteers in a room that was about 4.4°C (39.9°F). Then we measured the temperature inside of their noses. Next, we took nasal tissue samples and lowered their temperature. We matched the temperature to the temperature of the volunteers’ noses when it was cold. We exposed the colder nasal cells to the three respiratory viruses. Then we analyzed how the nasal cells responded to each virus.",
+          "cn": "研究人员让志愿者待在约 4.4 摄氏度（39.9 华氏度）的房间里，测量他们鼻腔内的温度。然后，研究者参照志愿者在冷环境中的鼻温，在实验室里做了较暖和较冷的鼻组织对照，观察在这些条件下鼻细胞的防御反应。",
+          "notes": [
+            "原论文记录了四位健康志愿者的鼻温。这部分观察的是鼻腔局部温度。",
+            "体外比较用的是鼻细胞与组织材料。研究者用人体测到的鼻温变化帮助选择比较条件。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "paras": [
+        {
+          "en": "Viral Response",
+          "cn": "对病毒的反应",
+          "notes": [
+            "读下面这一段时，可以找囊泡的数量、里面的成分和外面的结构这三类线索。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found that nasal cells detected the viruses. This caused them to produce extracellular vesicles. We found that the extracellular vesicles carried microRNA. We also noticed that they had surface receptors. There were fewer virus particles in the nasal cells.",
+          "cn": "研究人员发现，鼻细胞感知到病毒后会产生细胞外囊泡。囊泡携带微 RNA，表面也有受体。在实验条件下，鼻细胞中的病毒颗粒较少。",
+          "notes": [
+            "carried 表示“携带”，指囊泡里的成分。had surface receptors 说的是囊泡外面的结构。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Effects of Temperature",
+          "cn": "温度的影响",
+          "notes": [
+            "下面分别给出志愿者的鼻温记录和实验室样本的比较。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "When we lowered the room temperature from 23°C to 4.4°C, the volunteers’ nose temperature went down, too. The nose temperature decreased by about 5°C.",
+          "cn": "当室温从 23 摄氏度降低到 4.4 摄氏度时，志愿者鼻腔内的温度也下降了，大约降了 5 摄氏度。",
+          "notes": [
+            "by about 5°C 指降低了约 5 摄氏度。前两个数值是房间的温度，鼻腔测的是局部变化。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "There were fewer extracellular vesicles when the nasal cells were colder (Fig.1). These extracellular vesicles did not contain as much microRNA. They also did not have as many surface receptors.",
+          "cn": "鼻细胞较冷时，释放的细胞外囊泡更少（图 1）。囊泡携带的微 RNA 也较少，某些表面受体的数量也减少。",
+          "notes": [
+            "as much 和 as many 都是在比较多或少。图 1 用示意符号表示实验观察到的差异。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig1"
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "Nasal cells fight viruses using extracellular vesicles. They distract the virus and stop it from reaching the cells. That's because the virus attaches to the extracellular vesicles.",
+          "cn": "鼻细胞可以利用细胞外囊泡来抵御病毒。部分病毒会先结合在囊泡上。这样一来，病毒就更难接触到鼻细胞。",
+          "notes": [
+            "attach to 表示“附着在……上”。这里说的是囊泡先和一部分病毒结合。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Then the microRNA inside kills the virus. That means the virus particles don't reach the cells. They are unable to start an infection. Colder weather makes it harder for the nose to fight viruses. This is because the temperature inside the nose goes down. When it is colder, there are fewer extracellular vesicles. What they look like also changes. They have fewer surface receptors. They also have fewer microRNA particles. This means that more virus particles reach the nasal cells. So, we now have a reason why people are more likely to catch colds in colder weather.",
+          "cn": "囊泡里的微 RNA 也有助于抑制病毒感染。这样，能进入鼻细胞并开始感染的病毒可能更少。较冷的空气会使鼻腔内温度降低。研究发现，在较冷的实验条件下，细胞外囊泡变少，囊泡上的某些受体和里面的微 RNA 也变少。其结果是鼻细胞样本的局部防御较弱，有更多病毒颗粒可能接触到细胞。这是研究者用来解释冷天较易感冒的一种机制。",
+          "notes": [
+            "原文的 kills 用来简写微 RNA 的抗病毒作用。这里通过实验室资料观察感染和防御的变化。",
+            "冷空气改变的是鼻腔条件。普通感冒还需要遇到能造成感染的病毒。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "Our study shows that the nose helps stop viral infections. It also proves that people are more likely to get sick when it is colder. That means you need to be extra careful during the colder parts of the year. How?",
+          "cn": "这项研究显示，鼻腔的细胞外囊泡可以参与防御病毒。作者用结果解释为什么冷天可能比较容易感冒，并在文章最后给出一些日常卫生建议。",
+          "notes": [
+            "原科普文使用了 proves。论文测了志愿者的鼻温，也比较了实验室样本，没有追踪志愿者后来是否患了感冒。",
+            "下面列的是科普作者的一般卫生建议，和前面测量鼻温、分析囊泡的研究结果分开读。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "• Wash your hands with soap and water.",
+          "cn": "• 用肥皂和水洗手。",
+          "notes": [
+            "with soap and water 表示这里写的两种洗手材料。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Clean common surfaces, such as in the kitchen or bathroom.",
+          "cn": "• 清洁常接触的表面，比如厨房或卫生间的台面。",
+          "notes": [
+            "such as 用来举例。common surfaces 指日常常接触的表面。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Consider wearing a mask when you are sick or if you will come into contact with someone else who is sick.",
+          "cn": "• 文章建议，人不舒服或可能接触到生病的人时，可以考虑戴口罩。",
+          "notes": [
+            "Consider 表示“可以考虑”。这是原科普文面向读者的建议。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Stay home when you aren’t feeling well.",
+          "cn": "• 身体不舒服时留在家里。",
+          "notes": [
+            "when you aren’t feeling well 指“当你感觉身体不舒服时”。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Also, practice good health habits. For example, eat healthy food and exercise. Healthy habits keep your body at its best to fight viruses!",
+          "cn": "作者还建议养成健康的生活习惯，例如吃有营养的食物、保持活动。健康习惯有助于维持身体状态。",
+          "notes": [
+            "For example 用来举例。这段介绍日常习惯，实验部分观察的是鼻腔里的局部防御。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "先记录志愿者在不同室温下的鼻温",
+        "hint": "这部分观察的是健康志愿者的鼻腔局部温度。"
+      },
+      {
+        "id": "m2",
+        "text": "看实验室样本分别代表较暖还是较冷的条件",
+        "hint": "先区分人体鼻温记录和体外样本。研究者用鼻温变化来设计比较。"
+      },
+      {
+        "id": "m3",
+        "text": "比较两种条件下的囊泡数量",
+        "hint": "看看图 1，从两幅示意找到囊泡变多或变少的线索。"
+      },
+      {
+        "id": "m4",
+        "text": "再比较囊泡内的成分和外侧的受体",
+        "hint": "图例和原文的结果段都能帮助分辨里面与外面。"
+      },
+      {
+        "id": "m5",
+        "text": "用这些观察解释鼻腔防御怎样随温度改变",
+        "hint": "这个结论来自鼻温观察与实验室样本。日常发病情况需要另外的数据。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig0",
+        "q": "囊泡的原版示意图中，哪一项标在小囊泡的内部？",
+        "options": [
+          "鼻腔细胞",
+          "微 RNA",
+          "表面受体",
+          "整颗病毒"
+        ],
+        "answer": 1,
+        "why": "左上方 microRNA 的线指到囊泡内的小弯线。surface receptors 指向囊泡的外侧。",
+        "evidence": "introduction-2"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "图 1 对照两种温度时，哪幅图画的细胞外囊泡更少？",
+        "options": [
+          "左边较暖的一幅",
+          "两边一样多",
+          "整张图只画了病毒",
+          "右边较冷的一幅"
+        ],
+        "answer": 3,
+        "why": "右图中标为细胞外囊泡的图样更少。原图的符号是用来说明现象的。",
+        "evidence": "results-4"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The researchers measured temperature inside the volunteers’ noses.",
+        "cn": "研究人员测了志愿者鼻腔内的温度。",
+        "answer": true,
+        "why": "鼻温记录帮助研究团队理解冷空气对鼻腔局部温度的影响。",
+        "evidence": "methods-3"
+      },
+      {
+        "id": "tf2",
+        "statement": "The cooler samples released more extracellular vesicles in the lab comparison.",
+        "cn": "实验室对照中，较冷的鼻细胞样本释放了更多细胞外囊泡。",
+        "answer": false,
+        "why": "结果段和图 1 都说明，较冷条件下的囊泡更少。",
+        "evidence": "results-4"
+      },
+      {
+        "id": "tf3",
+        "statement": "A vesicle’s surface receptors can attach to some virus particles.",
+        "cn": "囊泡外侧的某些表面受体可以和病毒颗粒结合。",
+        "answer": true,
+        "why": "鼻细胞释放的囊泡能够与部分病毒颗粒结合，帮助减少它们接触鼻细胞。",
+        "evidence": "discussion-0"
+      },
+      {
+        "id": "tf4",
+        "statement": "The researchers counted how many volunteers caught a cold after they left the cooler room.",
+        "cn": "研究人员数出了离开冷房间后感冒的志愿者有几人。",
+        "answer": false,
+        "why": "他们在志愿者身上测得的是鼻温。实验室部分用鼻细胞和组织样本比较防御反应。",
+        "evidence": "methods-3"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "指着示意图，给同桌讲讲囊泡外侧的受体和里面的微 RNA 各与哪一种防御作用有关。",
+        "en": "Use the diagram to explain the roles of the structures outside a vesicle and the short RNA molecules inside it.",
+        "tip": "先找表面上的结合位置，再说囊泡内部携带的成分。",
+        "from": "原版示意图 · 原文课后题 1"
+      },
+      {
+        "cn": "为什么研究人员先观察人的鼻温变化，再用它来帮助理解实验室样本的冷暖对照？",
+        "en": "Why did the researchers measure the volunteers’ nose temperatures before comparing warmer and cooler samples?",
+        "tip": "想想真实鼻腔可能变凉多少，以及研究者在实验室能从哪种材料上观察防御。",
+        "from": "Methods · 原文课后题 2"
+      },
+      {
+        "cn": "朋友听说鼻温下降后问“出了门一定会感冒吗？”你会怎样用两条研究证据回答？",
+        "en": "A friend asks whether stepping outside guarantees a cold. How would you use the two parts of the study to answer?",
+        "tip": "先说志愿者测到什么，再说样本里看到了什么。感冒还要遇到能导致感染的病毒。",
+        "from": "Results · Discussion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "-10%",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}
