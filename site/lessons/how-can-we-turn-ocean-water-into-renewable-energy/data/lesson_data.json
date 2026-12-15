@@ -1,0 +1,658 @@
+{
+  "meta": {
+    "brandCn": "海水制氢手账",
+    "brandEn": "Hydrogen from Saltwater",
+    "eyebrow": "SCIENCE JOURNAL FOR KIDS · JUNE 2021",
+    "title": "How can we turn ocean water into renewable energy?",
+    "titleCn": "我们怎样利用海水，<br>[[hl|储存可再生能源]]？",
+    "subtitleCn": "看半透膜怎样把水送进装置，再比较同样的电荷能制出多少氢气。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "海边研究室里，三个戴护目镜的孩子观察水电解示意装置。窗外可以看到海面和风力发电机。",
+    "heroSticker": "48 小时 · 正向渗透制氢",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "看原版装置示意图",
+    "paperSource": "Veroneau & Nocera (2021), PNAS 118(9), e2024855118 · DOI 10.1073/pnas.2024855118",
+    "source": "Science Journal for Kids and Teens · June 2021",
+    "footerSource": "Samuel S. Veroneau、Daniel G. Nocera · 英文版编校 Allison Gamzon、Rachel Watson · How can we turn ocean water into renewable energy? · Science Journal for Kids and Teens (2021-06)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "海水制氢小侦探",
+    "certificateCourse": "《我们怎样利用海水，储存可再生能源？》",
+    "target": "小学高年级 / 初中",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Samuel S. Veroneau、Daniel G. Nocera",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-can-we-turn-ocean-water-into-renewable-energy/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2021/06/osmosis_article.pdf",
+    "researchUrl": "https://doi.org/10.1073/pnas.2024855118",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "editors": "Allison Gamzon、Rachel Watson"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "风停之后，电还用得上吗？",
+      "en": "On a windy day by the ocean, a wind turbine can make [[electricity|electricity]]. Later, the wind may slow down. One way to store some of that energy is to use electricity to make [[hydrogen-gas|hydrogen gas]]. The gas can be stored and used later. To make it this way, researchers need water. The ocean offers plenty of [[saltwater|saltwater]], but dissolved salt can get in the way of the reaction. [[salinity|Salinity]] tells us how much salt is dissolved in water. Imagine two clear cups. They might look alike, even if one is saltier. Could a device use salty water as a starting point and still keep most of the salt away from the reaction?",
+      "cn": "海边风大的时候，风力发电机可以发电。过一会儿，风可能会变小。我们可以用电制成氢气，把一部分能量储存起来，等需要时再用。用这个办法制氢需要水。大海的盐水很多，但溶在水里的盐可能干扰反应。盐度表示水里溶了多少盐。想象两杯透明的水，就算其中一杯更咸，外观也可能一样。有没有一种装置，能从盐水里取得水，又让大部分盐远离反应？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "两种盐水，一张会挑选的膜",
+      "en": "Picture a tube with two liquids on opposite sides of a thin sheet. The researchers had salty water outside and an even more concentrated solution inside. Salt in water separates into charged particles called [[ion|ions]]. The sheet was a [[semipermeable-membrane|semipermeable membrane]]. Water could cross it more easily than the dissolved salt particles could. The difference in concentration caused water to move into the tube by [[osmosis|osmosis]]. At the same time, the team supplied power to run [[water-splitting|water splitting]]. That step used some of the incoming water to make hydrogen and [[oxygen-gas|oxygen gas]]. How could the researchers tell how much of the electric charge went toward making the gas they wanted?",
+      "cn": "想象一根管子，一张薄膜把管内和管外的两种液体隔开。外面是盐水，里面的溶液浓度更高。盐溶在水里时会分成带电的小粒子，叫作离子。这张薄膜是半透膜，水比溶在水里的盐离子更容易通过。两边的浓度差使水通过渗透进入管子。同时，团队给装置供电，电解一部分进入管内的水，得到氢气和氧气。研究者怎样知道有多少电荷用来生成他们想要的气体？"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "两天后，氢气收到了多少？",
+      "en": "After two days, the team compared the hydrogen collected with the maximum amount expected from the electric charge that passed through. The fraction is called [[faradaic-efficiency|faradaic efficiency]] for hydrogen. With the membrane device, the number was about one hundred percent. In the comparison using saltwater directly, it was about fifty percent. Imagine expecting ten tickets to arrive and receiving only five. The second test reached about half of its expected amount for the charge used. Both setups still used electricity. The membrane helped in this lab test. Further measurements would be needed to work out the cost of making hydrogen on a larger scale. How would you explain what one hundred percent means here?",
+      "cn": "两天后，团队把收集到的氢气和理论上最多能得到的氢气相比。理论量是根据通过装置的电荷量算出来的。这个比例就是氢气的法拉第效率。有半透膜的装置测到大约百分之百。直接用盐水的对照约为百分之五十，好比预计会收到十张票，最后只收到五张。两种装置都消耗电，用膜的装置在这次实验里更有利于生成氢气。要算出大规模制氢的成本，还需要进一步测量。你会怎样解释这里的百分之百？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "saltwater",
+      "word": "saltwater",
+      "ipa": "/ˈsɔːltˌwɑːtɚ/",
+      "cn": "盐水",
+      "gloss": "Water with dissolved salts in it.",
+      "glossCn": "含有溶解盐类的水。海水是日常的一种例子。",
+      "analogy": "像尝起来有咸味的海水。",
+      "scene": "scene1",
+      "x": 17.3,
+      "y": 49,
+      "ax": 17.4,
+      "ay": 26.1
+    },
+    {
+      "id": "salinity",
+      "word": "salinity",
+      "ipa": "/səˈlɪnəti/",
+      "cn": "盐度",
+      "gloss": "A measure of how much salt is dissolved in water.",
+      "glossCn": "衡量水中溶解盐类多少的指标。",
+      "analogy": "像比较同样多的水里各溶了多少盐。",
+      "scene": "scene1",
+      "x": 47.5,
+      "y": 84.5,
+      "ax": 34.1,
+      "ay": 73.4
+    },
+    {
+      "id": "ion",
+      "word": "ion",
+      "ipa": "/ˈaɪɑːn/",
+      "cn": "离子",
+      "gloss": "An atom or group of atoms with an electric charge.",
+      "glossCn": "带正电或负电的原子或原子团。食盐溶在水里会分成带正电的钠离子和带负电的氯离子。",
+      "analogy": "像给两种粒子各画一枚正号或负号，用来标出它带的电。",
+      "scene": "scene1",
+      "x": 48.3,
+      "y": 48.7,
+      "ax": 46.1,
+      "ay": 22.1
+    },
+    {
+      "id": "semipermeable-membrane",
+      "word": "semipermeable membrane",
+      "ipa": "/ˌsemiˈpɝːmiəbəl ˈmembreɪn/",
+      "cn": "半透膜",
+      "gloss": "A barrier that some substances can pass through more easily than others.",
+      "glossCn": "一层让某些物质比另一些物质更容易通过的膜。本研究中的膜容易让水通过，并把大部分盐离子留在原来的一侧。",
+      "analogy": "像一扇能让某些东西过去的门。",
+      "scene": "scene1",
+      "x": 82.3,
+      "y": 46.8,
+      "ax": 81.9,
+      "ay": 22.4
+    },
+    {
+      "id": "osmosis",
+      "word": "osmosis",
+      "ipa": "/ɑːzˈmoʊsɪs/",
+      "cn": "渗透",
+      "gloss": "The net movement of water through a semipermeable membrane because of a difference between solutions.",
+      "glossCn": "水穿过半透膜的净移动。在本文的正向渗透中，水总体从低盐度一侧流向高盐度一侧。",
+      "analogy": "像图里的水流箭头，指向较浓的溶液。",
+      "scene": "scene1",
+      "x": 81,
+      "y": 90,
+      "ax": 77.4,
+      "ay": 75.9
+    },
+    {
+      "id": "electricity",
+      "word": "electricity",
+      "ipa": "/ɪˌlekˈtrɪsəti/",
+      "cn": "电",
+      "gloss": "Energy supplied by moving electric charges in a circuit.",
+      "glossCn": "这里指电源通过电路提供的能量，供装置进行水电解。",
+      "analogy": "像接上电源后能够工作的台灯。",
+      "scene": "scene2",
+      "x": 13.5,
+      "y": 42.3,
+      "ax": 11.4,
+      "ay": 19.2
+    },
+    {
+      "id": "water-splitting",
+      "word": "water splitting",
+      "ipa": "/ˈwɑːtɚ ˈsplɪtɪŋ/",
+      "cn": "水电解",
+      "gloss": "In this study, using electricity to split water into hydrogen gas and oxygen gas.",
+      "glossCn": "这项研究利用电能把水变成氢气和氧气。",
+      "analogy": "像把积木拆开，再把同类零件分别拼到一起。",
+      "scene": "scene2",
+      "x": 46,
+      "y": 45.5,
+      "ax": 45.8,
+      "ay": 28
+    },
+    {
+      "id": "hydrogen-gas",
+      "word": "hydrogen gas",
+      "ipa": "/ˈhaɪdrədʒən ɡæs/",
+      "cn": "氢气",
+      "gloss": "A gas made of hydrogen molecules. It can carry energy for later use.",
+      "glossCn": "由氢分子组成的气体，化学式是 H₂。本文测的是实际得到多少氢气。",
+      "analogy": "像装置图中从标有 H₂ 的出口收集的气体。",
+      "scene": "scene2",
+      "x": 28.5,
+      "y": 90,
+      "ax": 28.3,
+      "ay": 57.4
+    },
+    {
+      "id": "oxygen-gas",
+      "word": "oxygen gas",
+      "ipa": "/ˈɑːksɪdʒən ɡæs/",
+      "cn": "氧气",
+      "gloss": "A gas made of oxygen molecules. It is also produced when water is split.",
+      "glossCn": "由氧分子组成的气体，化学式是 O₂。它也是电解水的产物。",
+      "analogy": "像装置图中从标有 O₂ 的另一出口出现的气体。",
+      "scene": "scene2",
+      "x": 68,
+      "y": 90,
+      "ax": 68.2,
+      "ay": 57.3
+    },
+    {
+      "id": "faradaic-efficiency",
+      "word": "faradaic efficiency",
+      "ipa": "/ˌfærəˈdeɪɪk ɪˈfɪʃənsi/",
+      "cn": "法拉第效率",
+      "gloss": "The share of the electric charge used to make a particular product.",
+      "glossCn": "通过的电荷中，用来生成某一种指定产物的比例。本文用实际氢气产量与这些电荷对应的理论氢气产量来比较。",
+      "analogy": "像图里的分岔路。比一比，用于生成目标产物的电荷占通过的总电荷的多少。",
+      "scene": "scene2",
+      "x": 83,
+      "y": 44.5,
+      "ax": 73.9,
+      "ay": 23.7
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "水怎样穿过膜",
+      "subtitle": "小点的稀密提示盐度的高低，蓝箭头指水的净流向。颜色、点数和箭头大小用于示意。研究装置见原文图 1。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "saltwater",
+        "salinity",
+        "ion",
+        "semipermeable-membrane",
+        "osmosis"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "通电后得到哪两种气体",
+      "subtitle": "蓝球代表氢气，红球代表氧气。颜色、粒子个数和分岔箭头用于示意。实际比例要通过测量或计算判断。实验装置见原文图 1，制氢的实测效率见结果段。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "electricity",
+        "water-splitting",
+        "hydrogen-gas",
+        "oxygen-gas",
+        "faradaic-efficiency"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/forward-osmosis-water-splitting.png",
+      "title": "图 1 · 正向渗透电解水装置",
+      "caption": "Figure 1: Our forward osmosis water-splitting device.",
+      "captionCn": "水沿箭头从外面进入管底的橙色半透膜，再进入管内溶液。通电时，管内两侧分别产生氢气（H₂）和氧气（O₂）。原图用天然海水示意可用水源，正文描述的两天比较用盐水模拟海水。",
+      "section": "Methods"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Think about what life would be like without energy. No refrigerators, no computers, no cars, and no cellphones! Today, most of the world’s energy comes from fossil fuels, which are nonrenewable resources (resources that take a long time for the Earth to make) that pollute our air and land. That is why we are trying to find cleaner, renewable energy resources that can power our planet.",
+          "cn": "想想没有能源的生活会是什么样。没有冰箱，没有电脑，没有汽车，也没有手机！文中说，当时全球大部分能源来自化石燃料。地球要花很久才能形成这些不可再生资源，使用它们还会污染空气和土地。因此，我们在寻找更清洁、能为人类提供动力的可再生能源。",
+          "notes": [
+            "would be like 引导你想象一种情况。文中 Today 指原刊写作时的情况。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Hydrogen is a great renewable fuel that can be made from water. Most of the water on Earth is saltwater, so we created a device that can make hydrogen from it at a low cost. It combines the process of osmosis with the reaction of water splitting. Our data show that this device is effective and efficient, which means hydrogen could become more available in the future.",
+          "cn": "水可以用来制氢。使用可再生能源制取的氢气可以用作燃料。地球上的水大多是盐水，因此我们设计了一种装置，希望以较低的成本从盐水制氢。它把渗透和电解水结合起来。数据表明装置能有效制氢，这意味着将来氢气有望更容易获得。",
+          "notes": [
+            "combines A with B 指让两种过程在同一装置中配合。",
+            "研究测量的是实验中的产物效率。规模化生产的成本还需要另行评估。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": null,
+      "paras": [
+        {
+          "en": "When you think of renewable energy, you probably think of solar and wind. These resources can definitely give us energy, but not always and not everywhere. Some places are not sunny or windy enough – and nowhere is sunny and windy all of the time. That’s why scientists think hydrogen is an exciting type of renewable energy. We can make it using solar and wind energy, store it, and use it anywhere and anytime!",
+          "cn": "一想到可再生能源，你可能会想到太阳能和风能。这些资源确实能供能，但会随地点和时间变化。有些地方阳光或风力不足，也没有一个地方永远都阳光充足、风力旺盛。因此，科学家对用可再生能源制氢很感兴趣。我们可以用太阳能和风能制氢，把氢存起来，在需要时使用。",
+          "notes": [
+            "store it 里的 it 指氢气。氢气可以作为储存和运送能量的载体，制取所需的电力仍要由电源提供。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "To make hydrogen, scientists use a process known as water splitting. In this process, electricity transforms water (H2O) into hydrogen gas (H2) and oxygen gas (O2). Water splitting requires pure water without any extra bits like dirt particles that might cause problems. These impurities can corrode the materials used to split the water. But pure water is uncommon since 97% of the Earth’s natural water is salty. So currently, before it can be split, water needs to be purified using expensive desalination techniques. That’s why we wondered: could there be a low-cost, efficient way to split hydrogen from natural water?",
+          "cn": "为了制氢，研究者会用到水电解。这个过程中，电能使水（H₂O）变成氢气（H₂）和氧气（O₂）。文中所说的电解方法需要较纯的水，以免泥沙等杂质干扰。杂质可能腐蚀电解所用的材料。地球上的天然水约有 97% 是盐水，较纯的水并不常见，因此电解前常要用成本较高的淡化方法来净化水。我们想知道，能不能用一种成本较低、效率较高的办法从天然水中制氢？",
+          "notes": [
+            "known as 表示“被称为”。desalination 指去除水中溶解的盐。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to use osmosis to take the water out of the salty ocean and use it to make hydrogen. Osmosis occurs when a membrane separates two solutions. The membrane acts as a filter. It lets some materials through but not others, so we call it a semipermeable membrane.",
+          "cn": "我们想利用渗透，从海里的盐水中取得水来制氢。发生渗透时，一层膜把两种溶液分开。膜有筛选作用，让某些物质通过，同时挡住另一些物质，因此叫半透膜。",
+          "notes": [
+            "semipermeable 里的 semi- 是“部分”之意，permeable 表示能透过。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "For osmosis to occur, one of the solutions needs to be saltier than the other. This difference in salinity causes water to flow from the less salty solution through the membrane to the saltier solution. That is why if you put a grape in the ocean, it will shrivel up – the water leaves the grape because the ocean is saltier. We combined this process with water splitting to make hydrogen from saltwater.",
+          "cn": "在这项正向渗透的设计里，一边的溶液要比另一边更咸。盐度的差异使水穿过膜，从较淡的一侧向较咸的一侧流动。原文用葡萄作比方。海水更咸时，葡萄里的水会向外移动，葡萄可能因此皱缩。我们把这种过程和电解水结合起来，从盐水制氢。",
+          "notes": [
+            "from… to… 标出水的净流动方向。saltier 是 salty 的比较级。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "A car filling up at a hydrogen fuel station in California",
+          "cn": "一辆汽车正在加利福尼亚的一座加氢站补充氢燃料。",
+          "notes": [
+            "这是原刊第 1 页的配图说明。照片署名来源为美国能源部，见原版 PDF。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We created a device (Figure 1) that can perform water splitting and osmosis at the same time. We placed a semipermeable membrane at the bottom of a tube and made sure it was held tight. Outside the tube we put a solution made with water and table salt (NaCl). When you dissolve NaCl in water, it turns into Na+ and Cl– , which are known as ions. This solution represents seawater.",
+          "cn": "我们制成一台能同时进行水电解和渗透的装置（图 1）。我们把半透膜紧紧固定在管子底部。管外装的是水和食盐（NaCl）配成的溶液。食盐溶于水后，会分成钠离子（Na⁺）和氯离子（Cl⁻）。这种盐水用来模拟海水。",
+          "notes": [
+            "at the bottom of a tube 说明膜在管底。图 1 的橙色部分就是膜。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Then we put a solution of another salt, sodium phosphate (Na3PO4), inside the tube. We made the solution inside the tube saltier so water could flow into the tube through the membrane. Most importantly, sodium phosphate doesn’t react with anything, so it can make our solution saltier without any undesirable side effects.",
+          "cn": "接着我们在管内放进另一种盐的溶液，即磷酸钠（Na₃PO₄）溶液。管内溶液浓度更高，因此水可以穿过半透膜流进管内。磷酸钠能提高管内溶液的浓度。研究者选它，是因为在这套装置的条件下它适合参与维持渗透，并能减少不希望出现的干扰。",
+          "notes": [
+            "without any undesirable side effects 指作者希望选择不干扰实验的溶质。原文的 doesn’t react with anything 按本实验条件理解。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "At the top of the tube, we placed two wires made out of platinum. We connected the metal strips with wires and a power source. We wanted to keep the volume of the solution inside the tube constant. We determined how fast the osmosis could make water flow in and how fast the water splitting would “eat” it up. Then we set them up to be equal to determine how much electricity we needed to make the device work.",
+          "cn": "我们在管子上部放了两根铂丝，把它们通过导线接到电源上。我们希望管内溶液体积保持不变，因此测定渗透能以多快的速度供水，电解又会以多快的速度耗水。让两个速率相等，就能确定让装置持续工作的供电条件。",
+          "notes": [
+            "“eat” it up 形容水在电解中被耗掉。用掉多少就补进多少，管内的液体体积就能变化较小。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We ran the device for two days. During this time, we measured how much phosphate escaped our device and how much Cl– got inside. We also measured the amount of hydrogen gas created. For comparison, we ran a water-splitting device directly in saltwater without osmosis.",
+          "cn": "我们让装置运行两天。在此期间，我们测量多少磷酸盐离开装置、多少氯离子进入装置，以及产生了多少氢气。作为对照，我们也让另一台电解装置直接在盐水里工作，省去正向渗透这一步。",
+          "notes": [
+            "For comparison 引出对照条件。两天是这项比较实验的持续时间。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Our osmosis water-splitting device worked really well. At the end of the two-day period, we measured the total amount of hydrogen created by the device. We compared this value to the amount of hydrogen we expected the device to make. We call this comparison the faradaic efficiency. A high faradaic efficiency tells us that the water-splitting reactions occurred without any unexpected side reactions. The faradaic efficiency for the osmosis water-splitting device was 100% for hydrogen. When we tried to split saltwater without osmosis, the faradaic efficiency for hydrogen dropped down to only 50%.",
+          "cn": "正向渗透电解水装置运行良好。两天结束时，我们测出了氢气总产量。我们用这个量和根据通过的电荷量算出的理论产量相比。这个比例叫法拉第效率。法拉第效率高，说明很少有电荷被分给意料之外的副反应。按原论文的测量误差，渗透装置制氢的法拉第效率约为 100%。直接电解盐水的对照约为 50%。",
+          "notes": [
+            "expected 指这些电荷全用来生成指定产物时，理论上会得到的量。",
+            "这两个百分数比较的是电荷用来生成氢气的比例。计算整体能耗还需要测量电压、用电等数据。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Our research shows that it is possible to create hydrogen from seawater using osmosis – and, better yet, that we can do it efficiently. We know that saltwater cannot be split into hydrogen gas as efficiently as pure water, because we get a much lower faradaic efficiency. Without osmosis, the Cl– in the saltwater causes side reactions that make water splitting happen less efficiently. The membrane in our device stopped the Cl– ions from entering the tube. By keeping the Cl– out, the osmosis water-splitting device made as much hydrogen gas as possible.",
+          "cn": "我们的研究表明，可以用渗透帮助从盐水制氢，并在试验里得到较高的法拉第效率。直接电解盐水时，氢气的法拉第效率比用较纯水时低。盐水中的氯离子可能参与副反应。装置里的膜让进入管内的氯离子少得多，从而帮助装置制出接近理论产量的氢气。",
+          "notes": [
+            "side reactions 是会与希望发生的反应竞争的其他反应。",
+            "原论文测到有少量氯离子进入管内，膜起到的是限制它们进入的作用。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our next step is to improve the design and lower the cost of the device. We already tested new metals and found that nickel and stainless steel work even better. These metals are also much cheaper than platinum. We also want to explore other membrane materials to make our device more efficient.",
+          "cn": "我们接下来要改进设计并降低装置成本。原刊提到，团队试过镍和不锈钢，认为这些材料有望改善表现，并且比铂便宜得多。我们还想尝试别的膜材料，让装置运行得更有效率。",
+          "notes": [
+            "want to explore 说的是下一步试验。材料更便宜能降低部分成本，整套设备的成本还要一起算。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "With a growing population and growing energy demands, renewable energy has become essential. Our osmosis water-splitting device is a new approach to making renewable energy a reality. It will make hydrogen production more affordable by avoiding expensive water purification processes. It will also help make renewable energy a possibility anywhere in the world.",
+          "cn": "人口逐渐增加，能源需求也在增长，可再生能源因而越来越重要。这台正向渗透电解水装置提供了一种新思路。用它省掉一部分成本较高的水净化步骤，未来可能让制氢更经济，也可能让更多地方用上可再生能源。",
+          "notes": [
+            "make… more affordable 表示让成本更容易负担。这段讲的是研究者对应用的展望。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "You can also help reduce the use of nonrenewable energy resources by conserving energy at home. You can switch to LED lightbulbs, take shorter showers, and take public transportation or carpool whenever possible. No matter what you choose to do, it will reduce your energy impact on the environment!",
+          "cn": "你也可以在家节约能源，帮助减少不可再生能源的使用。比如换用 LED 灯泡，缩短淋浴时间，条件允许时乘坐公共交通或与人拼车。无论选哪种做法，都能帮助减少用能给环境带来的影响。",
+          "notes": [
+            "whenever possible 表示在条件允许的时候。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "glossary",
+      "name": "Glossary of Key Terms",
+      "nameCn": "关键词释义",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Corrode – to cause gradual damage by chemical action. Rusting is a type of corrosion.",
+          "cn": "腐蚀。化学作用使物质逐渐受到损害，生锈是腐蚀的一种。",
+          "notes": [
+            "gradual 表示慢慢发生。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Desalination – a process to remove salt from water.",
+          "cn": "淡化。去除水中盐分的过程。",
+          "notes": [
+            "de- 在这个词里有去除的意思。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Efficient – achieving or creating as much as possible (in our case, hydrogen gas) with the least waste possible.",
+          "cn": "高效的。尽量少浪费，同时得到尽可能多的产物，本课关心的是氢气。",
+          "notes": [
+            "least waste 表示尽可能少地浪费。具体效率要看用什么指标。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Faradaic efficiency – for a chemical reaction involving electricity, the percentage of electrons going to make your desired product (in our case, hydrogen gas). It’s named for Michael Faraday, a 19th-century scientist who contributed to the field of electrochemistry.",
+          "cn": "法拉第效率。对于有电参与的化学反应，它表示通过的电荷中有多大比例用来生成指定产物。这里关注的是氢气。这个词以 19 世纪研究电化学的科学家迈克尔·法拉第命名。",
+          "notes": [
+            "the percentage of 表示占总量的百分比。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Osmosis – a process that moves water through a semipermeable membrane to filter out unwanted solids, ions, and waste. We used forward osmosis, which relies on the difference in salinity to move the water (from a less salty solution to a saltier one). This is different from reverse osmosis, which requires lots of pressure to move water through the membrane and is often used in desalination.",
+          "cn": "渗透。水穿过半透膜的过程。本文用盐度差推动正向渗透，使水从较淡的溶液一侧向较咸的一侧流动，帮助分开水和溶在其中的杂质。反渗透则用压力推动水穿过膜，常用于淡化。",
+          "notes": [
+            "在本文的装置里，盐度差推动水流。膜可以限制许多溶质通过。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Ions – atoms that have a positive or a negative charge because they have lost or gained electrons. Na+ is a positively charged ion because it has lost an electron and Cl- is a negatively charged ion because it has gained an electron.",
+          "cn": "离子。带正电或负电的粒子。钠原子失去一个电子会成为带正电的 Na⁺。氯原子得到一个电子会成为带负电的 Cl⁻。",
+          "notes": [
+            "离子也可以是带电的原子团。原文举了单个原子形成离子的例子。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Salinity – a measure of how much salt is dissolved in a liquid (usually water).",
+          "cn": "盐度。液体中溶解盐分多少的量度，常用来描述水。",
+          "notes": [
+            "how much 问的是在给定量的液体中有多少溶解的盐。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Semipermeable membrane – a material that allows certain substances through but not others. For example, a material that allows water through but not salt.",
+          "cn": "半透膜。让一部分物质容易通过、同时限制其他物质通过的材料。例如，有些膜容易让水通过，却能挡住大部分盐。",
+          "notes": [
+            "allows… through 表示“让……通过”。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Water splitting – a process that uses electricity to break water (H2O) into hydrogen gas (H2) and oxygen gas (O2).",
+          "cn": "水电解。用电把水（H₂O）转化成氢气（H₂）和氧气（O₂）的过程。",
+          "notes": [
+            "break… into 在这里描述反应的原料和生成物。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "name": "Check your understanding",
+      "nameCn": "原刊阅读题",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Why is hydrogen an important renewable energy resource?",
+          "cn": "为什么研究者重视用可再生能源制取的氢气？",
+          "notes": [
+            "想想风力或日照变化时，我们怎样把能量留到以后使用。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Why is it important for us to be able to make hydrogen from seawater instead of pure water?",
+          "cn": "为什么研究者想从海水制氢，而不用较纯的水作原料？",
+          "notes": [
+            "回到引言，找出盐水的可获得性和水净化成本。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "What happens during osmosis, and why is it important for the production of hydrogen?",
+          "cn": "渗透过程中发生了什么？它为什么对这套装置制氢有帮助？",
+          "notes": [
+            "说清水从哪边到哪边，膜又限制了哪些东西通过。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "How do we know that we need osmosis to make water splitting work efficiently?",
+          "cn": "研究者怎样知道，渗透帮助他们提高了这次电解水试验的效率？",
+          "notes": [
+            "可以用结果里的两组法拉第效率作证据。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "What could you do to promote energy conservation and the use of renewable energy at your school or in your community?",
+          "cn": "你能为学校或社区节约能源、推广使用可再生能源做些什么？",
+          "notes": [
+            "先选一个自己熟悉的地方，再想一件可行的小事。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "用半透膜分开两边的液体",
+        "hint": "先有一层能让水通过的膜。"
+      },
+      {
+        "id": "m2",
+        "text": "让管内溶液比管外盐水更浓",
+        "hint": "两边浓度不同，水就有了净流动方向。"
+      },
+      {
+        "id": "m3",
+        "text": "给装置供电，同时让正向渗透补水",
+        "hint": "供水和耗水配合在一起，才能保持管内体积大致不变。"
+      },
+      {
+        "id": "m4",
+        "text": "记录两天里产生的氢气，并做直接电解盐水的对照",
+        "hint": "用对照看看省掉渗透这一步会怎样。"
+      },
+      {
+        "id": "m5",
+        "text": "把实际氢气产量与理论产量相比",
+        "hint": "用相同的指标比较两种做法。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig1",
+        "q": "图 1 放大框里，底部的橙色长条是什么？",
+        "options": [
+          "铂丝",
+          "半透膜",
+          "出气口",
+          "磷酸钠溶液"
+        ],
+        "answer": 1,
+        "why": "指向橙色部位的标注是 Semipermeable Membrane。水从装置外穿过这一层进入管内。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "图中 H₂ 和 O₂ 的箭头告诉我们什么？",
+        "options": [
+          "盐从两条管路流进海里",
+          "两种气体都从管底进入",
+          "氢气和氧气从管内上方的两侧出来",
+          "橙色膜本身会发电"
+        ],
+        "answer": 2,
+        "why": "图把 H₂ 和 O₂ 分开标在管口两侧。它们是水在管内通电后形成的两种气体。",
+        "evidence": "introduction-1"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "In this setup, water moved through the membrane toward the more concentrated solution.",
+        "cn": "这台装置里，水穿过膜流向浓度较高的溶液一侧。",
+        "answer": true,
+        "why": "管内溶液比管外盐水更浓，所以水借正向渗透向内流。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "tf2",
+        "statement": "The team used a table salt solution to represent seawater in the two-day test.",
+        "cn": "这项两天试验用食盐溶液模拟海水。",
+        "answer": true,
+        "why": "研究者把水和食盐配成溶液，放在管子外面作为模拟海水。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf3",
+        "statement": "A faradaic efficiency of one hundred percent means the device does not need electricity.",
+        "cn": "法拉第效率达到百分之百，说明装置不用通电。",
+        "answer": false,
+        "why": "电源提供制氢所需的电。这个百分比说明电荷有多少用于生成指定产物。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf4",
+        "statement": "The membrane allowed every chloride ion to pass through freely.",
+        "cn": "氯离子都能轻易穿过这张膜。",
+        "answer": false,
+        "why": "半透膜能限制氯离子进入。研究者仍然测出了有一小部分进入。",
+        "evidence": "discussion-0"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "用两个不同盐度的纸杯和一张卡片来比画，讲讲水为什么会从一边流向另一边。",
+        "en": "Use two cups in a drawing to show the direction of water movement.",
+        "tip": "告诉同桌哪杯的盐度更高，卡片代表哪类膜。",
+        "from": "Introduction · Methods"
+      },
+      {
+        "cn": "指着图 1 讲讲，水借渗透到了哪里，又在哪里得到氢气和氧气。",
+        "en": "Trace the path of water and point to where hydrogen and oxygen leave the device.",
+        "tip": "先跟 H₂O 箭头，再从管底指到两侧出口，说说电源在什么时候起作用。",
+        "from": "Methods · 图 1"
+      },
+      {
+        "cn": "同桌说两组结果是 100% 和 50%。告诉他这两个数怎么比较，成本还需要测哪些东西。",
+        "en": "Explain what the two percentages tell us and what we would still need to know about the cost.",
+        "tip": "先说通过的电荷有多少用于制氢，再想想用电、膜和电极本身的费用。",
+        "from": "Results · Discussion"
+      }
+    ]
+  },
+  "audio": {}
+}

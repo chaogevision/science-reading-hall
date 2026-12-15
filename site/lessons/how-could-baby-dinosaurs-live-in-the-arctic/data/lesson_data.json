@@ -1,0 +1,688 @@
+{
+  "meta": {
+    "brandCn": "北极恐龙化石侦探手账",
+    "brandEn": "Arctic Dinosaur Detectives",
+    "eyebrow": "PALEO SCIENCE JOURNAL FOR KIDS · MAY 2022",
+    "title": "How could baby dinosaurs live in the Arctic?",
+    "titleCn": "恐龙宝宝怎么能<br>生活在[[hl|北极]]？",
+    "subtitleCn": "从阿拉斯加地层里找出微小的骨头和牙齿，看看它们怎样帮科学家推测恐龙在北极过冬。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "孩子们在露出的岩层旁听研究者讲解，灯下的托盘上放着一枚小牙化石。",
+    "heroSticker": "阿拉斯加 · 化石搜寻",
+    "heroPeekFigureId": "fig0",
+    "heroPeekLabel": "打开原版古北美地图",
+    "paperSource": "Druckenmiller et al. (2021), Current Biology",
+    "source": "Paleo Science Journal for Kids — May 2022",
+    "footerSource": "Patrick S. Druckenmiller and others · How could baby dinosaurs live in the Arctic? · Science Journal for Kids and Teens (2022-05)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "北极恐龙小侦探",
+    "certificateCourse": "《恐龙宝宝怎么能生活在北极？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "Patrick S. Druckenmiller and others",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-could-baby-dinosaurs-live-in-the-arctic/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2022/06/alaska_article.pdf",
+    "paperUrl": "https://doi.org/10.1016/j.cub.2021.05.041",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "恐龙会留在北极过冬吗？",
+      "en": "Imagine being in the [[arctic|Arctic]] when the sun stays below the horizon for weeks. Winter is cold and dark. A [[herbivore|herbivore]], or plant eater, has to find food even when snow covers the plants. Scientists already knew that dinosaurs once lived in the far north. Some could have made a long [[migration|migration]] to warmer places for the winter. Others might have stayed. How could we tell? A [[fossil|fossil]] from a grown dinosaur shows it was there at some time. A fossil from a dinosaur that had just hatched can give a different clue. The researchers went to northern Alaska to look for signs that dinosaurs had babies there.",
+      "cn": "想象你来到北极，太阳一连几周都不升出地平线。冬天又冷又暗。植食动物靠吃植物为生，即使积雪把植物盖住了，也得找到食物。科学家早就知道，恐龙曾经在很靠北的地方生活。有些恐龙可能会迁到温暖的地方过冬，也可能有一些留了下来。怎样才能知道呢？成年恐龙的化石能说明它在某个时候到过这里。刚孵化的恐龙化石可以提供不同的线索。研究者去了阿拉斯加北部，想寻找恐龙有没有在当地繁殖的迹象。"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "从细砂里找到一枚牙",
+      "en": "The scientists dug in the Prince Creek Formation, where layers of rock hold clues from about seventy million years ago. They gathered [[sediment|sediment]], the small pieces of rock and other material in the ground. The team washed it and used a fine [[sieve|sieve]] to sort it. A [[microscope|microscope]] made the tiny pieces easier to see. Imagine finding a [[tooth|tooth]] only a few millimeters long. Did it come from a small kind of dinosaur that was already grown, or from a baby dinosaur? The scientists looked closely at each fossil to learn which kind of animal it came from and how old that animal was.",
+      "cn": "科学家在普林斯溪地层挖掘。那里的岩层保留着约七千万年前的线索。他们先收集沉积物，也就是地里堆积的细小岩粒和其他物质。用水冲洗后，再用细网筛分开粗细不同的颗粒。接着，用显微镜观察肉眼难以看清的碎片。想象你找到了一枚只有几毫米长的牙。它会来自已经成年的小型恐龙，还是来自一只恐龙宝宝呢？科学家仔细检查每件化石，要弄清它属于哪类动物，以及那个个体当时有多大。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "小小化石给出的线索",
+      "en": "Some bones and teeth came from dinosaurs at or near the time they hatched. Those fossils are clues that dinosaurs had babies in the Arctic. The tiny young would have needed time to grow before a long trip. This is one reason scientists think that many of these dinosaurs may have stayed all year. Then how did they get through winter? Small dinosaurs might have been able to [[hibernate|hibernate]], resting for a long time. Bigger ones might have eaten less. A [[feather|feather]] can help trap warmth. A coat of feathers might have helped some kinds of dinosaur. These are ideas to test. What clue would you look for to check one of them?",
+      "cn": "有些骨头和牙齿来自快要孵化或刚刚孵化的恐龙。这些化石说明，恐龙曾在北极繁殖。恐龙宝宝要长大一些，才走得完长路。这也是科学家推测当地许多恐龙可能全年居住的一个理由。可是，它们怎样熬过冬天呢？小型恐龙可能长时间休眠，大型恐龙可能吃得更少。羽毛有助于留住身体附近的热量，有些恐龙或许靠一身羽毛保暖。这些都是还有待检验的想法。选一个猜想，你会想找什么线索来检验它？"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "fossil",
+      "word": "fossil",
+      "ipa": "/ˈfɑsəl/",
+      "cn": "化石",
+      "gloss": "a preserved remain or trace from a living thing long ago",
+      "glossCn": "很久以前生物留下、后来被保存的遗骸或痕迹。老岩层里的牙齿和骨头都是研究线索。",
+      "analogy": "像过去的生物留在岩石里的一条线索。",
+      "scene": "scene1",
+      "x": 18,
+      "y": 55,
+      "ax": 20.5,
+      "ay": 32.5,
+      "forms": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "sediment",
+      "word": "sediment",
+      "ipa": "/ˈsedəmənt/",
+      "cn": "沉积物",
+      "gloss": "loose pieces of rock or other material that settle and collect",
+      "glossCn": "砂粒、泥和小岩屑等物质在某个地方堆积起来。沉积物有时会掩埋生物遗骸。",
+      "analogy": "像河水变慢以后，细砂慢慢落在河底。",
+      "scene": "scene1",
+      "x": 51,
+      "y": 83,
+      "ax": 23,
+      "ay": 75,
+      "forms": [
+        "sediments"
+      ]
+    },
+    {
+      "id": "sieve",
+      "word": "sieve",
+      "ipa": "/sɪv/",
+      "cn": "筛子",
+      "gloss": "a tool with small holes used to sort material by size",
+      "glossCn": "用网眼按大小分开混合物的工具。很细的筛网能帮助留下微小骨头和牙齿。",
+      "analogy": "像厨房里用来沥水的滤网，水能通过，米粒会留下。",
+      "scene": "scene1",
+      "x": 46,
+      "y": 18,
+      "ax": 49,
+      "ay": 53,
+      "forms": [
+        "sieves",
+        "sieved",
+        "sieving"
+      ]
+    },
+    {
+      "id": "microscope",
+      "word": "microscope",
+      "ipa": "/ˈmaɪkrəskoʊp/",
+      "cn": "显微镜",
+      "gloss": "a tool that makes very small objects look bigger",
+      "glossCn": "可以把很小的颗粒和化石细节看得更清楚的工具。",
+      "analogy": "像一个能看清极小细节的放大镜。",
+      "scene": "scene1",
+      "x": 81,
+      "y": 18,
+      "ax": 80,
+      "ay": 40.5,
+      "forms": [
+        "microscopes"
+      ]
+    },
+    {
+      "id": "tooth",
+      "word": "tooth",
+      "ipa": "/tuːθ/",
+      "cn": "牙齿",
+      "gloss": "a hard part of the mouth used for biting or chewing",
+      "glossCn": "动物嘴里用来咬或咀嚼的坚硬结构。有些恐龙的牙齿保留成了化石。",
+      "analogy": "像拼图的一小角，能帮研究者认出它原来来自哪种动物。",
+      "scene": "scene1",
+      "x": 84.5,
+      "y": 61,
+      "ax": 73,
+      "ay": 84,
+      "forms": [
+        "teeth"
+      ]
+    },
+    {
+      "id": "arctic",
+      "word": "Arctic",
+      "ipa": "/ˈɑrktɪk/",
+      "cn": "北极地区",
+      "gloss": "the region around the North Pole",
+      "glossCn": "地球北端、围绕北极的区域。阿拉斯加北部有的地方位于北极圈内。",
+      "analogy": "像在地球仪最上方圈出的一大片区域。",
+      "scene": "scene2",
+      "x": 50,
+      "y": 18,
+      "ax": 18,
+      "ay": 22,
+      "forms": []
+    },
+    {
+      "id": "herbivore",
+      "word": "herbivore",
+      "ipa": "/ˈɜrbəvɔr/",
+      "cn": "植食动物",
+      "gloss": "an animal that eats plants",
+      "glossCn": "以植物为食的动物。图中正在吃低枝的恐龙代表植食恐龙。",
+      "analogy": "像吃草和树叶的动物在给自己找一顿饭。",
+      "scene": "scene2",
+      "x": 17,
+      "y": 57,
+      "ax": 39,
+      "ay": 46,
+      "forms": [
+        "herbivores"
+      ]
+    },
+    {
+      "id": "migration",
+      "word": "migration",
+      "ipa": "/maɪˈɡreɪʃən/",
+      "cn": "迁徙",
+      "gloss": "the seasonal movement of animals from one place to another",
+      "glossCn": "动物随季节从一个地方移到另一个地方。有些动物会搬到食物更多或更温暖的地方。",
+      "analogy": "像候鸟冷天飞向南方，天暖时又回到繁殖地。",
+      "scene": "scene2",
+      "x": 83,
+      "y": 18,
+      "ax": 64,
+      "ay": 44,
+      "forms": [
+        "migrations",
+        "migrate",
+        "migrates",
+        "migrated",
+        "migrating"
+      ]
+    },
+    {
+      "id": "hibernate",
+      "word": "hibernate",
+      "ipa": "/ˈhaɪbərneɪt/",
+      "cn": "冬眠",
+      "gloss": "to spend a cold season in a state of very low activity",
+      "glossCn": "有些动物冬天活动和耗能大大降低，进入持续的休眠状态。小恐龙是否这样过冬仍是猜想。",
+      "analogy": "像把身体调进一个持续很久的省力状态。",
+      "scene": "scene2",
+      "x": 50.5,
+      "y": 82,
+      "ax": 19,
+      "ay": 84,
+      "forms": [
+        "hibernates",
+        "hibernated",
+        "hibernating",
+        "hibernation"
+      ]
+    },
+    {
+      "id": "feather",
+      "word": "feather",
+      "ipa": "/ˈfeðər/",
+      "cn": "羽毛",
+      "gloss": "a light structure that grows from the skin of birds and some dinosaurs",
+      "glossCn": "长在鸟和某些恐龙身上的轻质结构。一层绒状羽毛可以留住身体附近的空气，帮助保暖。",
+      "analogy": "像一件轻轻盖住身体的保暖外衣。",
+      "scene": "scene2",
+      "x": 84.5,
+      "y": 56,
+      "ax": 78,
+      "ay": 77,
+      "forms": [
+        "feathers",
+        "feathered"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "从沉积物里找化石",
+      "subtitle": "找出化石、牙齿和帮研究者看清它们的工具。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "fossil",
+        "sediment",
+        "sieve",
+        "microscope",
+        "tooth"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "古北极的过冬猜想",
+      "subtitle": "看看迁徙、冬眠和保暖羽毛各怎样被画成示意。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "arctic",
+        "herbivore",
+        "migration",
+        "hibernate",
+        "feather"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/prince-creek-paleomap.png",
+      "title": "图 1 · 普林斯溪地层在哪里",
+      "caption": "Figure 1: The North American continent 72 million years ago. The Prince Creek Formation is located near present day Alaska.",
+      "captionCn": "右侧放大图画出约 7,200 万年前的北美。黄色星号标出普林斯溪地层，靠近今天的阿拉斯加。黑色虚线是古北极圈。",
+      "section": "Methods"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/arctic-dinosaur-bones-and-teeth.png",
+      "title": "图 2 · 放大看恐龙骨骼和牙齿",
+      "caption": "Figure 2: Some of the dinosaur bones and teeth that we discovered, from both adult and very young dinosaurs.",
+      "captionCn": "研究者发现的一部分恐龙骨骼和牙齿，其中有成体，也有非常年幼的个体。读化石大小时看右下角标着 mm 的比例尺。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Scientists never thought that dinosaurs lived in the Arctic and Antarctic. But they were wrong! In the 1960s we started discovering dinosaur remains in these harsh environments.",
+          "cn": "科学家原来以为北极和南极没有生活过恐龙。后来发现事实不是这样！二十世纪六十年代，人们开始在这些严酷的地方发现恐龙遗骸。",
+          "notes": [
+            "remains 指生物死亡后留下的遗骸，例如骨骼或牙齿。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Scientists wondered whether dinosaurs lived there year round. Could they have survived the freezing, dark winter? If they did, then dinosaurs must have laid eggs and babies must have been hatched there.",
+          "cn": "科学家想知道，恐龙是不是全年都住在那里。它们能熬过寒冷又黑暗的冬天吗？如果它们能全年生活在那里，那里也应该留下些产卵和孵化的线索。",
+          "notes": [
+            "If they did 承接前面的设问，是作者寻找繁殖证据的推理起点。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "So, we went digging for evidence of dinosaur reproduction in the Arctic. We went to northern Alaska to study rocks in the Prince Creek Formation. We searched through the sediment looking for tiny dinosaur bones and teeth.",
+          "cn": "所以，我们去找恐龙在北极繁殖的证据。我们到了阿拉斯加北部，研究普林斯溪地层的岩石，并在沉积物里寻找很小的恐龙骨头和牙齿。",
+          "notes": [
+            "went digging for evidence 指去挖掘能检验想法的证据。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We found evidence of very young dinosaurs in the Arctic and even baby bones and teeth from the time before they hatched. And not one dinosaur species, but seven! Both large and small species of dinosaurs lived there all year. These dinosaurs must have been well-adapted to life there. It is possible they hibernated or fasted to survive the harsh winter.",
+          "cn": "我们在北极找到了非常年幼的恐龙留下的证据。有些骨头和牙齿甚至可能来自还没孵化的幼龙。我们发现的线索涉及七种恐龙！作者推断，其中体型大的和小的都可能全年住在那里。它们一定有适应当地环境的办法，也许是冬眠，或者减少进食来度过寒冬。",
+          "notes": [
+            "before they hatched 指幼龙破壳以前。研究者是根据化石特征判断发育阶段的。",
+            "全年居留由幼体化石和生长时间等线索推断，冬眠和少食是可能的过冬办法。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": null,
+      "paras": [
+        {
+          "en": "The sun rises and sets every day, right? Not always! In the Arctic and Antarctic, the winter months can go by without the sun rising at all. This makes it a harsh place for humans and other animals to live. Temperatures can be extremely cold. (It often gets down to -50°F in the Alaskan Arctic these days!) And there are very few plants around for herbivores to eat because they are covered in snow.",
+          "cn": "太阳每天都会升起和落下，对吧？在有些地方，冬季几个月都看不见日出，北极和南极就有这样的时段。这使人类和其他动物很难在那里生活。气温也可能很低。（如今阿拉斯加的北极地区经常低至华氏零下 50 度！）附近许多植物被雪覆盖，植食动物可吃的植物也很少。",
+          "notes": [
+            "华氏零下 50 度约为摄氏零下 46 度。这是原文举的现代阿拉斯加例子。",
+            "without the sun rising at all 说的是一段时间里太阳一直在地平线下。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We used to think that dinosaurs couldn’t have lived in the Arctic and Antarctic. How could they find food? Or survive the freezing temperatures? But in the 1960s we started discovering dinosaur remains in polar regions. Scientists then had a lot of questions!",
+          "cn": "我们曾以为，恐龙在北极和南极没法生活。它们怎么找到吃的？又怎么忍受冰冷的气温？到了二十世纪六十年代，人们开始在极地发现恐龙遗骸，科学家接着有了很多问题！",
+          "notes": [
+            "polar regions 指靠近地球两极的地区。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to find out whether dinosaurs stayed in the Arctic all year, or whether they migrated.",
+          "cn": "我们想弄清楚，恐龙是在北极住了一整年，还是会随季节迁走。",
+          "notes": [
+            "whether … or … 把研究者想比较的两种可能并列在一起。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We thought that small dinosaur species might have stayed there year round. Maybe some even hibernated in burrows during the long winter.",
+          "cn": "我们猜，体型较小的恐龙可能全年都留在那里。有些也许会在漫长的冬天钻进洞里冬眠。",
+          "notes": [
+            "might have 和 Maybe 都在提示，这里说的是待检验的猜想。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "We thought that large dinosaur species either fasted during the winter or migrated south to find food.",
+          "cn": "我们猜，体型较大的恐龙可能在冬天断食，也可能迁到南方去找食物。",
+          "notes": [
+            "either … or … 连起两种可能。Fasted 指一段时间里不进食。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "But could they really have survived months of continuous darkness? And did they reproduce there? If they did, then we should be able to find evidence of this. So we went digging for answers!",
+          "cn": "可是，它们真的能挺过连续几个月的黑暗吗？它们在那里繁殖过吗？如果确实如此，我们应该能找到线索。于是我们去挖掘，希望找到答案！",
+          "notes": [
+            "reproduce 指繁殖。这一段把过冬和当地繁殖都设为需要证据来检验的问题。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "研究方法",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "We went to a place in northern Alaska to dig in the rocks of the Prince Creek Formation (Figure 1). It’s a famous place for finding fossils! Dinosaurs lived there roughly 70 million years ago. Back then it was dark for around 120 days each winter.",
+          "cn": "我们到了阿拉斯加北部，在普林斯溪地层的岩石中挖掘（见图 1）。那里很有名，常能找到化石！大约七千万年前，那里生活着恐龙。当时每个冬天约有 120 天处于黑暗中。",
+          "notes": [
+            "roughly 和 around 都表示“大约”。图 1 用古地图标出取样地。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We were searching for evidence of young dinosaurs in particular. We collected sediment samples and washed them with water. We then sieved them through a very fine mesh – a bit like draining rice or pasta. We looked very carefully at every grain of sediment using a microscope. This meant we could discover even the smallest dinosaur bones and teeth.",
+          "cn": "我们特别想寻找幼年恐龙的证据。先收集沉积物样本，用水冲洗，再用非常细密的筛网来筛，就像把米饭或意面沥干一样。我们还用显微镜仔细观察每一粒沉积物。这样连最小的恐龙骨头和牙齿也能发现。",
+          "notes": [
+            "sieved them through a very fine mesh 指用细网眼筛分。水和极细的泥能穿过网眼，一些微小化石会留在筛上。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Next we examined the dinosaur remains to work out which species they came from. We also worked out how old the dinosaurs were. Were they from young dinosaurs (either still in the egg or just hatched)? Or from small species of dinosaurs?",
+          "cn": "接着我们检查恐龙遗骸，判断它们来自哪类恐龙，也判断这些恐龙当时有多大。它们来自还在蛋里或刚破壳的幼龙吗？还是来自本身就很小的恐龙种类？",
+          "notes": [
+            "接连两个问题在区分个体的发育阶段和种类通常达到的体型。小块化石需要进一步辨认。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We also collected rock samples and looked for clues about what the environment was like there millions of years ago. We could then use this to find out what life was really like for dinosaurs living in the Arctic!",
+          "cn": "我们也采集了岩石样本，寻找那里在几百万年前是什么环境的线索。这样可以帮助我们了解恐龙生活在北极时面对怎样的条件。",
+          "notes": [
+            "what the environment was like 的意思是“当时的环境是什么样子”。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "研究结果",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "We discovered lots of tiny dinosaur bones and teeth (Figure 2). We found:",
+          "cn": "我们发现了很多很小的恐龙骨头和牙齿（见图 2）。下面是我们找到的证据。",
+          "notes": [
+            "Figure 2 同时展示成年和非常年幼的恐龙遗骸。右下角的毫米比例尺可以帮助判断化石大小。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Remains from dinosaurs which we think died while still in the egg. They must have nested in the Arctic.",
+          "cn": "有些遗骸来自我们认为在蛋里就已经死亡的恐龙。这表明，那些恐龙曾在北极筑巢产卵。",
+          "notes": [
+            "we think 提示，研究者是从幼体化石的特征判断它们可能还没孵化。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Very small teeth from both small and large dinosaur species. These teeth came from very young dinosaurs.",
+          "cn": "我们找到了来自小型和大型恐龙种类的很小的牙齿。它们来自非常年幼的恐龙。",
+          "notes": [
+            "small and large dinosaur species 比较种类的体型，very young 比较个体的年龄。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "This means they hatched there.",
+          "cn": "这意味着有幼龙在当地孵化。",
+          "notes": [
+            "hatched 指从蛋里破壳出来。作者是把化石的发育阶段和发现地点联系起来。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Our findings are the first evidence of dinosaur reproduction in the Arctic! We now think that at least seven dinosaur species living in the Arctic 70 million years ago also had their babies there.",
+          "cn": "这是首次发现恐龙曾在北极繁殖的证据！现在看来，大约七千万年前生活在北极的恐龙中，至少七种也在那里繁殖、孵出幼龙。",
+          "notes": [
+            "at least seven 表示至少七种。这个数字讲的是研究找到证据支持的种类。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We found lots of remains of very young (baby) dinosaurs in the Arctic. We didn’t think we’d find so many! We now know that the Prince Creek Formation in Alaska is an important place to find evidence for dinosaur reproduction.",
+          "cn": "我们在北极找到了很多非常年幼的恐龙遗骸，比预想的还多！现在我们知道，阿拉斯加的普林斯溪地层是寻找恐龙繁殖证据的重要地点。",
+          "notes": [
+            "an important place to find evidence 是说这个地层保存了能用来研究繁殖的化石。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "It seems like dinosaurs didn’t just live in the Arctic during the summer. They stayed there all year and survived the harsh winter. These dinosaurs must have been well adapted to survive the freezing temperatures, lack of sunlight, and shortage of food. Small dinosaurs may have hibernated in burrows during the winter.",
+          "cn": "看起来，当时有些恐龙可能全年都生活在北极，连严寒的冬天也留了下来。要熬过低温、缺少日照和食物短缺，它们一定很好地适应了当地环境。小型恐龙或许冬天会钻进洞里冬眠。",
+          "notes": [
+            "It seems like 是讨论中的推断。后面的 may have hibernated 又引出一种过冬猜想。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Now we have evidence that the large dinosaurs reproduced here, too. This means that they probably didn’t migrate south. This is because the baby dinosaurs wouldn’t have had enough time to grow big enough to manage such a long migration before the cold winter months. Some baby dinosaurs stayed in their eggs for up to six months before they hatched!",
+          "cn": "现在我们有证据表明，大型恐龙也曾在这里繁殖。作者推测，它们可能全年留在当地。因为冬天来临之前，幼龙来不及长到足以长途南迁的体型。有些幼龙在蛋里发育了长达六个月，才孵化出来！",
+          "notes": [
+            "原研究结合估算的孵化时间、幼体体型和当地很短的繁殖季，推测许多恐龙是全年居民。",
+            "up to six months 表示最长可达六个月。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "There can’t have been enough food for large dinosaurs to eat as normal over the winter. We believe that they fasted or ate much less during these cold and dark months. But we now have a lot more research to do to find out how dinosaurs survived the Arctic winters. For example, we believe the meat eaters had feathers to keep them warm, but did the plant eaters also have feathers? And what other survival secrets did they have?",
+          "cn": "冬天的食物大概不够大型恐龙照常进食。我们猜，它们可能在又冷又黑的几个月里断食，或者吃得少很多。要弄清恐龙怎样度过北极冬天，我们还得继续研究。比如，我们推测食肉恐龙的羽毛起了保暖作用。植食恐龙身上也有羽毛吗？它们还有什么过冬办法呢？",
+          "notes": [
+            "We believe 表达研究者提出的解释。寻找保存有羽毛痕迹的化石，可以为相关猜想提供证据。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "We can learn a lot from the past. Knowing how different species adapted to live in their environment can help us to better understand the species that live on Earth today. And even how they might adapt to future environments!",
+          "cn": "我们能从过去学到很多东西。了解不同物种曾怎样适应环境，可以帮助我们更好地理解今天生活在地球上的物种，也能想想它们未来可能怎样适应新环境！",
+          "notes": [
+            "adapted to live 指生物具有能在某种环境中生存的特征或行为。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Find out what animals live in your neighborhood and near your school. How do they survive the winter? Most people think about hibernation, but there are other ways animals survive the coldest months of the year.",
+          "cn": "看看你住的地方和学校附近有哪些动物。它们怎么过冬？大多数人先想到冬眠，动物还会用其他办法度过一年中最冷的几个月。",
+          "notes": [
+            "the coldest months of the year 指一年里最寒冷的几个月。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Go on some walks outdoors and look for animals, their tracks and clues of what they have been eating.",
+          "cn": "到户外走走，找找动物、它们留下的踪迹，以及能看出它们吃过什么的线索。",
+          "notes": [
+            "tracks 可以是脚印，也可以泛指动物留下的足迹。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "See if you can discover any fossils when you’re out and about - what can you discover about the past?!",
+          "cn": "外出时，看看能不能发现化石。你能从中知道过去发生过什么呢？",
+          "notes": [
+            "out and about 指出门在外、到处走走。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Read about different animal adaptations. You could start with SJK’s article on how dragonflies are adapting to a warmer Earth!",
+          "cn": "读读不同动物怎样适应环境。可以从 Science Journal for Kids 那篇讲蜻蜓怎样适应地球变暖的文章开始！",
+          "notes": [
+            "SJK 是 Science Journal for Kids 的简称。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Visit your local animal sanctuary to discover more about the animals in your area.",
+          "cn": "去你当地的动物保护中心参观，了解更多住在你所在地区的动物。",
+          "notes": [
+            "animal sanctuary 指给动物提供保护的保育场所。"
+          ],
+          "isList": true
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "到阿拉斯加北部的普林斯溪地层寻找化石",
+        "hint": "先从图 1 找到研究地点。"
+      },
+      {
+        "id": "m2",
+        "text": "采集沉积物样本，并用水洗去一部分细泥",
+        "hint": "研究者先取得带有骨头和牙齿线索的沉积物。"
+      },
+      {
+        "id": "m3",
+        "text": "用非常细密的筛网筛分样本",
+        "hint": "网眼小，可以留下容易漏掉的小化石。"
+      },
+      {
+        "id": "m4",
+        "text": "用显微镜检查颗粒，找出很小的骨头和牙齿",
+        "hint": "眼睛看不清的细节，可以用仪器放大。"
+      },
+      {
+        "id": "m5",
+        "text": "比较遗骸的特征，判断种类以及幼龙处于哪个发育阶段",
+        "hint": "要分清是很小的成年个体，还是一只没长大的恐龙。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig0",
+        "q": "图 1 放大地图里的黄色星号标出了什么？",
+        "options": [
+          "西部内陆海道",
+          "古北极圈",
+          "普林斯溪地层",
+          "南纬 30 度线"
+        ],
+        "answer": 2,
+        "why": "黄色星号旁边写着 Prince Creek Formation，图注说它在今天的阿拉斯加附近。黑色的弧形虚线标出古北极圈。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "要了解图 2 里小牙齿的真实大小，右下角的 0、2、4、6 采用了什么长度单位？",
+        "options": [
+          "毫米",
+          "厘米",
+          "英寸",
+          "米"
+        ],
+        "answer": 0,
+        "why": "数字下面印着 mm，是毫米。中间人形旁的 1 m 是另一把尺，用来看那些体型剪影。",
+        "evidence": "results-0"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The researchers washed and sieved sediment to find tiny fossils.",
+        "cn": "研究者用水冲洗沉积物，再筛分样本，以找到微小化石。",
+        "answer": true,
+        "why": "Methods 说明，团队洗过样本，用很细的筛网筛分，再在显微镜下观察颗粒。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "tf2",
+        "statement": "A tiny dinosaur tooth always comes from a small adult dinosaur.",
+        "cn": "一枚很小的恐龙牙齿，一定来自体型很小的成年恐龙。",
+        "answer": false,
+        "why": "大种类和小种类的幼龙都能留下小牙齿。研究者需要仔细检查化石特征，再判断种类和发育阶段。",
+        "evidence": "methods-2"
+      },
+      {
+        "id": "tf3",
+        "statement": "The fossils of very young dinosaurs give evidence that some dinosaurs had babies in the Arctic.",
+        "cn": "非常年幼的恐龙化石提供了证据，说明有些恐龙曾在北极繁殖。",
+        "answer": true,
+        "why": "研究者在北极找到了接近孵化阶段的幼龙遗骸，这是当地曾产卵孵化的线索。",
+        "evidence": "results-4"
+      },
+      {
+        "id": "tf4",
+        "statement": "These fossils show that all Arctic dinosaurs hibernated in burrows.",
+        "cn": "这些化石表明，所有北极恐龙都在地洞里冬眠。",
+        "answer": false,
+        "why": "作者把洞中冬眠列为小型恐龙可能采取的办法。当前化石最直接说明了当地曾有很小的幼龙。",
+        "evidence": "discussion-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "给同桌讲讲，哪些化石让科学家推断恐龙在北极繁殖过？为什么成年恐龙的化石给出的线索不同？",
+        "en": "Explain what fossils helped scientists tell that dinosaurs had babies in the Arctic. What could an adult fossil tell you?",
+        "tip": "先说研究者判断的年龄阶段，再说在哪里发现的。想想成体也可能只在当地待了一段时间。",
+        "from": "Results · 原文课后题 2"
+      },
+      {
+        "cn": "给家人讲一讲，研究者为什么认为有些大型恐龙可能全年留在这里？把孵化时间、幼龙成长和出发南迁放到同一条时间线上。",
+        "en": "Why might some large dinosaurs have stayed all year? Explain what would have to happen between hatching and a long trip south.",
+        "tip": "想想幼龙什么时候孵化，能有多久长大，以及冬天来临前能不能走完长路。",
+        "from": "Discussion · 原文课后题 3"
+      },
+      {
+        "cn": "选一种过冬猜想，例如靠羽毛保暖。说说你希望找到什么新线索，以及它为什么能帮助你判断这个猜想。",
+        "en": "Pick one idea about how a dinosaur could get through winter. What new clue would you look for, and how could it help?",
+        "tip": "想想化石中可能保存的羽毛痕迹，再说清那条证据能支持哪一部分推测。",
+        "from": "Discussion · 原文课后题 4"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1.0,
+      1.2
+    ]
+  }
+}
