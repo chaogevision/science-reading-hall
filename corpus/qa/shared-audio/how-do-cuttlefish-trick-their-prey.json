@@ -1,0 +1,12 @@
+{
+  "slug": "how-do-cuttlefish-trick-their-prey",
+  "passed": true,
+  "lessonSha256": "ccda6749b20e04d6a3be50ceff310136e8dd58099487510c0ecf78b24fa8b363",
+  "checkedAt": "2026-12-15T20:46:30+08:00",
+  "checks": 34,
+  "output": "Verified vocabulary layout and mobile marker playback for how-do-cuttlefish-trick-their-prey at 320, 360, 375, 390, 768, 1024 and 1440 px.\nPASS narration and vocabulary MP3 preflight | []\nQA: darwin / Node v22.17.1 / Chromium 159.0.8154.6 / explicit executable\nPASS word-timing parity across all clips | []\nPASS 100% tap-to-read words mapped to Edge TTS MP3 | []\nPASS all mapped word MP3s are non-empty local files | []\nPASS warmup cards count\nPASS page 1 images load | []\nPASS Chinese aid toggles\nPASS font size lg active\nPASS speed switch\nPASS scene cards count\nPASS word bubbles count\nPASS page 2 images load | []\nPASS mastered meter full\nPASS gate CTA visible\nPASS page 3 active\nPASS paper sections count\nPASS paper paragraphs count\nPASS page 3 images load | []\nPASS read-along highlights active word while local MP3 plays\nPASS stop playback clears highlight\nPASS tap ordinary word plays mapped local MP3\nPASS highlighted term auto-plays local vocabulary MP3\nPASS term popup opens\nPASS term popup uses pure SVG icons | {\"hasEmoji\":false,\"svgCount\":3,\"imgsOk\":true,\"speakBtnPlaying\":true}\nPASS notebook count updates\nPASS M1 star awarded\nPASS all mission stamps awarded\nPASS badge card opens\nPASS tablet simulation: warmup visible and images load | []\nPASS tablet simulation: scene navigation and images load | []\nPASS tablet simulation: vocabulary tap updates progress\nPASS tablet simulation: reader navigation and images load | []\nNOTE: qa-ipad.png and qa-tablet-reader.png show a simulated Chromium viewport, not physical iPad or Safari evidence.\nPASS no external HTTP(S) requests (desktop and tablet) | []\nPASS no console/page errors (desktop and tablet) | []\n\nSUMMARY 34/34 checks passed\n",
+  "mode": "shared-audio",
+  "sharedAudioSha256": "0d00fbb7a34c9ba9d563f34ea460d404ce53d8466011d19e9ca03f7321c6ffa8",
+  "layoutStatus": "passed",
+  "baselineLessonSha256": "8de5195b05521213e7ec991839b6180225f8cf9e319f4082f4d81fc5f179257f"
+}

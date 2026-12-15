@@ -1,0 +1,12 @@
+{
+  "slug": "what-clues-does-an-asteroid-hold-about-life-on-earth",
+  "passed": true,
+  "lessonSha256": "4325cc1402345a3b9048aba3369d9a291530310e39e7d5be4c36f3ce3e6604c4",
+  "checkedAt": "2026-12-15T20:48:05+08:00",
+  "checks": 34,
+  "output": "Verified vocabulary layout and mobile marker playback for what-clues-does-an-asteroid-hold-about-life-on-earth at 320, 360, 375, 390, 768, 1024 and 1440 px.\nPASS narration and vocabulary MP3 preflight | []\nQA: darwin / Node v22.17.1 / Chromium 159.0.8154.6 / explicit executable\nPASS word-timing parity across all clips | []\nPASS 100% tap-to-read words mapped to Edge TTS MP3 | []\nPASS all mapped word MP3s are non-empty local files | []\nPASS warmup cards count\nPASS page 1 images load | []\nPASS Chinese aid toggles\nPASS font size lg active\nPASS speed switch\nPASS scene cards count\nPASS word bubbles count\nPASS page 2 images load | []\nPASS mastered meter full\nPASS gate CTA visible\nPASS page 3 active\nPASS paper sections count\nPASS paper paragraphs count\nPASS page 3 images load | []\nPASS read-along highlights active word while local MP3 plays\nPASS stop playback clears highlight\nPASS tap ordinary word plays mapped local MP3\nPASS highlighted term auto-plays local vocabulary MP3\nPASS term popup opens\nPASS term popup uses pure SVG icons | {\"hasEmoji\":false,\"svgCount\":3,\"imgsOk\":true,\"speakBtnPlaying\":true}\nPASS notebook count updates\nPASS M1 star awarded\nPASS all mission stamps awarded\nPASS badge card opens\nPASS tablet simulation: warmup visible and images load | []\nPASS tablet simulation: scene navigation and images load | []\nPASS tablet simulation: vocabulary tap updates progress\nPASS tablet simulation: reader navigation and images load | []\nNOTE: qa-ipad.png and qa-tablet-reader.png show a simulated Chromium viewport, not physical iPad or Safari evidence.\nPASS no external HTTP(S) requests (desktop and tablet) | []\nPASS no console/page errors (desktop and tablet) | []\n\nSUMMARY 34/34 checks passed\n",
+  "mode": "shared-audio",
+  "sharedAudioSha256": "4ece8ae85fee6f98111d5e10a42640aef274f710403653dedb55e9311480d172",
+  "layoutStatus": "passed",
+  "baselineLessonSha256": "7a6bdd21b8a9c753d79f1d58003efdbaea89143cd17920b43eeaeffbb845792e"
+}

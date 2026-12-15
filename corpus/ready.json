@@ -1,278 +1,347 @@
 {
   "what-clues-does-an-asteroid-hold-about-life-on-earth": {
     "cover": "assets/ui/hero_bennu_watercolor.png",
-    "report": "corpus/qa/what-clues-does-an-asteroid-hold-about-life-on-earth.json"
+    "report": "corpus/qa/what-clues-does-an-asteroid-hold-about-life-on-earth.json",
+    "sharedReport": "corpus/qa/shared-audio/what-clues-does-an-asteroid-hold-about-life-on-earth.json"
   },
   "how-can-magnets-help-deliver-medicines": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-magnets-help-deliver-medicines.json"
+    "report": "corpus/qa/how-can-magnets-help-deliver-medicines.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-magnets-help-deliver-medicines.json"
   },
   "what-can-we-learn-from-kids-in-the-galapagos-islands": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-can-we-learn-from-kids-in-the-galapagos-islands.json"
+    "report": "corpus/qa/what-can-we-learn-from-kids-in-the-galapagos-islands.json",
+    "sharedReport": "corpus/qa/shared-audio/what-can-we-learn-from-kids-in-the-galapagos-islands.json"
   },
   "how-do-animals-behave-during-a-solar-eclipse": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-animals-behave-during-a-solar-eclipse.json"
+    "report": "corpus/qa/how-do-animals-behave-during-a-solar-eclipse.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-animals-behave-during-a-solar-eclipse.json"
   },
   "what-can-rocks-tell-us-about-the-past": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-can-rocks-tell-us-about-the-past.json"
+    "report": "corpus/qa/what-can-rocks-tell-us-about-the-past.json",
+    "sharedReport": "corpus/qa/shared-audio/what-can-rocks-tell-us-about-the-past.json"
   },
   "what-do-trees-know-about-rain": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-do-trees-know-about-rain.json"
+    "report": "corpus/qa/what-do-trees-know-about-rain.json",
+    "sharedReport": "corpus/qa/shared-audio/what-do-trees-know-about-rain.json"
   },
   "would-beavers-make-good-firefighters": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/would-beavers-make-good-firefighters.json"
+    "report": "corpus/qa/would-beavers-make-good-firefighters.json",
+    "sharedReport": "corpus/qa/shared-audio/would-beavers-make-good-firefighters.json"
   },
   "how-can-rivers-flow-through-the-air": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-rivers-flow-through-the-air.json"
+    "report": "corpus/qa/how-can-rivers-flow-through-the-air.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-rivers-flow-through-the-air.json"
   },
   "how-do-cuttlefish-trick-their-prey": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-cuttlefish-trick-their-prey.json"
+    "report": "corpus/qa/how-do-cuttlefish-trick-their-prey.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-cuttlefish-trick-their-prey.json"
   },
   "how-do-bumble-bees-play": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-bumble-bees-play.json"
+    "report": "corpus/qa/how-do-bumble-bees-play.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-bumble-bees-play.json"
   },
   "why-do-ducklings-swim-in-a-line-behind-their-mother": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/why-do-ducklings-swim-in-a-line-behind-their-mother.json"
+    "report": "corpus/qa/why-do-ducklings-swim-in-a-line-behind-their-mother.json",
+    "sharedReport": "corpus/qa/shared-audio/why-do-ducklings-swim-in-a-line-behind-their-mother.json"
   },
   "what-if-a-hummingbird-wears-a-tiny-backpack": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-if-a-hummingbird-wears-a-tiny-backpack.json"
+    "report": "corpus/qa/what-if-a-hummingbird-wears-a-tiny-backpack.json",
+    "sharedReport": "corpus/qa/shared-audio/what-if-a-hummingbird-wears-a-tiny-backpack.json"
   },
   "how-do-bats-work-together": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-bats-work-together.json"
+    "report": "corpus/qa/how-do-bats-work-together.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-bats-work-together.json"
   },
   "how-could-baby-dinosaurs-live-in-the-arctic": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-could-baby-dinosaurs-live-in-the-arctic.json"
+    "report": "corpus/qa/how-could-baby-dinosaurs-live-in-the-arctic.json",
+    "sharedReport": "corpus/qa/shared-audio/how-could-baby-dinosaurs-live-in-the-arctic.json"
   },
   "how-can-we-recycle-plastic-more-sustainably": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-we-recycle-plastic-more-sustainably.json"
+    "report": "corpus/qa/how-can-we-recycle-plastic-more-sustainably.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-we-recycle-plastic-more-sustainably.json"
   },
   "thinking-about-thinking-how-do-birds-make-choices": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/thinking-about-thinking-how-do-birds-make-choices.json"
+    "report": "corpus/qa/thinking-about-thinking-how-do-birds-make-choices.json",
+    "sharedReport": "corpus/qa/shared-audio/thinking-about-thinking-how-do-birds-make-choices.json"
   },
   "where-does-australias-wildlife-hide": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/where-does-australias-wildlife-hide.json"
+    "report": "corpus/qa/where-does-australias-wildlife-hide.json",
+    "sharedReport": "corpus/qa/shared-audio/where-does-australias-wildlife-hide.json"
   },
   "how-do-seabirds-share": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-seabirds-share.json"
+    "report": "corpus/qa/how-do-seabirds-share.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-seabirds-share.json"
   },
   "how-can-the-eruption-of-a-volcano-affect-the-ocean-everywhere-on-earth": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-the-eruption-of-a-volcano-affect-the-ocean-everywhere-on-earth.json"
+    "report": "corpus/qa/how-can-the-eruption-of-a-volcano-affect-the-ocean-everywhere-on-earth.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-the-eruption-of-a-volcano-affect-the-ocean-everywhere-on-earth.json"
   },
   "what-was-life-like-in-medieval-england": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-was-life-like-in-medieval-england.json"
+    "report": "corpus/qa/what-was-life-like-in-medieval-england.json",
+    "sharedReport": "corpus/qa/shared-audio/what-was-life-like-in-medieval-england.json"
   },
   "why-do-sharks-sleep": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/why-do-sharks-sleep.json"
+    "report": "corpus/qa/why-do-sharks-sleep.json",
+    "sharedReport": "corpus/qa/shared-audio/why-do-sharks-sleep.json"
   },
   "can-a-robotic-arm-be-controlled-by-the-brain": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/can-a-robotic-arm-be-controlled-by-the-brain.json"
+    "report": "corpus/qa/can-a-robotic-arm-be-controlled-by-the-brain.json",
+    "sharedReport": "corpus/qa/shared-audio/can-a-robotic-arm-be-controlled-by-the-brain.json"
   },
   "do-fish-have-a-home": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/do-fish-have-a-home.json"
+    "report": "corpus/qa/do-fish-have-a-home.json",
+    "sharedReport": "corpus/qa/shared-audio/do-fish-have-a-home.json"
   },
   "what-can-you-do-with-a-microscopic-robot": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-can-you-do-with-a-microscopic-robot.json"
+    "report": "corpus/qa/what-can-you-do-with-a-microscopic-robot.json",
+    "sharedReport": "corpus/qa/shared-audio/what-can-you-do-with-a-microscopic-robot.json"
   },
   "what-can-we-learn-from-carbon-on-mars": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-can-we-learn-from-carbon-on-mars.json"
+    "report": "corpus/qa/what-can-we-learn-from-carbon-on-mars.json",
+    "sharedReport": "corpus/qa/shared-audio/what-can-we-learn-from-carbon-on-mars.json"
   },
   "what-are-good-ways-to-track-melting-glaciers": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-are-good-ways-to-track-melting-glaciers.json"
+    "report": "corpus/qa/what-are-good-ways-to-track-melting-glaciers.json",
+    "sharedReport": "corpus/qa/shared-audio/what-are-good-ways-to-track-melting-glaciers.json"
   },
   "how-can-we-prepare-for-droughts": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-we-prepare-for-droughts.json"
+    "report": "corpus/qa/how-can-we-prepare-for-droughts.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-we-prepare-for-droughts.json"
   },
   "what-makes-you-choose-the-food-you-eat": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-makes-you-choose-the-food-you-eat.json"
+    "report": "corpus/qa/what-makes-you-choose-the-food-you-eat.json",
+    "sharedReport": "corpus/qa/shared-audio/what-makes-you-choose-the-food-you-eat.json"
   },
   "how-do-nutrients-change-flowering-in-prairies": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-nutrients-change-flowering-in-prairies.json"
+    "report": "corpus/qa/how-do-nutrients-change-flowering-in-prairies.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-nutrients-change-flowering-in-prairies.json"
   },
   "how-do-smartphones-affect-our-sleep": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-smartphones-affect-our-sleep.json"
+    "report": "corpus/qa/how-do-smartphones-affect-our-sleep.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-smartphones-affect-our-sleep.json"
   },
   "butterflies-and-moths-can-look-very-similar-why": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/butterflies-and-moths-can-look-very-similar-why.json"
+    "report": "corpus/qa/butterflies-and-moths-can-look-very-similar-why.json",
+    "sharedReport": "corpus/qa/shared-audio/butterflies-and-moths-can-look-very-similar-why.json"
   },
   "what-do-parenting-and-brain-size-have-to-do-with-each-other": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-do-parenting-and-brain-size-have-to-do-with-each-other.json"
+    "report": "corpus/qa/what-do-parenting-and-brain-size-have-to-do-with-each-other.json",
+    "sharedReport": "corpus/qa/shared-audio/what-do-parenting-and-brain-size-have-to-do-with-each-other.json"
   },
   "what-can-we-learn-about-aging-from-naked-mole-rats": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-can-we-learn-about-aging-from-naked-mole-rats.json"
+    "report": "corpus/qa/what-can-we-learn-about-aging-from-naked-mole-rats.json",
+    "sharedReport": "corpus/qa/shared-audio/what-can-we-learn-about-aging-from-naked-mole-rats.json"
   },
   "how-much-plastic-from-the-pandemic-ends-up-in-the-ocean": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-much-plastic-from-the-pandemic-ends-up-in-the-ocean.json"
+    "report": "corpus/qa/how-much-plastic-from-the-pandemic-ends-up-in-the-ocean.json",
+    "sharedReport": "corpus/qa/shared-audio/how-much-plastic-from-the-pandemic-ends-up-in-the-ocean.json"
   },
   "how-can-we-make-sure-to-catch-only-the-fish-we-want-to-eat": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-we-make-sure-to-catch-only-the-fish-we-want-to-eat.json"
+    "report": "corpus/qa/how-can-we-make-sure-to-catch-only-the-fish-we-want-to-eat.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-we-make-sure-to-catch-only-the-fish-we-want-to-eat.json"
   },
   "why-do-bats-need-more-food-to-call-louder": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/why-do-bats-need-more-food-to-call-louder.json"
+    "report": "corpus/qa/why-do-bats-need-more-food-to-call-louder.json",
+    "sharedReport": "corpus/qa/shared-audio/why-do-bats-need-more-food-to-call-louder.json"
   },
   "how-do-some-fungi-turn-insects-into-zombies": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-some-fungi-turn-insects-into-zombies.json"
+    "report": "corpus/qa/how-do-some-fungi-turn-insects-into-zombies.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-some-fungi-turn-insects-into-zombies.json"
   },
   "what-does-hummingbird-coloration-tell-us-about-competition": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-does-hummingbird-coloration-tell-us-about-competition.json"
+    "report": "corpus/qa/what-does-hummingbird-coloration-tell-us-about-competition.json",
+    "sharedReport": "corpus/qa/shared-audio/what-does-hummingbird-coloration-tell-us-about-competition.json"
   },
   "why-are-people-more-likely-to-get-sick-when-it-is-cold": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/why-are-people-more-likely-to-get-sick-when-it-is-cold.json"
+    "report": "corpus/qa/why-are-people-more-likely-to-get-sick-when-it-is-cold.json",
+    "sharedReport": "corpus/qa/shared-audio/why-are-people-more-likely-to-get-sick-when-it-is-cold.json"
   },
   "what-happens-if-we-take-laboratory-mice-outside": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-happens-if-we-take-laboratory-mice-outside.json"
+    "report": "corpus/qa/what-happens-if-we-take-laboratory-mice-outside.json",
+    "sharedReport": "corpus/qa/shared-audio/what-happens-if-we-take-laboratory-mice-outside.json"
   },
   "are-poachers-rhinos-only-problem": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/are-poachers-rhinos-only-problem.json"
+    "report": "corpus/qa/are-poachers-rhinos-only-problem.json",
+    "sharedReport": "corpus/qa/shared-audio/are-poachers-rhinos-only-problem.json"
   },
   "counting-the-fish-catch-why-dont-the-numbers-match": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/counting-the-fish-catch-why-dont-the-numbers-match.json"
+    "report": "corpus/qa/counting-the-fish-catch-why-dont-the-numbers-match.json",
+    "sharedReport": "corpus/qa/shared-audio/counting-the-fish-catch-why-dont-the-numbers-match.json"
   },
   "what-can-graves-tell-us-about-gender-identity": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-can-graves-tell-us-about-gender-identity.json"
+    "report": "corpus/qa/what-can-graves-tell-us-about-gender-identity.json",
+    "sharedReport": "corpus/qa/shared-audio/what-can-graves-tell-us-about-gender-identity.json"
   },
   "how-can-we-protect-wildlife-through-ecotourism": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-we-protect-wildlife-through-ecotourism.json"
+    "report": "corpus/qa/how-can-we-protect-wildlife-through-ecotourism.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-we-protect-wildlife-through-ecotourism.json"
   },
   "can-materials-made-of-the-same-elements-have-different-properties": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/can-materials-made-of-the-same-elements-have-different-properties.json"
+    "report": "corpus/qa/can-materials-made-of-the-same-elements-have-different-properties.json",
+    "sharedReport": "corpus/qa/shared-audio/can-materials-made-of-the-same-elements-have-different-properties.json"
   },
   "how-do-we-find-a-planet-in-another-galaxy": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-we-find-a-planet-in-another-galaxy.json"
+    "report": "corpus/qa/how-do-we-find-a-planet-in-another-galaxy.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-we-find-a-planet-in-another-galaxy.json"
   },
   "how-does-limiting-sugar-early-in-life-affect-adult-health": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-does-limiting-sugar-early-in-life-affect-adult-health.json"
+    "report": "corpus/qa/how-does-limiting-sugar-early-in-life-affect-adult-health.json",
+    "sharedReport": "corpus/qa/shared-audio/how-does-limiting-sugar-early-in-life-affect-adult-health.json"
   },
   "how-can-we-turn-ocean-water-into-renewable-energy": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-we-turn-ocean-water-into-renewable-energy.json"
+    "report": "corpus/qa/how-can-we-turn-ocean-water-into-renewable-energy.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-we-turn-ocean-water-into-renewable-energy.json"
   },
   "why-are-arctic-rivers-turning-orange": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/why-are-arctic-rivers-turning-orange.json"
+    "report": "corpus/qa/why-are-arctic-rivers-turning-orange.json",
+    "sharedReport": "corpus/qa/shared-audio/why-are-arctic-rivers-turning-orange.json"
   },
   "why-is-new-orleans-sinking": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/why-is-new-orleans-sinking.json"
+    "report": "corpus/qa/why-is-new-orleans-sinking.json",
+    "sharedReport": "corpus/qa/shared-audio/why-is-new-orleans-sinking.json"
   },
   "how-do-glassfrogs-become-transparent": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-glassfrogs-become-transparent.json"
+    "report": "corpus/qa/how-do-glassfrogs-become-transparent.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-glassfrogs-become-transparent.json"
   },
   "how-can-we-predict-extreme-winter-weather": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-we-predict-extreme-winter-weather.json"
+    "report": "corpus/qa/how-can-we-predict-extreme-winter-weather.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-we-predict-extreme-winter-weather.json"
   },
   "how-can-swimming-be-less-of-a-drag": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-swimming-be-less-of-a-drag.json"
+    "report": "corpus/qa/how-can-swimming-be-less-of-a-drag.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-swimming-be-less-of-a-drag.json"
   },
   "how-do-dolphin-mothers-speak-with-their-babies": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-dolphin-mothers-speak-with-their-babies.json"
+    "report": "corpus/qa/how-do-dolphin-mothers-speak-with-their-babies.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-dolphin-mothers-speak-with-their-babies.json"
   },
   "why-do-female-bonobos-have-so-much-power": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/why-do-female-bonobos-have-so-much-power.json"
+    "report": "corpus/qa/why-do-female-bonobos-have-so-much-power.json",
+    "sharedReport": "corpus/qa/shared-audio/why-do-female-bonobos-have-so-much-power.json"
   },
   "where-do-whale-sharks-have-their-babies": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/where-do-whale-sharks-have-their-babies.json"
+    "report": "corpus/qa/where-do-whale-sharks-have-their-babies.json",
+    "sharedReport": "corpus/qa/shared-audio/where-do-whale-sharks-have-their-babies.json"
   },
   "what-sustainable-options-are-there-for-jet-fuel": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-sustainable-options-are-there-for-jet-fuel.json"
+    "report": "corpus/qa/what-sustainable-options-are-there-for-jet-fuel.json",
+    "sharedReport": "corpus/qa/shared-audio/what-sustainable-options-are-there-for-jet-fuel.json"
   },
   "what-microorganisms-live-inside-wood": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-microorganisms-live-inside-wood.json"
+    "report": "corpus/qa/what-microorganisms-live-inside-wood.json",
+    "sharedReport": "corpus/qa/shared-audio/what-microorganisms-live-inside-wood.json"
   },
   "how-did-the-maya-civilization-react-to-climate-change": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-did-the-maya-civilization-react-to-climate-change.json"
+    "report": "corpus/qa/how-did-the-maya-civilization-react-to-climate-change.json",
+    "sharedReport": "corpus/qa/shared-audio/how-did-the-maya-civilization-react-to-climate-change.json"
   },
   "what-can-bats-learn-from-eavesdropping": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/what-can-bats-learn-from-eavesdropping.json"
+    "report": "corpus/qa/what-can-bats-learn-from-eavesdropping.json",
+    "sharedReport": "corpus/qa/shared-audio/what-can-bats-learn-from-eavesdropping.json"
   },
   "how-can-fish-help-us-deliver-medicines": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-fish-help-us-deliver-medicines.json"
+    "report": "corpus/qa/how-can-fish-help-us-deliver-medicines.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-fish-help-us-deliver-medicines.json"
   },
   "how-can-blue-green-algae-remove-plastics-from-our-water": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-blue-green-algae-remove-plastics-from-our-water.json"
+    "report": "corpus/qa/how-can-blue-green-algae-remove-plastics-from-our-water.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-blue-green-algae-remove-plastics-from-our-water.json"
   },
   "can-living-in-a-multilingual-country-slow-down-aging": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/can-living-in-a-multilingual-country-slow-down-aging.json"
+    "report": "corpus/qa/can-living-in-a-multilingual-country-slow-down-aging.json",
+    "sharedReport": "corpus/qa/shared-audio/can-living-in-a-multilingual-country-slow-down-aging.json"
   },
   "how-can-we-monitor-the-wildlife-trade": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-we-monitor-the-wildlife-trade.json"
+    "report": "corpus/qa/how-can-we-monitor-the-wildlife-trade.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-we-monitor-the-wildlife-trade.json"
   },
   "why-do-treehoppers-have-such-strange-body-shapes": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/why-do-treehoppers-have-such-strange-body-shapes.json"
+    "report": "corpus/qa/why-do-treehoppers-have-such-strange-body-shapes.json",
+    "sharedReport": "corpus/qa/shared-audio/why-do-treehoppers-have-such-strange-body-shapes.json"
   },
   "how-are-mountain-birds-adapting-to-climate-change": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-are-mountain-birds-adapting-to-climate-change.json"
+    "report": "corpus/qa/how-are-mountain-birds-adapting-to-climate-change.json",
+    "sharedReport": "corpus/qa/shared-audio/how-are-mountain-birds-adapting-to-climate-change.json"
   },
   "how-can-we-make-better-food-for-honeybees": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-we-make-better-food-for-honeybees.json"
+    "report": "corpus/qa/how-can-we-make-better-food-for-honeybees.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-we-make-better-food-for-honeybees.json"
   },
   "how-can-viruses-wake-up-sleeping-cancer-cells": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-can-viruses-wake-up-sleeping-cancer-cells.json"
+    "report": "corpus/qa/how-can-viruses-wake-up-sleeping-cancer-cells.json",
+    "sharedReport": "corpus/qa/shared-audio/how-can-viruses-wake-up-sleeping-cancer-cells.json"
   },
   "how-do-bacteria-protect-each-other-from-antibiotics": {
     "cover": "assets/ui/hero_cover.png",
-    "report": "corpus/qa/how-do-bacteria-protect-each-other-from-antibiotics.json"
+    "report": "corpus/qa/how-do-bacteria-protect-each-other-from-antibiotics.json",
+    "sharedReport": "corpus/qa/shared-audio/how-do-bacteria-protect-each-other-from-antibiotics.json"
   }
 }

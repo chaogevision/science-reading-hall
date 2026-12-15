@@ -1,8 +1,10 @@
 """Create a portable ZIP from the locally verified website."""
 
+import argparse
 from pathlib import Path
 import tempfile
 from zipfile import ZIP_DEFLATED, ZipFile
+import shared_audio
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -10,13 +12,26 @@ SITE = ROOT / "site"
 
 
 def main():
-    output = ROOT / "科学点读馆_离线网页.zip"
-    with tempfile.NamedTemporaryFile(prefix="library-", suffix=".zip", dir=ROOT, delete=False) as file:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--site", type=Path, default=SITE)
+    parser.add_argument("--output", type=Path, default=ROOT / "科学点读馆_离线网页.zip")
+    args = parser.parse_args()
+    site = args.site.resolve()
+    output = args.output.resolve()
+    if not (site / "index.html").is_file() or not output.parent.is_dir():
+        raise ValueError("Site entry or output directory is missing")
+    if output.is_relative_to(site):
+        raise ValueError("Output ZIP must be outside the site")
+    if (site / shared_audio.SHARED_DIR).is_dir():
+        for lesson in (site / "lessons").iterdir():
+            if lesson.is_dir():
+                shared_audio.site_audio_digest(site, lesson)
+    with tempfile.NamedTemporaryFile(prefix="library-", suffix=".zip", dir=output.parent, delete=False) as file:
         pending = Path(file.name)
     try:
         with ZipFile(pending, "w", compression=ZIP_DEFLATED, compresslevel=6) as archive:
-            for file in sorted(SITE.rglob("*")):
-                rel = file.relative_to(SITE)
+            for file in sorted(site.rglob("*")):
+                rel = file.relative_to(site)
                 if any(part.startswith(".") for part in rel.parts):
                     continue
                 if file.is_symlink():

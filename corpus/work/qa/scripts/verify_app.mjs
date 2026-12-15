@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { projectFileURL, audioFileProblem, expectedNarrations, expectedLocalClips } from './verify_files.mjs';
 
 const results = [];
@@ -8,7 +9,7 @@ const networkRequests = [];
 
 async function loadPlaywright() {
   try {
-    return await import('playwright');
+    return process.env.PLAYWRIGHT_MODULE_PATH ? await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PATH).href) : await import('playwright');
   } catch (e) {
     if (e.code !== 'ERR_MODULE_NOT_FOUND') throw e;
     throw new Error('Playwright is not installed locally. From the skill repository root run: npm install && npx playwright install chromium', { cause: e });
@@ -79,6 +80,8 @@ async function main() {
   }
   if (process.argv.length > 3 || process.argv[2]?.startsWith('--')) throw new Error('Expected one project directory. Use --help.');
   const ROOT = path.resolve(process.argv[2] || '.');
+  const SCREENSHOTS = process.env.QA_SCREENSHOT_DIR ? path.resolve(process.env.QA_SCREENSHOT_DIR) : path.join(ROOT, 'assets');
+  fs.mkdirSync(SCREENSHOTS, { recursive: true });
   const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/lesson_data.json'), 'utf-8'));
   const FILE_URL = projectFileURL(ROOT);
   const expectedClips = expectedNarrations(DATA);
@@ -129,7 +132,7 @@ async function main() {
     check('warmup cards count', await page.locator('.warm-card').count() === DATA.warmup.length);
     const brokenP1 = await checkVisibleImgs(page);
     check('page 1 images load', brokenP1.length === 0, JSON.stringify(brokenP1));
-    await page.screenshot({ path: path.join(ROOT, 'assets/qa-home.png'), fullPage: false });
+    await page.screenshot({ path: path.join(SCREENSHOTS, 'qa-home.png'), fullPage: false });
 
     await page.locator(`[data-toggle-cn="${DATA.warmup[0].id}"]`).click();
     check('Chinese aid toggles', await page.locator(`#cn-${DATA.warmup[0].id}`).isVisible());
@@ -147,7 +150,7 @@ async function main() {
     check('word bubbles count', await page.locator('.word-bubble').count() === DATA.vocab.length);
     const brokenP2 = await checkVisibleImgs(page);
     check('page 2 images load', brokenP2.length === 0, JSON.stringify(brokenP2));
-    await page.screenshot({ path: path.join(ROOT, 'assets/qa-scenes.png'), fullPage: false });
+    await page.screenshot({ path: path.join(SCREENSHOTS, 'qa-scenes.png'), fullPage: false });
 
     for (let i = 0; i < DATA.vocab.length; i++) await page.locator('.word-bubble').nth(i).click();
     await page.waitForTimeout(250);
@@ -207,7 +210,7 @@ async function main() {
     for (const q of DATA.missions.figQuiz) {
       await page.locator(`.quiz-card[data-q="${q.id}"] .quiz-option[data-opt="${q.answer}"]`).click();
     }
-    await page.screenshot({ path: path.join(ROOT, 'assets/qa-reader.png'), fullPage: false });
+    await page.screenshot({ path: path.join(SCREENSHOTS, 'qa-reader.png'), fullPage: false });
 
     await page.locator('[data-mission="m3"]').click();
     for (const t of DATA.missions.trueFalse) {
@@ -225,7 +228,7 @@ async function main() {
     const tablet = await setupPage(browser, 'tablet simulation', { viewport: { width: 1194, height: 834 }, deviceScaleFactor: 1, hasTouch: true });
     await tablet.goto(FILE_URL, { waitUntil: 'load' });
     await tablet.waitForTimeout(450);
-    await tablet.screenshot({ path: path.join(ROOT, 'assets/qa-ipad.png'), fullPage: false });
+    await tablet.screenshot({ path: path.join(SCREENSHOTS, 'qa-ipad.png'), fullPage: false });
     const tabletBroken = await checkVisibleImgs(tablet);
     check('tablet simulation: warmup visible and images load', await tablet.locator('#page-warmup').isVisible() && tabletBroken.length === 0, JSON.stringify(tabletBroken));
     await tablet.locator('.nb-tab[data-page="scenes"]').tap();
@@ -238,7 +241,7 @@ async function main() {
     await tablet.waitForTimeout(400);
     const tabletReaderBroken = await checkVisibleImgs(tablet);
     check('tablet simulation: reader navigation and images load', await tablet.locator('#page-reader').isVisible() && tabletReaderBroken.length === 0, JSON.stringify(tabletReaderBroken));
-    await tablet.screenshot({ path: path.join(ROOT, 'assets/qa-tablet-reader.png'), fullPage: false });
+    await tablet.screenshot({ path: path.join(SCREENSHOTS, 'qa-tablet-reader.png'), fullPage: false });
     console.log('NOTE: qa-ipad.png and qa-tablet-reader.png show a simulated Chromium viewport, not physical iPad or Safari evidence.');
     check('no external HTTP(S) requests (desktop and tablet)', networkRequests.length === 0, JSON.stringify(networkRequests));
     check('no console/page errors (desktop and tablet)', errors.length === 0, JSON.stringify(errors.slice(0, 5)));

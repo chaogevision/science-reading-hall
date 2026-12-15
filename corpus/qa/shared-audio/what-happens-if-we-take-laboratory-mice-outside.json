@@ -1,0 +1,12 @@
+{
+  "slug": "what-happens-if-we-take-laboratory-mice-outside",
+  "passed": true,
+  "lessonSha256": "8bd9b65555fb34eb28a55ae4a2e0c8a0cb19c1e592d3a15b9e460953529b3b6d",
+  "checkedAt": "2026-12-15T20:48:37+08:00",
+  "checks": 34,
+  "output": "Verified vocabulary layout and mobile marker playback for what-happens-if-we-take-laboratory-mice-outside at 320, 360, 375, 390, 768, 1024 and 1440 px.\nPASS narration and vocabulary MP3 preflight | []\nQA: darwin / Node v22.17.1 / Chromium 159.0.8154.6 / explicit executable\nPASS word-timing parity across all clips | []\nPASS 100% tap-to-read words mapped to Edge TTS MP3 | []\nPASS all mapped word MP3s are non-empty local files | []\nPASS warmup cards count\nPASS page 1 images load | []\nPASS Chinese aid toggles\nPASS font size lg active\nPASS speed switch\nPASS scene cards count\nPASS word bubbles count\nPASS page 2 images load | []\nPASS mastered meter full\nPASS gate CTA visible\nPASS page 3 active\nPASS paper sections count\nPASS paper paragraphs count\nPASS page 3 images load | []\nPASS read-along highlights active word while local MP3 plays\nPASS stop playback clears highlight\nPASS tap ordinary word plays mapped local MP3\nPASS highlighted term auto-plays local vocabulary MP3\nPASS term popup opens\nPASS term popup uses pure SVG icons | {\"hasEmoji\":false,\"svgCount\":3,\"imgsOk\":true,\"speakBtnPlaying\":true}\nPASS notebook count updates\nPASS M1 star awarded\nPASS all mission stamps awarded\nPASS badge card opens\nPASS tablet simulation: warmup visible and images load | []\nPASS tablet simulation: scene navigation and images load | []\nPASS tablet simulation: vocabulary tap updates progress\nPASS tablet simulation: reader navigation and images load | []\nNOTE: qa-ipad.png and qa-tablet-reader.png show a simulated Chromium viewport, not physical iPad or Safari evidence.\nPASS no external HTTP(S) requests (desktop and tablet) | []\nPASS no console/page errors (desktop and tablet) | []\n\nSUMMARY 34/34 checks passed\n",
+  "mode": "shared-audio",
+  "sharedAudioSha256": "7bd61ea22a8bce52792ad524bd743bddf2ce28a6173c4a7dbab547196ddf426b",
+  "layoutStatus": "passed",
+  "baselineLessonSha256": "93f2d7708dd15acc0d4dbdcc2b474b5f741b9bfe4ddb3aab107a803956d57662"
+}

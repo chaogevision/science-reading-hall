@@ -7,10 +7,13 @@ import html
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
+import uuid
 from urllib.parse import urlsplit
+import shared_audio
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -148,7 +151,31 @@ def stage_lesson(slug, source, skill):
     return destination
 
 
-def accept_lesson(slug, report):
+def prepare_shared_candidate(slug):
+    """Prepare one isolated release candidate without changing the live site."""
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+        raise ValueError("Invalid lesson slug")
+    work = CORPUS / "work" / "lessons" / slug
+    if not (work / "index.html").is_file():
+        raise ValueError(f"Lesson build has not been staged: {slug}")
+    candidate = CORPUS / "work" / "shared-candidates" / slug / uuid.uuid4().hex
+    candidate.mkdir(parents=True, exist_ok=False)
+    site = candidate / "site"
+    shared_audio.prepare_lesson(CORPUS / "work", slug, site)
+    lesson = site / "lessons" / slug
+    metadata = {"slug": slug, "sourceLessonSha256": lesson_digest(work),
+                "candidateLessonSha256": lesson_digest(lesson),
+                "sharedAudioSha256": shared_audio.site_audio_digest(site, lesson)}
+    write(candidate / "metadata.json", json.dumps(metadata, ensure_ascii=False, indent=2) + "\n")
+    print(f"Shared candidate: {site}")
+    print(f"Run: python3 -B tools/verify_lesson.py {slug} --shared-site '{site}' --report '{candidate / 'report.json'}'")
+    print("Review the generated screenshots, then pass that report with --shared-report to --accept.")
+    return candidate
+
+
+def accept_lesson(slug, report, shared_report=None):
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+        raise ValueError("Invalid lesson slug")
     work = CORPUS / "work/lessons" / slug
     if not (work / "index.html").is_file():
         raise ValueError(f"Lesson build has not been staged: {slug}")
@@ -157,15 +184,100 @@ def accept_lesson(slug, report):
         raise ValueError(f"No matching passing lesson report: {report}")
     if evidence.get("lessonSha256") != lesson_digest(work):
         raise ValueError(f"Lesson build differs from the verified files: {slug}")
+    source_report_ref = report.resolve().relative_to(ROOT.resolve()).as_posix()
+    cover = read_json(work / "data/lesson_data.json")["meta"]["heroCover"]
     for name in ("assets/ui", "assets/scenes", "assets/figures", "assets/audio", "data"):
         if not (work / name).is_dir():
             raise ValueError(f"Expected lesson directory is missing: {name}")
     destination = SITE / "lessons" / slug
-    shutil.copytree(work, destination, dirs_exist_ok=True, ignore=ignore_lesson_artifacts)
-    cover = read_json(work / "data/lesson_data.json")["meta"]["heroCover"]
+    shared_report_path = None
     registered = read_json(CORPUS / "ready.json", {})
-    registered[slug] = {"cover": cover, "report": report.resolve().relative_to(ROOT).as_posix()}
+    shared_dest = SITE / shared_audio.SHARED_DIR
+    shared_mode = shared_dest.exists() or any("sharedReport" in row for row in registered.values())
+    if shared_mode:
+        if shared_dest.is_symlink() or not shared_dest.is_dir():
+            raise ValueError("The shared audio library is missing or is a symlink")
+        if shared_report is None:
+            raise ValueError("Shared-audio site: run --prepare-shared, verify the candidate, and pass --shared-report")
+        candidate = shared_report.resolve().parent
+        permitted = (CORPUS / "work" / "shared-candidates" / slug).resolve()
+        if not candidate.is_relative_to(permitted) or candidate == permitted:
+            raise ValueError("Shared report is not in this lesson's candidate workspace")
+        metadata = read_json(candidate / "metadata.json")
+        evidence_shared = read_json(shared_report)
+        candidate_site = candidate / "site"
+        candidate_lesson = candidate_site / "lessons" / slug
+        if metadata.get("slug") != slug or metadata.get("sourceLessonSha256") != lesson_digest(work):
+            raise ValueError("Authoring lesson changed after the shared candidate was prepared")
+        if (evidence_shared.get("slug") != slug or evidence_shared.get("passed") is not True
+                or evidence_shared.get("mode") != "shared-audio"
+                or evidence_shared.get("checks") != 34
+                or evidence_shared.get("layoutStatus") != "passed"
+                or evidence_shared.get("lessonSha256") != lesson_digest(candidate_lesson)
+                or evidence_shared.get("sharedAudioSha256") != shared_audio.site_audio_digest(candidate_site, candidate_lesson)
+                or metadata.get("candidateLessonSha256") != evidence_shared.get("lessonSha256")
+                or metadata.get("sharedAudioSha256") != evidence_shared.get("sharedAudioSha256")):
+            raise ValueError("Shared candidate or its report no longer matches the verified files")
+        shared_audio.verify_site(CORPUS / "work", candidate_site, {slug: {}}, compare_library=False)
+        _, _, _, candidate_map = shared_audio.read_map(candidate_lesson / "data/audio_timings.js")
+        expected_names = {Path(rel).name for rel in candidate_map.values()}
+        if {p.name for p in (candidate_site / shared_audio.SHARED_DIR).iterdir()} != expected_names:
+            raise ValueError("Candidate shared library has missing or unexpected files")
+        for source in (candidate_site / shared_audio.SHARED_DIR).iterdir():
+            if source.is_symlink() or not source.is_file():
+                raise ValueError(f"Invalid candidate audio: {source}")
+            target = shared_dest / source.name
+            if target.is_symlink() or (target.exists() and target.read_bytes() != source.read_bytes()):
+                raise ValueError(f"Existing shared audio differs: {target}")
+            if not target.exists():
+                pending = target.with_name(f".{target.name}.{uuid.uuid4().hex}.part")
+                shutil.copy2(source, pending)
+                pending.replace(target)
+        pending_lesson = destination.with_name(f".{slug}.{uuid.uuid4().hex}.part")
+        shutil.copytree(candidate_lesson, pending_lesson, ignore=ignore_lesson_artifacts)
+        backup = CORPUS / "work" / "shared-accept-backups" / slug / uuid.uuid4().hex
+        backup.mkdir(parents=True, exist_ok=False)
+        if destination.is_symlink():
+            raise ValueError(f"Lesson destination is a symlink: {destination}")
+        old_lesson = backup / "lesson"
+        shared_report_path = CORPUS / "qa" / "shared-audio" / f"{slug}.json"
+        tracked = [CORPUS / "ready.json", SITE / "catalog.js", shared_report_path]
+        snapshots = {path: path.read_bytes() if path.is_file() else None for path in tracked}
+        for i, content in enumerate(snapshots.values()):
+            if content is not None:
+                (backup / f"original-file-{i}").write_bytes(content)
+        if destination.exists():
+            destination.rename(old_lesson)
+        installed = False
+        try:
+            pending_lesson.rename(destination)
+            installed = True
+            evidence_shared["baselineLessonSha256"] = evidence["lessonSha256"]
+            write(shared_report_path, json.dumps(evidence_shared, ensure_ascii=False, indent=2) + "\n")
+            registered[slug] = {"cover": cover, "report": source_report_ref,
+                                "sharedReport": shared_report_path.resolve().relative_to(ROOT.resolve()).as_posix()}
+            write(CORPUS / "ready.json", json.dumps(registered, ensure_ascii=False, indent=2) + "\n")
+            build_catalog()
+        except Exception:
+            if installed and destination.exists():
+                destination.rename(backup / "failed-lesson")
+            if old_lesson.exists():
+                old_lesson.rename(destination)
+            for i, (path, content) in enumerate(snapshots.items()):
+                if content is None:
+                    if path.exists():
+                        path.rename(backup / f"new-file-{i}")
+                else:
+                    write(path, content.decode("utf-8"))
+            raise
+        return
+    else:
+        if shared_report is not None:
+            raise ValueError("Shared report supplied for a legacy site")
+        shutil.copytree(work, destination, dirs_exist_ok=True, ignore=ignore_lesson_artifacts)
+    registered[slug] = {"cover": cover, "report": source_report_ref}
     write(CORPUS / "ready.json", json.dumps(registered, ensure_ascii=False, indent=2) + "\n")
+    build_catalog()
 
 
 def build_catalog():
@@ -175,6 +287,10 @@ def build_catalog():
     titles = read_json(CORPUS / "titles-zh.json", {})
     info = read_json(CORPUS / "lesson-info.json", {})
     keyword_names = read_json(CORPUS / "keywords-zh.json")
+    shared_dest = SITE / shared_audio.SHARED_DIR
+    shared_mode = shared_dest.exists() or any("sharedReport" in row for row in ready.values())
+    if shared_mode and (shared_dest.is_symlink() or not shared_dest.is_dir()):
+        raise ValueError("The shared audio library is missing or is a symlink")
     used_keywords = {keyword for article in data["articles"] for keyword in article["keywords"]}
     missing_keywords = sorted(used_keywords - set(keyword_names))
     if missing_keywords:
@@ -204,6 +320,21 @@ def build_catalog():
             report = read_json(ROOT / ready[slug]["report"])
             if report.get("slug") != slug or report.get("passed") is not True or not (SITE / entry).is_file():
                 raise ValueError(f"Ready lesson has no matching proof or site entry: {slug}")
+            if shared_mode:
+                shared_ref = ready[slug].get("sharedReport")
+                if shared_ref != f"corpus/qa/shared-audio/{slug}.json":
+                    raise ValueError(f"Shared lesson has no release report: {slug}")
+                shared_report = read_json(ROOT / shared_ref, {})
+                published = SITE / "lessons" / slug
+                if (shared_report.get("slug") != slug or shared_report.get("passed") is not True
+                        or shared_report.get("mode") != "shared-audio" or shared_report.get("checks") != 34
+                        or shared_report.get("layoutStatus") not in {"passed", "baseline-overlap-unchanged"}
+                        or shared_report.get("baselineLessonSha256") != report.get("lessonSha256")
+                        or shared_report.get("lessonSha256") != lesson_digest(published)
+                        or shared_report.get("sharedAudioSha256") != shared_audio.site_audio_digest(SITE, published)):
+                    raise ValueError(f"Shared lesson has no matching release proof: {slug}")
+                if shared_report.get("layoutStatus") == "baseline-overlap-unchanged" and not shared_report.get("baselinePositionSignature"):
+                    raise ValueError(f"Shared lesson is missing its baseline layout comparison: {slug}")
             article["lesson"] = entry
             article["cover"] = f"lessons/{slug}/{ready[slug]['cover']}"
     write(SITE / "catalog.js", "window.SCIENCE_CATALOG = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
@@ -212,17 +343,23 @@ def build_catalog():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--stage", nargs=2, metavar=("SLUG", "SOURCE_DIR"))
-    parser.add_argument("--accept", nargs=2, metavar=("SLUG", "REPORT_JSON"))
+    actions = parser.add_mutually_exclusive_group()
+    actions.add_argument("--stage", nargs=2, metavar=("SLUG", "SOURCE_DIR"))
+    actions.add_argument("--accept", nargs=2, metavar=("SLUG", "REPORT_JSON"))
+    actions.add_argument("--prepare-shared", metavar="SLUG")
+    parser.add_argument("--shared-report", type=Path, help="Verified report for the prepared shared-audio candidate")
     args = parser.parse_args()
+    if args.shared_report and not args.accept:
+        parser.error("--shared-report requires --accept")
     skill = Path(os.environ.get("KIDS_SCIENCE_SKILL", DEFAULT_SKILL))
-    if args.stage:
+    if args.prepare_shared:
+        prepare_shared_candidate(args.prepare_shared)
+    elif args.stage:
         slug, source = args.stage
         print(stage_lesson(slug, Path(source), skill))
     elif args.accept:
         slug, report = args.accept
-        accept_lesson(slug, Path(report))
-        build_catalog()
+        accept_lesson(slug, Path(report), args.shared_report)
     else:
         build_catalog()
 

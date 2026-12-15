@@ -5,9 +5,18 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const slug = process.argv[2];
 if (!slug || !/^[a-z0-9-]+$/.test(slug)) throw new Error('Pass one verified article slug.');
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const entry = path.join(root, 'corpus/work/lessons', slug, 'index.html');
+const entry = process.env.SJK_PORTABLE_SITE ? path.join(process.env.SJK_PORTABLE_SITE, 'lessons', slug, 'index.html') : path.join(root, 'corpus/work/lessons', slug, 'index.html');
 const playwrightPath = process.env.PLAYWRIGHT_MODULE_PATH;
-const { chromium } = playwrightPath ? await import(pathToFileURL(playwrightPath).href) : await import('playwright');
+let playwright;
+if (playwrightPath) playwright = await import(pathToFileURL(playwrightPath).href);
+else {
+  try { playwright = await import('playwright'); }
+  catch (e) {
+    if (e.code !== 'ERR_MODULE_NOT_FOUND') throw e;
+    playwright = await import(pathToFileURL(path.join(root, 'corpus/work/qa/node_modules/playwright/index.mjs')).href);
+  }
+}
+const { chromium } = playwright;
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_EXECUTABLE_PATH });
 
 try {

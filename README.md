@@ -12,6 +12,8 @@ git clone https://github.com/chaogevision/science-reading-hall.git
 
 在桌面浏览器打开上述文件。保留 `site` 文件夹及其中的全部内容，图片和音频都在本地。选中首页的「只看可点读」可查看已完成课程。阅读课程、点读和听段落音频不需要联网；点击「查看原文」或「下载 PDF」会连接 SJK 官网。
 
+各课的逐词录音放在 `site/assets/shared-word-audio/` 中共享；段落朗读和词汇录音仍由课程各自携带。请保留整个 `site` 文件夹，不要单独复制某篇课程文件夹。维护者可用 `tools/package_lesson.py` 把单篇课程及其所需共享音频一起打包。
+
 已验证的浏览器证据来自桌面 Chromium 和平板模拟视口；不代表实体 iPad 或 Safari 离线使用已通过验收。
 
 ## 项目内容
@@ -41,6 +43,10 @@ node tools/verify_library.mjs
 ```
 
 也可通过 `CHROMIUM_EXECUTABLE_PATH` 指向本机兼容的 Chromium。课程制作工具默认在本仓库同级的 `kids-science-notebook`，也可设置 `KIDS_SCIENCE_SKILL`；语音工具还支持 `--skill`。音频生成调用 Edge TTS，Python 合成工具当前使用 `fcntl`，制作工具链尚未在所有平台验证。
+
+新增课程先按原流程制作并通过课程验收，再执行 `python3 -B tools/build_library.py --prepare-shared <slug>`。命令会输出独立候选目录和复验命令。查看截图并通过复验后，用 `python3 -B tools/build_library.py --accept <slug> <原课程报告> --shared-report <候选报告>` 接入；目录构建会核对课程和共享音频的验收摘要。`python3 -B tools/package_library.py` 可制作完整离线包，单篇打包可用 `python3 -B tools/package_lesson.py <slug> --output <文件名.zip>`。
+
+2026-12-15 的迁移验收中，69 篇均通过 34 项课程与音频检查，66 篇通过全部七种宽度的布局检查。另有 3 篇在原版就存在 320 像素宽视口下的场景热点重叠，迁移后经对照保持一致；不作为新课程验收的例外。详见 [离线仓库与扩展方案](docs/OFFLINE-REPOSITORY-PLAN.md)。
 
 ## 来源与许可
 

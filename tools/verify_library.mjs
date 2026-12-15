@@ -5,10 +5,21 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const playwrightPath = process.env.PLAYWRIGHT_MODULE_PATH;
-const { chromium } = playwrightPath ? await import(pathToFileURL(playwrightPath).href) : await import('playwright');
+let playwright;
+if (playwrightPath) playwright = await import(pathToFileURL(playwrightPath).href);
+else {
+  try { playwright = await import('playwright'); }
+  catch (e) {
+    if (e.code !== 'ERR_MODULE_NOT_FOUND') throw e;
+    playwright = await import(pathToFileURL(path.join(root, 'corpus/work/qa/node_modules/playwright/index.mjs')).href);
+  }
+}
+const { chromium } = playwright;
 const source = JSON.parse(await fs.readFile(path.join(root, 'corpus/catalog.json'), 'utf8'));
 const verified = JSON.parse(await fs.readFile(path.join(root, 'corpus/ready.json'), 'utf8'));
 const siteDirectory = process.env.SJK_PORTABLE_SITE || path.join(root, 'site');
+const screenshotDirectory = process.env.QA_SCREENSHOT_DIR || path.join(root, 'corpus/qa');
+await fs.mkdir(screenshotDirectory, { recursive: true });
 const start = pathToFileURL(path.join(siteDirectory, 'index.html')).href;
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_EXECUTABLE_PATH });
 const errors = [];
@@ -55,7 +66,7 @@ try {
   assert.equal(await desktop.locator('#coverage').innerText(), `官网收录 ${catalog.length} 篇 · 可点读 ${Object.keys(verified).length} 篇`);
   assert.equal(await desktop.locator('#results-count').innerText(), `${catalog.length} 篇文章`);
 
-  await desktop.screenshot({ path: path.join(root, 'corpus/qa/library-desktop.png') });
+  await desktop.screenshot({ path: path.join(screenshotDirectory, 'library-desktop.png') });
   await desktop.locator('#keyword-select').selectOption('Glacier');
   const glacierCount = source.articles.filter((article) => article.keywords.includes('Glacier')).length;
   assert.equal(await desktop.locator('#results-count').innerText(), `${glacierCount} 篇文章`);
@@ -107,7 +118,7 @@ try {
   const phone = await visit({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
   assert.equal(await phone.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
   assert.equal(await phone.locator('.hero-art img').evaluate((image) => image.complete && image.naturalWidth > 0), true);
-  await phone.screenshot({ path: path.join(root, 'corpus/qa/library-mobile.png') });
+  await phone.screenshot({ path: path.join(screenshotDirectory, 'library-mobile.png') });
   await phone.getByRole('button', { name: '小学', exact: true }).tap();
   assert.equal(await phone.locator('#results-count').innerText(), '33 篇文章');
   await phone.locator('#keyword-select').selectOption('Fish');

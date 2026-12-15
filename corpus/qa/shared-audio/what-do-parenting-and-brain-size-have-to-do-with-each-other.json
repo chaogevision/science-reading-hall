@@ -1,0 +1,12 @@
+{
+  "slug": "what-do-parenting-and-brain-size-have-to-do-with-each-other",
+  "passed": true,
+  "lessonSha256": "4504aecf9a907d59e83f73841701ebcc26c4e1a4b0e4d7c9522a432e80b06e6e",
+  "checkedAt": "2026-12-15T20:48:20+08:00",
+  "checks": 34,
+  "output": "Verified vocabulary layout and mobile marker playback for what-do-parenting-and-brain-size-have-to-do-with-each-other at 320, 360, 375, 390, 768, 1024 and 1440 px.\nPASS narration and vocabulary MP3 preflight | []\nQA: darwin / Node v22.17.1 / Chromium 159.0.8154.6 / explicit executable\nPASS word-timing parity across all clips | []\nPASS 100% tap-to-read words mapped to Edge TTS MP3 | []\nPASS all mapped word MP3s are non-empty local files | []\nPASS warmup cards count\nPASS page 1 images load | []\nPASS Chinese aid toggles\nPASS font size lg active\nPASS speed switch\nPASS scene cards count\nPASS word bubbles count\nPASS page 2 images load | []\nPASS mastered meter full\nPASS gate CTA visible\nPASS page 3 active\nPASS paper sections count\nPASS paper paragraphs count\nPASS page 3 images load | []\nPASS read-along highlights active word while local MP3 plays\nPASS stop playback clears highlight\nPASS tap ordinary word plays mapped local MP3\nPASS highlighted term auto-plays local vocabulary MP3\nPASS term popup opens\nPASS term popup uses pure SVG icons | {\"hasEmoji\":false,\"svgCount\":3,\"imgsOk\":true,\"speakBtnPlaying\":true}\nPASS notebook count updates\nPASS M1 star awarded\nPASS all mission stamps awarded\nPASS badge card opens\nPASS tablet simulation: warmup visible and images load | []\nPASS tablet simulation: scene navigation and images load | []\nPASS tablet simulation: vocabulary tap updates progress\nPASS tablet simulation: reader navigation and images load | []\nNOTE: qa-ipad.png and qa-tablet-reader.png show a simulated Chromium viewport, not physical iPad or Safari evidence.\nPASS no external HTTP(S) requests (desktop and tablet) | []\nPASS no console/page errors (desktop and tablet) | []\n\nSUMMARY 34/34 checks passed\n",
+  "mode": "shared-audio",
+  "sharedAudioSha256": "dc486eecc9ab43039c4ad8c5e6a5c3b7688ac77d18a7794004b2c895b2148723",
+  "layoutStatus": "passed",
+  "baselineLessonSha256": "f1a34c96d3e9750243fa8946787811b3115a094a9236f4b380bac362f8dae3b6"
+}
