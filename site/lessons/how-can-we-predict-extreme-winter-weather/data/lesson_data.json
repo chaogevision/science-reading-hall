@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "brandCn": "冬季天气观察手账",
+    "brandEn": "Winter Weather Field Notes",
+    "eyebrow": "ENVIRONMENTAL SCIENCE JOURNAL FOR TEENS · MAY 2025",
+    "title": "How can we predict extreme winter weather?",
+    "titleCn": "怎样提前预测[[hl|极端冬季天气]]？",
+    "subtitleCn": "从北极上空的风读到海面的变化，看看研究人员怎样寻找寒潮前的信号。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "窗外的社区覆满积雪。一位大人和两个孩子在窗前观察天气，旁边放着温度计、天气示意图和记录本。",
+    "heroSticker": "Winter Weather · 北极极涡",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "查看原版极涡对比图",
+    "paperSource": "Hamouda et al. (2024), Geophysical Research Letters",
+    "paperUrl": "https://doi.org/10.1029/2023GL107567",
+    "researchAuthors": "Mostafa E. Hamouda, Alice Portal, and Claudia Pasquero",
+    "authors": "Mostafa Hamouda, Alice Portal, and Claudia Pasquero",
+    "editors": "Allison Gamzon and Alexandra Appleton",
+    "associateEditors": "Allison Gamzon and Alexandra Appleton",
+    "source": "Science Journal for Kids and Teens — May 2025",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-can-we-predict-extreme-winter-weather/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2025/05/polar-vortex_article.pdf",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "footerSource": "Mostafa Hamouda, Alice Portal, and Claudia Pasquero · 英文版编校 Allison Gamzon and Alexandra Appleton · How can we predict extreme winter weather? · Science Journal for Kids and Teens (2025-05)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "天气观察小侦探",
+    "certificateCourse": "《怎样提前预测极端冬季天气？》",
+    "target": "初中 / 高中低年级",
+    "audioVoice": "en-US-AriaNeural"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "titleEn": "The Question",
+      "titleCn": "高空的风和冬天有什么关系？",
+      "icon": "question",
+      "en": "When snow covers the ground, the weather you see is happening in the [[troposphere|troposphere]], the lowest layer of the atmosphere. A layer above it is called the [[stratosphere|stratosphere]]. High over the Arctic in winter, strong winds circle cold air in a pattern called the [[polar-vortex|polar vortex]]. Lower down, in the upper troposphere, a fast band of wind called a [[jet-stream|jet stream]] separates colder air to the north from warmer air to the south. Sometimes the winds in the two layers change together. When the lower band bends far enough south, Arctic air can reach parts of the [[middle-latitudes|middle latitudes]], the regions between the tropics and the polar areas. Could clues from the sea help scientists look ahead?",
+      "cn": "地面积了雪，你看到的天气发生在大气最下面的对流层。再往上一层叫平流层。冬天，北极上空的平流层里有强风绕着冷空气转，这就是极涡。往下到对流层的上部，有一股流动很快的风带，叫急流，北侧较冷，南侧较暖。有时两层里的风会伴随变化。较低那股风带向南弯得足够远时，北极冷空气就可能到达部分中纬度地区。中纬度在热带与极区之间。科学家能从海面上的线索提前看出点什么吗？"
+    },
+    {
+      "id": "w2",
+      "titleEn": "The Method",
+      "titleCn": "比较同一类事件前的变化",
+      "icon": "flask",
+      "en": "The researchers studied twenty-nine times when the Arctic polar vortex became weak. Their records came from winters between 1979 and 2022. They used a computer to group events with similar patterns. The larger group had nineteen events. When they averaged those events, the vortex tended to shift away from the pole. The researchers looked for clues that showed up before the shift. Did [[air-pressure|air pressure]] differ from what was usual for that time of winter? Was the [[ocean-temperature|ocean temperature]] at the surface higher or lower? Was there more or less [[sea-ice|sea ice]]? Looking across many events helped the team see which changes tended to appear together.",
+      "cn": "研究者找出了 29 次北极极涡减弱的事件，观测资料覆盖 1979 年到 2022 年。他们用计算机把变化相似的事件归到一组。较大的一组有 19 次，取平均后，极涡表现出偏离北极点的特点。研究者往前查这些事件之前的线索。气压和冬季同期的平常情况相比有没有变化？海面温度是高还是低？海冰多了还是少了？把许多事件放在一起看，团队就能发现哪些变化经常一起出现。"
+    },
+    {
+      "id": "w3",
+      "titleEn": "The Discovery",
+      "titleCn": "一条线索能预报明天吗？",
+      "icon": "bulb",
+      "en": "In many of these cases, parts of the North Pacific were warmer than usual, and there was less sea ice in the Barents and Kara seas. The team found a pattern of lower pressure over the North Pacific and higher pressure over Eurasia. A pressure pattern can strengthen an [[atmospheric-wave|atmospheric wave]] that travels up and affects the winds in the stratosphere. This could help bring about a [[displacement|displacement]], a shift of the vortex away from the pole. Clues like these could help forecasters look ahead. Changes in surface weather often came weeks after the vortex weakened. Weather still depends on many things, and the clues can sometimes give a false alarm.",
+      "cn": "在许多这样的事件中，北太平洋部分海域比往常暖，巴伦支海和喀拉海的海冰也比较少。团队还发现北太平洋气压偏低、欧亚大陆上空气压偏高的分布。这样的气压分布能加强一种向上传递的大气波动，它可能影响平流层里的风，并帮助解释极涡为什么离开北极点，发生移位。这些线索可能让预报员看得更早一些。极涡减弱后，地面天气的变化常在数周内显现。天气还受许多因素影响，用线索做预报也可能误报。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "troposphere",
+      "word": "troposphere",
+      "ipa": "/ˈtroʊpəˌsfɪr/",
+      "cn": "对流层",
+      "gloss": "the lowest layer of Earth’s atmosphere, where most weather happens",
+      "glossCn": "大气最靠近地面的一层。我们生活在这一层里，大多数天气现象也发生在这里。",
+      "analogy": "像大气这栋楼的第一层，从地面往上遇到的就是它。",
+      "forms": [],
+      "scene": "scene1",
+      "x": 16,
+      "y": 45.5,
+      "ax": 11.1,
+      "ay": 23.8
+    },
+    {
+      "id": "stratosphere",
+      "word": "stratosphere",
+      "ipa": "/ˈstrætəˌsfɪr/",
+      "cn": "平流层",
+      "gloss": "a layer of the atmosphere above the troposphere",
+      "glossCn": "对流层上面的一层大气，大约在离地面十至五十千米的高度，边界随地点和季节改变。",
+      "analogy": "像大气楼里的第二层，和楼下的风会互相影响。",
+      "forms": [],
+      "scene": "scene1",
+      "x": 50,
+      "y": 45.5,
+      "ax": 50.5,
+      "ay": 17.3
+    },
+    {
+      "id": "polar-vortex",
+      "word": "polar vortex",
+      "ipa": "/ˈpoʊlər ˈvɔrteks/",
+      "cn": "极地涡旋",
+      "gloss": "a large pattern of winds that circles cold air high above a pole",
+      "glossCn": "也叫极涡。本课主要指冬季北极上方平流层里的环极风场。",
+      "analogy": "像一圈绕着极地上空转动的风，中间包着大范围的冷空气。",
+      "forms": [
+        "polar vortices",
+        "Arctic polar vortex"
+      ],
+      "scene": "scene1",
+      "x": 84,
+      "y": 45,
+      "ax": 84.2,
+      "ay": 28
+    },
+    {
+      "id": "jet-stream",
+      "word": "jet stream",
+      "ipa": "/ˈdʒɛt striːm/",
+      "cn": "急流",
+      "gloss": "a narrow band of fast winds high in the troposphere",
+      "glossCn": "本课讨论的是对流层上部的极地急流。它在冷暖空气交界附近流动。",
+      "analogy": "像一条高空里流得很快、会拐弯的风河。",
+      "forms": [
+        "jet streams",
+        "polar jet stream"
+      ],
+      "scene": "scene1",
+      "x": 36,
+      "y": 89,
+      "ax": 24.2,
+      "ay": 70.2
+    },
+    {
+      "id": "middle-latitudes",
+      "word": "middle latitudes",
+      "ipa": "/ˈmɪdəl ˈlætəˌtuːdz/",
+      "cn": "中纬度",
+      "gloss": "the parts of Earth between the tropics and the polar regions",
+      "glossCn": "南北半球中，热带和极地之间的区域。本课侧重北半球。",
+      "analogy": "在地球仪上，从赤道往北找，在到达北极之前会经过中纬度。",
+      "forms": [
+        "mid-latitudes",
+        "mid-latitude"
+      ],
+      "scene": "scene1",
+      "x": 62,
+      "y": 90,
+      "ax": 80.6,
+      "ay": 65.7
+    },
+    {
+      "id": "sea-ice",
+      "word": "sea ice",
+      "ipa": "/ˈsiː aɪs/",
+      "cn": "海冰",
+      "gloss": "frozen seawater floating on the ocean’s surface",
+      "glossCn": "海水在海面结成的冰。这项研究关注北冰洋部分海域的海冰覆盖情况。",
+      "analogy": "像给海面盖上的一层薄厚不同的冰盖。",
+      "forms": [
+        "sea ice concentrations"
+      ],
+      "scene": "scene2",
+      "x": 16,
+      "y": 48.5,
+      "ax": 16,
+      "ay": 22
+    },
+    {
+      "id": "ocean-temperature",
+      "word": "ocean temperature",
+      "ipa": "/ˈoʊʃən ˈtɛmprətʃər/",
+      "cn": "海水温度",
+      "gloss": "how warm or cold the water in the ocean is",
+      "glossCn": "本课主要看海面的水温，并与每年同期常见的温度比较。",
+      "analogy": "像用同一把温度尺，比较不同地点的海面冷暖。",
+      "forms": [
+        "ocean temperatures",
+        "sea surface temperatures",
+        "sea surface temperature"
+      ],
+      "scene": "scene2",
+      "x": 51,
+      "y": 49,
+      "ax": 62.1,
+      "ay": 27.5
+    },
+    {
+      "id": "air-pressure",
+      "word": "air pressure",
+      "ipa": "/ˈɛr ˌprɛʃər/",
+      "cn": "气压",
+      "gloss": "how hard air pushes on a surface",
+      "glossCn": "空气对物体表面施加的压力。气象学家会比较不同地方的气压，以及它们离平常值有多远。",
+      "analogy": "像空气这张无形的薄毯，能对下面的东西施加压力。",
+      "forms": [],
+      "scene": "scene2",
+      "x": 88.5,
+      "y": 48,
+      "ax": 85,
+      "ay": 24.2
+    },
+    {
+      "id": "atmospheric-wave",
+      "word": "atmospheric wave",
+      "ipa": "/ˌætməsˈfɛrɪk weɪv/",
+      "cn": "大气波动",
+      "gloss": "a wave-like disturbance that can travel through the atmosphere",
+      "glossCn": "大气的气压、风或者温度出现有形状的扰动。某些大范围波动能够向上传递，影响高空的风。",
+      "analogy": "像水面的涟漪能向远处传开，空气中的扰动也能传到别处。",
+      "forms": [
+        "atmospheric waves"
+      ],
+      "scene": "scene2",
+      "x": 39.5,
+      "y": 88,
+      "ax": 23.5,
+      "ay": 73.8
+    },
+    {
+      "id": "displacement",
+      "word": "displacement",
+      "ipa": "/dɪsˈpleɪsmənt/",
+      "cn": "移位",
+      "gloss": "a shift away from an object’s usual place",
+      "glossCn": "本课指极涡的中心偏离北极点。原研究发现，第一组事件取平均后具有这种特点。",
+      "analogy": "像绕圈跑的人把圆圈的中心挪到了旁边。",
+      "forms": [
+        "displacements",
+        "displaced"
+      ],
+      "scene": "scene2",
+      "x": 62,
+      "y": 90,
+      "ax": 82.1,
+      "ay": 72.3
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "从地面看向两层风",
+      "subtitle": "上方紫色环示意平流层极涡，左下蓝色风带示意对流层急流。右下的浅色带示意北半球中纬度的位置。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "troposphere",
+        "stratosphere",
+        "polar-vortex",
+        "jet-stream",
+        "middle-latitudes"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "海面怎样留下高空的线索？",
+      "subtitle": "橙色箭头示意向上的大气波动。右下的小点是北极，环形风带的中心示意极涡如何偏离。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "sea-ice",
+        "ocean-temperature",
+        "air-pressure",
+        "atmospheric-wave",
+        "displacement"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/noaa-atmospheric-layers.png",
+      "title": "原版示意 · 大气的分层",
+      "section": "Introduction",
+      "caption": "Layers of the atmosphere. Image: NOAA",
+      "captionCn": "图从地面向上画出五层大气。最靠近地面的黄色区域是对流层，上面绿色区域是平流层。最右侧为千米标尺，高空锯齿处省略了一段距离。图源为美国国家海洋和大气管理局 NOAA 的 JetStream 教育资源。"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/polar-vortex-jet-stream-sjk.png",
+      "title": "图 1 · 极涡与急流怎样变化",
+      "section": "Results",
+      "caption": "Figure 1: (a) A stable polar vortex causes a smooth jet stream. (b) The change in ocean temperature in the 15 days leading up to the Group 1 weak polar vortex events. (c) The impact of changes in ocean temperature on the polar vortex. As the polar vortex weakens, it results in the jet stream becoming wavy.",
+      "captionCn": "SJK 教材示意。(a) 展示较稳定的极涡和较平顺的急流。(b) 红色表示海面比平常暖，蓝色表示比平常冷。(c) 展示极涡减弱时更弯曲的急流。原研究对海温与海冰采用月尺度数据，详见原论文图 2。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "paras": [
+        {
+          "en": "Some winter days are so cold and snowy that you feel like you are living at the North Pole. But what causes the weather to be so cold? Freezing temperatures and heavy snow at lower latitudes often follow a weak polar vortex. A polar vortex is a band of strong winds that traps a large mass of cold air above the North and South Poles. When the polar vortex weakens, extreme cold air moves away from the poles. We wanted to work out what factors cause a weak Arctic polar vortex event. We found that warmer ocean temperatures cause air pressure changes. This change in air pressure causes a shift in the polar vortex in the upper atmosphere. Our results can help predict weak polar vortex events in winter. Predicting these events will improve the ability to forecast extreme cold and snow.",
+          "cn": "冬天有些日子特别冷，雪下得也大，感觉像住在北极。是什么让天气这么冷呢？较低纬度地区的严寒和大雪，常在极涡变弱后出现。极涡是一圈强风，把大团冷空气留在南极或北极上空。极涡减弱时，极冷的空气可能离开极区。我们想弄清，哪些因素会带来北极极涡减弱事件。研究发现，较高的海温与气压的变化有关，这样的气压分布可能促使高空极涡发生移位。结果有助于预判冬天极涡是否会减弱，也有助于提前考虑极端低温和降雪的可能。",
+          "notes": [
+            "so … that … 意为“如此……以至于……”。原研究用过去的资料找线索，预报寒潮还要考虑当地的天气条件。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "paras": [
+        {
+          "en": "Predicting the weather is a challenging task. That’s because there are many factors that can cause weather patterns to change. Sometimes what happens in the stratosphere affects the weather patterns in the troposphere. For example, a polar vortex in the stratosphere above the North and South Poles affects the weather in the troposphere of the middle latitudes. A polar vortex is a band of strong winds that traps a large mass of cold air. The polar vortex affects the location of the polar jet stream. A jet stream is a narrow band of strong winds in the upper part of the troposphere. The polar jet stream is the boundary between the cold air at the poles and the warmer air at mid-latitude.",
+          "cn": "预测天气挺难，因为许多因素都会改变天气形势。有时，平流层的变化会影响对流层。比如，北极和南极上空平流层里的极涡，能够影响中纬度对流层的天气。极涡是一圈强风，把大团冷空气留在极区上方。极涡会影响极地急流的位置。急流是对流层上部一股狭窄而强劲的风带。极地急流位于极区的冷空气与中纬度较暖空气的交界附近。",
+          "notes": [
+            "what happens in the stratosphere 指“平流层里发生的事”。对照 NOAA 分层图，从地面往上先找到对流层，再找平流层。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "The polar vortex above the North Pole is known as the Arctic polar vortex. The polar vortex is strong when there is lower air pressure over the Arctic and higher air pressure in the northern Pacific and Atlantic Oceans. A strong polar vortex allows the polar jet stream to shift northward. It also has fewer curves. A smoother northern polar jet stream causes cold air to stay at the pole. That means the mid-latitudes experience weather that is milder than usual. But sometimes there is higher air pressure over the Arctic and lower air pressure over the northern Pacific and Atlantic Ocean. This change in air pressure causes the polar vortex to become weak. A weak polar vortex could move off the pole. Or even split into two! This change causes the stratosphere to warm. It also causes the polar jet stream to become wavy. That means warm air moves toward the pole while very cold air moves into the mid-latitudes.",
+          "cn": "北极上空的极涡叫北极极涡。当北极气压较低、北太平洋和北大西洋气压较高时，极涡较强。较强的极涡常伴随极地急流往北移动，弯曲也比较少。较平顺而偏北的急流让冷空气留在极区，中纬度地区便比平常温和。可有时北极的气压较高，北太平洋和北大西洋上空的气压较低。原文描述这样的变化与极涡减弱有关。变弱的极涡可能偏离北极，甚至分裂成两个！平流层也可能变暖，极地急流会更曲折。这时，较暖的空气可能向北移动，极冷的空气也可能涌入中纬度。",
+          "notes": [
+            "move off the pole 是“离开极点上空”。极涡与急流分别处在不同高度，高空风变弱可以影响较低处的风。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We wanted to figure out what causes a weak Arctic polar vortex. We hypothesized that there are events on the surface that cause the stratosphere to warm. Knowing what these events are will help improve weather predictions.",
+          "cn": "我们想找出，什么可能导致北极极涡变弱。我们提出假设，地球表面的某些变化会使平流层变暖。弄清这些变化是什么，可以帮助改进天气预报。",
+          "notes": [
+            "hypothesized 表示提出一个有待证据检验的解释。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig0"
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "paras": [
+        {
+          "en": "We analyzed 29 weak Arctic polar vortex events that occurred between 1979 and 2022. We divided them into two groups based on the type of weak polar vortex event. Group 1 showed movement of the polar vortex off the pole. Group 2 showed a polar vortex that split.",
+          "cn": "我们分析了 1979 到 2022 年间发生的 29 次北极极涡减弱事件。我们按事件表现把它们分成两组。第 1 组体现为极涡偏离北极。第 2 组体现为极涡分裂。",
+          "notes": [
+            "divided … into 表示“把……分成”。原论文按事件前不同高度的气压分布随时间变化的指标分组。第 1 组有 19 次，第 2 组有 10 次。移位和分裂分别是两组的平均形态。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Then we focused on Group 1 to work out what might cause a shift of the polar vortex. We analyzed the surface conditions in the troposphere and in the ocean before the weak polar vortex events in this group. Data included observations of air pressure, air temperatures, sea surface temperatures, and sea ice concentrations. We used a computer to find patterns in the data.",
+          "cn": "接着，我们重点看第 1 组，想弄清什么可能促使极涡移位。我们查看了这一组极涡减弱前对流层近地面和海洋的状况。资料包括气压、气温、海面温度和海冰覆盖的观测。我们用计算机寻找数据中的模式。",
+          "notes": [
+            "focused on 表示把注意力放到一部分样本上。sea ice concentrations 在这里指海域里被海冰覆盖的比例。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "paras": [
+        {
+          "en": "We found changes in surface pressure conditions in the 15 days leading up to events from Group 1 (Fig. 1). This happened for 65% of the events. During these events, there was low pressure over the Northern Pacific Ocean and high pressure over Europe and Asia. We also found that before a Group 1 event, the Northern Pacific Ocean was warmer. There was also a decrease in sea ice in the Barents-Kara Seas in the Arctic.",
+          "cn": "我们发现，第 1 组事件发生前的约 15 天里，有一类近地面气压变化（图 1）。这一类大约占研究样本的 65%。这些事件发生前，北太平洋气压偏低，欧洲和亚洲气压偏高。第 1 组也伴随北太平洋较暖、北极巴伦支海和喀拉海的海冰减少。",
+          "notes": [
+            "65% 的分母是原研究的 29 次事件。第 1 组有 19 次，约占 65%。这是样本构成，也可理解为出现这类前兆的样本比例。",
+            "原研究的气压分布图比较事件前 15 到 10 天。海温和海冰比较的是事件所在月份相对同期通常水平的变化。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "How did the temperature of the northern Pacific Ocean near Alaska change before a weak polar event occurred?",
+          "cn": "一次极涡减弱事件发生之前，阿拉斯加附近的北太平洋水温有什么变化？",
+          "notes": [
+            "before … occurred 的意思是“在……发生之前”。这是原版图 1 旁的小问题，可以对照图中的颜色和图例。"
+          ],
+          "isList": false
+        }
+      ],
+      "figure": "fig1"
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "paras": [
+        {
+          "en": "Changes in ocean temperatures and sea ice can cause weak polar vortex events. Warmer ocean temperatures and a decrease in sea ice change the air pressure. The air pressure becomes lower over the Northern Pacific. But it becomes higher over North Europe and Asia. The pressure difference allows atmospheric waves to travel to the stratosphere. This disrupts the steady vortex, causing it to weaken and move off the pole.",
+          "cn": "海温和海冰的变化可能促成极涡减弱。海水变暖、海冰减少时，气压分布也可能改变。北太平洋上空气压降低，欧洲北部和亚洲上空气压升高。这种分布能让大气波动向上传进平流层，扰动原先较稳定的极涡，让它变弱并偏离北极。",
+          "notes": [
+            "causing it to weaken 中的 it 指极涡。研究者依据观测与模型提出了从海面、近地面到高空风场的解释。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Weak polar vortex events cause the weather to become extremely cold and snowy. During the February 2025 event, temperatures were as low as -22°C and -39°C in some places. Our findings can improve the ability to predict these weak polar vortex events. The effects of Group 1 events on mid-latitude weather occur about 2–4 weeks after the event. That means predicting an event helps forecasters predict weather changes earlier.",
+          "cn": "极涡减弱后，一些地方可能出现极冷的天气和大雪。按教材举的例子，2025 年 2 月的一次事件中，有些地方低至 −22°C 或 −39°C。我们的结果能帮助提高预判极涡减弱的能力。第 1 组事件对中纬度天气的影响，大约在事件后两到四周出现。提前判断极涡会不会变弱，有助于预报员更早留意天气变化。",
+          "notes": [
+            "as low as 表示“低至……”。2025 年 2 月是教材补充的例子，晚于原论文所分析的历史样本。",
+            "about 表示“大约”。两到四周描述研究中常见的时间尺度。使用这些线索做预报仍可能误报。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Knowing why ocean temperatures and sea ice change is also important. Causes could include human activities that cause the atmosphere to warm. A warmer atmosphere causes a warmer ocean and less sea ice. That means human activities can affect the number of weak polar vortex events.",
+          "cn": "弄清海温和海冰为什么改变也很重要。让大气变暖的人类活动可能是原因之一。较暖的大气可使海洋变暖、海冰减少。因此，人类活动有可能影响极涡减弱事件出现的次数。",
+          "notes": [
+            "could include 表示“可能包括”。作者讨论了人类活动可能怎样影响这些线索，原研究没有专门计算每种因素会改变多少次事件。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "paras": [
+        {
+          "en": "A weak polar vortex event can cause freezing temperatures and heavy snow. When these events occur, it is important to make sure you are safe. Stay inside whenever possible, especially during snow storms. If you need to go outside, make sure to wear clothes that can protect you from the cold temperatures. This includes wearing layers of clothing.",
+          "cn": "极涡减弱可能带来冰冻天气和大雪。遇到这些天气，记得保护好自己。暴风雪时尽量待在室内。如果需要外出，要穿能抵御寒冷的衣服，比如多穿几层。",
+          "notes": [
+            "whenever possible 表示“只要情况允许”。后半段给出原教材的防寒提醒。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "You should also wear gloves or mittens, a coat, and a hat. Plus, you’ll want to make sure that your pets are wearing clothes that keep them warm if they need to be outside. Staying warm during a polar vortex event is important for everyone!",
+          "cn": "还要记得穿外套、戴帽子，再戴上普通手套或连指手套。宠物需要外出时，也要注意给它们穿保暖的衣物。在这样的天气里，保暖对大家都重要！",
+          "notes": [
+            "make sure … 表示“确保……”。if they need to be outside 里的 they 指宠物。"
+          ],
+          "isList": false
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "找出 1979 至 2022 年间的 29 次北极极涡减弱事件",
+        "hint": "先确定要比较哪些历史事件。"
+      },
+      {
+        "id": "m2",
+        "text": "把变化模式相近的事件归到同一组",
+        "hint": "两组的平均形态分别是移位和分裂。"
+      },
+      {
+        "id": "m3",
+        "text": "选出以极涡移位为主要特征的第 1 组",
+        "hint": "找准论文详细研究的组别。"
+      },
+      {
+        "id": "m4",
+        "text": "检查这一组事件前的气压、气温、海温和海冰记录",
+        "hint": "找出高空风改变前，海面与近地面已经出现的线索。"
+      },
+      {
+        "id": "m5",
+        "text": "用计算机比较模式，找出常一起出现的前兆",
+        "hint": "把北太平洋、欧亚大陆和北冰洋附近的变化联系起来。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig0",
+        "q": "从地面往上看，NOAA 分层图中的平流层紧接在哪一层上方？",
+        "options": [
+          "散逸层",
+          "热层",
+          "对流层",
+          "中间层"
+        ],
+        "answer": 2,
+        "why": "图的下端黄色是对流层，紧接上方的绿色区域是平流层。",
+        "evidence": "introduction-0"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "图 1 中，哪一格画出极涡减弱时更弯曲的极地急流？",
+        "options": [
+          "(a) 左边",
+          "(b) 中间",
+          "三个格子都一样",
+          "(c) 右边"
+        ],
+        "answer": 3,
+        "why": "右边 (c) 的极地急流在地球表面上方呈波浪形。左边 (a) 的急流更平顺。",
+        "evidence": "introduction-1"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "The polar jet stream is in the upper troposphere.",
+        "cn": "极地急流位于对流层的上部。",
+        "answer": true,
+        "why": "文中讨论的极涡在更高的平流层，极地急流在对流层上部。",
+        "evidence": "introduction-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "The researchers looked at records of twenty-nine weak polar vortex events.",
+        "cn": "研究人员分析了 29 次极涡减弱事件的记录。",
+        "answer": true,
+        "why": "这些记录来自 1979 至 2022 年。研究者按事件的变化模式分为两组。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf3",
+        "statement": "The 65 percent in the article was the accuracy of a weather forecast.",
+        "cn": "文中的 65% 是天气预报的准确率。",
+        "answer": false,
+        "why": "19 次事件归入第 1 组，约占 29 次研究样本的 65%。这是样本比例。",
+        "evidence": "results-0"
+      },
+      {
+        "id": "tf4",
+        "statement": "Every weak polar vortex event causes heavy snow in every middle-latitude region.",
+        "cn": "每次极涡减弱都会让所有中纬度地区下大雪。",
+        "answer": false,
+        "why": "极涡变化给出一些地区可能遇到寒冷的线索，降雪还和当地水汽、风带走向等条件有关。",
+        "evidence": "discussion-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "指着分层图，向同学解释极涡和极地急流分别在哪一层，有时又会怎样一起改变。",
+        "en": "Use the layers diagram to explain where the polar vortex and the jet stream are and how they can change together.",
+        "tip": "先从地面往上找两层，再比较图 1 两侧的风带形状。",
+        "from": "Introduction · 图 1 · 原文课后题 1"
+      },
+      {
+        "cn": "假设地图显示北太平洋偏暖、北冰洋部分海冰较少。研究人员为什么会进一步查看气压图和高空的风？",
+        "en": "Why would scientists look next at pressure maps and winds high in the atmosphere?",
+        "tip": "把海面的线索、气压分布、向上传递的大气波动和极涡可能移位连起来讲。",
+        "from": "Results · Discussion · 原文课后题 3"
+      },
+      {
+        "cn": "同学看见新闻提到极涡变弱，就说下周一定会下雪。你会怎样解释这些线索能帮助预报员做什么？",
+        "en": "How could the clues help a forecaster if a friend thinks a weaker vortex guarantees snow next week?",
+        "tip": "试着说明研究用的是哪一组、时间尺度多长，以及天气预报为什么还要看别的证据。",
+        "from": "Discussion · 原文课后题 5"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "-10%",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}

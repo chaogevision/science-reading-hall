@@ -1,0 +1,640 @@
+{
+  "meta": {
+    "brandCn": "干旱与水资源调查手账",
+    "brandEn": "Water Supply Investigators",
+    "eyebrow": "ENVIRONMENTAL SCIENCE JOURNAL FOR TEENS · JANUARY 2022",
+    "title": "How can we prepare for droughts?",
+    "titleCn": "我们怎样为<br>[[hl|干旱]]做准备？",
+    "subtitleCn": "从德州牧场的干裂池底，到树木年轮和气候模型，找出提前规划用水需要哪些线索。",
+    "heroCover": "assets/ui/hero_cover.png",
+    "heroCoverAlt": "两名孩子和供水工作人员站在护栏边看向水库，露出的浅滩旁有一根水位尺。",
+    "heroSticker": "Texas · 提前规划用水",
+    "heroPeekFigureId": "fig1",
+    "heroPeekLabel": "打开德州西部干旱趋势图",
+    "paperSource": "Nielsen-Gammon et al. (2020), Earth’s Future",
+    "source": "Environmental Science Journal for Teens — January 2022",
+    "footerSource": "John Nielsen-Gammon, Jay Banner, Benjamin Cook, and others · How can we prepare for droughts? · Science Journal for Kids and Teens (2022-01)",
+    "footerNote": "中文翻译、读前故事、词卡、教学插画和练习由科学点读馆改编。原文图注保留其署名。",
+    "certificateHeading": "水资源小规划师",
+    "certificateCourse": "《我们怎样为干旱做准备？》",
+    "target": "小学高年级 / 初中低年级",
+    "audioVoice": "en-US-AriaNeural",
+    "authors": "John Nielsen-Gammon, Jay Banner, Benjamin Cook, and others",
+    "articleUrl": "https://www.sciencejournalforkids.org/articles/how-can-we-prepare-for-droughts/",
+    "pdfUrl": "https://www.sciencejournalforkids.org/wp-content/uploads/2022/01/drought_article.pdf",
+    "paperUrl": "https://doi.org/10.1029/2020EF001552",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warmup": [
+    {
+      "id": "w1",
+      "icon": "question",
+      "titleEn": "The Question",
+      "titleCn": "如果很久不下雨，镇上的水从哪儿来？",
+      "en": "Think about where your tap water comes from. A long stretch with unusually little rain can lead to a [[drought|drought]]. A [[reservoir|reservoir]] stores water on the surface. An [[aquifer|aquifer]] holds water in spaces in sand or rock underground. A [[water-supplier|water supplier]] can get water from sources like these, clean it, and send it to homes through pipes. On a warm day, [[evaporation|evaporation]] turns some of the water in a shallow pond into water vapor. During a long dry spell, water can leave the land faster than it comes back. Farmers, families, and businesses all need water. How can a town make sure it has enough water if the dry spell lasts longer than people expect?",
+      "cn": "想一想，你家水龙头里的水从哪里来？雨下得特别少，而且持续很久，就可能出现干旱。水库把水蓄在地面，含水层则把水存进地下砂石或岩石的空隙。供水单位可以从这些地方取水，处理后用水管送到人们家里。暖和的日子里，小水塘的一些水会蒸发成水汽。干旱持续时，水的减少可能比补进来的快。农民、家庭、企业都需要水。要是干旱比想象中更久，一个小镇怎样提前准备，才能尽量保证用水？"
+    },
+    {
+      "id": "w2",
+      "icon": "flask",
+      "titleEn": "The Method",
+      "titleCn": "怎样认识过去，推算未来？",
+      "en": "The team studied Texas, where some areas get more rain than others. They looked for clues from before people started measuring the weather. A narrow [[tree-ring|tree ring]] can hint that a tree grew in a dry year. A [[speleothem|speleothem]] is a mineral shape that grows in a cave as water drips. Its layers can hold other clues about past conditions. Newer [[climate-record|climate records]] contain readings from weather stations, such as rainfall and temperature. To explore the future, the researchers looked at results from a [[climate-model|climate model]]. Models can help scientists compare what may happen if the world warms more with what may happen if people take steps to limit warming.",
+      "cn": "研究者选了德州，那里有些地方雨水多，有些地方雨水少。要了解人们开始测量天气前的情况，他们就找自然留下的线索。较窄的年轮可能提示树木那一年长在偏干的环境里。洞穴里滴下的水可以留下矿物，慢慢形成洞穴沉积物。它一层一层长，也会留下过去环境的线索。较近的气候记录有气象站测得的雨量和气温。为了了解未来的可能情况，团队查看了气候模型的推算，比较变暖较多的情况下会发生什么，和人们采取措施限制变暖的情况下可能发生什么。"
+    },
+    {
+      "id": "w3",
+      "icon": "bulb",
+      "titleEn": "The Discovery",
+      "titleCn": "只看过去最旱的一年，够吗？",
+      "en": "Clues from trees and caves showed that Texas has already had long periods of dry weather. A very long drought is called a [[megadrought|megadrought]]. Some of the past ones in the study lasted ten years or more. The models suggest that parts of Texas may get even drier later this century. Rainfall estimates differ between models. Higher temperatures can also help dry out the soil. Water planners can use these possible changes to think ahead, and farmers can use better information when deciding what to plant. At home, you can learn where your water comes from and turn off the tap when you are done using it.",
+      "cn": "树木和洞穴里的线索显示，德州以前已经发生过长期干旱。持续很久的严重干旱叫特大干旱。研究提到，过去有些干旱持续了十年，甚至更久。模型推算显示，本世纪后半段，德州部分地区可能会更干。不同模型对降雨变化的估计有差别。气温升高也会让土壤更容易变干。供水单位可以把这些可能的变化纳入计划，农民也可以用更好的资料帮助决定种什么。你在家能做的是了解家里用水从哪里来，用完水后及时关好水龙头。"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "drought",
+      "word": "drought",
+      "ipa": "/draʊt/",
+      "cn": "干旱",
+      "gloss": "a long period when a place has much less water than usual",
+      "glossCn": "长时间缺水的情况。可能和长期降雨偏少、气温高或土壤失水快有关。",
+      "analogy": "像一片牧场的池塘很久得不到足够的雨水，水越来越浅。",
+      "scene": "scene1",
+      "x": 16.4,
+      "y": 19.3,
+      "ax": 12.7,
+      "ay": 42.7,
+      "forms": [
+        "droughts"
+      ]
+    },
+    {
+      "id": "reservoir",
+      "word": "reservoir",
+      "ipa": "/ˈrezərvwɑr/",
+      "cn": "水库",
+      "gloss": "a large place that stores water, often behind a dam",
+      "glossCn": "常由坝拦住河水而形成的蓄水处，为生活和生产存水。",
+      "analogy": "像给一个地方暂时存下很多水的大水池。",
+      "scene": "scene1",
+      "x": 48.7,
+      "y": 17.6,
+      "ax": 51.6,
+      "ay": 35.5,
+      "forms": [
+        "reservoirs"
+      ]
+    },
+    {
+      "id": "water-supplier",
+      "word": "water supplier",
+      "ipa": "/ˈwɔtər səˈplaɪər/",
+      "cn": "供水单位",
+      "gloss": "an organization that provides water to homes and businesses",
+      "glossCn": "负责给居民和企业供水的单位，可以取水、处理水，并用管道输送。",
+      "analogy": "像镇里负责把水安全送到水龙头的团队。",
+      "scene": "scene1",
+      "x": 81,
+      "y": 24.8,
+      "ax": 97.7,
+      "ay": 42.1,
+      "forms": [
+        "water suppliers"
+      ]
+    },
+    {
+      "id": "evaporation",
+      "word": "evaporation",
+      "ipa": "/ɪˌvæpəˈreɪʃən/",
+      "cn": "蒸发",
+      "gloss": "what happens when liquid water changes into water vapor",
+      "glossCn": "液态水从表面变成水汽，进入空气的过程。",
+      "analogy": "像雨后一摊水过一阵慢慢变小。",
+      "scene": "scene1",
+      "x": 37.5,
+      "y": 80,
+      "ax": 19.5,
+      "ay": 74.5,
+      "forms": [
+        "evaporate",
+        "evaporates",
+        "evaporated",
+        "evaporating"
+      ]
+    },
+    {
+      "id": "aquifer",
+      "word": "aquifer",
+      "ipa": "/ˈækwəfər/",
+      "cn": "含水层",
+      "gloss": "a layer of rock or sand underground that holds water and lets it flow",
+      "glossCn": "地下能储水、也能让水慢慢流过的砂石或岩石层。",
+      "analogy": "像一层被水浸透的细砂，水藏在砂粒之间的小空隙里。",
+      "scene": "scene1",
+      "x": 83,
+      "y": 81,
+      "ax": 65.3,
+      "ay": 82.3,
+      "forms": [
+        "aquifers"
+      ]
+    },
+    {
+      "id": "tree-ring",
+      "word": "tree ring",
+      "ipa": "/ˈtriː rɪŋ/",
+      "cn": "年轮",
+      "gloss": "a ring of wood that shows how a tree grew in one year",
+      "glossCn": "树干里每年形成的一圈生长痕迹。年轮的宽窄有时能帮助研究者推断过去的干湿。",
+      "analogy": "像树干里按年留下的生长记录。",
+      "scene": "scene2",
+      "x": 16,
+      "y": 19,
+      "ax": 19.8,
+      "ay": 39.2,
+      "forms": [
+        "tree rings"
+      ]
+    },
+    {
+      "id": "speleothem",
+      "word": "speleothem",
+      "ipa": "/ˈspiːliəˌθɛm/",
+      "cn": "洞穴沉积物",
+      "gloss": "a shape in a cave that forms as water leaves minerals behind",
+      "glossCn": "洞里水流或滴水留下的矿物形成的结构，例如钟乳石或石笋。",
+      "analogy": "像水滴每次留下一丁点矿物，很多滴慢慢堆出一根石笋。",
+      "scene": "scene2",
+      "x": 49.5,
+      "y": 19,
+      "ax": 49.1,
+      "ay": 40,
+      "forms": [
+        "speleothems"
+      ]
+    },
+    {
+      "id": "climate-record",
+      "word": "climate record",
+      "ipa": "/ˈklaɪmət ˌrekərd/",
+      "cn": "气候记录",
+      "gloss": "measurements that show climate conditions over time",
+      "glossCn": "一段时间内积下来的观测数据，如气象站逐日记录的气温和雨量。",
+      "analogy": "像气象站每天写一点、最后攒了很多年的天气日记。",
+      "scene": "scene2",
+      "x": 83.2,
+      "y": 25,
+      "ax": 67.5,
+      "ay": 45.2,
+      "forms": [
+        "climate records"
+      ]
+    },
+    {
+      "id": "climate-model",
+      "word": "climate model",
+      "ipa": "/ˈklaɪmət ˌmɑdəl/",
+      "cn": "气候模型",
+      "gloss": "a way to use science and computers to work out how climate may change",
+      "glossCn": "用科学规律和电脑来模拟气候的方法，可用来比较不同条件下的长期变化。",
+      "analogy": "像在电脑里分别试试几种未来条件，看长时间后气候可能怎样变化。",
+      "scene": "scene2",
+      "x": 44,
+      "y": 75,
+      "ax": 24.6,
+      "ay": 70.8,
+      "forms": [
+        "climate models"
+      ]
+    },
+    {
+      "id": "megadrought",
+      "word": "megadrought",
+      "ipa": "/ˈmeɡəˌdraʊt/",
+      "cn": "特大干旱",
+      "gloss": "a very severe drought that lasts many years",
+      "glossCn": "持续多年的严重干旱。原文举的是持续十年或更久的情形。",
+      "analogy": "像日历翻过许多年，一片地区仍长期偏干、难以补足水量。",
+      "scene": "scene2",
+      "x": 83.8,
+      "y": 81,
+      "ax": 66.1,
+      "ay": 67,
+      "forms": [
+        "megadroughts"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "镇上的水从哪儿来",
+      "subtitle": "从地面水库到地下含水层，找出水在什么地方储存，又从哪里离开。",
+      "img": "assets/scenes/scene_1.jpg",
+      "words": [
+        "drought",
+        "reservoir",
+        "water-supplier",
+        "evaporation",
+        "aquifer"
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "研究者怎样判断干旱",
+      "subtitle": "找出哪些是过去留下的线索，哪些能用来推算未来。",
+      "img": "assets/scenes/scene_2.jpg",
+      "words": [
+        "tree-ring",
+        "speleothem",
+        "climate-record",
+        "climate-model",
+        "megadrought"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig0",
+      "file": "assets/figures/texas-stock-tank-2011.jpg",
+      "title": "2011 年德州干旱中的牧场水塘",
+      "caption": "A dried-up watering hole (“stock tank”) during the 2011 Texas drought. Beyond the cattle, there is smoke from a wildfire over fifty miles away. Photo: John Nielsen-Gammon",
+      "captionCn": "2011 年德州干旱时，一处供牲畜饮水的水塘干了。牛群后面的烟来自 50 多英里外的野火。摄影为 John Nielsen-Gammon。",
+      "section": "Introduction"
+    },
+    {
+      "id": "fig1",
+      "file": "assets/figures/west-texas-drought-index.png",
+      "title": "三种方法推算德州西部的干旱变化",
+      "caption": "Figure 1: We measured changes in drought using three different methods. These are the results for West Texas. When the index for climate conditions drops below -2, it means that conditions in a typical future year will be like conditions in a past drought year.",
+      "captionCn": "图 1 用三种方法比较德州西部的干湿变化。横轴是年份，纵轴是干湿指数。按图注，指数低于 −2 时，推算的未来典型年份就像过去的旱年。竖线标出研究时间附近，右侧是较高排放情景下的推算。",
+      "section": "Results"
+    }
+  ],
+  "sections": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "nameCn": "摘要",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Droughts are common in many parts of the world. Yet climate change has made them more severe and difficult to predict. This makes it harder for water suppliers to plan for the future. Currently, they use data from past droughts to make these decisions. But we think it’s important to consider future changes as well.",
+          "cn": "世界上很多地方常有干旱。气候变化却让干旱变得更严重，也更难预测，给供水单位的长远规划带来困难。原文写作时，供水单位用过去的干旱数据帮助作决定。我们认为，未来可能发生的变化也应该考虑进去。",
+          "notes": [
+            "past droughts 指已有记录的干旱。文章关心的是，仅凭过去做准备，有哪些情况可能没考虑到。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We analyzed drought projections for Texas – a large state in the USA with both wet and dry regions. They show that the conditions there will be even drier and hotter in the future. Water planning needs to adapt to these changes and take future climate change into account. Climate models would be very helpful for that.",
+          "cn": "我们分析了美国德克萨斯州的干旱推算。德州是个大州，既有雨水较多的地方，也有干燥的地方。分析结果显示，未来这里可能变得更干、更热。供水规划需要适应这些变化，考虑未来的气候。气候模型可以为这件事提供帮助。",
+          "notes": [
+            "projection 是根据模型和设定条件推算的结果，用来比较未来的可能情况。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "introduction",
+      "name": "Introduction",
+      "nameCn": "引言",
+      "figure": "fig0",
+      "paras": [
+        {
+          "en": "Have you ever been thirsty, with nothing around to drink? It's a problem, isn't it? Droughts are like that for everything. Plants and crops don't grow as much. Factories that use water have to cut back on what they make. Families have to decide how to get by with less water. Droughts occur when there is not enough rainfall for a long period of time. They harm farmers, ecosystems, and even businesses.",
+          "cn": "你有没有口渴过，身边却没有喝的？这很麻烦，对吧？干旱时，很多事情都会遇到类似的麻烦。植物和农作物长得差了，用水的工厂会减少生产，家庭也得想办法用更少的水过日子。长时间雨水不足时会出现干旱。它会影响农民、生态系统，甚至还会影响企业。",
+          "notes": [
+            "get by with less water 指水少了也要想办法维持日常生活。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Droughts are common in many parts of the world. They come and go in most climates. But in recent decades, climate change has changed droughts. It has made them more severe and also act differently. But why is it important to know what future droughts will be like?",
+          "cn": "世界上很多地方常有干旱。在大多数气候区，干旱会发生，也会过去。近几十年来，气候变化让一些干旱更严重，发生的方式也有了变化。那为什么要弄清未来的干旱会是什么样呢？",
+          "notes": [
+            "come and go 表示干旱有发生和结束的过程。不同地方的变化情况会有差别。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "If you get a notice you will be out of water for the day, you prepare for it. You can store some water for drinking or save bathwater to reuse in the toilet. The same goes for your water suppliers. They collect surface water and store them in reservoirs, or pump water from aquifers. When they expect droughts, they store more water or ask people to use water more efficiently. Many suppliers plan years ahead for new reservoirs or plants to make clean water from aquifers. Due to climate change, the risk of drought is changing. So how can people plan and manage their water supply for future droughts? This is what we wanted to find out.",
+          "cn": "如果收到通知说当天会停水，你会提前准备。可以存一些饮用水，也可以把洗澡水留着冲厕所。供水单位也需要提前准备。它们收集地表水存进水库，或者从含水层抽水。预计会出现干旱时，可以多存一些水，也可以请人们更节约地用水。许多供水单位会提前数年规划，建设新的水库，或修建处理地下水的水厂。气候变化正在改变干旱风险。人们怎样提前规划、管理水源，以应对将来的干旱？我们想弄清楚这个问题。",
+          "notes": [
+            "reservoir 是地面的蓄水处，aquifer 是地下能储水和让水流过的岩石或砂石层。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "name": "Methods",
+      "nameCn": "方法",
+      "figure": null,
+      "paras": [
+        {
+          "en": "First, we analyzed climate factors in Texas – a good place to study because it rains a lot to the east and very little to the west. We looked at changes from a long time ago using speleothems (in caves) and tree rings. It was easier to get data for recent years from modern climate records. Past changes can help us predict future ones.",
+          "cn": "首先，我们分析了德州的气候因素。这里适合研究，因为东部雨水多，西部雨水少。我们用洞穴沉积物和树木年轮了解久远年代的变化，再用现代气候记录了解近些年的情况。了解过去的变化，可以帮助推算未来。",
+          "notes": [
+            "年轮和洞穴沉积物让研究者推断过去的环境。气象站的温度和雨量数据是直接观测得到的。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We also took into account that the amount of rainfall is not the only reason for droughts. Higher temperatures make droughts worse. Another important factor is how fast the water leaves the soil. People’s increasing needs have an impact as well.",
+          "cn": "我们还考虑到，降雨量只是影响干旱的一个因素。气温越高，干旱可能越严重。水从土里流失的速度也很重要。人们不断增长的用水需求，同样会带来影响。",
+          "notes": [
+            "土里的水可以向下补给地下水，也可以经植物散失或蒸发进入空气。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Next, we looked through existing drought projections for Texas. These try to predict future conditions based on climate change. The models look at what will happen if people don't take any action against climate change. They also consider the outcome if people do take steps to reduce global warming.",
+          "cn": "接着，我们查阅了现有的德州干旱推算。这些推算考虑气候变化可能怎样影响未来。模型会计算人们不采取应对气候变化的措施时可能发生什么，也会考虑人们采取措施减缓全球变暖后的情况。",
+          "notes": [
+            "研究者给模型不同的未来条件，再比较模型算出来的结果。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "We then combined all these data to see how it could help these important groups:",
+          "cn": "接着，我们把这些数据放在一起，看看怎样帮助下面两个重要群体。",
+          "notes": [
+            "all these data 包括久远年代留下的线索、近代观测和模型推算。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1.  farmers",
+          "cn": "1. 农民",
+          "notes": [
+            "农民需要决定种什么、什么时候种。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2.  water suppliers",
+          "cn": "2. 供水单位",
+          "notes": [
+            "供水单位要估算在干旱时能提供多少水。"
+          ],
+          "isList": true
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "name": "Results",
+      "nameCn": "结果",
+      "figure": "fig1",
+      "paras": [
+        {
+          "en": "Older data show that Texas was a lot wetter 10,000 years ago, after the last Ice Age. Later, there were many droughts in Texas. Some of them lasted for a decade or longer – these are called megadroughts. More recently, temperatures have kept increasing since 1975.",
+          "cn": "较早的资料显示，约一万年前，也就是最后一次冰期过后，德州曾湿润得多。后来德州发生过许多干旱，有的持续十年甚至更久，被称为特大干旱。近代的记录显示，自 1975 年以来，气温总体持续升高。",
+          "notes": [
+            "一万年前的干湿主要靠自然线索推断。1975 年以来的气温变化来自现代观测资料。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "Climate projections show temperatures continuing to increase. Some of them also suggest less rainfall in the future. In the second half of the 21st century, most models predict Texas will be a lot drier (Figure 1).",
+          "cn": "气候推算显示，气温可能继续上升。一些模型还显示，未来降雨可能减少。到了 21 世纪后半段，大多数模型都推算德州会干得多（图 1）。",
+          "notes": [
+            "图 1 画的是德州西部。三条线对应三种衡量方法，包括土壤含水量等指标。曲线包含历史模拟，未来段采用较高排放情景。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "What will climate conditions be like in the next 80 years?",
+          "cn": "接下来八十年的气候条件会是什么样？",
+          "notes": [
+            "这是原文图表旁的问题，时间从原研究发表时向后计算。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "name": "Discussion",
+      "nameCn": "讨论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Climate projections show that Texas will get even drier and hotter in the 21st century. This is because climate change will lead to higher temperatures and make rainfall less steady. Water planning needs to adapt to these changes. In addition, a growing population and an increasing number of businesses also lead to a higher demand for water. This stretches the water supply even further.",
+          "cn": "气候推算显示，德州在 21 世纪可能变得更干、更热。气候变化预计会推高气温，也会使降雨变得更不稳定。水资源规划需要适应这些变化。人口增长、企业增多，还会使需要的水变多，让供水更加吃紧。",
+          "notes": [
+            "气候影响能够获得的水量。人口和企业的变化会影响需要多少水。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "What does this mean for the two groups we studied?",
+          "cn": "这对我们研究的两类人意味着什么呢？",
+          "notes": [
+            "接下来分别谈农民和供水单位要做的决定。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "1.  Farmers need to know what the climate will be like from year to year. They usually rely on their past experience, but better forecasts would help farmers decide what and when to plant. They would also help farmers with long-term decisions like buying or selling land.",
+          "cn": "1. 农民需要知道以后每年的气候可能怎样。平时他们常凭以往的经验作判断，更好的预测能帮助他们决定种什么、什么时候种，也能支持买卖土地等长远决定。",
+          "notes": [
+            "原文的 better forecasts 指能帮助作选择的预测信息。农民还会结合经验和当地条件。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "2. Water suppliers need to plan for years ahead. Yet in Texas, the state says that water planners only have to make sure they have enough water for droughts similar to droughts in the recent past. They don't have to take future climate change into account. To start doing that, they need a lot of information about future rainfall and temperatures. They also need to know how the amount of water flowing into reservoirs or seeping down into aquifers might change.",
+          "cn": "2. 供水单位需要提前多年作规划。按文章当时介绍的规定，德州的水资源规划人员只需确保能应对和近期历史上类似的干旱，当时的规定没有要求他们考虑未来气候变化。要把未来的变化考虑进去，他们需要了解往后的雨量和气温，还需要知道流入水库的水和渗入含水层的水可能怎样变化。",
+          "notes": [
+            "这里介绍的是原版文章发表时的规划背景。要推算供水量，还需要河流、水库和地下水的资料。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "Our analysis showed that better climate information can help both farmers and water suppliers. Basing their decisions on the most severe recorded drought has been a good strategy until now. But chances are, an even more severe drought is coming, and water suppliers need to plan for that. Taking future climate change into account when managing the water supply is important.",
+          "cn": "分析表明，更好的气候资料能帮助农民和供水单位。以有记录以来最严重的干旱为依据，到文章写作时一直是个有效做法。不过以后有可能出现更严重的干旱，供水单位需要为此准备。管理水源时，应该把未来气候变化考虑进去。",
+          "notes": [
+            "chances are 表示某种情况有可能出现。研究希望规划能应对记录之外的风险。"
+          ],
+          "isList": false
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "nameCn": "结论",
+      "figure": null,
+      "paras": [
+        {
+          "en": "Water is vital for life. Many global climate models show that it will keep decreasing. This is why it's very important to conserve it. Here are some things you can do:",
+          "cn": "水是生命必需的。许多全球气候模型显示，一些地区可用的水可能继续变少。所以节水很重要。下面是一些你能做的事。",
+          "notes": [
+            "可用水量的变化会因地区而不同。后面的建议都是个人或家庭可以尝试的日常做法。"
+          ],
+          "isList": false
+        },
+        {
+          "en": "• Take shorter showers – or if you are taking a bath, just fill it partway!",
+          "cn": "淋浴时洗得快一点。如果用浴缸，放一部分水就够了。",
+          "notes": [
+            "partway 指只放到中途的水位。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Don't leave water running when you are not using it.",
+          "cn": "不用水时，就把水龙头关好。",
+          "notes": [
+            "running 在这里指水龙头里的水一直流。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Catch water from your roof when it rains, then use it to water your plants later.",
+          "cn": "下雨时收集从屋顶流下来的水，之后可以用来浇花。",
+          "notes": [
+            "原文举的是收集雨水用来浇植物。"
+          ],
+          "isList": true
+        },
+        {
+          "en": "• Find out where your water comes from and how long that supply is supposed to last during a drought.",
+          "cn": "了解家里的水从哪里来，也问问干旱时这个水源预计能供水多久。",
+          "notes": [
+            "可以和家人一起找供水单位的资料，了解当地水源和干旱准备。"
+          ],
+          "isList": true
+        }
+      ]
+    }
+  ],
+  "missions": {
+    "order": [
+      {
+        "id": "m1",
+        "text": "用树木年轮和洞穴沉积物了解久远年代的干湿变化",
+        "hint": "先找气象站出现以前留下的自然线索。"
+      },
+      {
+        "id": "m2",
+        "text": "查阅气象站的气温、降雨等观测数据",
+        "hint": "近代有仪器直接记录天气，可以补上较新的资料。"
+      },
+      {
+        "id": "m3",
+        "text": "比较雨量、温度、土壤失水和用水需求",
+        "hint": "判断干旱和供水风险，需要考虑不止一种因素。"
+      },
+      {
+        "id": "m4",
+        "text": "查看不同未来条件下的气候模型推算",
+        "hint": "想一想人们采取不同措施后，推算结果为什么可能不同。"
+      },
+      {
+        "id": "m5",
+        "text": "把证据放在一起，考虑农民和供水单位怎样提前准备",
+        "hint": "最后把分析用到种植和水资源规划的实际选择中。"
+      }
+    ],
+    "figQuiz": [
+      {
+        "id": "fq1",
+        "figure": "fig0",
+        "q": "仅凭这张 2011 年的照片，可以直接观察到什么？",
+        "options": [
+          "德州所有地区都已没有水",
+          "这一处牧场水塘大面积露出干裂的塘底",
+          "德州以后每一年都会比这一年更干",
+          "干旱已经持续了十年以上"
+        ],
+        "answer": 1,
+        "why": "照片记录了一个地点当时的情况。能看到干裂的塘底，图注告诉我们那是 2011 年德州干旱。",
+        "evidence": "introduction-1"
+      },
+      {
+        "id": "fq2",
+        "figure": "fig1",
+        "q": "在约 2020 年右侧，三条表示德州西部干湿变化的曲线说明什么？",
+        "options": [
+          "三条线都向更湿方向升高",
+          "模型已经量出了每一年的真实降雨量",
+          "三个指标总体走低，推算的变干幅度不同",
+          "三种方法都在同一年降到 −2 以下"
+        ],
+        "answer": 2,
+        "why": "纵轴越低表示图中的干燥程度越高。三条线整体往下，但橙线到图右端仍在 −2 以上。",
+        "evidence": "results-1"
+      }
+    ],
+    "trueFalse": [
+      {
+        "id": "tf1",
+        "statement": "Scientists used tree rings and cave deposits for clues about Texas before modern weather stations.",
+        "cn": "科学家用树木年轮和洞穴沉积物了解气象站出现前的德州气候。",
+        "answer": true,
+        "why": "年轮和洞穴沉积物留下了过去环境的线索。近年来的雨量和气温还可以从气象站记录中查到。",
+        "evidence": "methods-0"
+      },
+      {
+        "id": "tf2",
+        "statement": "Rainfall is the only thing that matters when we think about drought.",
+        "cn": "研究干旱时，只需要看降雨量。",
+        "answer": false,
+        "why": "气温、土壤失水速度也会影响干旱。用水需求增加还会使供水更吃紧。",
+        "evidence": "methods-1"
+      },
+      {
+        "id": "tf3",
+        "statement": "Planning for a drought can include looking at possible future climate changes.",
+        "cn": "给干旱做准备时，可以把未来可能的气候变化考虑进去。",
+        "answer": true,
+        "why": "把气候推算和历史干旱记录一起看，有助于给比过去更严重的情况留出余地。",
+        "evidence": "discussion-4"
+      },
+      {
+        "id": "tf4",
+        "statement": "Figure 1 tells us exactly how much rain will fall in West Texas each year.",
+        "cn": "图 1 能告诉我们德州西部以后每一年的准确雨量。",
+        "answer": false,
+        "why": "图 1 推算的是干湿指数，曲线展示了长期变化的方向，以及各个指标的推算幅度。",
+        "evidence": "results-1"
+      }
+    ],
+    "feynman": [
+      {
+        "cn": "如果要调查气象站出现前的旱年，你会拿什么当线索？再说说怎样跟近代记录互相参照。",
+        "en": "What clues would you use to look for dry years before weather stations? Tell a friend how newer records could help.",
+        "tip": "可以先说年轮或洞穴里的矿物层，再说气象站实际测过什么。",
+        "from": "Methods · Past clues and observations"
+      },
+      {
+        "cn": "假设你负责给一个镇供水，你已经知道过去最严重的干旱。你还会查哪些未来资料？",
+        "en": "Imagine you help plan a town’s water supply. You know about its worst past drought. What future information would you also want?",
+        "tip": "想想未来的气温、降雨和用水需求，再问水库或含水层中的水量可能会怎样变化。",
+        "from": "Discussion · Water planning"
+      },
+      {
+        "cn": "把一种家里的节水习惯讲给同学听。接着说说供水单位可以提前做好什么准备。",
+        "en": "Tell a classmate one way to save water at home and one way a water supplier could plan ahead for a long dry period.",
+        "tip": "先讲一件你每天能做的事。再想想一个镇怎样知道水够不够用。",
+        "from": "Conclusion / Discussion"
+      }
+    ]
+  },
+  "audio": {
+    "voice": "en-US-AriaNeural",
+    "rate": "0.9",
+    "speeds": [
+      0.8,
+      0.9,
+      1,
+      1.2
+    ]
+  }
+}
